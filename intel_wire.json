@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-17T23:50:27Z",
-  "updated_at_bjt": "2026-12-18 07:50",
+  "updated_at_utc": "2026-12-17T23:51:12Z",
+  "updated_at_bjt": "2026-12-18 07:51",
   "window_hours": 48,
-  "total_items": 108,
+  "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:110(drop:0)",
+    "agent_wires": "ok:agent:143(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
+    "dcd_rss": "ok:20",
     "cnbc_tech": "ok:30",
     "nextgov_all": "ok:12",
     "cnbc_markets": "ok:5",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:40,new:7,fail:0",
-    "mix": "agent:30,official_rss:78"
+    "translation": "cached:47,new:0,fail:0",
+    "mix": "agent:40,official_rss:78"
   },
   "items": [
     {
@@ -89,6 +89,32 @@
       "also_reported_by": []
     },
     {
+      "id": "f515ad7e1f4b",
+      "published_at_utc": "2026-12-17T21:52:00Z",
+      "published_at_bjt": "2026-12-18 05:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 5,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "美股收盘暴涨：纳指涨4.14%、标普500涨3.19%，NVDA涨12%",
+      "title_en": "U.S. Stocks Surge as AI Optimism Rekindles",
+      "translated": true,
+      "summary_zh": "道指涨1057.37点或2.21%至48973.79，标普500涨222.52点或3.19%至7196.60，纳指涨971.68点或4.14%至24420.18，NVDA涨12%创黄仁勋回归以来最佳单日表现，Anthropic拟借入170亿美元购买NVDA芯片的消息亦提振AI情绪。10年期美债收益率升7.8个基点至4.972%、美元指数跌约0.6%，布伦特原油涨4.04%至每桶89.66美元，显示风险偏好回升的同时利率与能源压力并未消退。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Anthropic",
+        "Howard Lutnick"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "b5fa3e698651",
       "published_at_utc": "2026-12-17T21:40:31Z",
       "published_at_bjt": "2026-12-18 05:40",
@@ -112,6 +138,94 @@
       "also_reported_by": []
     },
     {
+      "id": "a7858c1567c3",
+      "published_at_utc": "2026-12-17T21:34:00Z",
+      "published_at_bjt": "2026-12-18 05:34",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 5,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "MU财季营收创纪录636.1亿美元超预期，盘后跌5.3%、回购授权增360亿美元",
+      "title_en": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
+      "translated": true,
+      "summary_zh": "MU截至12月3日财季营收636.1亿美元、高于市场预期的622.8亿美元且为上年同期136.4亿美元的4倍多，调整后每股收益39.93美元高于预期38.50美元，净利润472.1亿美元；公司指引下季营收665亿至695亿美元、调整后每股收益42.50至44.50美元，均高于市场预期。董事会将回购授权增加360亿美元，公司同日宣布在纽约州Marcy投资250亿美元建先进封装厂，但股价常规时段涨7.2%至859.81美元后盘后跌5.3%至814.55美元，显示利好已被提前定价。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "Micron"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "13d6a033b575",
+      "published_at_utc": "2026-12-17T21:31:00Z",
+      "published_at_bjt": "2026-12-18 05:31",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "BNN Bloomberg",
+      "tier": 80,
+      "title_zh": "芯片与AI板块全面爆发带动美股暴涨收盘：纳指狂飙4.14%、标普500涨3.19%",
+      "title_en": "TSX today gains nearly 300 points, U.S. stock markets also rise",
+      "translated": true,
+      "summary_zh": "周四美股在半导体与AI算力股带领下全线大涨收盘：标普500指数涨222.52点（+3.19%）报7,196.60点，纳斯达克综合指数飙升971.68点（+4.14%）报24,420.18点，道指涨约1,057点（+2.21%），NVDA收涨11.75%、AMD涨11.60%、AVGO涨7.87%、MU常规时段涨7.24%。同步走强的避险与商品资产中，2月原油期货涨2.97美元至80.91美元/桶，2月黄金期货大涨95.80美元至3,734.60美元/盎司，10年期美债收益率逼近5%关口。",
+      "summary_en": "",
+      "url": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/17/sptsx-composite-up-nearly-300-points-us-stock-markets-also-rally/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "MU",
+        "GOOGL",
+        "META",
+        "TSLA"
+      ],
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Nvidia",
+        "Micron Technology",
+        "AMD",
+        "Broadcom"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "4abad85c628b",
+      "published_at_utc": "2026-12-17T21:27:00Z",
+      "published_at_bjt": "2026-12-18 05:27",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Lutnick称芯片位置追踪规则数周内出台，芯片流入中国须远程关闭",
+      "title_en": "Lutnick says chip-tracking requirement in the works",
+      "translated": true,
+      "summary_zh": "美国商务部长Howard Lutnick周四在参议院银行委员会听证会上表示，商务部正起草规则并预计在未来数周出台，要求芯片制造商在芯片中置入位置验证软件，且产品若抵达中国须能被“关闭”。该规则源于大量NVDA AI芯片被走私至中国，国会Chip Security Act虽已并入国防授权法案但该法案陷入停滞，强制追踪将直接抬高NVDA等厂商对华销售及第三方转运的合规成本与执法风险。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Howard Lutnick",
+        "Chip Security Act"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "70d90c8cd1e0",
       "published_at_utc": "2026-12-17T21:15:30Z",
       "published_at_bjt": "2026-12-18 05:15",
@@ -132,6 +246,61 @@
         "NVDA"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "607d8f5f0397",
+      "published_at_utc": "2026-12-17T21:12:00Z",
+      "published_at_bjt": "2026-12-18 05:12",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美光Q1营收636.1亿美元创新高、Q2指引680亿美元超预期，并新增360亿美元回购授权",
+      "title_en": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+      "translated": true,
+      "summary_zh": "美光科技（MU）周四盘后公布2027财年Q1业绩，营收达创纪录的636.1亿美元（较去年同期的136.4亿美元暴增），GAAP毛利率86.7%、净利润472.1亿美元（非GAAP摊薄EPS为39.93美元），并预计Q2营收达680亿美元（正负15亿美元，高于LSEG一致预期的676.4亿美元）、调整后EPS为43.50美元（高于预期的42.22美元）及毛利率约87%。董事会同步批准将股票回购计划扩大360亿美元，公司同日还宣布250亿美元纽约州先进封装厂投资（前一日刚与AAPL扩大85亿美元美国存储芯片合作），但盘后股价受2028年DRAM供需及利润率可持续性担忧影响一度回落约2.5%。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/micron-forecasts-second-quarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
+      "tickers": [
+        "MU",
+        "AAPL"
+      ],
+      "entities": [
+        "Micron Technology",
+        "Samsung Electronics",
+        "SK Hynix",
+        "Apple",
+        "LSEG",
+        "Omdia"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "ec67a998172e",
+      "published_at_utc": "2026-12-17T21:02:00Z",
+      "published_at_bjt": "2026-12-18 05:02",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本央行今日料加息至1.5%创31年新高，市场紧盯植田释放2027年路径",
+      "title_en": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+      "translated": true,
+      "summary_zh": "路透报道，日本央行预计周五将政策利率由1.25%上调25个基点至1.5%、为1995年以来最高，加息已基本被市场定价，焦点转向行长植田和男会后记者会对2027年加息节奏与时点的信号。路透调查显示经济学家预计明年3月底前再加息至1.75%、2028年前升至2%，而日元已跌破160关口令干预风险上升，鹰派表态不足可能加剧日元与日债抛压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
       "also_reported_by": []
     },
     {
@@ -198,6 +367,33 @@
       "tickers": [],
       "entities": [
         "OpenAI"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "9a3346b86ea7",
+      "published_at_utc": "2026-12-17T18:23:25Z",
+      "published_at_bjt": "2026-12-18 02:23",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "MSFT Copilot订阅增速骤降：9月季净增约500万，远低于上季1300万",
+      "title_en": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
+      "translated": true,
+      "summary_zh": "The Information引述两名知情人士称，Microsoft 365 Copilot截至9月底订阅用户约3800万，9月季净增约500万、环比增长15%，远低于6月季约1300万的净增，为今年1月开始披露该数据以来最慢的季度增长。MSFT在10月财报中未披露该数字、打破此前三季惯例，报道称大客户折扣曾将每用户月费由通常30美元降至1美元，显示企业AI工具竞争加剧下Copilot的变现质量面临质疑。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/",
+      "tickers": [
+        "MSFT"
+      ],
+      "entities": [
+        "Microsoft",
+        "The Information",
+        "Amy Hood"
       ],
       "also_reported_by": []
     },
@@ -299,6 +495,36 @@
       "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "883d9f1a14d4",
+      "published_at_utc": "2026-12-17T17:01:17Z",
+      "published_at_bjt": "2026-12-18 01:01",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Lutnick为NVDA辩护称黄仁勋不应被起诉，NVDA股价大涨10%、市值增逾3000亿美元",
+      "title_en": "Nvidia shares jump as Lutnick defends China chip controls",
+      "translated": true,
+      "summary_zh": "美国商务部长Howard Lutnick在参议院听证会上表示，不认为NVDA首席执行官黄仁勋危害国家安全、知晓客户Megaspeed涉嫌走私芯片或应被起诉，并透露NVDA已获商务部批准向中国实体售出约12.7万颗H200芯片，NVDA股价周四随之大涨10%、市值有望单日增加逾3000亿美元。Lutnick同时称，特朗普政府贸易团队曾阻止商务部将DeepSeek、CXMT及100多家被标记为国家安全风险的企业列入贸易黑名单，商务部正起草要求芯片内置位置追踪及可远程禁用被转运至中国产品的规则，出口管制执行与对华芯片销售上限仍是NVDA估值的核心变量。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Howard Lutnick",
+        "Jensen Huang",
+        "Megaspeed",
+        "DeepSeek",
+        "CXMT",
+        "Scott Bessent"
+      ],
       "also_reported_by": []
     },
     {
@@ -465,7 +691,7 @@
       "translated": true,
       "summary_zh": "海事安全消息人士周四向路透证实，过去24小时内伊朗在中东多处水域袭击了至少8艘油轮（其中6艘装载原油），创2月美以与伊朗开战以来单日袭击数量新高，受损船只分布在伊拉克巴士拉港附近、阿联酋富查伊拉外海船对船过驳区及霍尔木兹海峡内，伊朗革命卫队海军亦宣布进入水道“新管控阶段”。此外，多米尼克旗油轮Lilac在吉布提外海逾30海里的亚丁湾起火（19人获救、7人失踪），海事安全人士称疑似也门胡塞武装所为，加剧红海至波斯湾全线能源航运中断风险。",
       "summary_en": "",
-      "url": "https://wmbdradio.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/",
+      "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
       "tickers": [],
       "entities": [
         "Iran",
@@ -520,6 +746,36 @@
         "META"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "dc63271f78c4",
+      "published_at_utc": "2026-12-17T14:41:00Z",
+      "published_at_bjt": "2026-12-17 22:41",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "AP News",
+      "tier": 80,
+      "title_zh": "Lutnick称Alice Huang将“很快”被起诉，参院两党追问NVDA芯片流入中国",
+      "title_en": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+      "translated": true,
+      "summary_zh": "美国商务部长Howard Lutnick在参议院银行委员会听证开场时表示，预计Megaspeed高管Alice Huang及其关联人Kang Wei将因涉嫌将NVDA先进AI芯片非法转运至中国而“很快、非常快”被司法部起诉，称这是商务部工业与安全局调查与司法部检控工作的成果。共和党主席Tim Scott要求政府交出商务部处理NVDA一事的全部文件、邮件与短信，民主党首席议员Elizabeth Warren则要求Lutnick提供已批准出口许可证的信息，显示执法焦点虽转向Megaspeed一方，国会对NVDA与商务部的跨党派审查仍在升级。",
+      "summary_en": "",
+      "url": "https://www.wvlt.tv/2026/12/17/live-commerce-secretary-lutnick-testifies-hostile-senate-seeking-answers-nvidia/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Howard Lutnick",
+        "Alice Huang",
+        "Kang Wei",
+        "Megaspeed",
+        "Tim Scott",
+        "Elizabeth Warren"
+      ],
       "also_reported_by": []
     },
     {
@@ -637,6 +893,30 @@
       "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "2e1f0c2bb890",
+      "published_at_utc": "2026-12-17T14:02:09Z",
+      "published_at_bjt": "2026-12-17 22:02",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国11月进口价格意外涨0.8%、同比涨9.7%创2022年6月以来最大",
+      "title_en": "US import prices unexpectedly rise in November",
+      "translated": true,
+      "summary_zh": "美国11月进口价格环比上涨0.8%，远超路透调查预期的下降0.4%，同比涨幅达9.7%、为2022年6月以来最大，剔除燃料与食品的核心进口价格环比涨0.9%、同比涨7.1%，其中资本品价格涨1.8%且可能与AI基础设施建设有关。同日公布的初请失业金人数减少1.4万至18.1万、为57年多来最低且低于预期的19.5万，尽管至少17个州失业保险系统遭网络攻击可能夸大降幅，偏热的进口通胀与韧性就业仍为美联储维持紧缩立场提供支撑。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/us/us-import-prices-unexpectedly-rise-november-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "Bureau of Labor Statistics",
+        "Federal Reserve"
+      ],
       "also_reported_by": []
     },
     {
