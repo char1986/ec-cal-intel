@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-17T14:07:21Z",
-  "updated_at_bjt": "2026-12-17 22:07",
-  "total_items": 48,
+  "updated_at_utc": "2026-12-17T14:53:16Z",
+  "updated_at_bjt": "2026-12-17 22:53",
+  "total_items": 55,
   "buckets": {
+    "wire_muse_1": "ok:11/11",
     "wire_gemini_2": "ok:13/13",
     "wire_gemini_2_prev_1139z": "ok:10/10",
     "wire_gemini_2_prev_1016z": "ok:7/7",
-    "wire_muse_1": "ok:4/4",
     "wire_muse_2": "ok:6/6",
     "wire_gemini_2_prev_0910z": "ok:5/5",
     "wire_gemini_2_prev_0703z": "ok:3/3"
@@ -55,6 +55,26 @@
       "agent_id": "gemini_2"
     },
     {
+      "published_at_utc": "2026-12-17T13:15:00Z",
+      "published_at_bjt": "2026-12-17 21:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "European Central Bank",
+      "title_zh": "ECB年内第三次加息25个基点，存款便利利率升至2.75%",
+      "title_en": "Monetary policy decisions",
+      "summary_zh": "欧洲央行将三大关键利率各上调25个基点，存款便利利率升至2.75%、主要再融资利率升至2.90%、边际贷款利率升至3.15%，12月23日起生效，为年内第三次加息且符合市场预期。最新员工预测将2026与2027年整体通胀均上修至平均3.1%、2029年才回落至2.0%，核心通胀2027年预计达2.8%，显示3月以来能源冲击的传导仍在展开，ECB称将逐次会议依数据决定、不预先承诺利率路径。",
+      "summary_en": "",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "tickers": [],
+      "entities": [
+        "European Central Bank",
+        "Christine Lagarde"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
       "published_at_utc": "2026-12-17T12:19:00Z",
       "published_at_bjt": "2026-12-17 20:19",
       "track": "macro_cb",
@@ -73,6 +93,93 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-17T12:00:00Z",
+      "published_at_bjt": "2026-12-17 20:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "英国央行意外按兵不动：5比4维持利率4.0%，暗示2月可能加息",
+      "title_en": "Bank of England wrong-foots investors by holding rates but could move in February",
+      "summary_zh": "英国央行货币政策委员会以5比4投票维持基准利率在4.0%不变，行长贝利站在暂缓加息一边，令此前定价约80%概率加息25个基点至4.25%的投资者措手不及，英镑随即走弱。央行称11月加息以来的证据不足以支持连续加息，但若通胀压力累积，最早2月可能再加息；其同时将明年年中通胀峰值预测由约5%下调至4%，仍远高于2%目标。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "Bank of England",
+        "Andrew Bailey"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-17T11:42:00Z",
+      "published_at_bjt": "2026-12-17 19:42",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "富士康证实报警并开除员工：近100颗NVDA芯片在台湾工厂被盗售往香港与中国内地",
+      "title_en": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+      "summary_zh": "富士康表示已就内部违规向警方报案并开除涉事员工，此前台湾媒体报道其子公司鸿佰新竹工厂近100颗NVDA芯片被盗、价值逾2000万新台币（约60.5万美元）并被售往香港与中国内地，至少10名主管与员工涉嫌参与。富士康称正全力配合调查并强化内控、运营未受影响，但此事叠加Megaspeed芯片转运案，进一步加剧美国对亚洲供应链伙伴出口管制漏洞的审查压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-taiwan-2026-12-17/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Foxconn",
+        "Ingrasys"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-17T11:33:00Z",
+      "published_at_bjt": "2026-12-17 19:33",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美参院银行委员会将要求NVDA董事会主席及3名董事就出口管制公开作证",
+      "title_en": "US Senate panel to seek testimony from Nvidia board chair, directors, aide says",
+      "summary_zh": "参议院银行委员会共和党主席Tim Scott与首席民主党人Elizabeth Warren将共同要求NVDA董事会主席Harvey Jones及3名负责出口管制监督的董事出席公开听证，并同时传唤公司总法律顾问Tim Teter与商务部出口管制负责人Jeffrey Kessler。该委员会在推进限制对华技术出口立法中扮演关键角色，此举显示尽管特朗普力挺黄仁勋，国会对NVDA的跨党派审查正从管理层升级至董事会层面。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Tim Scott",
+        "Elizabeth Warren",
+        "Harvey Jones",
+        "Howard Lutnick"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-17T11:10:00Z",
+      "published_at_bjt": "2026-12-17 19:10",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "欧盟对TikTok开出19.1亿欧元创纪录罚单，勒令关闭无限滚动等成瘾设计",
+      "title_en": "TikTok fined €1.91 billion by EU over harmful addictive designs",
+      "summary_zh": "欧盟以有害成瘾设计为由对字节跳动旗下TikTok罚款19.1亿欧元（约20.4亿美元），为《数字服务法》迄今最大罚单，并勒令其关闭无限滚动、实施有效屏幕时间休息、禁止未成年人在夜间使用，TikTok须在明年5月前提交整改行动计划，否则面临每日最高达全球平均日营业额5%的追加罚款。TikTok在欧盟拥有1.89亿用户，公司表示强烈反对并将向法院挑战该决定，此案为社交平台成瘾设计监管树立先例。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "TikTok",
+        "ByteDance",
+        "European Commission"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-17T11:02:00Z",
@@ -218,6 +325,31 @@
       "agent_id": "muse_2"
     },
     {
+      "published_at_utc": "2026-12-17T10:12:37Z",
+      "published_at_bjt": "2026-12-17 18:12",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美股期货大涨芯片股领跑：NVDA盘前涨5%、纳指100期货涨1.92%",
+      "title_en": "Wall St futures rise as chips extend rally; Micron results awaited",
+      "summary_zh": "芯片股反弹延续至第二天，NVDA盘前涨5%，AMD涨4.1%、MU涨3.6%、AVGO涨1.9%，美东时间4:50纳指100期货涨504点或1.92%、标普500期货涨1.25%。报道称特朗普向习近平表示美国愿意向中国出口更多芯片、加上MU与AAPL的85亿美元存储芯片协议，重新点燃AI交易热情，市场接下来紧盯MU盘后财报验证涨势。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "MU",
+        "AVGO"
+      ],
+      "entities": [
+        "Micron",
+        "Apple"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
       "published_at_utc": "2026-12-17T09:50:00Z",
       "published_at_bjt": "2026-12-17 17:50",
       "track": "policy_regulation",
@@ -313,6 +445,29 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-17T09:47:54Z",
+      "published_at_bjt": "2026-12-17 17:47",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美众院民主党领袖启动NVDA新调查，质疑司法部与FBI在芯片走私案中庇护黄仁勋",
+      "title_en": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+      "summary_zh": "众议院司法委员会首席民主党人Jamie Raskin周三晚致信司法部长Todd Blanche与FBI局长Kash Patel，要求说明为何黄仁勋与NVDA未成为芯片走私调查的主要目标，并要求两部门相关负责人接受笔录访谈、12月30日前答复。此举恰在商务部长Howard Lutnick周四就先进芯片出口管制赴参议院银行委员会作证前夕，且民主党将于1月3日接管两院委员会及传票权，NVDA面临的国会监管压力明显升级。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Jamie Raskin",
+        "Jensen Huang",
+        "Howard Lutnick"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-17T09:31:00Z",
