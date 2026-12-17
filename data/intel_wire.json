@@ -1,24 +1,55 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-17T10:26:22Z",
-  "updated_at_bjt": "2026-12-17 18:26",
+  "updated_at_utc": "2026-12-17T10:51:32Z",
+  "updated_at_bjt": "2026-12-17 18:51",
   "window_hours": 48,
-  "total_items": 59,
+  "total_items": 64,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:19(drop:0)",
+    "agent_wires": "ok:agent:25(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:30",
     "cnbc_markets": "ok:6",
+    "cnbc_tech": "ok:30",
     "nextgov_all": "ok:11",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:44,new:1,fail:0",
-    "mix": "agent:9,official_rss:50"
+    "translation": "cached:45,new:0,fail:0",
+    "mix": "agent:14,official_rss:50"
   },
   "items": [
+    {
+      "id": "5062dc494718",
+      "published_at_utc": "2026-12-17T10:22:00Z",
+      "published_at_bjt": "2026-12-17 18:22",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股期货走高、芯片股延续反弹，NVDA盘前涨5%，MU财报公布前涨3.6%",
+      "title_en": "Wall St futures rise as chips extend rally; Micron results awaited",
+      "translated": true,
+      "summary_zh": "美股股指期货周四攀升，芯片股领涨延续至第二天，NVDA盘前涨5%，AMD涨4.1%，AVGO涨1.9%，MU在盘后财报公布前涨3.6%。美东时间04:50，纳斯达克100指数期货涨504点或1.92%，标普500指数期货涨1.25%，此前AI融资与回报担忧引发的抛售有所缓解。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "MU"
+      ],
+      "entities": [
+        "Nvidia",
+        "Advanced Micro Devices",
+        "Broadcom",
+        "Micron Technology"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "f1e6c59c5860",
       "published_at_utc": "2026-12-17T10:00:01Z",
@@ -40,6 +71,90 @@
         "NVDA"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "a741e20914ae",
+      "published_at_utc": "2026-12-17T09:50:00Z",
+      "published_at_bjt": "2026-12-17 17:50",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "贝森特称美国不会向中国出售比NVDA H200更先进的AI芯片，但上限将随新一代产品上移",
+      "title_en": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+      "translated": true,
+      "summary_zh": "美国财政部长贝森特周三表示，美国不会向中国出售比NVDA H200更先进的AI芯片，特朗普已在H200划下“非常明确的红线”，但该上限预计将随NVDA与AMD推出新一代处理器而上移。贝森特称台湾生产全球97%的高价值芯片，特朗普致力于将其中30%至50%的产能迁回美国，TSM周四确认将在得克萨斯州投资226亿美元新建2纳米工厂。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/government/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "TSM"
+      ],
+      "entities": [
+        "Scott Bessent",
+        "Nvidia",
+        "Advanced Micro Devices",
+        "TSMC"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "5f1ce88324a1",
+      "published_at_utc": "2026-12-17T09:49:00Z",
+      "published_at_bjt": "2026-12-17 17:49",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国众议院民主党高层调查司法部与FBI是否在芯片走私案中庇护NVDA CEO黄仁勋",
+      "title_en": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+      "translated": true,
+      "summary_zh": "美国众议院司法委员会首席民主党议员拉斯金周三晚致信司法部长布兰奇与FBI局长帕特尔，要求说明为何黄仁勋与NVDA未成为芯片走私调查的主要对象，并要求相关部门负责人接受转录访谈，回复截止日期为12月30日。该调查恰逢商务部长卢特尼克周四就先进半导体出口管制执法出席参议院银行委员会听证会，NVDA面临的华盛顿审查进一步升级。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Jamie Raskin",
+        "US Department of Justice",
+        "FBI",
+        "Jensen Huang",
+        "Nvidia"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "05ee8afb97c1",
+      "published_at_utc": "2026-12-17T09:31:00Z",
+      "published_at_bjt": "2026-12-17 17:31",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国商务部称中美将努力延长贸易休战，协议将于1月10日到期",
+      "title_en": "China and US will work to extend trade truce, Chinese ministry says",
+      "translated": true,
+      "summary_zh": "中国商务部周四表示，中美将努力延长贸易休战，此时距协议1月10日到期已不足一个月，该协议可避免美国对中国商品的关税升至20%的约定税率以上，并包含北京对包括部分稀土在内的关键矿产的出口管制豁免。双方尚未落实各自削减300亿美元非战略进口商品关税的协议，技术、出口管制与国家安全摩擦仍在持续。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "China Ministry of Commerce",
+        "Donald Trump",
+        "Xi Jinping"
+      ],
       "also_reported_by": []
     },
     {
@@ -93,24 +208,48 @@
     },
     {
       "id": "9f1dc67c02fa",
-      "published_at_utc": "2026-12-17T08:50:00Z",
+      "published_at_utc": "2026-12-17T08:50:14Z",
       "published_at_bjt": "2026-12-17 16:50",
       "track": "macro_cb",
       "track_label": "宏观央行",
       "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
+      "agent_id": "muse_1",
+      "importance": 4,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "台湾央行如预期加息12.5个基点至2.125%，为2024年3月以来首次加息",
+      "title_zh": "台湾央行加息12.5个基点至2.125%，为2024年3月以来首次加息",
       "title_en": "Taiwan hikes benchmark interest rate, as expected",
       "translated": true,
-      "summary_zh": "台湾央行周四将政策利率上调12.5个基点至2.125%，符合Reuters调查中多数经济学家的预期，也是2024年3月以来的首次加息。台湾11月CPI同比上涨2.53%，连续第七个月高于2%的警戒水平，央行此次收紧旨在应对通胀压力，并将基准利率推至全球金融危机以来高位。",
+      "summary_zh": "台湾央行将基准贴现率上调12.5个基点至2.125%，为2024年3月以来首次加息，符合路透调查中多数经济学家的预期，有担保融通利率与短期融通利率同步升至2.500%和4.375%。央行将决定归因于通胀压力上升及明年经济活动料持续强劲，显示AI投资热潮推动的增长正迫使台湾加入全球紧缩行列，也令台股与新台币的利率支撑增强。",
       "summary_en": "",
       "url": "https://www.reuters.com/markets/asia/taiwan-hikes-benchmark-interest-rate-expected-2026-12-17/",
       "tickers": [],
       "entities": [
         "Central Bank of the Republic of China (Taiwan)"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "5df8af485de2",
+      "published_at_utc": "2026-12-17T08:35:49Z",
+      "published_at_bjt": "2026-12-17 16:35",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国商务部对3家欧盟企业在华实体启动外国补贴初步调查",
+      "title_en": "China hints at potential foreign subsidy probes against EU firms",
+      "translated": true,
+      "summary_zh": "中国商务部表示，近期已对3家欧盟企业在华实体受外国补贴的影响启动初步调查并发出问卷，将视初查结果决定是否公告立案正式调查。商务部称部分欧盟企业获得欧盟及其成员国出口信贷、优惠贷款等大额支持并可能传导至在华实体，或对中国外贸秩序与公平竞争环境造成实际或潜在不利影响，中欧贸易摩擦存在进一步升级风险。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/china-hints-potential-foreign-subsidy-probes-against-eu-firms-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "China Ministry of Commerce",
+        "European Union"
       ],
       "also_reported_by": []
     },
