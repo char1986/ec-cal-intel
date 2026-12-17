@@ -1,24 +1,96 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-17T09:26:19Z",
-  "updated_at_bjt": "2026-12-17 17:26",
+  "updated_at_utc": "2026-12-17T10:26:22Z",
+  "updated_at_bjt": "2026-12-17 18:26",
   "window_hours": 48,
-  "total_items": 56,
+  "total_items": 59,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:12(drop:0)",
+    "agent_wires": "ok:agent:19(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:11",
     "eia_energy": "ok:0",
-    "ecb_press": "ok:0",
-    "cnbc_markets": "ok:6",
     "cnbc_tech": "ok:30",
+    "cnbc_markets": "ok:6",
+    "nextgov_all": "ok:11",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:46,new:0,fail:0",
-    "mix": "agent:7,official_rss:49"
+    "translation": "cached:44,new:1,fail:0",
+    "mix": "agent:9,official_rss:50"
   },
   "items": [
+    {
+      "id": "f1e6c59c5860",
+      "published_at_utc": "2026-12-17T10:00:01Z",
+      "published_at_bjt": "2026-12-17 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "参议院银行业主席蒂姆·斯科特询问卢特尼克，美国在阻止先进的英伟达芯片进入中国方面是否太慢",
+      "title_en": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "7531e02f4453",
+      "published_at_utc": "2026-12-17T09:14:00Z",
+      "published_at_bjt": "2026-12-17 17:14",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "挪威央行维持基准利率在4.5%不变，释放仍可能加息的鹰派信号",
+      "title_en": "Norges Bank holds rate at 4.5%, flags possible hike ahead",
+      "translated": true,
+      "summary_zh": "挪威央行公布利率决议，维持政策利率在4.5%不变（继9月加息至4.5%及11月按兵不动后再次暂停），行长Ida Wolden Bache明确表示通胀持续高于目标且企业成本上升，必要时仍可能进一步加息。央行更新后的利率路径预测基准利率将在一段时间内略高于当前水平后才逐步回落，预计通胀直至2029年才能重返2%目标，强化市场对欧洲高利率维持更久的预期。",
+      "summary_en": "",
+      "url": "https://uk.investing.com/news/stock-market-news/norges-bank-holds-rate-at-45-flags-possible-hike-ahead-93CH-5041328",
+      "tickers": [],
+      "entities": [
+        "Norges Bank",
+        "Ida Wolden Bache"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "6f95579c5699",
+      "published_at_utc": "2026-12-17T08:56:00Z",
+      "published_at_bjt": "2026-12-17 16:56",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "台湾央行加息12.5个基点至2.125%，为2024年3月以来首次加息",
+      "title_en": "Taiwan central bank raises rates to 2.125% for first time since 2024",
+      "translated": true,
+      "summary_zh": "台湾央行周四宣布将基准贴现率上调12.5个基点至2.125%，这是自2024年3月以来首次加息，结束了此前连续十个季度按兵不动的立场，符合市场普遍预期。此次紧缩主要受通胀担忧驱动，在美联储鹰派紧缩与能源价格高企背景下，将直接影响台币资金成本与台湾科技出口链的融资环境。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/taiwan-central-bank-raises-rates-to-2125-for-first-time-since-2024-93CH-5091890",
+      "tickers": [
+        "TSM"
+      ],
+      "entities": [
+        "Central Bank of the Republic of China (Taiwan)"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "9f1dc67c02fa",
       "published_at_utc": "2026-12-17T08:50:00Z",
