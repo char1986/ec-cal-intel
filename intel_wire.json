@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-17T19:54:43Z",
-  "updated_at_bjt": "2026-12-18 03:54",
+  "updated_at_utc": "2026-12-17T20:29:18Z",
+  "updated_at_bjt": "2026-12-18 04:29",
   "window_hours": 48,
-  "total_items": 104,
+  "total_items": 103,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:110(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:10",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
+    "nextgov_all": "ok:9",
     "cnbc_tech": "ok:30",
     "cnbc_markets": "ok:5",
     "ecb_press": "ok:2",
+    "dcd_rss": "ok:20",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:37,new:5,fail:0",
-    "mix": "agent:30,official_rss:74"
+    "translation": "cached:42,new:0,fail:0",
+    "mix": "agent:30,official_rss:73"
   },
   "items": [
     {
@@ -537,7 +537,7 @@
       "source": "ECB",
       "tier": 100,
       "title_zh": "克里斯蒂娜·拉加德、鲍里斯·武伊契奇：货币政策声明",
-      "title_en": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "title_en": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "translated": true,
       "summary_zh": "",
       "summary_en": "",
@@ -2453,30 +2453,6 @@
       "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
       "tickers": [
         "ORCL"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "bf8876a36aaf",
-      "published_at_utc": "2026-12-15T20:25:57Z",
-      "published_at_bjt": "2026-12-16 04:25",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Coinbase 为美国客户推出股票永续期货，推动全天候交易",
-      "title_en": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
-      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-      "tickers": [
-        "NVDA",
-        "AAPL"
       ],
       "entities": [],
       "also_reported_by": []
