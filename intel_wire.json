@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-17T15:35:45Z",
-  "updated_at_bjt": "2026-12-17 23:35",
+  "updated_at_utc": "2026-12-17T15:59:13Z",
+  "updated_at_bjt": "2026-12-17 23:59",
   "window_hours": 48,
-  "total_items": 94,
+  "total_items": 93,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:70(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:12",
     "eia_energy": "ok:1",
-    "ecb_press": "ok:2",
-    "cnbc_markets": "ok:7",
     "cnbc_tech": "ok:30",
+    "cnbc_markets": "ok:6",
+    "nextgov_all": "ok:11",
+    "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:42,new:2,fail:0",
-    "mix": "agent:24,official_rss:70"
+    "translation": "cached:43,new:0,fail:0",
+    "mix": "agent:24,official_rss:69"
   },
   "items": [
     {
@@ -2206,27 +2206,6 @@
       "tickers": [
         "ORCL"
       ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "3cb5a034f173",
-      "published_at_utc": "2026-12-15T15:51:00Z",
-      "published_at_bjt": "2026-12-15 23:51",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Nextgov",
-      "tier": 60,
-      "title_zh": "AI 向官员发出警告，国土安全部情报部门正在寻找老化的加密技术",
-      "title_en": "DHS intelligence arm hunts for aging encryption as AI advances rattle officials",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The Office of Intelligence and Analysis is asking vendors how they would map vulnerable cryptography across its networks and prepare for quantum-resistant upgrades, documents show.",
-      "url": "https://www.nextgov.com/cybersecurity/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417795/",
-      "tickers": [],
       "entities": [],
       "also_reported_by": []
     }
