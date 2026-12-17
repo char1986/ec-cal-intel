@@ -1,24 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-17T14:53:51Z",
-  "updated_at_bjt": "2026-12-17 22:53",
+  "updated_at_utc": "2026-12-17T15:35:45Z",
+  "updated_at_bjt": "2026-12-17 23:35",
   "window_hours": 48,
-  "total_items": 91,
+  "total_items": 94,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:55(drop:0)",
+    "agent_wires": "ok:agent:70(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
     "dcd_rss": "ok:20",
-    "cnbc_tech": "ok:30",
     "nextgov_all": "ok:12",
-    "cnbc_markets": "ok:7",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:2",
+    "cnbc_markets": "ok:7",
+    "cnbc_tech": "ok:30",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:43,new:2,fail:0",
-    "mix": "agent:23,official_rss:68"
+    "translation": "cached:42,new:2,fail:0",
+    "mix": "agent:24,official_rss:70"
   },
   "items": [
+    {
+      "id": "a1b9742376e8",
+      "published_at_utc": "2026-12-17T15:28:41Z",
+      "published_at_bjt": "2026-12-17 23:28",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "从停车场到服务器机架",
+      "title_en": "From the parking lot to the server rack",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "A closer look at layered data center security",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/from-the-parking-lot-to-the-server-rack/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "27abaded0154",
       "published_at_utc": "2026-12-17T14:46:45Z",
@@ -60,6 +81,27 @@
       "tickers": [
         "META"
       ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "d802089339cb",
+      "published_at_utc": "2026-12-17T14:30:01Z",
+      "published_at_bjt": "2026-12-17 22:30",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "摩根大通的超级富豪银行家正在招募一小支 AI 代理队伍",
+      "title_en": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "tickers": [],
       "entities": [],
       "also_reported_by": []
     },
@@ -148,6 +190,30 @@
       "tickers": [],
       "entities": [
         "Samsung"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "debf10037c58",
+      "published_at_utc": "2026-12-17T14:00:00Z",
+      "published_at_bjt": "2026-12-17 22:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "拉加德发布会：AI投资与国防基建成欧元区核心增长动力，催促加速数字欧元立法",
+      "title_en": "Lagarde comments at ECB press conference",
+      "translated": true,
+      "summary_zh": "在欧洲央行（ECB）宣布加息25个基点至2.75%后的新闻发布会上，行长拉加德指出私人消费、AI相关投资以及政府在基础设施与国防领域的支出将成为欧元区经济增长的主要驱动力。她同时表示ECB已准备好推进数字欧元试点准备工作，敦促尽快完成相关立法，并在通胀风险仍偏上行的背景下保留了进一步收紧政策的空间。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/lagarde-comments-ecb-press-conference-2",
+      "tickers": [],
+      "entities": [
+        "European Central Bank",
+        "Christine Lagarde"
       ],
       "also_reported_by": []
     },
@@ -403,7 +469,7 @@
       "also_reported_by": []
     },
     {
-      "id": "f30f090915e9",
+      "id": "27b6f74761c4",
       "published_at_utc": "2026-12-17T12:19:00Z",
       "published_at_bjt": "2026-12-17 20:19",
       "track": "macro_cb",
