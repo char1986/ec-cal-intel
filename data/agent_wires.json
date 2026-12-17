@@ -1,8 +1,121 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-17T06:52:15Z",
-  "updated_at_bjt": "2026-12-17 14:52",
-  "total_items": 0,
-  "buckets": {},
-  "items": []
+  "updated_at_utc": "2026-12-17T07:05:05Z",
+  "updated_at_bjt": "2026-12-17 15:05",
+  "total_items": 5,
+  "buckets": {
+    "wire_gemini_2": "ok:3/3",
+    "wire_muse_1": "ok:2/2"
+  },
+  "items": [
+    {
+      "published_at_utc": "2026-12-17T06:55:00Z",
+      "published_at_bjt": "2026-12-17 14:55",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "菲律宾央行连续第五次加息25个基点至5.75%",
+      "title_en": "Philippine central bank raises key interest rate by 25 basis points",
+      "summary_zh": "菲律宾央行于周四宣布将基准利率上调25个基点至5.75%，为连续第五次加息，本轮紧缩周期累计加息已达150个基点，符合路透调查中27名经济学家里22人的预期。尽管该国11月通胀率由10月的7.8%回落至7.4%，但仍远高于3.0%的政策目标且三季度GDP增速放缓至2.1%，凸显能源与食品涨价正迫使新兴市场央行在增长承压下继续收紧货币政策。",
+      "summary_en": "",
+      "url": "https://theedgemalaysia.com/node/830139",
+      "tickers": [],
+      "entities": [
+        "Bangko Sentral ng Pilipinas"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-17T06:51:00Z",
+      "published_at_bjt": "2026-12-17 14:51",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Bloomberg",
+      "title_zh": "OPEC秘书长驳斥2027年全球原油过剩预期，称伊拉克不会退出组织",
+      "title_en": "Opec chief rejects widespread forecasts for global oil surplus",
+      "summary_zh": "OPEC秘书长海萨姆·盖斯接受半岛电视台采访时明确否认2027年会出现国际能源署（IEA）预测的全球原油供应过剩，强调明年仍存在被压抑的强劲需求，并指出上游勘探与炼化投资严重不足才是近期燃料价格飙升的主因。他还确认正就配额产生分歧的伊拉克不会退出OPEC，今年早些时候阿联酋退群对组织运作影响有限，且OPEC正与其他国家洽谈加入事宜，该表态进一步支撑市场对中期油价偏紧的预期。",
+      "summary_en": "",
+      "url": "https://theedgemalaysia.com/node/830138",
+      "tickers": [],
+      "entities": [
+        "OPEC",
+        "IEA",
+        "Haitham Al Ghais",
+        "Iraq",
+        "UAE"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-17T06:45:00Z",
+      "published_at_bjt": "2026-12-17 14:45",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Bloomberg",
+      "title_zh": "IEA报告：中东冲突推高气价，2026年全球煤炭需求将创89亿吨新高",
+      "title_en": "Coal use to hit new record on war-driven gas rally, IEA says",
+      "summary_zh": "国际能源署（IEA）周四发布的《2026年煤炭报告》显示，由于中东冲突导致霍尔木兹海峡液化天然气（LNG）航运受阻、气价飙升，2026年全球煤炭消费量预计达89亿公吨（同比增长约0.7%）并再创历史新高，而同期全球产量预计下滑2.4%（中国因5月矿难后全国安检产量下降4%）。其中印度煤炭需求激增约7%、德日韩煤电替代LNG均超预期，仅美国因廉价页岩气充足而大幅下降，IEA预计若霍尔木兹海峡恢复通航且LNG价格在2028年前回归战前水平，到2031年全球煤炭贸易量将以年均约3%收缩。",
+      "summary_en": "",
+      "url": "https://theedgemalaysia.com/node/830137",
+      "tickers": [],
+      "entities": [
+        "IEA",
+        "Strait of Hormuz",
+        "India",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-17T06:30:00Z",
+      "published_at_bjt": "2026-12-17 14:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "菲律宾央行连续第五次加息25个基点至5.75%",
+      "title_en": "Philippine central bank raises key interest rate by 25 basis points",
+      "summary_zh": "菲律宾央行将基准利率上调25个基点至5.75%，为连续第五次加息，本轮紧缩累计已达150个基点，符合路透调查中27名经济学家里22人的预期。11月通胀虽由10月的7.8%降至7.4%，仍远高于3.0%的目标，且三季度经济增长已放缓至2.1%，显示能源与食品价格压力正迫使央行在增长走弱时继续收紧。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/philippine-central-bank-raises-key-interest-rate-by-25-basis-points-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "Bangko Sentral ng Pilipinas"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-17T05:52:00Z",
+      "published_at_bjt": "2026-12-17 13:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "WSJ",
+      "title_zh": "亚洲芯片股领涨收盘：台股涨3.8%、TSM涨3.5%，布伦特原油涨2%至87.94美元",
+      "title_en": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
+      "summary_zh": "亚洲科技股周四强势反弹，台湾加权指数收涨3.8%，TSM涨3.5%，韩国KOSPI涨1.9%、日经225涨2.8%，市场在消化MU与AAPL的85亿美元存储芯片协议及三星将美国半导体投资增至1330亿美元的消息。同期布伦特原油期货涨2.0%至每桶87.94美元、WTI涨2.0%至79.90美元，10年期美债收益率升至4.9320%，显示AI风险偏好回升的同时能源与利率压力仍在抬头。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c",
+      "tickers": [
+        "TSM",
+        "MU",
+        "AAPL"
+      ],
+      "entities": [
+        "TSMC",
+        "Micron",
+        "Apple",
+        "Samsung Electronics"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    }
+  ]
 }
