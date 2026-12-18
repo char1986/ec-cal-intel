@@ -1,44 +1,48 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T09:20:54Z",
-  "updated_at_bjt": "2026-12-18 17:20",
+  "updated_at_utc": "2026-12-18T09:41:50Z",
+  "updated_at_bjt": "2026-12-18 17:41",
   "window_hours": 48,
-  "total_items": 145,
+  "total_items": 146,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:87(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:88(drop:0)",
     "dcd_rss": "ok:20",
+    "fed_press": "ok:0",
     "eia_energy": "ok:1",
     "cnbc_markets": "ok:5",
     "cnbc_tech": "ok:30",
     "nextgov_all": "ok:11",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:43,new:1,fail:0",
-    "mix": "agent:67,official_rss:78"
+    "translation": "cached:43,new:0,fail:0",
+    "mix": "agent:69,official_rss:77"
   },
   "items": [
     {
-      "id": "18f496ca5c3c",
+      "id": "b5cb944ee28f",
       "published_at_utc": "2026-12-18T09:00:00Z",
       "published_at_bjt": "2026-12-18 17:00",
       "track": "macro_cb",
       "track_label": "宏观央行",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "ECB",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "European Central Bank",
       "tier": 100,
-      "title_zh": "ECB 2027 年工资跟踪数据为 2.7%",
+      "title_zh": "ECB工资追踪指标显示2027年协商工资涨2.7%，高于2026年的2.3%",
       "title_en": "ECB wage tracker at 2.7% in 2027",
       "translated": true,
-      "summary_zh": "",
+      "summary_zh": "欧洲央行周五更新工资追踪指标，2027年协商工资增速为2.7%、高于2026年的2.3%，主要因2024年一次性支付的基数效应消退，剔除一次性支付后2027年为2.8%，显示工资压力大体稳定。与11月发布相比，2027年一季度指标上修0.1个百分点、三季度上修0.3个百分点，反映上月新签协议的影响，在ECB昨日年内第三次加息后，这组数据是观察能源冲击是否引发工资—价格二轮效应的关键标尺。",
       "summary_en": "",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
       "tickers": [],
-      "entities": [],
-      "also_reported_by": []
+      "entities": [
+        "European Central Bank"
+      ],
+      "also_reported_by": [
+        "ECB"
+      ]
     },
     {
       "id": "d8573cc7786c",
@@ -73,20 +77,44 @@
       "also_reported_by": []
     },
     {
-      "id": "fcdd823e2fdc",
-      "published_at_utc": "2026-12-18T07:55:00Z",
-      "published_at_bjt": "2026-12-18 15:55",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
+      "id": "caf1e360ec32",
+      "published_at_utc": "2026-12-18T07:57:07Z",
+      "published_at_bjt": "2026-12-18 15:57",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "agent",
-      "agent_id": "muse_2",
+      "agent_id": "muse_1",
       "importance": 3,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "中印炼厂寻求放宽海湾原油合同条款，2027年供应合同迟迟未签",
+      "title_zh": "德国11月生产者价格同比涨8.5%超预期，为2023年2月以来最快",
+      "title_en": "German producer prices rise at fastest pace in over three years in November",
+      "translated": true,
+      "summary_zh": "德国联邦统计局周五公布，11月生产者价格同比上涨8.5%，高于路透调查预期的8.0%，并从10月的8.1%进一步加速，为2023年2月以来最快增速，主因是中东冲突推高能源价格。能源价格同比大涨19.5%、石油产品价格跳涨45.9%，剔除能源后生产者价格同比仍涨3.8%（10月为3.6%），显示出厂端通胀压力仍在向下游传导，支撑ECB昨日加息后保留进一步紧缩的选项。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/german-producer-prices-rise-fastest-pace-over-three-years-november-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Destatis",
+        "European Central Bank"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "fcdd823e2fdc",
+      "published_at_utc": "2026-12-18T07:24:55Z",
+      "published_at_bjt": "2026-12-18 15:24",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中印炼厂推迟签署2027年海湾原油合约，要求无罚取消等更宽松条款",
       "title_en": "Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
       "translated": true,
-      "summary_zh": "数家中国炼厂尚未与中东产油国签署2027年原油供应合同，印度买家则寻求更大灵活性与控制权，包括在安全、制裁或交付出现问题时无罚金取消交易的条款，而往年1月起执行的合同通常在10月底前谈妥。中国自中东的原油进口2026年预计同比下降约26%至略低于400万桶/日、为2017或2018年以来最低，印度1至11月自中东进口亦下降13.6%至200万桶/日，伊朗战争对霍尔木兹海峡航运的扰动正重塑亚洲长期购油安排。",
+      "summary_zh": "知情人士称，多家中国炼厂尚未与中东产油国签署2027年原油供应合约，印度买家也在寻求更大灵活性，谈判已拖过通常10月底前敲定的时点，买方要求在安全、制裁、保险或航运出问题且无可行方案时可无罚取消交易。中国自中东进口原油2026年料同比下降约26%至略低于400万桶/日、为2017或2018年以来最低，印度1至11月自中东进口下降13.6%至200万桶/日，伊朗战争扰乱霍尔木兹航运正重塑海湾原油长约的定价与风险分配。",
       "summary_en": "",
       "url": "https://www.reuters.com/business/energy/chinese-indian-refiners-seek-loosen-terms-gulf-oil-contracts-2026-12-18/",
       "tickers": [],
@@ -225,7 +253,7 @@
       "also_reported_by": []
     },
     {
-      "id": "b19e68084177",
+      "id": "3951f59f198f",
       "published_at_utc": "2026-12-18T06:08:00Z",
       "published_at_bjt": "2026-12-18 14:08",
       "track": "ai_compute",
@@ -488,7 +516,7 @@
       "also_reported_by": []
     },
     {
-      "id": "ce1609725884",
+      "id": "481597b1b9b3",
       "published_at_utc": "2026-12-18T02:08:00Z",
       "published_at_bjt": "2026-12-18 10:08",
       "track": "energy_geo",
@@ -901,7 +929,7 @@
       "also_reported_by": []
     },
     {
-      "id": "607d8f5f0397",
+      "id": "26749d24c5e7",
       "published_at_utc": "2026-12-17T21:12:00Z",
       "published_at_bjt": "2026-12-18 05:12",
       "track": "ai_compute",
