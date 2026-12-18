@@ -1,24 +1,53 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T05:50:40Z",
-  "updated_at_bjt": "2026-12-18 13:50",
+  "updated_at_utc": "2026-12-18T07:36:40Z",
+  "updated_at_bjt": "2026-12-18 15:36",
   "window_hours": 48,
-  "total_items": 130,
+  "total_items": 131,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:69(drop:0)",
+    "agent_wires": "ok:agent:67(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
+    "nextgov_all": "ok:11",
+    "dcd_rss": "ok:20",
     "cnbc_markets": "ok:5",
     "cnbc_tech": "ok:30",
-    "nextgov_all": "ok:11",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:43,new:1,fail:0",
-    "mix": "agent:53,official_rss:77"
+    "translation": "cached:43,new:0,fail:0",
+    "mix": "agent:54,official_rss:77"
   },
   "items": [
+    {
+      "id": "272ade53ead4",
+      "published_at_utc": "2026-12-18T07:02:00Z",
+      "published_at_bjt": "2026-12-18 15:02",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "植田和男发布会：称不预设加息节奏，但强调汇率对通胀传导增强且将关注美国政策外溢",
+      "title_en": "Bank of Japan Governor Ueda's comments at news conference",
+      "translated": true,
+      "summary_zh": "日本央行行长植田和男在12月18日加息至1.5%后的新闻发布会上表示，央行不预设后续加息节奏，将在每次会议上视经济、物价与金融状况决定政策，待掌握更多数据后考虑是否修订中性利率估算。他强调随着企业更积极调价加薪，日元汇率波动对通胀和通胀预期的影响已大于以往，央行将密切关注美国经济及美联储动向，并指出企业转向短期和浮动利率贷款可能放大加息效果。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/business/bank-japan-governor-uedas-comments-news-conference-6725111",
+      "tickers": [
+        "USDJPY",
+        "JGB10Y",
+        "N225"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "292b33e9b340",
       "published_at_utc": "2026-12-18T05:13:00Z",
