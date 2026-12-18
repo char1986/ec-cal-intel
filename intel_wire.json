@@ -1,24 +1,158 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T12:21:51Z",
-  "updated_at_bjt": "2026-12-18 20:21",
+  "updated_at_utc": "2026-12-18T13:25:40Z",
+  "updated_at_bjt": "2026-12-18 21:25",
   "window_hours": 48,
-  "total_items": 161,
+  "total_items": 165,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:90(drop:0)",
-    "dcd_rss": "ok:20",
+    "agent_wires": "ok:agent:63(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
-    "cnbc_tech": "ok:30",
-    "cnbc_markets": "ok:5",
-    "ecb_press": "ok:3",
+    "dcd_rss": "ok:20",
     "nextgov_all": "ok:11",
+    "eia_energy": "ok:1",
+    "cnbc_markets": "ok:5",
+    "cnbc_tech": "ok:30",
+    "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:38,new:4,fail:0",
-    "mix": "agent:79,official_rss:82"
+    "translation": "cached:32,new:6,fail:0",
+    "mix": "agent:79,official_rss:86"
   },
   "items": [
+    {
+      "id": "9fac7ac41b31",
+      "published_at_utc": "2026-12-18T12:58:10Z",
+      "published_at_bjt": "2026-12-18 20:58",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "Applied Digital 在北达科他州园区新增 25MW 产能",
+      "title_en": "Applied Digital adds 25MW of capacity at North Dakota campuses",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Follows initial commissioning last month",
+      "url": "https://www.datacenterdynamics.com/en/news/applied-digital-adds-25mw-of-capacity-at-north-dakota-campuses/",
+      "tickers": [
+        "APLD"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "a22fd432a463",
+      "published_at_utc": "2026-12-18T12:55:30Z",
+      "published_at_bjt": "2026-12-18 20:55",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "Meta 否认其落后于数据中心目标的报道，声称已实现 2026 年年度目标",
+      "title_en": "Meta denies reports it is behind data center target, claims to have achieved annual 2026 goal",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Claims reports were \"intellectual dishonesty\"",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-denies-reports-it-is-behind-data-center-target-claims-to-have-achieved-annual-2026-goal/",
+      "tickers": [
+        "META"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "d12628a5ac37",
+      "published_at_utc": "2026-12-18T12:47:24Z",
+      "published_at_bjt": "2026-12-18 20:47",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "亚马逊将在密西西比州容量高达 1GW 的数据中心园区部署回收废水冷却系统",
+      "title_en": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Taps CDM Smith to design and build the wastewater treatment facility",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/",
+      "tickers": [
+        "AMZN"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "2ab9f1b8042b",
+      "published_at_utc": "2026-12-18T12:46:21Z",
+      "published_at_bjt": "2026-12-18 20:46",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "巧克力、啤酒和汽车零部件曾经为铁锈地带的这个角落提供了燃料。美光斥资 1000 亿美元押注 AI 芯片",
+      "title_en": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "e01d5c2fce88",
+      "published_at_utc": "2026-12-18T12:44:15Z",
+      "published_at_bjt": "2026-12-18 20:44",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "Cologix 获得明尼苏达州明尼阿波利斯郊外数据中心的批准",
+      "title_en": "Cologix gains approval for data center outside Minneapolis, Minnesota",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Company developing in Eagan at former Reuters campus",
+      "url": "https://www.datacenterdynamics.com/en/news/cologix-gains-approval-for-data-center-outside-minneapolis-minnesota/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "39daf2bf3088",
+      "published_at_utc": "2026-12-18T12:21:48Z",
+      "published_at_bjt": "2026-12-18 20:21",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "现代汽车推进在韩国新万金建设价值 73.9 亿美元的 AI 数据中心和 200MW 太阳能发电厂的计划",
+      "title_en": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Part of the Group's broader Saemangeum AI Valley initiative",
+      "url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "4f2d85f2d815",
       "published_at_utc": "2026-12-18T12:18:32Z",
@@ -133,32 +267,61 @@
       "also_reported_by": []
     },
     {
+      "id": "ebb6f5daa0e6",
+      "published_at_utc": "2026-12-18T11:10:06Z",
+      "published_at_bjt": "2026-12-18 19:10",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "MU盘前跌近5%至814.48美元，JPMorgan目标价由1540美元大幅下调至1075美元",
+      "title_en": "Micron shares slide as export curbs, weak China demand cloud outlook",
+      "translated": true,
+      "summary_zh": "MU周五盘前跌近5%至814.48美元，因公司在财报后警告美国出口管制、中国消费需求走软与数据中心监管趋严正拖累部分存储芯片需求，今年智能手机出货降幅将大于此前预期、PC出货料亦下降，投资者担忧AI需求推高的存储价格难以持续。Morgan Stanley将MU目标价由1080美元下调至1000美元、JPMorgan由1540美元大幅下调至1075美元（两家均维持增持），尽管公司下季营收指引680亿美元（±15亿美元）仍略高于市场预期的676.4亿美元，且股价今年仍涨逾200%、较6月纪录高点已回落近30%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "Micron",
+        "Morgan Stanley",
+        "J.P. Morgan",
+        "Micron Technology"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "647bc07fcd11",
       "published_at_utc": "2026-12-18T11:08:55Z",
       "published_at_bjt": "2026-12-18 19:08",
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "origin": "agent",
-      "agent_id": "muse_2",
+      "agent_id": "muse_1",
       "importance": 4,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "消息称美国司法部曾寻求问询BIS局长Kessler，其在NVDA芯片走私调查中拒绝答问",
+      "title_zh": "独家：美国司法部曾试图问询BIS负责人Kessler，遭其拒绝回答NVDA芯片走私调查问题",
       "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
       "translated": true,
-      "summary_zh": "两名知情人士称，美国司法部官员数月前曾寻求问询负责出口管制的商务部工业与安全局（BIS）局长Jeffrey Kessler，了解其在涉嫌NVDA芯片走私至中国调查中的参与情况，起因是Kessler曾要求获取该案相关信息，但他拒绝回答司法部律师的问题。这一此前未报道的事件引发外界对商务部可能干预出口管制执法的进一步质疑，并可能促使国会再度要求Kessler作证，他此前未公开回应众议院外交事务委员会与对华特别委员会的两次作证请求。",
+      "summary_zh": "两名知情人士称，美国司法部数月前曾试图就NVDA芯片涉嫌走私至中国的调查问询商务部负责出口管制的副部长、BIS负责人Jeffrey Kessler，但Kessler拒绝回答；此事发生在Kessler曾要求查阅案件相关信息之后，三名前官员称BIS副部长要求查看执法案件信息虽可能合法却极不寻常。Kessler还被指要求下属事先向他报备所有与NVDA的接触、并亲自与NVDA总法律顾问Tim Teter一对一沟通，而BIS执法部门到2025年初已积累数十起涉及得克萨斯、俄勒冈、弗吉尼亚与加利福尼亚等州的NVDA芯片走私案件，司法部称其有数百起正在进行的出口管制调查，国会可能因此再次要求Kessler作证。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
       "tickers": [
         "NVDA"
       ],
       "entities": [
-        "US Justice Department",
         "Jeffrey Kessler",
         "Howard Lutnick",
         "Bureau of Industry and Security",
-        "Nvidia",
-        "Megaspeed"
+        "U.S. Department of Justice",
+        "Megaspeed",
+        "US Justice Department",
+        "Nvidia"
       ],
       "also_reported_by": []
     },
@@ -221,33 +384,6 @@
         "Broadcom",
         "Intel",
         "Senate Banking Committee"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ebb6f5daa0e6",
-      "published_at_utc": "2026-12-18T10:51:26Z",
-      "published_at_bjt": "2026-12-18 18:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "MU盘前跌近5%至814.48美元，摩根士丹利与摩根大通双双下调目标价",
-      "title_en": "Micron shares slide as export curbs, weak China demand cloud outlook",
-      "translated": true,
-      "summary_zh": "MU股价周五盘前下跌近5%至814.48美元，此前公司警告美国出口管制、中国消费需求疲弱及数据中心监管趋严正拖累部分存储芯片需求，并称今年智能手机出货量降幅将大于此前预期、PC出货量亦料下降。财报发布后，摩根士丹利将MU目标价由1080美元下调至1000美元，摩根大通由1540美元下调至1075美元，两家机构均维持增持评级，市场对AI需求推升的存储芯片价格能否持续的担忧升温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [
-        "Micron Technology",
-        "Morgan Stanley",
-        "J.P. Morgan"
       ],
       "also_reported_by": []
     },
@@ -654,7 +790,7 @@
       "also_reported_by": []
     },
     {
-      "id": "272ade53ead4",
+      "id": "f3113d5d5768",
       "published_at_utc": "2026-12-18T07:02:00Z",
       "published_at_bjt": "2026-12-18 15:02",
       "track": "macro_cb",
@@ -750,7 +886,7 @@
       "also_reported_by": []
     },
     {
-      "id": "292b33e9b340",
+      "id": "9dce3278d496",
       "published_at_utc": "2026-12-18T05:13:00Z",
       "published_at_bjt": "2026-12-18 13:13",
       "track": "macro_cb",
@@ -836,7 +972,7 @@
       "also_reported_by": []
     },
     {
-      "id": "8abb3ec7b1fd",
+      "id": "ec67a998172e",
       "published_at_utc": "2026-12-18T03:20:00Z",
       "published_at_bjt": "2026-12-18 11:20",
       "track": "macro_cb",
@@ -1031,7 +1167,7 @@
       "also_reported_by": []
     },
     {
-      "id": "439abdbba595",
+      "id": "e99582dec61a",
       "published_at_utc": "2026-12-18T00:37:00Z",
       "published_at_bjt": "2026-12-18 08:37",
       "track": "macro_cb",
@@ -1813,7 +1949,7 @@
       "also_reported_by": []
     },
     {
-      "id": "037446a6e69c",
+      "id": "67842660d1e8",
       "published_at_utc": "2026-12-17T14:50:00Z",
       "published_at_bjt": "2026-12-17 22:50",
       "track": "energy_geo",
@@ -3981,50 +4117,6 @@
       "tickers": [
         "NOK"
       ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "48db02a894aa",
-      "published_at_utc": "2026-12-16T12:55:28Z",
-      "published_at_bjt": "2026-12-16 20:55",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "消息人士称，英伟达的黄承认与更多外国人有染",
-      "title_en": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "9c88a1b38dbf",
-      "published_at_utc": "2026-12-16T12:50:01Z",
-      "published_at_bjt": "2026-12-16 20:50",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "AI 监督法案提议设立一个类似 FDA 的行业监管机构",
-      "title_en": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Congress is grappling with the emerging threat of AI, as Democrats vow to make regulation a priority in the 120th Congress.",
-      "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
-      "tickers": [],
       "entities": [],
       "also_reported_by": []
     }
