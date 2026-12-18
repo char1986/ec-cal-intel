@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T16:34:14Z",
-  "updated_at_bjt": "2026-12-19 00:34",
+  "updated_at_utc": "2026-12-18T16:43:53Z",
+  "updated_at_bjt": "2026-12-19 00:43",
   "window_hours": 48,
-  "total_items": 188,
+  "total_items": 187,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:85(drop:0)",
-    "nextgov_all": "ok:11",
-    "dcd_rss": "ok:20",
     "fed_press": "ok:0",
-    "cnbc_markets": "ok:5",
+    "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
     "cnbc_tech": "ok:30",
+    "cnbc_markets": "ok:5",
+    "nextgov_all": "ok:11",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:31,new:7,fail:0",
-    "mix": "agent:95,official_rss:93"
+    "translation": "cached:37,new:0,fail:0",
+    "mix": "agent:95,official_rss:92"
   },
   "items": [
     {
@@ -4656,29 +4656,6 @@
       "url": "https://www.datacenterdynamics.com/en/news/azure-boost-hardware-now-available-on-every-new-microsoft-vm-series/",
       "tickers": [
         "MSFT"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "d352cf00588b",
-      "published_at_utc": "2026-12-16T16:39:42Z",
-      "published_at_bjt": "2026-12-17 00:39",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "谷歌推出最强大的网络 AI 模型，竞争对手实验室正在权衡黑客风险",
-      "title_en": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-      "tickers": [
-        "GOOG"
       ],
       "entities": [],
       "also_reported_by": []
