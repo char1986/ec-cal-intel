@@ -1,14 +1,39 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T05:50:07Z",
-  "updated_at_bjt": "2026-12-18 13:50",
-  "total_items": 69,
+  "updated_at_utc": "2026-12-18T07:36:07Z",
+  "updated_at_bjt": "2026-12-18 15:36",
+  "total_items": 67,
   "buckets": {
-    "wire_gemini_2": "ok:29/29",
+    "wire_gemini_2": "ok:27/27",
     "wire_muse_2": "ok:18/18",
     "wire_muse_1": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-18T07:02:00Z",
+      "published_at_bjt": "2026-12-18 15:02",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "植田和男发布会：称不预设加息节奏，但强调汇率对通胀传导增强且将关注美国政策外溢",
+      "title_en": "Bank of Japan Governor Ueda's comments at news conference",
+      "summary_zh": "日本央行行长植田和男在12月18日加息至1.5%后的新闻发布会上表示，央行不预设后续加息节奏，将在每次会议上视经济、物价与金融状况决定政策，待掌握更多数据后考虑是否修订中性利率估算。他强调随着企业更积极调价加薪，日元汇率波动对通胀和通胀预期的影响已大于以往，央行将密切关注美国经济及美联储动向，并指出企业转向短期和浮动利率贷款可能放大加息效果。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/business/bank-japan-governor-uedas-comments-news-conference-6725111",
+      "tickers": [
+        "USDJPY",
+        "JGB10Y",
+        "N225"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-18T05:13:00Z",
       "published_at_bjt": "2026-12-18 13:13",
@@ -1473,70 +1498,6 @@
         "Natixis",
         "YTL Power",
         "Delta Electronics"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T06:55:00Z",
-      "published_at_bjt": "2026-12-17 14:55",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "菲律宾央行连续第五次加息25个基点至5.75%",
-      "title_en": "Philippine central bank raises key interest rate by 25 basis points",
-      "summary_zh": "菲律宾央行于周四宣布将基准利率上调25个基点至5.75%，为连续第五次加息，本轮紧缩周期累计加息已达150个基点，符合路透调查中27名经济学家里22人的预期。尽管该国11月通胀率由10月的7.8%回落至7.4%，但仍远高于3.0%的政策目标且三季度GDP增速放缓至2.1%，凸显能源与食品涨价正迫使新兴市场央行在增长承压下继续收紧货币政策。",
-      "summary_en": "",
-      "url": "https://theedgemalaysia.com/node/830139",
-      "tickers": [],
-      "entities": [
-        "Bangko Sentral ng Pilipinas"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T06:51:00Z",
-      "published_at_bjt": "2026-12-17 14:51",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Bloomberg",
-      "title_zh": "OPEC秘书长驳斥2027年全球原油过剩预期，称伊拉克不会退出组织",
-      "title_en": "Opec chief rejects widespread forecasts for global oil surplus",
-      "summary_zh": "OPEC秘书长海萨姆·盖斯接受半岛电视台采访时明确否认2027年会出现国际能源署（IEA）预测的全球原油供应过剩，强调明年仍存在被压抑的强劲需求，并指出上游勘探与炼化投资严重不足才是近期燃料价格飙升的主因。他还确认正就配额产生分歧的伊拉克不会退出OPEC，今年早些时候阿联酋退群对组织运作影响有限，且OPEC正与其他国家洽谈加入事宜，该表态进一步支撑市场对中期油价偏紧的预期。",
-      "summary_en": "",
-      "url": "https://theedgemalaysia.com/node/830138",
-      "tickers": [],
-      "entities": [
-        "OPEC",
-        "IEA",
-        "Haitham Al Ghais",
-        "Iraq",
-        "UAE"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T06:45:00Z",
-      "published_at_bjt": "2026-12-17 14:45",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Bloomberg",
-      "title_zh": "IEA报告：中东冲突推高气价，2026年全球煤炭需求将创89亿吨新高",
-      "title_en": "Coal use to hit new record on war-driven gas rally, IEA says",
-      "summary_zh": "国际能源署（IEA）周四发布的《2026年煤炭报告》显示，由于中东冲突导致霍尔木兹海峡液化天然气（LNG）航运受阻、气价飙升，2026年全球煤炭消费量预计达89亿公吨（同比增长约0.7%）并再创历史新高，而同期全球产量预计下滑2.4%（中国因5月矿难后全国安检产量下降4%）。其中印度煤炭需求激增约7%、德日韩煤电替代LNG均超预期，仅美国因廉价页岩气充足而大幅下降，IEA预计若霍尔木兹海峡恢复通航且LNG价格在2028年前回归战前水平，到2031年全球煤炭贸易量将以年均约3%收缩。",
-      "summary_en": "",
-      "url": "https://theedgemalaysia.com/node/830137",
-      "tickers": [],
-      "entities": [
-        "IEA",
-        "Strait of Hormuz",
-        "India",
-        "China"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
