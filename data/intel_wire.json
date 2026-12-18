@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T13:25:40Z",
-  "updated_at_bjt": "2026-12-18 21:25",
+  "updated_at_utc": "2026-12-18T13:32:55Z",
+  "updated_at_bjt": "2026-12-18 21:32",
   "window_hours": 48,
-  "total_items": 165,
+  "total_items": 166,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:63(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:59(drop:0)",
     "dcd_rss": "ok:20",
+    "fed_press": "ok:0",
     "nextgov_all": "ok:11",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:5",
     "cnbc_tech": "ok:30",
+    "cnbc_markets": "ok:5",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:32,new:6,fail:0",
-    "mix": "agent:79,official_rss:86"
+    "translation": "cached:38,new:0,fail:0",
+    "mix": "agent:80,official_rss:86"
   },
   "items": [
     {
@@ -218,6 +218,31 @@
         "NVDA"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "a95274c8b48f",
+      "published_at_utc": "2026-12-18T12:00:00Z",
+      "published_at_bjt": "2026-12-18 20:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "ECB官员Wunsch称或需再加息一至两次，才能在2029年前使通胀回到2%",
+      "title_en": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
+      "translated": true,
+      "summary_zh": "ECB管理委员会成员、比利时央行行长Pierre Wunsch周五表示，ECB周四公布的预测以市场预期的进一步紧缩为前提，若无新的冲击，这意味着还需再加息一至两次，才能在2029年前使通胀回到2%目标。他称当前政策仅为“略带限制性”，欧元自11月初以来兑美元贬值逾4%推高了核心通胀前景，但工资增长仍相对温和，通胀软着陆仍是基准情形。",
+      "summary_en": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
+      "tickers": [],
+      "entities": [
+        "European Central Bank",
+        "Pierre Wunsch",
+        "National Bank of Belgium"
+      ],
       "also_reported_by": []
     },
     {
