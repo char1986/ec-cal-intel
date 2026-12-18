@@ -1,24 +1,94 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-17T23:51:12Z",
-  "updated_at_bjt": "2026-12-18 07:51",
+  "updated_at_utc": "2026-12-18T01:21:30Z",
+  "updated_at_bjt": "2026-12-18 09:21",
   "window_hours": 48,
-  "total_items": 118,
+  "total_items": 126,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:143(drop:0)",
+    "agent_wires": "ok:agent:157(drop:0)",
     "fed_press": "ok:0",
     "eia_energy": "ok:1",
     "dcd_rss": "ok:20",
+    "nextgov_all": "ok:11",
     "cnbc_tech": "ok:30",
-    "nextgov_all": "ok:12",
-    "cnbc_markets": "ok:5",
+    "cnbc_markets": "ok:6",
     "ecb_press": "ok:2",
-    "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:47,new:0,fail:0",
-    "mix": "agent:40,official_rss:78"
+    "sec_edgar": "ok:sec_31_tickers:2",
+    "translation": "cached:44,new:1,fail:0",
+    "mix": "agent:49,official_rss:77"
   },
   "items": [
+    {
+      "id": "1a35922dc1ac",
+      "published_at_utc": "2026-12-18T00:03:00Z",
+      "published_at_bjt": "2026-12-18 08:03",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "英国外相Miliband今日赴柏林与欧中东七国外长会谈，寻求恢复霍尔木兹航运",
+      "title_en": "Britain's Miliband to visit Berlin on Friday for Iran talks",
+      "translated": true,
+      "summary_zh": "英国政府称，外交大臣Ed Miliband周五将赴柏林，与法国、德国、意大利及沙特、巴基斯坦、埃及、土耳其外长会谈，目标是推动伊朗冲突的外交解决并恢复霍尔木兹海峡安全航运。会谈正值伊朗袭击商船扰乱这一全球能源要道、外交努力停滞之际，任何护航或停火安排的进展都将直接影响原油供应风险溢价。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Ed Miliband",
+        "Strait of Hormuz",
+        "Iran"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "d38ae8c7a6eb",
+      "published_at_utc": "2026-12-18T00:00:10Z",
+      "published_at_bjt": "2026-12-18 08:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "日本核心通胀飙升至一年来最高水平，市场等待 BOJ 决定",
+      "title_en": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "e99582dec61a",
+      "published_at_utc": "2026-12-17T23:45:11Z",
+      "published_at_bjt": "2026-12-18 07:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本11月核心CPI同比涨2.6%连升三月，日本央行今日料加息至1.5%",
+      "title_en": "Japan's core consumer inflation jumps in November",
+      "translated": true,
+      "summary_zh": "日本11月核心CPI同比上涨2.6%、高于10月的2.2%并符合市场预期，连续第三个月加速且连续三个月高于日本央行2%目标，剔除生鲜食品与能源的核心核心CPI同比涨2.2%。数据在日本央行周五结束的两日会议前公布，市场普遍预计其将政策利率上调25个基点至1.5%、创31年新高，经济学家还预计明年3月底前再升至1.75%，日元与日债收益率面临进一步上行压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/japans-core-consumer-inflation-jumps-november-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "59e84da08d07",
       "published_at_utc": "2026-12-17T23:33:36Z",
@@ -304,6 +374,32 @@
       "also_reported_by": []
     },
     {
+      "id": "8b736b25caf4",
+      "published_at_utc": "2026-12-17T20:40:00Z",
+      "published_at_bjt": "2026-12-18 04:40",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "油价连续第二日大涨，布伦特原油涨4%至89.66美元，伊朗加大对商船袭击",
+      "title_en": "Oil Extends Rally as Iran Steps Up Attacks on Shipping",
+      "translated": true,
+      "summary_zh": "布伦特原油期货周四上涨4%至每桶89.66美元，WTI原油结算价上涨4%至81.51美元、重返80美元上方，因伊朗对中东商船的袭击显著升级，威胁霍尔木兹海峡及海湾地区能源出口。美国原油库存上周六周来首次下降亦显示市场趋紧，OPEC秘书长本周驳斥全球供应过剩预测，称明年仍有被压抑的需求。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "OPEC",
+        "Strait of Hormuz",
+        "Haitham Al Ghais"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "d7dc43384dc3",
       "published_at_utc": "2026-12-17T20:22:00Z",
       "published_at_bjt": "2026-12-18 04:22",
@@ -324,6 +420,31 @@
         "NVDA"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "09053109e32c",
+      "published_at_utc": "2026-12-17T20:20:00Z",
+      "published_at_bjt": "2026-12-18 04:20",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普称对美联储主席沃什“迄今感到失望”，称降息可助政府迅速偿债",
+      "title_en": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+      "translated": true,
+      "summary_zh": "美国总统特朗普周四表示，他对美联储主席沃什迄今的表现感到失望，并称美国应拥有全球最低利率，降息可让政府迅速偿还债务。沃什今年5月由特朗普提名上任以来美联储已两次加息，包括上周加息25个基点，理由是通胀压力持续，白宫与美联储的紧张关系再度升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/commodities/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Kevin Warsh",
+        "Federal Reserve"
+      ],
       "also_reported_by": []
     },
     {
@@ -774,7 +895,9 @@
         "Kang Wei",
         "Megaspeed",
         "Tim Scott",
-        "Elizabeth Warren"
+        "Elizabeth Warren",
+        "Nvidia",
+        "US Senate Banking Committee"
       ],
       "also_reported_by": []
     },
@@ -828,6 +951,55 @@
       "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "cebf5dacc431",
+      "published_at_utc": "2026-12-17T14:28:23Z",
+      "published_at_bjt": "2026-12-17 22:28",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "MU宣布投资250亿美元在纽约州Marcy建美国首个先进封装厂，面向未来HBM产品",
+      "title_en": "Micron plans $25 billion US chip packaging site in New York",
+      "translated": true,
+      "summary_zh": "MU周四宣布将投资250亿美元在纽约州Marcy建设其美国首个先进封装厂，用于未来高带宽内存（HBM）产品。这一大额资本开支将扩充美国本土HBM封装产能，消息公布于MU盘后财报发布之前，AI内存供应链的美国本土化布局进一步加速。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "Micron Technology"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "fdeb69721790",
+      "published_at_utc": "2026-12-17T14:23:00Z",
+      "published_at_bjt": "2026-12-17 22:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Nikkei Asia",
+      "tier": 60,
+      "title_zh": "欧洲央行年内第三次加息25个基点至2.75%，并上调2027年通胀预期至3.1%",
+      "title_en": "ECB raises interest rates again under 'cloud of uncertainty'",
+      "translated": true,
+      "summary_zh": "欧洲央行周四将存款利率上调25个基点至2.75%，为年内第三次加息，以应对能源价格引发的通胀激增，并警告物价涨幅可能更高、为进一步紧缩敞开大门。ECB同时将2027年通胀预期由2.5%上调至3.1%，通胀回归2%目标的时间由2027年底推迟至2028年，欧元区融资条件将继续收紧。",
+      "summary_en": "",
+      "url": "https://asia.nikkei.com/economy/ecb-raises-interest-rates-again-under-cloud-of-uncertainty",
+      "tickers": [],
+      "entities": [
+        "European Central Bank",
+        "Christine Lagarde"
+      ],
       "also_reported_by": []
     },
     {
@@ -915,7 +1087,8 @@
       "tickers": [],
       "entities": [
         "Bureau of Labor Statistics",
-        "Federal Reserve"
+        "Federal Reserve",
+        "US Bureau of Labor Statistics"
       ],
       "also_reported_by": []
     },
@@ -1054,6 +1227,29 @@
       "also_reported_by": []
     },
     {
+      "id": "b0bef27a4a52",
+      "published_at_utc": "2026-12-17T13:30:00Z",
+      "published_at_bjt": "2026-12-17 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国上周初请失业金人数降至18.1万，为57年多来最低，但网络攻击或夸大降幅",
+      "title_en": "US weekly jobless claims lowest in more than 57 years",
+      "translated": true,
+      "summary_zh": "美国截至12月12日当周初请失业金人数减少1.4万至经季节调整的18.1万，低于Reuters调查预期的19.5万，为1969年以来最低水平，暗示11月非农意外减少后就业可能反弹。不过至少17个美国多州的失业保险系统遭网络攻击、部分州临时关闭申报门户，经济学家警告降幅可能被夸大，后续申报恢复时初请人数或回升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-lowest-more-than-57-years-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "US Department of Labor"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "88af1463a52a",
       "published_at_utc": "2026-12-17T13:19:00Z",
       "published_at_bjt": "2026-12-17 21:19",
@@ -1125,6 +1321,31 @@
         "NOK"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "240a9033332d",
+      "published_at_utc": "2026-12-17T12:50:00Z",
+      "published_at_bjt": "2026-12-17 20:50",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "克利夫兰联储主席哈马克称美联储2027年还需再加息数次",
+      "title_en": "Fed's Hammack says 'a few more' rate hikes needed",
+      "translated": true,
+      "summary_zh": "克利夫兰联储主席哈马克周四表示，她支持美联储上周加息的决定，并预计联邦公开市场委员会在2027年还需再加息数次，才能及时实现通胀目标。她称降低通胀是其首要任务，该表态进一步强化市场对美联储明年继续收紧政策的预期。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/us/feds-hammack-says-a-few-more-rate-hikes-needed-2026-12-17/",
+      "tickers": [],
+      "entities": [
+        "Beth Hammack",
+        "Federal Reserve Bank of Cleveland",
+        "Federal Reserve"
+      ],
       "also_reported_by": []
     },
     {
@@ -1238,6 +1459,31 @@
       "entities": [
         "Bank of England",
         "Andrew Bailey"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "1236c069acce",
+      "published_at_utc": "2026-12-17T12:16:00Z",
+      "published_at_bjt": "2026-12-17 20:16",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Accenture季度营收194.4亿美元超预期，AI部署需求推动股价盘前涨逾7%",
+      "title_en": "Accenture beats quarterly revenue estimates on consulting demand",
+      "translated": true,
+      "summary_zh": "Accenture第一财季营收达194.4亿美元，高于LSEG汇总的分析师平均预期193.3亿美元，其中咨询业务营收增长5%至98.2亿美元，亦超过96.3亿美元预期。公司称企业客户寻求外部伙伴改造旧技术系统并部署AI工具是主要动力，其股价盘前上涨逾7%，收复年内逾17%跌幅的一部分。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-2026-12-17/",
+      "tickers": [
+        "ACN"
+      ],
+      "entities": [
+        "Accenture"
       ],
       "also_reported_by": []
     },
@@ -1364,7 +1610,11 @@
         "Tim Scott",
         "Elizabeth Warren",
         "Harvey Jones",
-        "Howard Lutnick"
+        "Howard Lutnick",
+        "Nvidia",
+        "Tim Teter",
+        "Jeffrey Kessler",
+        "US Senate Banking Committee"
       ],
       "also_reported_by": []
     },
@@ -2825,50 +3075,6 @@
       "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
       "tickers": [
         "NVDA"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "72983d2eed6c",
-      "published_at_utc": "2026-12-16T00:00:00Z",
-      "published_at_bjt": "2026-12-16 08:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Nextgov",
-      "tier": 60,
-      "title_zh": "你会让 AI 从你身上夺走什么？",
-      "title_en": "What would you let AI take from you?",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Former Reddit executive Will Cady sees lessons for AI in Indigenous knowledge, tarot and the human value of creative work.",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/what-would-you-let-ai-take-you/417813/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "257e987ed94c",
-      "published_at_utc": "2026-12-15T16:00:00Z",
-      "published_at_bjt": "2026-12-16 00:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "SEC EDGAR",
-      "tier": 100,
-      "title_zh": "[SEC 10-Q] ORCL（甲骨文）提交季度财报",
-      "title_en": "ORCL (Oracle) files SEC Form 10-Q",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Official SEC EDGAR 10-Q filing dated 2026-12-15 for Oracle (ORCL).",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-      "tickers": [
-        "ORCL"
       ],
       "entities": [],
       "also_reported_by": []
