@@ -1,24 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T03:20:36Z",
-  "updated_at_bjt": "2026-12-18 11:20",
+  "updated_at_utc": "2026-12-18T04:20:43Z",
+  "updated_at_bjt": "2026-12-18 12:20",
   "window_hours": 48,
-  "total_items": 127,
+  "total_items": 128,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:67(drop:0)",
+    "agent_wires": "ok:agent:68(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
     "dcd_rss": "ok:20",
+    "eia_energy": "ok:1",
     "cnbc_markets": "ok:5",
-    "nextgov_all": "ok:11",
     "cnbc_tech": "ok:30",
+    "nextgov_all": "ok:11",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:44,new:0,fail:0",
-    "mix": "agent:51,official_rss:76"
+    "mix": "agent:52,official_rss:76"
   },
   "items": [
+    {
+      "id": "8abb3ec7b1fd",
+      "published_at_utc": "2026-12-18T03:20:00Z",
+      "published_at_bjt": "2026-12-18 11:20",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本央行以7比2加息25个基点至1.5%创31年新高，释放2027年继续加息信号",
+      "title_en": "Bank of Japan hikes interest rates to 31-year high",
+      "translated": true,
+      "summary_zh": "日本央行在12月18日结束的议息会议上以7比2投票结果将短期政策利率上调25个基点至1.5%，创1995年以来最高水平，两名偏鸽派委员浅田统一郎与佐藤绫乃投下反对票主张按兵不动。央行声明称潜在通胀基本符合2%目标且金融环境仍宽松，为2027年进一步加息留出空间，继6月和9月后加快紧缩节奏；但该利率仍远低于美联储4.00%—4.25%区间，路透调查预计2027年3月底前升至1.75%、2028年前达2%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/",
+      "tickers": [
+        "USDJPY",
+        "JGB10Y",
+        "N225"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Toichiro Asada",
+        "Ayano Sato",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "50f7af3d8304",
+      "published_at_utc": "2026-12-18T03:18:00Z",
+      "published_at_bjt": "2026-12-18 11:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本央行加息落地后日元回吐涨幅至161.40，10年期日债收益率升6个基点至2.715%",
+      "title_en": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
+      "translated": true,
+      "summary_zh": "日本央行按市场预期加息25个基点后，截至02:59 GMT日元兑美元回吐早盘0.3%涨幅、收窄至上涨0.1%报161.40，反映利差压力仍在；10年期日本国债收益率早盘上行6个基点至2.715%。受隔夜美股AI芯片股大涨带动，日经225指数早盘收涨1%，决议公布后日经期货小幅扩大涨幅至1%，市场焦点转向植田和男06:30 GMT新闻发布会。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/business/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-6724721",
+      "tickers": [
+        "USDJPY",
+        "JGB10Y",
+        "N225"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Nikkei 225"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "ce1609725884",
       "published_at_utc": "2026-12-18T02:08:00Z",
@@ -407,30 +467,6 @@
         "Apple",
         "LSEG",
         "Omdia"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ec67a998172e",
-      "published_at_utc": "2026-12-17T21:02:00Z",
-      "published_at_bjt": "2026-12-18 05:02",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本央行今日料加息至1.5%创31年新高，市场紧盯植田释放2027年路径",
-      "title_en": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-      "translated": true,
-      "summary_zh": "路透报道，日本央行预计周五将政策利率由1.25%上调25个基点至1.5%、为1995年以来最高，加息已基本被市场定价，焦点转向行长植田和男会后记者会对2027年加息节奏与时点的信号。路透调查显示经济学家预计明年3月底前再加息至1.75%、2028年前升至2%，而日元已跌破160关口令干预风险上升，鹰派表态不足可能加剧日元与日债抛压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda"
       ],
       "also_reported_by": []
     },
