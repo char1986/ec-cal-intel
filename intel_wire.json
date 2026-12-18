@@ -1,24 +1,124 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T21:07:02Z",
-  "updated_at_bjt": "2026-12-19 05:07",
+  "updated_at_utc": "2026-12-18T22:35:44Z",
+  "updated_at_bjt": "2026-12-19 06:35",
   "window_hours": 48,
-  "total_items": 188,
+  "total_items": 191,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:85(drop:0)",
+    "agent_wires": "ok:agent:83(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
-    "cnbc_markets": "ok:5",
     "cnbc_tech": "ok:30",
     "nextgov_all": "ok:12",
     "ecb_press": "ok:4",
+    "cnbc_markets": "ok:5",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:37,new:0,fail:0",
-    "mix": "agent:101,official_rss:87"
+    "translation": "cached:36,new:2,fail:0",
+    "mix": "agent:104,official_rss:87"
   },
   "items": [
+    {
+      "id": "84b94b8493e6",
+      "published_at_utc": "2026-12-18T22:13:40Z",
+      "published_at_bjt": "2026-12-19 06:13",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Anthropic 飙升 12%，市值首次突破 2 万亿美元",
+      "title_en": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "9a23bc7bce36",
+      "published_at_utc": "2026-12-18T21:54:00Z",
+      "published_at_bjt": "2026-12-19 05:54",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Nextgov",
+      "tier": 60,
+      "title_zh": "HHS 声称 2025 财年医疗保险储蓄超过 420 亿美元",
+      "title_en": "HHS claims over $42 billion in fiscal 2025 Medicare savings",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The department is seeking to prevent federal health care program fraud with the help of artificial intelligence and technology.",
+      "url": "https://www.nextgov.com/digital-government/2026/12/hhs-claims-over-42-billion-fiscal-2025-medicare-savings/417905/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "25505f17abc0",
+      "published_at_utc": "2026-12-18T21:21:00Z",
+      "published_at_bjt": "2026-12-19 05:21",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "美股三连涨收官：纳指涨1.92%脱离修正区，标普500涨1.46%至7301.33",
+      "title_en": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+      "translated": true,
+      "summary_zh": "周五标普500涨104.73点或1.46%至7301.33，纳指涨468点或1.92%至24888.18、较11月20日低点反弹10%脱离修正区，道指涨600.84点或1.23%至49574.63，三大指数本周均收涨。MU因下季营收指引谨慎、PC与智能手机市场走软而跌6.2%，2年期美债收益率升2.6个基点至4.815%、10年期升0.6个基点至4.978%，美元指数涨0.4%，布伦特原油涨0.4%至每桶90.02美元且本周涨逾6%。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Bank of Japan",
+        "European Central Bank"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "faa242b4fa15",
+      "published_at_utc": "2026-12-18T21:15:00Z",
+      "published_at_bjt": "2026-12-19 05:15",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "Anthropic周五涨13%收155.07美元创历史新高，市值升至2.073万亿美元",
+      "title_en": "Anthropic Stock Soars on Nasdaq-100 Eve",
+      "translated": true,
+      "summary_zh": "Anthropic周五跳涨13%收于155.07美元、创历史收盘新高，较11月IPO价高出逾85%，本周累计涨27%而其即将加入的Nasdaq-100同期涨5.8%，成交量约4.29亿股为11月19日上市首日以来最高。该股将于12月21日开盘前加入Nasdaq-100，Invesco QQQ等跟踪基金须买入以反映成分调整，Anthropic市值已升至2.073万亿美元、为Nasdaq-100中第七大市值。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Nasdaq-100",
+        "Invesco QQQ"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "02981c26ee73",
       "published_at_utc": "2026-12-18T20:00:00Z",
@@ -127,6 +227,31 @@
         "AMZN"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "8e1c7ace11ee",
+      "published_at_utc": "2026-12-18T19:15:39Z",
+      "published_at_bjt": "2026-12-19 03:15",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "胡塞武装称袭击沙特多地能源设施，涵盖利雅得、吉赞与东部省",
+      "title_en": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+      "translated": true,
+      "summary_zh": "也门胡塞武装周五称已袭击沙特境内多处油气设施与电站，目标包括利雅得和吉赞的两座炼厂、两座电站，以及东部省一处天然气设施；沙特主导的联军随后称吉赞一处配电站遭袭，沙特能源部消息人士称Al Madaya一座变压器起火、少量用户短暂断电后已恢复且无人受伤。沙特南部能源设施此前已屡遭导弹与无人机袭击，其中吉赞炼厂产能为40万桶/日，袭击扩大至首都与东部产油区令全球最大原油出口国的供应风险溢价再度上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Yahya Saree"
+      ],
       "also_reported_by": []
     },
     {
@@ -4678,50 +4803,6 @@
       "url": "https://www.nextgov.com/ideas/2026/12/government-ai-needs-continuity-operations-plan/417843/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "95b2fc66ee5b",
-      "published_at_utc": "2026-12-16T22:13:00Z",
-      "published_at_bjt": "2026-12-17 06:13",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Nextgov",
-      "tier": 60,
-      "title_zh": "众议院民主党在下届国会之前发布 AI 权利法案",
-      "title_en": "House Democrats release AI Bill of Rights ahead of next Congress",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The House will vote on the AI Bill of Rights as a resolution early in the 120th Congress, according to soon-to-be Speaker Hakeem Jeffries, D-N.Y.",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "f17890c1c86e",
-      "published_at_utc": "2026-12-16T21:58:12Z",
-      "published_at_bjt": "2026-12-17 05:58",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "三星将德克萨斯州投资增加至1330亿美元，将再建三座芯片工厂",
-      "title_en": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
-      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-      "tickers": [],
-      "entities": [
-        "Samsung"
-      ],
       "also_reported_by": []
     },
     {
