@@ -1,24 +1,114 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T11:12:07Z",
-  "updated_at_bjt": "2026-12-18 19:12",
+  "updated_at_utc": "2026-12-18T12:21:51Z",
+  "updated_at_bjt": "2026-12-18 20:21",
   "window_hours": 48,
-  "total_items": 154,
+  "total_items": 161,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:87(drop:0)",
+    "agent_wires": "ok:agent:90(drop:0)",
     "dcd_rss": "ok:20",
     "fed_press": "ok:0",
+    "eia_energy": "ok:1",
     "cnbc_tech": "ok:30",
     "cnbc_markets": "ok:5",
-    "nextgov_all": "ok:11",
-    "eia_energy": "ok:1",
     "ecb_press": "ok:3",
+    "nextgov_all": "ok:11",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:42,new:0,fail:0",
-    "mix": "agent:75,official_rss:79"
+    "translation": "cached:38,new:4,fail:0",
+    "mix": "agent:79,official_rss:82"
   },
   "items": [
+    {
+      "id": "4f2d85f2d815",
+      "published_at_utc": "2026-12-18T12:18:32Z",
+      "published_at_bjt": "2026-12-18 20:18",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "鹦鹉螺出售加利福尼亚州的浮动驳船数据中心",
+      "title_en": "Nautilus sells floating barge data center in California",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Company sells its proof-of-concept facility for $25 million",
+      "url": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "5bca22319fdb",
+      "published_at_utc": "2026-12-18T12:10:24Z",
+      "published_at_bjt": "2026-12-18 20:10",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "美光为 AI 扩建提供年终保证。但怀疑依然存在",
+      "title_en": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "35a4876d7e19",
+      "published_at_utc": "2026-12-18T12:00:01Z",
+      "published_at_bjt": "2026-12-18 20:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "卢特尼克在国会受到质询后，英伟达的下一步是什么",
+      "title_en": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "cd72e8d0398b",
+      "published_at_utc": "2026-12-18T11:14:04Z",
+      "published_at_bjt": "2026-12-18 19:14",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "美光科技盈利测试推动股市上涨",
+      "title_en": "Micron earnings test tech-fueled stock market rally",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Thursday's bumper tech-led rally in U.S. stock indexes is at risk from a sharp drop in Micron shares in extended trading.",
+      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "c00125bf4084",
       "published_at_utc": "2026-12-18T11:12:07Z",
@@ -40,6 +130,60 @@
         "MU"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "647bc07fcd11",
+      "published_at_utc": "2026-12-18T11:08:55Z",
+      "published_at_bjt": "2026-12-18 19:08",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "消息称美国司法部曾寻求问询BIS局长Kessler，其在NVDA芯片走私调查中拒绝答问",
+      "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+      "translated": true,
+      "summary_zh": "两名知情人士称，美国司法部官员数月前曾寻求问询负责出口管制的商务部工业与安全局（BIS）局长Jeffrey Kessler，了解其在涉嫌NVDA芯片走私至中国调查中的参与情况，起因是Kessler曾要求获取该案相关信息，但他拒绝回答司法部律师的问题。这一此前未报道的事件引发外界对商务部可能干预出口管制执法的进一步质疑，并可能促使国会再度要求Kessler作证，他此前未公开回应众议院外交事务委员会与对华特别委员会的两次作证请求。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "US Justice Department",
+        "Jeffrey Kessler",
+        "Howard Lutnick",
+        "Bureau of Industry and Security",
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "74431e90be99",
+      "published_at_utc": "2026-12-18T11:00:01Z",
+      "published_at_bjt": "2026-12-18 19:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "CBI调查：英国制造业产出预期由+1骤降至-8，售价预期升至5月以来最高",
+      "title_en": "UK manufacturers expect output to fall, prices to rise, CBI says",
+      "translated": true,
+      "summary_zh": "英国工业联合会（CBI）周五公布的调查显示，英国制造业工业订单差值由11月的-12微降至-15，接近长期均值，但未来三个月产出预期由+1大幅降至-8，制造商预计订单减少、产出下滑。企业售价预期同时跃升至5月以来最高且远高于均值，该调查于11月24日至12月11日进行、共236家制造企业参与，将成为英国央行判断英国通胀压力的重要参考。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/uk/uk-manufacturers-expect-output-fall-prices-rise-cbi-says-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Confederation of British Industry",
+        "Bank of England"
+      ],
       "also_reported_by": []
     },
     {
@@ -77,6 +221,33 @@
         "Broadcom",
         "Intel",
         "Senate Banking Committee"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "ebb6f5daa0e6",
+      "published_at_utc": "2026-12-18T10:51:26Z",
+      "published_at_bjt": "2026-12-18 18:51",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "MU盘前跌近5%至814.48美元，摩根士丹利与摩根大通双双下调目标价",
+      "title_en": "Micron shares slide as export curbs, weak China demand cloud outlook",
+      "translated": true,
+      "summary_zh": "MU股价周五盘前下跌近5%至814.48美元，此前公司警告美国出口管制、中国消费需求疲弱及数据中心监管趋严正拖累部分存储芯片需求，并称今年智能手机出货量降幅将大于此前预期、PC出货量亦料下降。财报发布后，摩根士丹利将MU目标价由1080美元下调至1000美元，摩根大通由1540美元下调至1075美元，两家机构均维持增持评级，市场对AI需求推升的存储芯片价格能否持续的担忧升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "Micron Technology",
+        "Morgan Stanley",
+        "J.P. Morgan"
       ],
       "also_reported_by": []
     },
@@ -134,6 +305,31 @@
         "Bank of France",
         "Stellantis",
         "JPMorgan"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "e7216eb91851",
+      "published_at_utc": "2026-12-18T10:33:33Z",
+      "published_at_bjt": "2026-12-18 18:33",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "英国央行委员Mann主张尽早加息防范通胀风险，称上行风险下更紧政策是必要的",
+      "title_en": "Bank of England's Mann favours early rate hikes to see off inflation risks",
+      "translated": true,
+      "summary_zh": "英国央行货币政策委员Catherine Mann周五公布的讲话称，若通胀风险偏向上行，即使这些风险最终没有兑现，央行也应尽早采取更紧的货币政策立场，她指出工人要求更高薪酬与企业提价转嫁过去通胀对英国央行基准通胀预测构成“明确的上行风险”。Mann是本周英国央行以5比4维持利率不变时投票支持加息的少数派之一，她11月曾支持加息50个基点，本周支持再加息25个基点，反映其总体加息50个基点的偏好。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/uk/bank-englands-mann-favours-early-rate-hikes-see-off-inflation-risks-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of England",
+        "Catherine Mann",
+        "Andrew Bailey"
       ],
       "also_reported_by": []
     },
@@ -3829,29 +4025,6 @@
       "summary_en": "Congress is grappling with the emerging threat of AI, as Democrats vow to make regulation a priority in the 120th Congress.",
       "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
       "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "0481f8425aae",
-      "published_at_utc": "2026-12-16T12:19:18Z",
-      "published_at_bjt": "2026-12-16 20:19",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "微软招聘无碳能源总监",
-      "title_en": "Microsoft recruiting for carbon-free energy director",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Will sit within the hyperscalers' cloud operations & innovation team",
-      "url": "https://www.datacenterdynamics.com/en/news/microsoft-recruiting-for-carbon-free-energy-director/",
-      "tickers": [
-        "MSFT"
-      ],
       "entities": [],
       "also_reported_by": []
     }
