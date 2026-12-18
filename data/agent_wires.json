@@ -1,14 +1,76 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T09:41:03Z",
-  "updated_at_bjt": "2026-12-18 17:41",
-  "total_items": 88,
+  "updated_at_utc": "2026-12-18T10:37:09Z",
+  "updated_at_bjt": "2026-12-18 18:37",
+  "total_items": 87,
   "buckets": {
+    "wire_muse_2": "ok:30/30",
     "wire_muse_1": "ok:31/31",
-    "wire_gemini_2": "ok:26/26",
-    "wire_muse_2": "ok:31/31"
+    "wire_gemini_2": "ok:26/26"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-18T10:05:00Z",
+      "published_at_bjt": "2026-12-18 18:05",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "ECB官员Kazimir称可能仍需进一步加息，不挑战市场对明年6月前再加息一次的定价",
+      "title_en": "ECB's Kazimir says more policy tightening may be needed",
+      "summary_zh": "斯洛伐克央行行长兼ECB管理委员会成员Peter Kazimir周五在博客中表示，尽管快速的价格上涨尚未广泛传导至工资制定，顽固的通胀仍可能要求ECB进一步加息，并称最新展望显示“可能需要更多行动”。他指出市场预计明年上半年将进一步紧缩、6月前完成一次完整的加息，他没有理由挑战这一评估，但实际通胀数据尚未显示价格与工资的广泛加速，年末的价格与工资调整将是ECB下一步决策的关键输入。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/europe/ecbs-kazimir-says-more-policy-tightening-may-be-needed-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "European Central Bank",
+        "Peter Kazimir",
+        "National Bank of Slovakia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T10:00:00Z",
+      "published_at_bjt": "2026-12-18 18:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "德国央行大幅上调通胀预期，2027年德国通胀料达3.2%、高于此前预测的2.7%",
+      "title_en": "Bundesbank sees sharply higher German inflation",
+      "summary_zh": "德国央行周五公布的新经济预测显示，德国2027年通胀率料达3.2%，高于今年的2.7%及六个月前预测的2.7%，随后2028年和2029年分别回落至2.6%和2.1%，未来数年仍可能无法回到ECB 2%的目标。德国央行同时将2027年经济增长预期由0.8%上调至1.1%，行长Joachim Nagel称政府支出增加、出口回升与私人国内需求逐步恢复将驱动经济上行，但剔除能源与食品的核心通胀下降缓慢、劳动力成本上升将带来强劲的国内价格压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/europe/bundesbank-sees-sharply-higher-german-inflation-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bundesbank",
+        "European Central Bank",
+        "Joachim Nagel"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T09:50:00Z",
+      "published_at_bjt": "2026-12-18 17:50",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "消息称ECB官员就上调通胀预测激烈争论，部分官员质疑工作人员高估未来物价涨幅",
+      "title_en": "ECB policymakers sparred over higher inflation projections, sources say",
+      "summary_zh": "知情人士称，ECB官员在周四会议上就其通胀预测及相关风险激烈争论，部分官员认为工作人员高估了未来物价涨幅，并特别质疑德国央行对德国的预测数字，因其对欧元区平均水平影响显著。与会人士称官员们对明年初进一步加息持开放态度，以防能源价格引发的通胀激增在欧元区广泛蔓延，但少数官员原本希望将通胀前景风险描述为“平衡”，最终各方同意在对外沟通中强调预测的不确定性及上行风险已有所缓和。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/ecb-policymakers-sparred-over-higher-inflation-projections-sources-say-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "European Central Bank",
+        "Bundesbank"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-18T09:00:00Z",
       "published_at_bjt": "2026-12-18 17:00",
@@ -455,29 +517,6 @@
       "track_label": "能源地缘",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均每桶7美元",
-      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
-      "summary_zh": "高盛周五表示，中东冲突解决前航运成本料维持高位，因船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续占用原油油轮运力，海湾石油出口11月仍高于战前水平的80%但较10月略降。高盛预计美国墨西哥湾沿岸至欧洲的原油运价2027年将下降但仍高于历史均值、上半年尤甚，其新模型预测2027年布伦特与WTI平均价差为每桶7美元，油轮及炼厂的运费与价差收益将继续受地缘溢价支撑。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
-      "tickers": [
-        "GS"
-      ],
-      "entities": [
-        "Goldman Sachs",
-        "Strait of Hormuz",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T03:34:41Z",
-      "published_at_bjt": "2026-12-18 11:34",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均7美元",
       "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
       "summary_zh": "高盛周五表示，受船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续影响，航运成本在中东冲突解决前料维持高位，美国墨西哥湾至欧洲的原油运费2027年虽将回落但仍高于历史均值、上半年尤甚。高盛新模型预计2027年布伦特-WTI Cushing价差平均为每桶7美元，海湾原油出口11月仍高于战前水平的80%，而伊朗周四袭击至少8艘油轮为2月开战以来单日最多，油价本周料上涨约5%。",
@@ -493,6 +532,29 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T03:34:41Z",
+      "published_at_bjt": "2026-12-18 11:34",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均每桶7美元",
+      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "summary_zh": "高盛周五表示，中东冲突解决前航运成本料维持高位，因船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续占用原油油轮运力，海湾石油出口11月仍高于战前水平的80%但较10月略降。高盛预计美国墨西哥湾沿岸至欧洲的原油运价2027年将下降但仍高于历史均值、上半年尤甚，其新模型预测2027年布伦特与WTI平均价差为每桶7美元，油轮及炼厂的运费与价差收益将继续受地缘溢价支撑。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
+      "tickers": [
+        "GS"
+      ],
+      "entities": [
+        "Goldman Sachs",
+        "Strait of Hormuz",
+        "Iran"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-18T03:20:00Z",
@@ -1843,33 +1905,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-17T10:22:00Z",
-      "published_at_bjt": "2026-12-17 18:22",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美股期货走高、芯片股延续反弹，NVDA盘前涨5%，MU财报公布前涨3.6%",
-      "title_en": "Wall St futures rise as chips extend rally; Micron results awaited",
-      "summary_zh": "美股股指期货周四攀升，芯片股领涨延续至第二天，NVDA盘前涨5%，AMD涨4.1%，AVGO涨1.9%，MU在盘后财报公布前涨3.6%。美东时间04:50，纳斯达克100指数期货涨504点或1.92%，标普500指数期货涨1.25%，此前AI融资与回报担忧引发的抛售有所缓解。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MU"
-      ],
-      "entities": [
-        "Nvidia",
-        "Advanced Micro Devices",
-        "Broadcom",
-        "Micron Technology"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-17T10:12:37Z",
       "published_at_bjt": "2026-12-17 18:12",
       "track": "ai_compute",
@@ -1893,57 +1928,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-17T09:50:00Z",
-      "published_at_bjt": "2026-12-17 17:50",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "贝森特称美国不会向中国出售比NVDA H200更先进的AI芯片，但上限将随新一代产品上移",
-      "title_en": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-      "summary_zh": "美国财政部长贝森特周三表示，美国不会向中国出售比NVDA H200更先进的AI芯片，特朗普已在H200划下“非常明确的红线”，但该上限预计将随NVDA与AMD推出新一代处理器而上移。贝森特称台湾生产全球97%的高价值芯片，特朗普致力于将其中30%至50%的产能迁回美国，TSM周四确认将在得克萨斯州投资226亿美元新建2纳米工厂。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "TSM"
-      ],
-      "entities": [
-        "Scott Bessent",
-        "Nvidia",
-        "Advanced Micro Devices",
-        "TSMC"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T09:49:00Z",
-      "published_at_bjt": "2026-12-17 17:49",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国众议院民主党高层调查司法部与FBI是否在芯片走私案中庇护NVDA CEO黄仁勋",
-      "title_en": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
-      "summary_zh": "美国众议院司法委员会首席民主党议员拉斯金周三晚致信司法部长布兰奇与FBI局长帕特尔，要求说明为何黄仁勋与NVDA未成为芯片走私调查的主要对象，并要求相关部门负责人接受转录访谈，回复截止日期为12月30日。该调查恰逢商务部长卢特尼克周四就先进半导体出口管制执法出席参议院银行委员会听证会，NVDA面临的华盛顿审查进一步升级。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Jamie Raskin",
-        "US Department of Justice",
-        "FBI",
-        "Jensen Huang",
-        "Nvidia"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-17T09:48:00Z",
@@ -1990,27 +1974,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-17T09:31:00Z",
-      "published_at_bjt": "2026-12-17 17:31",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "中国商务部称中美将努力延长贸易休战，协议将于1月10日到期",
-      "title_en": "China and US will work to extend trade truce, Chinese ministry says",
-      "summary_zh": "中国商务部周四表示，中美将努力延长贸易休战，此时距协议1月10日到期已不足一个月，该协议可避免美国对中国商品的关税升至20%的约定税率以上，并包含北京对包括部分稀土在内的关键矿产的出口管制豁免。双方尚未落实各自削减300亿美元非战略进口商品关税的协议，技术、出口管制与国家安全摩擦仍在持续。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "China Ministry of Commerce",
-        "Donald Trump",
-        "Xi Jinping"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-17T09:14:00Z",
