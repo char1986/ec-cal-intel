@@ -1,24 +1,97 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T17:25:00Z",
-  "updated_at_bjt": "2026-12-19 01:25",
+  "updated_at_utc": "2026-12-18T18:20:46Z",
+  "updated_at_bjt": "2026-12-19 02:20",
   "window_hours": 48,
-  "total_items": 186,
+  "total_items": 189,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:84(drop:0)",
+    "agent_wires": "ok:agent:85(drop:0)",
     "fed_press": "ok:0",
     "eia_energy": "ok:2",
-    "dcd_rss": "ok:20",
-    "nextgov_all": "ok:11",
-    "cnbc_tech": "ok:30",
     "cnbc_markets": "ok:5",
+    "cnbc_tech": "ok:30",
+    "nextgov_all": "ok:12",
     "ecb_press": "ok:4",
+    "dcd_rss": "ok:20",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:37,new:1,fail:0",
-    "mix": "agent:96,official_rss:90"
+    "translation": "cached:37,new:2,fail:0",
+    "mix": "agent:98,official_rss:91"
   },
   "items": [
+    {
+      "id": "f1e0ddd2ecbe",
+      "published_at_utc": "2026-12-18T18:09:50Z",
+      "published_at_bjt": "2026-12-19 02:09",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Lutnick 参议院听证会后，商务部将 Megaspeed Indonesia 等数十家实体列入黑名单",
+      "title_en": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "55a4ec4799d8",
+      "published_at_utc": "2026-12-18T18:00:46Z",
+      "published_at_bjt": "2026-12-19 02:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "report",
+      "tier": 40,
+      "title_zh": "诺基亚四名高管因与首席执行官意见分歧而离职",
+      "title_en": "Four Nokia execs to depart amid disagreements with CEO",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Employees have been informed of the departures",
+      "url": "https://www.datacenterdynamics.com/en/news/four-nokia-execs-to-depart-amid-disagreements-with-ceo-report/",
+      "tickers": [
+        "NOK"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "26600734fa9c",
+      "published_at_utc": "2026-12-18T17:36:06Z",
+      "published_at_bjt": "2026-12-19 01:36",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Schumer称AI护栏为新国会最高优先，民主党拟首六个月推进立法并限制数据中心",
+      "title_en": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "translated": true,
+      "summary_zh": "即将出任参议院多数党领袖的Chuck Schumer周五表示，为AI设置护栏必须是1月接管国会的民主党人的“最高优先事项”，各委员会主席已在研究在新国会首六个月推出强力AI护栏立法，并同时推进阻止数据中心扩张、降低电价的法案。这一转向与此前共和党主导国会优先发展、拒绝限制AI的做法明显不同，且任何新规大概率仍需总统Donald Trump批准，Trump此前多次拒绝强制AI监管、仅在9月与Anthropic、Google和OpenAI等达成由外部审计评估安全措施的自愿协议，AI与数据中心产业链的合规和扩产节奏因此面临实质收紧风险。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Chuck Schumer",
+        "Donald Trump",
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "7775ad71764c",
       "published_at_utc": "2026-12-18T17:00:53Z",
@@ -59,6 +132,32 @@
       "url": "https://www.datacenterdynamics.com/en/news/indonesias-mettadc-partners-with-local-real-estate-firm-for-two-data-center-projects/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "f9cb9acb9bef",
+      "published_at_utc": "2026-12-18T16:25:25Z",
+      "published_at_bjt": "2026-12-19 00:25",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "欧盟与英国料周一同意电动车原产地规则再延两年，避免1月起10%关税",
+      "title_en": "EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say",
+      "translated": true,
+      "summary_zh": "三名知情人士称，欧盟与英国预计周一同意将脱欧后电动车贸易协定的原产地规则再推迟两年，车企可继续凭2026年供应商声明在双方之间贸易电动车至2028年底，部分大批量厂商还可通过“会计隔离”把出口至其他市场的电池计入欧盟—英国出货、延至2029年底，从而避免原定1月生效的10%进口关税。原规则要求电动车含45%欧盟或英国成分、电池电芯与电池包本地含量达50%至60%，行业团体估计若2027年征税将对英国对欧盟出口造成4亿欧元关税、对欧盟对英国出口造成14亿欧元关税，欧盟成员国已于周四批准该协议，欧盟—英国伙伴关系理事会预计周一正式通过。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/retail-consumer/eu-uk-expected-agree-two-year-delay-post-brexit-ev-trade-deal-avoid-tariffs-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "European Union",
+        "United Kingdom",
+        "European Automobile Manufacturers' Association",
+        "Society of Motor Manufacturers and Traders"
+      ],
       "also_reported_by": []
     },
     {
@@ -221,7 +320,7 @@
       "also_reported_by": []
     },
     {
-      "id": "ffa44c0abd1e",
+      "id": "483a0c596455",
       "published_at_utc": "2026-12-18T15:19:00Z",
       "published_at_bjt": "2026-12-18 23:19",
       "track": "macro_cb",
@@ -4624,27 +4723,6 @@
         "OpenAI",
         "Anthropic"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "619f63912c80",
-      "published_at_utc": "2026-12-16T17:40:26Z",
-      "published_at_bjt": "2026-12-17 01:40",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "Edge AI 提供商 Perimeter Compute 筹集了 4100 万美元的初始种子资金",
-      "title_en": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Round led by Prelude Ventures will fund deployment of capacity",
-      "url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     },
     {
