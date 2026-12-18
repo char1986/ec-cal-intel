@@ -1,24 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T16:43:53Z",
-  "updated_at_bjt": "2026-12-19 00:43",
+  "updated_at_utc": "2026-12-18T17:25:00Z",
+  "updated_at_bjt": "2026-12-19 01:25",
   "window_hours": 48,
-  "total_items": 187,
+  "total_items": 186,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:85(drop:0)",
+    "agent_wires": "ok:agent:84(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
+    "dcd_rss": "ok:20",
+    "nextgov_all": "ok:11",
     "cnbc_tech": "ok:30",
     "cnbc_markets": "ok:5",
-    "nextgov_all": "ok:11",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:37,new:0,fail:0",
-    "mix": "agent:95,official_rss:92"
+    "translation": "cached:37,new:1,fail:0",
+    "mix": "agent:96,official_rss:90"
   },
   "items": [
+    {
+      "id": "7775ad71764c",
+      "published_at_utc": "2026-12-18T17:00:53Z",
+      "published_at_bjt": "2026-12-19 01:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "温室中的 GPU",
+      "title_en": "GPUs in Greenhouses",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The Netherlands has found a new home for compute",
+      "url": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "e96c21c0bb2c",
       "published_at_utc": "2026-12-18T16:29:24Z",
@@ -200,6 +221,36 @@
       "also_reported_by": []
     },
     {
+      "id": "ffa44c0abd1e",
+      "published_at_utc": "2026-12-18T15:19:00Z",
+      "published_at_bjt": "2026-12-18 23:19",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国12月密歇根消费者信心终值升至56.4创10个月新高，1年通胀预期稳在3.5%",
+      "title_en": "US consumer sentiment improves in December",
+      "translated": true,
+      "summary_zh": "密歇根大学12月18日公布的12月消费者信心指数终值升至56.4，高于初值及路透调查预期的55.7（环比涨9.5%），其中现况指数升至52.9、预期指数升至58.7。通胀预期方面，1年期通胀预期终值持平初值于3.5%（低于11月的3.7%），5年期通胀预期持平初值于3.2%（低于11月的3.3%），但调查主任称消费者对经济路径仍存明显不确定性。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "tickers": [
+        "DXY",
+        "US10Y",
+        "SPX"
+      ],
+      "entities": [
+        "University of Michigan",
+        "Joanne Hsu",
+        "Federal Reserve",
+        "Surveys of Consumers"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "83261ee796ba",
       "published_at_utc": "2026-12-18T15:15:00Z",
       "published_at_bjt": "2026-12-18 23:15",
@@ -244,31 +295,6 @@
       "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "483a0c596455",
-      "published_at_utc": "2026-12-18T15:00:00Z",
-      "published_at_bjt": "2026-12-18 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
-      "title_en": "US consumer sentiment improves in December",
-      "translated": true,
-      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "University of Michigan",
-        "Surveys of Consumers",
-        "Joanne Hsu"
-      ],
       "also_reported_by": []
     },
     {
@@ -362,6 +388,36 @@
       "url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "a7a5593258f9",
+      "published_at_utc": "2026-12-18T14:34:00Z",
+      "published_at_bjt": "2026-12-18 22:34",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股周五平开：道指涨0.38%、标普微涨0.04%、纳指跌0.08%，美光预警刹车芯片涨势",
+      "title_en": "S&P 500, Nasdaq open subdued as Micron results halt AI rally",
+      "translated": true,
+      "summary_zh": "12月18日美股开盘，道琼斯工业平均指数涨185.1点（+0.38%）报49158.93点，标普500指数涨2.7点（+0.04%）报7199.26点，纳斯达克综合指数跌20.4点（-0.08%）报24399.769点。受美光科技预警需求逆风拖累，前一日由半导体引领的强劲反弹动能明显降温，耐克亦在开盘阶段走弱。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/18/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally/",
+      "tickers": [
+        "MU",
+        "NKE",
+        "SPX",
+        "NDX",
+        "DJI"
+      ],
+      "entities": [
+        "Micron Technology",
+        "Nike"
+      ],
       "also_reported_by": []
     },
     {
@@ -4588,75 +4644,6 @@
       "summary_en": "Round led by Prelude Ventures will fund deployment of capacity",
       "url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
       "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "721e139032b0",
-      "published_at_utc": "2026-12-16T17:20:40Z",
-      "published_at_bjt": "2026-12-17 01:20",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "Anthropic 签署澳大利亚悉尼 Macaquire 数据中心 15 年租约",
-      "title_en": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Will be the sole tenant of IC3 SuperWest",
-      "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "29784f06898c",
-      "published_at_utc": "2026-12-16T17:00:43Z",
-      "published_at_bjt": "2026-12-17 01:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "瑞萨电子签署 5.25 亿美元收购夏普日本芯片工厂的协议",
-      "title_en": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Renesas will take over the site in early April 2027",
-      "url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "c1d7e6abda5b",
-      "published_at_utc": "2026-12-16T16:48:13Z",
-      "published_at_bjt": "2026-12-17 00:48",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "Azure Boost 硬件现已在每个新的 Microsoft VM 系列上提供",
-      "title_en": "Azure Boost hardware now available on every new Microsoft VM series",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Delivers up to 400 Gbps of networking on generally available VMs",
-      "url": "https://www.datacenterdynamics.com/en/news/azure-boost-hardware-now-available-on-every-new-microsoft-vm-series/",
-      "tickers": [
-        "MSFT"
-      ],
       "entities": [],
       "also_reported_by": []
     },
