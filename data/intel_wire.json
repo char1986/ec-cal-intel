@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T20:50:42Z",
-  "updated_at_bjt": "2026-12-19 04:50",
+  "updated_at_utc": "2026-12-18T20:59:12Z",
+  "updated_at_bjt": "2026-12-19 04:59",
   "window_hours": 48,
-  "total_items": 188,
+  "total_items": 187,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:85(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "nextgov_all": "ok:12",
+    "dcd_rss": "ok:20",
+    "eia_energy": "ok:2",
     "cnbc_tech": "ok:30",
     "cnbc_markets": "ok:5",
     "ecb_press": "ok:4",
-    "eia_energy": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:36,new:2,fail:0",
-    "mix": "agent:100,official_rss:88"
+    "translation": "cached:37,new:0,fail:0",
+    "mix": "agent:100,official_rss:87"
   },
   "items": [
     {
@@ -4693,27 +4693,6 @@
       "entities": [
         "Samsung"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "36064edcdc04",
-      "published_at_utc": "2026-12-16T20:57:00Z",
-      "published_at_bjt": "2026-12-17 04:57",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Nextgov",
-      "tier": 60,
-      "title_zh": "华纳表示，在 FISA 不确定性的情况下，主要电信公司一直愿意提供数据",
-      "title_en": "Major telecoms have been willing to provide data amid FISA uncertainty, Warner says",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The incoming Senate Intelligence chairman is also planning a 60-day review of AI and cybersecurity matters, he told reporters.",
-      "url": "https://www.nextgov.com/policy/2026/12/major-telecoms-have-been-willing-provide-data-amid-fisa-uncertainty-warner-says/417835/",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     },
     {
