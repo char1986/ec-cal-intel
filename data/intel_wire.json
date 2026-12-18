@@ -1,24 +1,200 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T07:36:40Z",
-  "updated_at_bjt": "2026-12-18 15:36",
+  "updated_at_utc": "2026-12-18T09:20:54Z",
+  "updated_at_bjt": "2026-12-18 17:20",
   "window_hours": 48,
-  "total_items": 131,
+  "total_items": 145,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:67(drop:0)",
+    "agent_wires": "ok:agent:87(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
-    "nextgov_all": "ok:11",
     "dcd_rss": "ok:20",
+    "eia_energy": "ok:1",
     "cnbc_markets": "ok:5",
     "cnbc_tech": "ok:30",
-    "ecb_press": "ok:2",
+    "nextgov_all": "ok:11",
+    "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:43,new:0,fail:0",
-    "mix": "agent:54,official_rss:77"
+    "translation": "cached:43,new:1,fail:0",
+    "mix": "agent:67,official_rss:78"
   },
   "items": [
+    {
+      "id": "18f496ca5c3c",
+      "published_at_utc": "2026-12-18T09:00:00Z",
+      "published_at_bjt": "2026-12-18 17:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 4,
+      "source": "ECB",
+      "tier": 100,
+      "title_zh": "ECB 2027 年工资跟踪数据为 2.7%",
+      "title_en": "ECB wage tracker at 2.7% in 2027",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "d8573cc7786c",
+      "published_at_utc": "2026-12-18T08:27:00Z",
+      "published_at_bjt": "2026-12-18 16:27",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "欧股开盘稳中有升：STOXX 600涨0.17%，美光财报拖累纳指期货跌0.7%及欧股半导体承压",
+      "title_en": "European shares steady as investors digest ECB decision; Novo Nordisk gains",
+      "translated": true,
+      "summary_zh": "在消化欧洲央行前一日加息25个基点并上调2027年通胀预测的决定后，泛欧STOXX 600指数于12月18日08:06 GMT微涨0.17%至637.61点，诺和诺德受FDA批准新一代减重药带动涨3.4%，领涨医疗保健板块（+0.6%）。但科技反弹动能减弱，受美光科技业绩指引不及市场高预期影响，纳斯达克期货跌0.7%，欧股科技板块小跌0.1%，半导体材料商Soitec跌2%垫底。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/18/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains/",
+      "tickers": [
+        "STOXX",
+        "MU",
+        "NVO",
+        "SOIT"
+      ],
+      "entities": [
+        "ECB",
+        "Novo Nordisk",
+        "FDA",
+        "Micron Technology",
+        "Soitec"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "fcdd823e2fdc",
+      "published_at_utc": "2026-12-18T07:55:00Z",
+      "published_at_bjt": "2026-12-18 15:55",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中印炼厂寻求放宽海湾原油合同条款，2027年供应合同迟迟未签",
+      "title_en": "Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
+      "translated": true,
+      "summary_zh": "数家中国炼厂尚未与中东产油国签署2027年原油供应合同，印度买家则寻求更大灵活性与控制权，包括在安全、制裁或交付出现问题时无罚金取消交易的条款，而往年1月起执行的合同通常在10月底前谈妥。中国自中东的原油进口2026年预计同比下降约26%至略低于400万桶/日、为2017或2018年以来最低，印度1至11月自中东进口亦下降13.6%至200万桶/日，伊朗战争对霍尔木兹海峡航运的扰动正重塑亚洲长期购油安排。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/chinese-indian-refiners-seek-loosen-terms-gulf-oil-contracts-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Saudi Aramco",
+        "ADNOC",
+        "QatarEnergy",
+        "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "5951f32c9979",
+      "published_at_utc": "2026-12-18T07:23:00Z",
+      "published_at_bjt": "2026-12-18 15:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "ECB官員Moulin称加息后利率仍“非常温和”，暗示仍有紧缩空间",
+      "title_en": "ECB rates are still 'very moderate' after hikes, Moulin says",
+      "translated": true,
+      "summary_zh": "法国ECB政策制定者兼法国央行行长Emmanuel Moulin周五在《费加罗报》访谈中表示，ECB年内三次加息后关键利率升至2.75%，相对于2027年预期通胀仍“非常温和”，决策将逐次会议依据数据作出。他同时驳斥以量化宽松缓解法国债务负担的提议，称量化宽松只适用于通胀过低而非高于目标之时，该表态显示ECB内部对进一步紧缩仍持开放态度。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/ecb-rates-are-still-very-moderate-after-hikes-moulin-says-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "European Central Bank",
+        "Emmanuel Moulin",
+        "Bank of France"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "0fcf2639a92f",
+      "published_at_utc": "2026-12-18T07:23:00Z",
+      "published_at_bjt": "2026-12-18 15:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "法国央行下调增长展望，2027年增长预期由0.9%降至0.5%、通胀预期升至2.9%",
+      "title_en": "French economic recovery on hold as central bank downgrades outlook",
+      "translated": true,
+      "summary_zh": "法国央行周五将2026年经济增长预期由9月的0.4%下调至0.2%，2027年增长预期由0.9%下调至0.5%，并预计2028年和2029年分别增长1.0%和1.2%。该行称中东冲突推高油气价格将使2027年通胀升至2.9%、较9月预测高出1个百分点，失业率明年料升至8.4%峰值，能源价格、借贷成本与政治不确定性将推迟法国的渐进复苏。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/french-economic-recovery-hold-central-bank-downgrades-outlook-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of France",
+        "European Central Bank"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "71de2de35413",
+      "published_at_utc": "2026-12-18T07:23:00Z",
+      "published_at_bjt": "2026-12-18 15:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "德国1月消费者信心指数降至-31.2，弱于市场预期的-29.6",
+      "title_en": "German consumer mood set to sour again in January, survey finds",
+      "translated": true,
+      "summary_zh": "NIM与GfK周五公布，德国1月消费者信心指数下降1.1点至-31.2，弱于Reuters调查平均预期的-29.6，也低于12月修正后的-30.1，高企的能源与食品价格持续挤压家庭。收入预期由11月的-13.9降至12月的-18.4，购买意愿降至-13.6、为4月以来最低，调查机构称私人消费明年不太可能对经济增长作出显著贡献。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/german-consumer-mood-set-sours-again-january-survey-finds-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "GfK",
+        "Nuremberg Institute for Market Decisions"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "5f1126b63da3",
+      "published_at_utc": "2026-12-18T07:02:01Z",
+      "published_at_bjt": "2026-12-18 15:02",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "英国11月零售销售意外环比涨0.3%，远好于预期下降0.2%",
+      "title_en": "UK retail sales show surprise rise in November, ONS says",
+      "translated": true,
+      "summary_zh": "英国国家统计局数据显示，11月零售销售量环比意外上涨0.3%，而路透调查中多数经济学家原预计下降0.2%，显示英国消费者在2026年大部分时间的支出韧性再次超出分析师预期。韧性面临考验：受伊朗战争影响，英国受监管的家庭能源价格上限1月将上调26%，且同日公布的调查显示消费者情绪低迷、更不愿进行大额消费并开始动用储蓄，英国央行昨日刚以5比4维持利率4.0%不变。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/retail-consumer/uk-retail-sales-show-surprise-rise-november-ons-says-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Office for National Statistics",
+        "Bank of England"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "272ade53ead4",
       "published_at_utc": "2026-12-18T07:02:00Z",
@@ -35,7 +211,7 @@
       "translated": true,
       "summary_zh": "日本央行行长植田和男在12月18日加息至1.5%后的新闻发布会上表示，央行不预设后续加息节奏，将在每次会议上视经济、物价与金融状况决定政策，待掌握更多数据后考虑是否修订中性利率估算。他强调随着企业更积极调价加薪，日元汇率波动对通胀和通胀预期的影响已大于以往，央行将密切关注美国经济及美联储动向，并指出企业转向短期和浮动利率贷款可能放大加息效果。",
       "summary_en": "",
-      "url": "https://www.channelnewsasia.com/business/bank-japan-governor-uedas-comments-news-conference-6725111",
+      "url": "https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/",
       "tickers": [
         "USDJPY",
         "JGB10Y",
@@ -45,6 +221,73 @@
         "Bank of Japan",
         "Kazuo Ueda",
         "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b19e68084177",
+      "published_at_utc": "2026-12-18T06:08:00Z",
+      "published_at_bjt": "2026-12-18 14:08",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透独家：华为2027年AI芯片出货目标翻倍至超200万颗，但HBM短缺与中芯良率掣肘",
+      "title_en": "Huawei targets over two million AI chips in 2027 but memory shortage threatens goal",
+      "translated": true,
+      "summary_zh": "三名知情人士向路透社透露，华为已向供应商给出2027年AI芯片出货量超200万颗的规划目标，较2026年昇腾芯片超100万颗的出货量翻倍，趁英伟达因合规调查暂停对华部分AI芯片出货之机抢占市场。但受美国HBM出口管制及本土产能限制，华为已要求部分客户自备高带宽内存；摩根士丹利估算中芯国际约400平方毫米AI芯片良率逾40%、长鑫存储HBM3E良率约40%，本土HBM3E产能2027年仅够支撑约80万颗AI加速器。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "MU"
+      ],
+      "entities": [
+        "Huawei",
+        "Nvidia",
+        "SMIC",
+        "CXMT",
+        "TSMC",
+        "Morgan Stanley",
+        "Megaspeed",
+        "Eric Xu",
+        "Huawei Technologies"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "36825b254598",
+      "published_at_utc": "2026-12-18T05:45:19Z",
+      "published_at_bjt": "2026-12-18 13:45",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "JPMorgan与Bank of America参与融资日本支持的210亿美元美国芯片项目",
+      "title_en": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+      "translated": true,
+      "summary_zh": "日本国际协力银行（JBIC）周五表示，JPMorgan Chase与Bank of America将与JBIC共同为纽约州两座半导体工厂项目融资，项目总价值最高210亿美元、由GlobalFoundries运营，属于日本以5500亿美元对美投资换取美国下调对日关税的承诺一部分。首轮融资总额4.12亿美元，其中JBIC出资三分之一、两家美国银行出资其余部分且由日本贸易保险（NEXI）担保，美国贷款机构的参与有助于缓解日本三大行因长期美元融资成本高而不愿出资造成的资金约束。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/jpmorgan-bofa-help-finance-21-billion-japan-backed-us-chip-project-2026-12-18/",
+      "tickers": [
+        "GFS",
+        "JPM",
+        "BAC"
+      ],
+      "entities": [
+        "JPMorgan Chase",
+        "Bank of America",
+        "JBIC",
+        "GlobalFoundries",
+        "Japan Bank for International Cooperation",
+        "Nippon Export and Investment Insurance"
       ],
       "also_reported_by": []
     },
@@ -64,7 +307,7 @@
       "translated": true,
       "summary_zh": "受隔夜美股科技反弹带动，12月18日MSCI亚太指数涨0.6%、日经225涨1.2%、韩国KOSPI涨0.2%，但美光盘后跌约7%并拖累纳斯达克期货跌0.9%。汇债商品方面，日元报161.17仍面临连续第四周下跌及干预风险，欧元报1.0734料连跌九周，美元指数报105.97（全年有望涨约8%），10年期美债收益率升1.2个基点至4.983%，布伦特原油报89.57美元/桶（年内涨47%）。",
       "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/asian-stocks-rise-us-tech-rally-yen-frail-boj/",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
       "tickers": [
         "USDJPY",
         "DXY",
@@ -80,7 +323,9 @@
         "Federal Reserve",
         "Micron Technology",
         "ECB",
-        "Bank of England"
+        "Bank of England",
+        "Micron",
+        "Kazuo Ueda"
       ],
       "also_reported_by": []
     },
@@ -103,6 +348,33 @@
       "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "1930dd9aaabf",
+      "published_at_utc": "2026-12-18T03:34:41Z",
+      "published_at_bjt": "2026-12-18 11:34",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均7美元",
+      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "translated": true,
+      "summary_zh": "高盛周五表示，受船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续影响，航运成本在中东冲突解决前料维持高位，美国墨西哥湾至欧洲的原油运费2027年虽将回落但仍高于历史均值、上半年尤甚。高盛新模型预计2027年布伦特-WTI Cushing价差平均为每桶7美元，海湾原油出口11月仍高于战前水平的80%，而伊朗周四袭击至少8艘油轮为2月开战以来单日最多，油价本周料上涨约5%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
+      "tickers": [
+        "GS"
+      ],
+      "entities": [
+        "Goldman Sachs",
+        "Iran",
+        "Strait of Hormuz"
+      ],
       "also_reported_by": []
     },
     {
@@ -166,6 +438,56 @@
       "also_reported_by": []
     },
     {
+      "id": "14c55675a0a1",
+      "published_at_utc": "2026-12-18T02:58:27Z",
+      "published_at_bjt": "2026-12-18 10:58",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本央行加息25个基点至1.5%创31年新高，7比2通过、年内第三次加息",
+      "title_en": "BOJ raises interest rates to 31-year high",
+      "translated": true,
+      "summary_zh": "日本央行周五以7比2投票将政策利率上调25个基点至1.5%，为1995年以来最高、也是年内第三次加息，委员Toichiro Asada与Ayano Sato主张维持不变，新利率12月21日起生效，行长植田和男将于北京时间14:30举行记者会。决议公布后日元涨幅收窄至约0.1%、报161.40，10年期日债收益率升6个基点至2.715%，日经225期货涨1%，显示加息已被充分定价、市场焦点转向2027年加息节奏。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Toichiro Asada",
+        "Ayano Sato"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b219ffb7b400",
+      "published_at_utc": "2026-12-18T02:27:15Z",
+      "published_at_bjt": "2026-12-18 10:27",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本拟2031年前分阶段上调企业税，为66.3万亿日元防卫开支筹资",
+      "title_en": "Japan eyes phased corporate tax hike by 2031 to help fund defence spending",
+      "translated": true,
+      "summary_zh": "路透查阅的税制改革纲要草案显示，日本计划在2031财年前分阶段上调企业税率，以帮助筹措2027财年起五年66.3万亿日元（约4105.5亿美元）的防卫开支、较现行五年计划的43万亿日元大幅增加，并限制新增政府借款。到2031财年每年新增的4.6万亿日元防卫支出中，政府拟通过包括企业税上调在内的新税收措施筹集9000亿日元，细节将在明年底前敲定；日本现行标准实际企业税率已达29.74%、含今年4月引入的防卫附加税后为30.64%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/japan-eyes-phased-corporate-tax-hike-by-2031-help-fund-defence-spending-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Sanae Takaichi",
+        "Japan Ministry of Finance"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "ce1609725884",
       "published_at_utc": "2026-12-18T02:08:00Z",
       "published_at_bjt": "2026-12-18 10:08",
@@ -181,7 +503,7 @@
       "translated": true,
       "summary_zh": "截至格林威治时间01:45，布伦特原油期货微跌0.12美元（-0.13%）报89.54美元/桶，WTI原油期货跌0.10美元（-0.12%）报81.37美元/桶；此前两日连涨（周四涨4%、周三涨约3%）令两大基准本周仍有望录得约5%涨幅。与此同时，受乌克兰无人机袭击影响，12月上旬俄罗斯炼油厂日均加工量维持在约45万公吨（约330万桶，约为名义产能一半）的苏联解体后低位，IEA数据显示俄罗斯11月原油产量环比骤降近9%。",
       "summary_en": "",
-      "url": "https://m.economictimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms",
+      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
       "tickers": [],
       "entities": [
         "Brent Crude",
@@ -190,7 +512,8 @@
         "Ukraine",
         "Iran",
         "Strait of Hormuz",
-        "IEA"
+        "IEA",
+        "OPEC"
       ],
       "also_reported_by": []
     },
@@ -225,6 +548,31 @@
       "also_reported_by": []
     },
     {
+      "id": "894326982913",
+      "published_at_utc": "2026-12-18T00:56:27Z",
+      "published_at_bjt": "2026-12-18 08:56",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日元徘徊161.59四个月低位，美元指数106.2料创2023年7月以来最长连涨",
+      "title_en": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+      "translated": true,
+      "summary_zh": "周五亚洲时段美元兑日元报161.59、接近7月以来最弱水平并料连续第四周下跌，美元指数报106.2、本周涨0.5%料实现八周连涨，为2023年7月以来最长，欧元报1.0727、英镑报1.2785。市场几乎确信日本央行今日将政策利率由1.25%上调至1.5%创31年新高，但CME FedWatch显示美联储1月末再加息25个基点的概率达84%，美日利差难收窄令日元干预风险与抛压并存。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "439abdbba595",
       "published_at_utc": "2026-12-18T00:37:00Z",
       "published_at_bjt": "2026-12-18 08:37",
@@ -251,27 +599,54 @@
       "also_reported_by": []
     },
     {
+      "id": "126c3e7d42b4",
+      "published_at_utc": "2026-12-18T00:04:00Z",
+      "published_at_bjt": "2026-12-18 08:04",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "胜科工业与MU签长期供电协议，2028至2042年向其新加坡业务供应最高700兆瓦电力",
+      "title_en": "Sembcorp signs power supply deal with Micron, announces $1.9 billion project",
+      "translated": true,
+      "summary_zh": "新加坡胜科工业周五表示，其子公司已与MU签署长期协议，将于2028年至2042年向MU新加坡业务供应最高700兆瓦电力，以支持其持续扩张。胜科关联公司Senoko Energy还将投资最高25亿新加坡元（约19.2亿美元）在新加坡北部新建两台燃气发电机组，合计装机约1吉瓦，预计2030年投运。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/sembcorp-signs-power-supply-deal-with-micron-announces-19-billion-project-2026-12-17/",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "Sembcorp Industries",
+        "Micron Technology",
+        "Senoko Energy"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "1a35922dc1ac",
-      "published_at_utc": "2026-12-18T00:03:00Z",
+      "published_at_utc": "2026-12-18T00:03:23Z",
       "published_at_bjt": "2026-12-18 08:03",
       "track": "energy_geo",
       "track_label": "能源地缘",
       "origin": "agent",
-      "agent_id": "muse_1",
+      "agent_id": "muse_2",
       "importance": 3,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "英国外相Miliband今日赴柏林与欧中东七国外长会谈，寻求恢复霍尔木兹航运",
+      "title_zh": "英国外交大臣米利班德周五赴柏林，与欧洲及中东外长谈伊朗冲突与霍尔木兹航运",
       "title_en": "Britain's Miliband to visit Berlin on Friday for Iran talks",
       "translated": true,
-      "summary_zh": "英国政府称，外交大臣Ed Miliband周五将赴柏林，与法国、德国、意大利及沙特、巴基斯坦、埃及、土耳其外长会谈，目标是推动伊朗冲突的外交解决并恢复霍尔木兹海峡安全航运。会谈正值伊朗袭击商船扰乱这一全球能源要道、外交努力停滞之际，任何护航或停火安排的进展都将直接影响原油供应风险溢价。",
+      "summary_zh": "英国政府称，外交大臣埃德·米利班德周五将前往柏林，与法国、德国、意大利及沙特阿拉伯、巴基斯坦、埃及、土耳其外长会谈，寻求外交解决伊朗冲突并恢复霍尔木兹海峡安全航行。英国外交部称米利班德将与国际伙伴共同加大对伊朗的外交压力、结束敌对行动，此前伊朗对商船的袭击已扰乱这一关键能源通道且外交努力陷入停滞。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
       "tickers": [],
       "entities": [
         "Ed Miliband",
-        "Strait of Hormuz",
-        "Iran"
+        "Iran",
+        "Strait of Hormuz"
       ],
       "also_reported_by": []
     },
@@ -541,7 +916,7 @@
       "translated": true,
       "summary_zh": "美光科技（MU）周四盘后公布2027财年Q1业绩，营收达创纪录的636.1亿美元（较去年同期的136.4亿美元暴增），GAAP毛利率86.7%、净利润472.1亿美元（非GAAP摊薄EPS为39.93美元），并预计Q2营收达680亿美元（正负15亿美元，高于LSEG一致预期的676.4亿美元）、调整后EPS为43.50美元（高于预期的42.22美元）及毛利率约87%。董事会同步批准将股票回购计划扩大360亿美元，公司同日还宣布250亿美元纽约州先进封装厂投资（前一日刚与AAPL扩大85亿美元美国存储芯片合作），但盘后股价受2028年DRAM供需及利润率可持续性担忧影响一度回落约2.5%。",
       "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/micron-forecasts-second-quarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
+      "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
       "tickers": [
         "MU",
         "AAPL"
