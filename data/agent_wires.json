@@ -1,14 +1,80 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T15:40:27Z",
-  "updated_at_bjt": "2026-12-18 23:40",
-  "total_items": 82,
+  "updated_at_utc": "2026-12-18T16:33:34Z",
+  "updated_at_bjt": "2026-12-19 00:33",
+  "total_items": 85,
   "buckets": {
+    "wire_muse_2": "ok:29/29",
     "wire_muse_1": "ok:30/30",
-    "wire_muse_2": "ok:26/26",
     "wire_gemini_2": "ok:26/26"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-18T15:53:00Z",
+      "published_at_bjt": "2026-12-18 23:53",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "消息称亚特兰大联储主席候选人因资产剥离要求退出，1月FOMC投票席位或空缺",
+      "title_en": "Atlanta Fed candidate withdraws, Bloomberg News reports",
+      "summary_zh": "Bloomberg援引知情人士称，亚特兰大联储董事会支持的一名主席候选人近几周因该职位的金融资产剥离要求退出遴选，该候选人此前尚未获得美联储理事会批准。延误可能使亚特兰大联储在2027年1月26日至27日FOMC会议上没有投票权，临时主席Cheryl Venable按规则不能投票，届时将由圣路易斯联储主席Alberto Musalem担任指定替补。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/us/atlanta-fed-candidate-withdraws-bloomberg-news-reports-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve Bank of Atlanta",
+        "Bloomberg News",
+        "Cheryl Venable",
+        "Alberto Musalem",
+        "Kevin Warsh"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T15:15:00Z",
+      "published_at_bjt": "2026-12-18 23:15",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "消息称美联储暂停与利比亚央行交易，利比亚约三分之二可动用外储被冻结、进口融资承压",
+      "title_en": "Libya faces import-financing squeeze after US suspends central bank transfers",
+      "summary_zh": "三名利比亚官员与一名美国官员称，美国联邦储备系统今秋暂停与利比亚中央银行的交易，限制其动用数十亿美元外汇储备，起因是11月新行长Fawzi Abu Khazam的任命程序，利比亚第纳尔非官方汇率已由10月的约9第纳尔兑1美元跌至近12第纳尔。官员称美联储持有利比亚约三分之二可动用外汇储备，利比亚央行已无法从其美联储账户提款或转账，依赖信用证的食品与消费品进口融资面临挤压，尽管石油收入仍在纽约的利比亚外国银行账户累积。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/africa/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Central Bank of Libya",
+        "Federal Reserve",
+        "Fawzi Abu Khazam",
+        "Libyan Foreign Bank"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T15:00:00Z",
+      "published_at_bjt": "2026-12-18 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
+      "title_en": "US consumer sentiment improves in December",
+      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "University of Michigan",
+        "Surveys of Consumers",
+        "Joanne Hsu"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-18T15:00:00Z",
       "published_at_bjt": "2026-12-18 23:00",
@@ -221,31 +287,6 @@
       "track_label": "华盛顿监管",
       "importance": 4,
       "source": "Reuters",
-      "title_zh": "独家：美国司法部曾试图问询BIS负责人Kessler，遭其拒绝回答NVDA芯片走私调查问题",
-      "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-      "summary_zh": "两名知情人士称，美国司法部数月前曾试图就NVDA芯片涉嫌走私至中国的调查问询商务部负责出口管制的副部长、BIS负责人Jeffrey Kessler，但Kessler拒绝回答；此事发生在Kessler曾要求查阅案件相关信息之后，三名前官员称BIS副部长要求查看执法案件信息虽可能合法却极不寻常。Kessler还被指要求下属事先向他报备所有与NVDA的接触、并亲自与NVDA总法律顾问Tim Teter一对一沟通，而BIS执法部门到2025年初已积累数十起涉及得克萨斯、俄勒冈、弗吉尼亚与加利福尼亚等州的NVDA芯片走私案件，司法部称其有数百起正在进行的出口管制调查，国会可能因此再次要求Kessler作证。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Jeffrey Kessler",
-        "Howard Lutnick",
-        "Bureau of Industry and Security",
-        "U.S. Department of Justice",
-        "Megaspeed"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T11:08:55Z",
-      "published_at_bjt": "2026-12-18 19:08",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
       "title_zh": "消息称美国司法部曾寻求问询BIS局长Kessler，其在NVDA芯片走私调查中拒绝答问",
       "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
       "summary_zh": "两名知情人士称，美国司法部官员数月前曾寻求问询负责出口管制的商务部工业与安全局（BIS）局长Jeffrey Kessler，了解其在涉嫌NVDA芯片走私至中国调查中的参与情况，起因是Kessler曾要求获取该案相关信息，但他拒绝回答司法部律师的问题。这一此前未报道的事件引发外界对商务部可能干预出口管制执法的进一步质疑，并可能促使国会再度要求Kessler作证，他此前未公开回应众议院外交事务委员会与对华特别委员会的两次作证请求。",
@@ -264,6 +305,31 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T11:08:55Z",
+      "published_at_bjt": "2026-12-18 19:08",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "独家：美国司法部曾试图问询BIS负责人Kessler，遭其拒绝回答NVDA芯片走私调查问题",
+      "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+      "summary_zh": "两名知情人士称，美国司法部数月前曾试图就NVDA芯片涉嫌走私至中国的调查问询商务部负责出口管制的副部长、BIS负责人Jeffrey Kessler，但Kessler拒绝回答；此事发生在Kessler曾要求查阅案件相关信息之后，三名前官员称BIS副部长要求查看执法案件信息虽可能合法却极不寻常。Kessler还被指要求下属事先向他报备所有与NVDA的接触、并亲自与NVDA总法律顾问Tim Teter一对一沟通，而BIS执法部门到2025年初已积累数十起涉及得克萨斯、俄勒冈、弗吉尼亚与加利福尼亚等州的NVDA芯片走私案件，司法部称其有数百起正在进行的出口管制调查，国会可能因此再次要求Kessler作证。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Jeffrey Kessler",
+        "Howard Lutnick",
+        "Bureau of Industry and Security",
+        "U.S. Department of Justice",
+        "Megaspeed"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-18T11:08:00Z",
@@ -1064,29 +1130,6 @@
       "track_label": "能源地缘",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均每桶7美元",
-      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
-      "summary_zh": "高盛周五表示，中东冲突解决前航运成本料维持高位，因船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续占用原油油轮运力，海湾石油出口11月仍高于战前水平的80%但较10月略降。高盛预计美国墨西哥湾沿岸至欧洲的原油运价2027年将下降但仍高于历史均值、上半年尤甚，其新模型预测2027年布伦特与WTI平均价差为每桶7美元，油轮及炼厂的运费与价差收益将继续受地缘溢价支撑。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
-      "tickers": [
-        "GS"
-      ],
-      "entities": [
-        "Goldman Sachs",
-        "Strait of Hormuz",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T03:34:41Z",
-      "published_at_bjt": "2026-12-18 11:34",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均7美元",
       "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
       "summary_zh": "高盛周五表示，受船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续影响，航运成本在中东冲突解决前料维持高位，美国墨西哥湾至欧洲的原油运费2027年虽将回落但仍高于历史均值、上半年尤甚。高盛新模型预计2027年布伦特-WTI Cushing价差平均为每桶7美元，海湾原油出口11月仍高于战前水平的80%，而伊朗周四袭击至少8艘油轮为2月开战以来单日最多，油价本周料上涨约5%。",
@@ -1102,6 +1145,29 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T03:34:41Z",
+      "published_at_bjt": "2026-12-18 11:34",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均每桶7美元",
+      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "summary_zh": "高盛周五表示，中东冲突解决前航运成本料维持高位，因船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续占用原油油轮运力，海湾石油出口11月仍高于战前水平的80%但较10月略降。高盛预计美国墨西哥湾沿岸至欧洲的原油运价2027年将下降但仍高于历史均值、上半年尤甚，其新模型预测2027年布伦特与WTI平均价差为每桶7美元，油轮及炼厂的运费与价差收益将继续受地缘溢价支撑。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
+      "tickers": [
+        "GS"
+      ],
+      "entities": [
+        "Goldman Sachs",
+        "Strait of Hormuz",
+        "Iran"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-18T03:20:00Z",
