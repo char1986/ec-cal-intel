@@ -1,14 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T04:20:06Z",
-  "updated_at_bjt": "2026-12-18 12:20",
-  "total_items": 68,
+  "updated_at_utc": "2026-12-18T05:50:07Z",
+  "updated_at_bjt": "2026-12-18 13:50",
+  "total_items": 69,
   "buckets": {
-    "wire_gemini_2": "ok:28/28",
+    "wire_gemini_2": "ok:29/29",
     "wire_muse_2": "ok:18/18",
     "wire_muse_1": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-18T05:13:00Z",
+      "published_at_bjt": "2026-12-18 13:13",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "亚股随美股科技反弹走高但纳指期货跌0.9%，10年期美债逼近5%关口、美元指数报105.97",
+      "title_en": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+      "summary_zh": "受隔夜美股科技反弹带动，12月18日MSCI亚太指数涨0.6%、日经225涨1.2%、韩国KOSPI涨0.2%，但美光盘后跌约7%并拖累纳斯达克期货跌0.9%。汇债商品方面，日元报161.17仍面临连续第四周下跌及干预风险，欧元报1.0734料连跌九周，美元指数报105.97（全年有望涨约8%），10年期美债收益率升1.2个基点至4.983%，布伦特原油报89.57美元/桶（年内涨47%）。",
+      "summary_en": "",
+      "url": "https://www.globalbankingandfinance.com/asian-stocks-rise-us-tech-rally-yen-frail-boj/",
+      "tickers": [
+        "USDJPY",
+        "DXY",
+        "US10Y",
+        "EURUSD",
+        "N225",
+        "KOSPI",
+        "MU",
+        "BRENT"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Federal Reserve",
+        "Micron Technology",
+        "ECB",
+        "Bank of England"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-18T03:20:00Z",
       "published_at_bjt": "2026-12-18 11:20",
