@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T20:59:12Z",
-  "updated_at_bjt": "2026-12-19 04:59",
+  "updated_at_utc": "2026-12-18T21:07:02Z",
+  "updated_at_bjt": "2026-12-19 05:07",
   "window_hours": 48,
-  "total_items": 187,
+  "total_items": 188,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:85(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:12",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
-    "cnbc_tech": "ok:30",
     "cnbc_markets": "ok:5",
+    "cnbc_tech": "ok:30",
+    "nextgov_all": "ok:12",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:3",
     "translation": "cached:37,new:0,fail:0",
-    "mix": "agent:100,official_rss:87"
+    "mix": "agent:101,official_rss:87"
   },
   "items": [
     {
@@ -173,6 +173,35 @@
         "NOK"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "9ebd4ebf6334",
+      "published_at_utc": "2026-12-18T18:00:00Z",
+      "published_at_bjt": "2026-12-19 02:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国商务部将47家实体列入贸易黑名单，包括Megaspeed印尼子公司",
+      "title_en": "US adds 47 entities, including Megaspeed Indonesia, to trade blacklist",
+      "translated": true,
+      "summary_zh": "美国商务部周五公布的《联邦公报》通知显示，47家位于中国及其他国家的实体被列入贸易黑名单（实体清单），包括Megaspeed的印尼子公司，理由是国家安全与先进技术转运担忧。商务部称，这些实体涉及将用于开发尖端“超级智能”（SI）技术的先进半导体与服务器转运给未经授权的最终用户，此举正值商务部计划推出新的芯片追踪要求以防NVDA的AI芯片被走私至中国之际。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "US Commerce Department",
+        "Bureau of Industry and Security",
+        "Megaspeed Indonesia",
+        "Nvidia",
+        "Jensen Huang"
+      ],
       "also_reported_by": []
     },
     {
