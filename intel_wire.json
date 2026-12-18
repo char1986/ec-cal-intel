@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T15:23:38Z",
-  "updated_at_bjt": "2026-12-18 23:23",
+  "updated_at_utc": "2026-12-18T15:40:55Z",
+  "updated_at_bjt": "2026-12-18 23:40",
   "window_hours": 48,
-  "total_items": 181,
+  "total_items": 182,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:82(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:2",
     "cnbc_markets": "ok:5",
     "cnbc_tech": "ok:30",
+    "eia_energy": "ok:2",
     "nextgov_all": "ok:11",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:28,new:11,fail:0",
-    "mix": "agent:89,official_rss:92"
+    "translation": "cached:39,new:0,fail:0",
+    "mix": "agent:92,official_rss:90"
   },
   "items": [
     {
@@ -38,6 +38,55 @@
       "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "8501548d1b36",
+      "published_at_utc": "2026-12-18T15:00:00Z",
+      "published_at_bjt": "2026-12-18 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "PRNewswire",
+      "tier": 40,
+      "title_zh": "美国11月谘商会领先指标跌0.5%至98.8，六个月跌幅扩大至0.6%",
+      "title_en": "The Conference Board Leading Economic Index (LEI) for the US Declined Again in November",
+      "translated": true,
+      "summary_zh": "谘商会公布，美国11月领先经济指标（LEI）环比下跌0.5%至98.8，继10月修正后下跌0.2%后连跌两月，5至11月六个月累计跌0.6%、较此前六个月0.2%的跌幅明显扩大，建筑许可降至2020年4月以来最低是最大拖累。谘商会预计美国实际GDP增速将由2026年的2.5%放缓至2027年的2.4%，并指出持续通胀与2027年进一步加息是主因，地缘冲突升级、贸易壁垒增加或AI投资放缓都可能令增长进一步走弱。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/the-conference-board-leading-economic-index-lei-for-the-us-declined-again-in-november-302971800.html",
+      "tickers": [],
+      "entities": [
+        "The Conference Board",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b9a75b7b7263",
+      "published_at_utc": "2026-12-18T15:00:00Z",
+      "published_at_bjt": "2026-12-18 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "University of Michigan Surveys of Consumers",
+      "tier": 40,
+      "title_zh": "美国12月消费者信心终值56.4连升两月，一年期通胀预期降至3.5%",
+      "title_en": "Final Results for December 2026",
+      "translated": true,
+      "summary_zh": "密歇根大学公布，12月消费者信心指数终值为56.4、高于初值55.7和11月的51.5，环比涨9.5%为连续第二个月改善，现况指数升至52.9、预期指数升至58.7，但仅8%的消费者预计未来一年商业环境良好。未来一年通胀预期由11月的3.7%降至3.5%、长期通胀预期由3.3%降至3.2%，不过连续第四个月至少65%的消费者预计未来一年利率将上升，显示家庭对通胀与加息的担忧仍压制信心修复。",
+      "summary_en": "",
+      "url": "https://www.sca.isr.umich.edu",
+      "tickers": [],
+      "entities": [
+        "University of Michigan Surveys of Consumers",
+        "Joanne Hsu",
+        "Federal Reserve"
+      ],
       "also_reported_by": []
     },
     {
@@ -82,6 +131,32 @@
       "url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "f37fab21e9d2",
+      "published_at_utc": "2026-12-18T14:32:00Z",
+      "published_at_bjt": "2026-12-18 22:32",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "纽约联储主席Williams称AI需求冲击更持久，利率可能需要进一步走高",
+      "title_en": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "translated": true,
+      "summary_zh": "纽约联储主席、FOMC副主席John Williams周五表示，AI相关投资与支出正形成显著且更持久的需求冲击、明显推高消费者与企业价格，未来几年通胀压力料将增加，因此需求更强意味着利率需要再高一些以使供需保持平衡。美联储一周多前一致投票加息25个基点至4.00%–4.25%、为9月以来第二次加息，CME FedWatch显示市场定价1月再加息概率达85%，Williams的表态与白宫主张降息的立场形成对撞，AI资本开支的融资成本与长端收益率上行压力同步加大。",
+      "summary_en": "",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "tickers": [],
+      "entities": [
+        "John Williams",
+        "Federal Reserve Bank of New York",
+        "Federal Reserve",
+        "Kevin Hassett"
+      ],
       "also_reported_by": []
     },
     {
@@ -673,7 +748,7 @@
       "also_reported_by": []
     },
     {
-      "id": "c5bb37987faa",
+      "id": "647bc07fcd11",
       "published_at_utc": "2026-12-18T11:08:00Z",
       "published_at_bjt": "2026-12-18 19:08",
       "track": "policy_regulation",
@@ -4487,50 +4562,6 @@
       "tickers": [
         "AVGO"
       ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "2e31ef938955",
-      "published_at_utc": "2026-12-16T15:34:49Z",
-      "published_at_bjt": "2026-12-16 23:34",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "美国能源部拨款 1910 万美元，用于推进 AI 驱动的电网互连技术",
-      "title_en": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Funding recipients include GridCARE and Google-backed Tapestry",
-      "url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
-      "tickers": [
-        "GOOG"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "9ae0406cbccc",
-      "published_at_utc": "2026-12-16T15:30:00Z",
-      "published_at_bjt": "2026-12-16 23:30",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "从分散到联合：扩展 AI 基础设施的新蓝图",
-      "title_en": "From fragmented to federated: A new blueprint for scaling AI infrastructure",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Turning distributed capacity into a coordinated infrastructure platform",
-      "url": "https://www.datacenterdynamics.com/en/opinions/from-fragmented-to-federated-a-new-blueprint-for-scaling-ai-infrastructure/",
-      "tickers": [],
       "entities": [],
       "also_reported_by": []
     }
