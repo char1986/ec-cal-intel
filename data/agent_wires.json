@@ -1,14 +1,33 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T09:20:06Z",
-  "updated_at_bjt": "2026-12-18 17:20",
-  "total_items": 87,
+  "updated_at_utc": "2026-12-18T09:41:03Z",
+  "updated_at_bjt": "2026-12-18 17:41",
+  "total_items": 88,
   "buckets": {
-    "wire_muse_1": "ok:30/30",
+    "wire_muse_1": "ok:31/31",
     "wire_gemini_2": "ok:26/26",
     "wire_muse_2": "ok:31/31"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-18T09:00:00Z",
+      "published_at_bjt": "2026-12-18 17:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "European Central Bank",
+      "title_zh": "ECB工资追踪指标显示2027年协商工资涨2.7%，高于2026年的2.3%",
+      "title_en": "ECB wage tracker at 2.7% in 2027",
+      "summary_zh": "欧洲央行周五更新工资追踪指标，2027年协商工资增速为2.7%、高于2026年的2.3%，主要因2024年一次性支付的基数效应消退，剔除一次性支付后2027年为2.8%，显示工资压力大体稳定。与11月发布相比，2027年一季度指标上修0.1个百分点、三季度上修0.3个百分点，反映上月新签协议的影响，在ECB昨日年内第三次加息后，这组数据是观察能源冲击是否引发工资—价格二轮效应的关键标尺。",
+      "summary_en": "",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "tickers": [],
+      "entities": [
+        "European Central Bank"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-18T08:27:00Z",
       "published_at_bjt": "2026-12-18 16:27",
@@ -38,6 +57,26 @@
       "agent_id": "gemini_2"
     },
     {
+      "published_at_utc": "2026-12-18T07:57:07Z",
+      "published_at_bjt": "2026-12-18 15:57",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "德国11月生产者价格同比涨8.5%超预期，为2023年2月以来最快",
+      "title_en": "German producer prices rise at fastest pace in over three years in November",
+      "summary_zh": "德国联邦统计局周五公布，11月生产者价格同比上涨8.5%，高于路透调查预期的8.0%，并从10月的8.1%进一步加速，为2023年2月以来最快增速，主因是中东冲突推高能源价格。能源价格同比大涨19.5%、石油产品价格跳涨45.9%，剔除能源后生产者价格同比仍涨3.8%（10月为3.6%），显示出厂端通胀压力仍在向下游传导，支撑ECB昨日加息后保留进一步紧缩的选项。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/german-producer-prices-rise-fastest-pace-over-three-years-november-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Destatis",
+        "European Central Bank"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
       "published_at_utc": "2026-12-18T07:55:00Z",
       "published_at_bjt": "2026-12-18 15:55",
       "track": "energy_geo",
@@ -58,6 +97,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T07:24:55Z",
+      "published_at_bjt": "2026-12-18 15:24",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "中印炼厂推迟签署2027年海湾原油合约，要求无罚取消等更宽松条款",
+      "title_en": "Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
+      "summary_zh": "知情人士称，多家中国炼厂尚未与中东产油国签署2027年原油供应合约，印度买家也在寻求更大灵活性，谈判已拖过通常10月底前敲定的时点，买方要求在安全、制裁、保险或航运出问题且无可行方案时可无罚取消交易。中国自中东进口原油2026年料同比下降约26%至略低于400万桶/日、为2017或2018年以来最低，印度1至11月自中东进口下降13.6%至200万桶/日，伊朗战争扰乱霍尔木兹航运正重塑海湾原油长约的定价与风险分配。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/chinese-indian-refiners-seek-loosen-terms-gulf-oil-contracts-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Saudi Aramco",
+        "ADNOC",
+        "QatarEnergy",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-18T07:23:00Z",
@@ -1970,45 +2031,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T08:50:14Z",
-      "published_at_bjt": "2026-12-17 16:50",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "台湾央行加息12.5个基点至2.125%，为2024年3月以来首次加息",
-      "title_en": "Taiwan hikes benchmark interest rate, as expected",
-      "summary_zh": "台湾央行将基准贴现率上调12.5个基点至2.125%，为2024年3月以来首次加息，符合路透调查中多数经济学家的预期，有担保融通利率与短期融通利率同步升至2.500%和4.375%。央行将决定归因于通胀压力上升及明年经济活动料持续强劲，显示AI投资热潮推动的增长正迫使台湾加入全球紧缩行列，也令台股与新台币的利率支撑增强。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/asia/taiwan-hikes-benchmark-interest-rate-expected-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "Central Bank of the Republic of China (Taiwan)"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-17T08:35:49Z",
-      "published_at_bjt": "2026-12-17 16:35",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "中国商务部对3家欧盟企业在华实体启动外国补贴初步调查",
-      "title_en": "China hints at potential foreign subsidy probes against EU firms",
-      "summary_zh": "中国商务部表示，近期已对3家欧盟企业在华实体受外国补贴的影响启动初步调查并发出问卷，将视初查结果决定是否公告立案正式调查。商务部称部分欧盟企业获得欧盟及其成员国出口信贷、优惠贷款等大额支持并可能传导至在华实体，或对中国外贸秩序与公平竞争环境造成实际或潜在不利影响，中欧贸易摩擦存在进一步升级风险。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/china-hints-potential-foreign-subsidy-probes-against-eu-firms-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "China Ministry of Commerce",
-        "European Union"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
