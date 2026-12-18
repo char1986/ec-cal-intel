@@ -1,14 +1,66 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T03:20:06Z",
-  "updated_at_bjt": "2026-12-18 11:20",
-  "total_items": 67,
+  "updated_at_utc": "2026-12-18T04:20:06Z",
+  "updated_at_bjt": "2026-12-18 12:20",
+  "total_items": 68,
   "buckets": {
-    "wire_gemini_2": "ok:27/27",
+    "wire_gemini_2": "ok:28/28",
     "wire_muse_2": "ok:18/18",
     "wire_muse_1": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-18T03:20:00Z",
+      "published_at_bjt": "2026-12-18 11:20",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "日本央行以7比2加息25个基点至1.5%创31年新高，释放2027年继续加息信号",
+      "title_en": "Bank of Japan hikes interest rates to 31-year high",
+      "summary_zh": "日本央行在12月18日结束的议息会议上以7比2投票结果将短期政策利率上调25个基点至1.5%，创1995年以来最高水平，两名偏鸽派委员浅田统一郎与佐藤绫乃投下反对票主张按兵不动。央行声明称潜在通胀基本符合2%目标且金融环境仍宽松，为2027年进一步加息留出空间，继6月和9月后加快紧缩节奏；但该利率仍远低于美联储4.00%—4.25%区间，路透调查预计2027年3月底前升至1.75%、2028年前达2%。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716",
+      "tickers": [
+        "USDJPY",
+        "JGB10Y",
+        "N225"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Toichiro Asada",
+        "Ayano Sato",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T03:18:00Z",
+      "published_at_bjt": "2026-12-18 11:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "日本央行加息落地后日元回吐涨幅至161.40，10年期日债收益率升6个基点至2.715%",
+      "title_en": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
+      "summary_zh": "日本央行按市场预期加息25个基点后，截至02:59 GMT日元兑美元回吐早盘0.3%涨幅、收窄至上涨0.1%报161.40，反映利差压力仍在；10年期日本国债收益率早盘上行6个基点至2.715%。受隔夜美股AI芯片股大涨带动，日经225指数早盘收涨1%，决议公布后日经期货小幅扩大涨幅至1%，市场焦点转向植田和男06:30 GMT新闻发布会。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/business/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-6724721",
+      "tickers": [
+        "USDJPY",
+        "JGB10Y",
+        "N225"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Nikkei 225"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-18T02:08:00Z",
       "published_at_bjt": "2026-12-18 10:08",
@@ -625,34 +677,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T14:17:00Z",
-      "published_at_bjt": "2026-12-17 22:17",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "AP News",
-      "title_zh": "卢特尼克在参议院就AI芯片对华出口作证，纽约州总检察长证实已向英伟达发传票",
-      "title_en": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
-      "summary_zh": "美国商务部长霍华德·卢特尼克周四上午正式出席参议院银行委员会听证会接受两党质询，委员会主席蒂姆·斯科特要求商务部提交全部相关文件、邮件与短信以彻查先进AI芯片流入中国的知情时间线，民主党首席议员沃伦亦追问出口许可审批细节。与此同时，美联社证实纽约州总检察长莱蒂西亚·詹姆斯已于11月中旬向NVDA发出民事传票，调查公司对CEO黄仁勋相关活动及与白宫沟通情况的知情程度，进一步叠加司法部、SEC及美国多州的多重审查压力。",
-      "summary_en": "",
-      "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Howard Lutnick",
-        "Nvidia",
-        "Jensen Huang",
-        "US Senate Banking Committee",
-        "New York Attorney General",
-        "Letitia James",
-        "DOJ",
-        "SEC"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-17T14:03:45Z",
