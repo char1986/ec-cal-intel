@@ -1,14 +1,145 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T07:36:07Z",
-  "updated_at_bjt": "2026-12-18 15:36",
-  "total_items": 67,
+  "updated_at_utc": "2026-12-18T09:20:06Z",
+  "updated_at_bjt": "2026-12-18 17:20",
+  "total_items": 87,
   "buckets": {
-    "wire_gemini_2": "ok:27/27",
-    "wire_muse_2": "ok:18/18",
-    "wire_muse_1": "ok:22/22"
+    "wire_muse_1": "ok:30/30",
+    "wire_gemini_2": "ok:26/26",
+    "wire_muse_2": "ok:31/31"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-18T08:27:00Z",
+      "published_at_bjt": "2026-12-18 16:27",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧股开盘稳中有升：STOXX 600涨0.17%，美光财报拖累纳指期货跌0.7%及欧股半导体承压",
+      "title_en": "European shares steady as investors digest ECB decision; Novo Nordisk gains",
+      "summary_zh": "在消化欧洲央行前一日加息25个基点并上调2027年通胀预测的决定后，泛欧STOXX 600指数于12月18日08:06 GMT微涨0.17%至637.61点，诺和诺德受FDA批准新一代减重药带动涨3.4%，领涨医疗保健板块（+0.6%）。但科技反弹动能减弱，受美光科技业绩指引不及市场高预期影响，纳斯达克期货跌0.7%，欧股科技板块小跌0.1%，半导体材料商Soitec跌2%垫底。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/18/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains/",
+      "tickers": [
+        "STOXX",
+        "MU",
+        "NVO",
+        "SOIT"
+      ],
+      "entities": [
+        "ECB",
+        "Novo Nordisk",
+        "FDA",
+        "Micron Technology",
+        "Soitec"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T07:55:00Z",
+      "published_at_bjt": "2026-12-18 15:55",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "中印炼厂寻求放宽海湾原油合同条款，2027年供应合同迟迟未签",
+      "title_en": "Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
+      "summary_zh": "数家中国炼厂尚未与中东产油国签署2027年原油供应合同，印度买家则寻求更大灵活性与控制权，包括在安全、制裁或交付出现问题时无罚金取消交易的条款，而往年1月起执行的合同通常在10月底前谈妥。中国自中东的原油进口2026年预计同比下降约26%至略低于400万桶/日、为2017或2018年以来最低，印度1至11月自中东进口亦下降13.6%至200万桶/日，伊朗战争对霍尔木兹海峡航运的扰动正重塑亚洲长期购油安排。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/chinese-indian-refiners-seek-loosen-terms-gulf-oil-contracts-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Saudi Aramco",
+        "ADNOC",
+        "QatarEnergy",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T07:23:00Z",
+      "published_at_bjt": "2026-12-18 15:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "法国央行下调增长展望，2027年增长预期由0.9%降至0.5%、通胀预期升至2.9%",
+      "title_en": "French economic recovery on hold as central bank downgrades outlook",
+      "summary_zh": "法国央行周五将2026年经济增长预期由9月的0.4%下调至0.2%，2027年增长预期由0.9%下调至0.5%，并预计2028年和2029年分别增长1.0%和1.2%。该行称中东冲突推高油气价格将使2027年通胀升至2.9%、较9月预测高出1个百分点，失业率明年料升至8.4%峰值，能源价格、借贷成本与政治不确定性将推迟法国的渐进复苏。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/french-economic-recovery-hold-central-bank-downgrades-outlook-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of France",
+        "European Central Bank"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T07:23:00Z",
+      "published_at_bjt": "2026-12-18 15:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "ECB官員Moulin称加息后利率仍“非常温和”，暗示仍有紧缩空间",
+      "title_en": "ECB rates are still 'very moderate' after hikes, Moulin says",
+      "summary_zh": "法国ECB政策制定者兼法国央行行长Emmanuel Moulin周五在《费加罗报》访谈中表示，ECB年内三次加息后关键利率升至2.75%，相对于2027年预期通胀仍“非常温和”，决策将逐次会议依据数据作出。他同时驳斥以量化宽松缓解法国债务负担的提议，称量化宽松只适用于通胀过低而非高于目标之时，该表态显示ECB内部对进一步紧缩仍持开放态度。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/ecb-rates-are-still-very-moderate-after-hikes-moulin-says-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "European Central Bank",
+        "Emmanuel Moulin",
+        "Bank of France"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T07:23:00Z",
+      "published_at_bjt": "2026-12-18 15:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "德国1月消费者信心指数降至-31.2，弱于市场预期的-29.6",
+      "title_en": "German consumer mood set to sour again in January, survey finds",
+      "summary_zh": "NIM与GfK周五公布，德国1月消费者信心指数下降1.1点至-31.2，弱于Reuters调查平均预期的-29.6，也低于12月修正后的-30.1，高企的能源与食品价格持续挤压家庭。收入预期由11月的-13.9降至12月的-18.4，购买意愿降至-13.6、为4月以来最低，调查机构称私人消费明年不太可能对经济增长作出显著贡献。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/german-consumer-mood-set-sours-again-january-survey-finds-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "GfK",
+        "Nuremberg Institute for Market Decisions"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T07:02:01Z",
+      "published_at_bjt": "2026-12-18 15:02",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "英国11月零售销售意外环比涨0.3%，远好于预期下降0.2%",
+      "title_en": "UK retail sales show surprise rise in November, ONS says",
+      "summary_zh": "英国国家统计局数据显示，11月零售销售量环比意外上涨0.3%，而路透调查中多数经济学家原预计下降0.2%，显示英国消费者在2026年大部分时间的支出韧性再次超出分析师预期。韧性面临考验：受伊朗战争影响，英国受监管的家庭能源价格上限1月将上调26%，且同日公布的调查显示消费者情绪低迷、更不愿进行大额消费并开始动用储蓄，英国央行昨日刚以5比4维持利率4.0%不变。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/retail-consumer/uk-retail-sales-show-surprise-rise-november-ons-says-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Office for National Statistics",
+        "Bank of England"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-18T07:02:00Z",
       "published_at_bjt": "2026-12-18 15:02",
@@ -33,6 +164,196 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T07:00:00Z",
+      "published_at_bjt": "2026-12-18 15:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "英国11月零售销售意外环比增长0.3%，好于市场预期的下降0.2%",
+      "title_en": "UK retail sales show surprise rise in November, ONS says",
+      "summary_zh": "英国国家统计局周五公布，11月零售销售量环比意外增长0.3%，而Reuters调查的多数经济学家此前预计将较10月下降0.2%，显示英国消费者支出在2026年大部分时间持续强于分析师预期。不过受伊朗战争影响，英国受监管的家庭能源价格上限将于1月上调26%，且周五公布的调查显示消费者情绪低迷、更不愿进行大额消费并开始动用储蓄，消费韧性面临考验。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/retail-consumer/uk-retail-sales-show-surprise-rise-november-ons-says-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Office for National Statistics",
+        "Bank of England"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T06:58:04Z",
+      "published_at_bjt": "2026-12-18 14:58",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "植田和男未预设加息节奏：逐次会议看数据，1月会议也不排除再动",
+      "title_en": "Bank of Japan Governor Ueda's comments at news conference",
+      "summary_zh": "日本央行今日将政策利率上调25个基点至1.5%、创31年新高后，行长植田和男在记者会上表示对加息节奏没有预设想法，将在包括1月下次会议在内的每次会议上审视经济、物价与金融数据再作决定，并称通胀大致按10月展望报告的预测运行、预计明年春季逐步向2%目标回落。他同时警告，随着企业更积极地涨价涨薪，汇率波动对通胀的影响比以往更大、可能经通胀预期影响潜在通胀，日元仍在161附近弱势运行令市场对后续加息与干预保持警惕。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T06:30:00Z",
+      "published_at_bjt": "2026-12-18 14:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "植田和男称加息节奏无预设，汇率走势对通胀的影响较以往更大",
+      "title_en": "Bank of Japan Governor Ueda's comments at news conference",
+      "summary_zh": "日本央行行长植田和男周五在加息至1.5%后的记者会上表示，通胀走势与10月展望报告的预测大致一致，未来加息节奏没有预设想法，将在每次会议上审视经济、物价与金融形势后作出决定。他同时警告，随着企业更积极地提价和加薪，汇率走势对通胀的影响较以往更大，可能通过通胀预期影响基础通胀，日本央行须密切关注美国经济与市场走势对日本经济和物价的影响。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T06:08:00Z",
+      "published_at_bjt": "2026-12-18 14:08",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "路透独家：华为2027年AI芯片出货目标翻倍至超200万颗，但HBM短缺与中芯良率掣肘",
+      "title_en": "Huawei targets over two million AI chips in 2027 but memory shortage threatens goal",
+      "summary_zh": "三名知情人士向路透社透露，华为已向供应商给出2027年AI芯片出货量超200万颗的规划目标，较2026年昇腾芯片超100万颗的出货量翻倍，趁英伟达因合规调查暂停对华部分AI芯片出货之机抢占市场。但受美国HBM出口管制及本土产能限制，华为已要求部分客户自备高带宽内存；摩根士丹利估算中芯国际约400平方毫米AI芯片良率逾40%、长鑫存储HBM3E良率约40%，本土HBM3E产能2027年仅够支撑约80万颗AI加速器。",
+      "summary_en": "",
+      "url": "https://theedgemalaysia.com/node/830308",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "MU"
+      ],
+      "entities": [
+        "Huawei",
+        "Nvidia",
+        "SMIC",
+        "CXMT",
+        "TSMC",
+        "Morgan Stanley",
+        "Megaspeed"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T05:45:19Z",
+      "published_at_bjt": "2026-12-18 13:45",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "JPMorgan与Bank of America参与融资日本支持的210亿美元美国芯片项目",
+      "title_en": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+      "summary_zh": "日本国际协力银行（JBIC）周五表示，JPMorgan Chase与Bank of America将与JBIC共同为纽约州两座半导体工厂项目融资，项目总价值最高210亿美元、由GlobalFoundries运营，属于日本以5500亿美元对美投资换取美国下调对日关税的承诺一部分。首轮融资总额4.12亿美元，其中JBIC出资三分之一、两家美国银行出资其余部分且由日本贸易保险（NEXI）担保，美国贷款机构的参与有助于缓解日本三大行因长期美元融资成本高而不愿出资造成的资金约束。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/jpmorgan-bofa-help-finance-21-billion-japan-backed-us-chip-project-2026-12-18/",
+      "tickers": [
+        "GFS"
+      ],
+      "entities": [
+        "JPMorgan Chase",
+        "Bank of America",
+        "JBIC",
+        "GlobalFoundries"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T05:43:00Z",
+      "published_at_bjt": "2026-12-18 13:43",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "摩根大通与美国银行将参与融资日本支持的210亿美元美国芯片项目，首轮融资4.12亿美元",
+      "title_en": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+      "summary_zh": "日本国际协力银行周五表示，摩根大通与美国银行将与其共同为纽约州两座半导体工厂项目融资，该项目总投资最高210亿美元、由GlobalFoundries运营，属于日本以5500亿美元对美投资换取美国降低对日关税承诺的一部分。首轮融资总额4.12亿美元，其中日本国际协力银行出资三分之一、两家美国银行出资其余部分且由日本贸易保险担保，美国贷款机构的加入有望缓解日本兑现投资承诺的融资约束。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/jpmorgan-bofa-help-finance-21-billion-japan-backed-us-chip-project-2026-12-18/",
+      "tickers": [
+        "JPM",
+        "BAC",
+        "GFS"
+      ],
+      "entities": [
+        "JPMorgan Chase",
+        "Bank of America",
+        "Japan Bank for International Cooperation",
+        "GlobalFoundries",
+        "Nippon Export and Investment Insurance"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T05:34:27Z",
+      "published_at_bjt": "2026-12-18 13:34",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "华为2027年AI芯片出货目标逾200万颗翻倍，HBM短缺或令目标落空",
+      "title_en": "EXCLUSIVE Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "summary_zh": "三名知情人士称，华为已向供应商给出2027年AI芯片出货逾200万颗的规划指引、较2026年昇腾芯片出货逾100万颗翻倍，意在NVDA对华合规芯片发货暂停之际抢占中国市场份额，但该数字是规划指引而非交付预测。瓶颈在HBM与先进制造：大摩估计中国国产HBM3E在2027年仅能支撑约80万颗AI加速器、CXMT的HBM3E良率约40%，华为已要求部分客户自备HBM，部分产品或被迫改用较旧的HBM2/HBM2E。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Huawei",
+        "SMIC",
+        "CXMT",
+        "Eric Xu"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T05:30:00Z",
+      "published_at_bjt": "2026-12-18 13:30",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "华为目标2027年AI芯片出货量翻倍至200万颗以上，但HBM短缺威胁目标实现",
+      "title_en": "EXCLUSIVE Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "summary_zh": "三名知情人士称，华为已向供应商给出2027年AI芯片出货量超过200万颗的规划指引，较2026年超过100万颗的昇腾芯片出货量翻倍，旨在在中国市场抢占NVDA份额，但该数字是规划指引而非交付预测。HBM短缺是主要瓶颈，摩根士丹利估计中国本土HBM3E供应2027年仅能支持约80万颗AI加速器，华为已要求部分客户自行采购HBM，并警告部分产品可能改用较旧的HBM2或HBM2E。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Huawei Technologies",
+        "Nvidia",
+        "SMIC",
+        "CXMT",
+        "Eric Xu"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T05:13:00Z",
@@ -65,6 +386,52 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T03:34:41Z",
+      "published_at_bjt": "2026-12-18 11:34",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均每桶7美元",
+      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "summary_zh": "高盛周五表示，中东冲突解决前航运成本料维持高位，因船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续占用原油油轮运力，海湾石油出口11月仍高于战前水平的80%但较10月略降。高盛预计美国墨西哥湾沿岸至欧洲的原油运价2027年将下降但仍高于历史均值、上半年尤甚，其新模型预测2027年布伦特与WTI平均价差为每桶7美元，油轮及炼厂的运费与价差收益将继续受地缘溢价支撑。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
+      "tickers": [
+        "GS"
+      ],
+      "entities": [
+        "Goldman Sachs",
+        "Strait of Hormuz",
+        "Iran"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T03:34:41Z",
+      "published_at_bjt": "2026-12-18 11:34",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均7美元",
+      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "summary_zh": "高盛周五表示，受船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续影响，航运成本在中东冲突解决前料维持高位，美国墨西哥湾至欧洲的原油运费2027年虽将回落但仍高于历史均值、上半年尤甚。高盛新模型预计2027年布伦特-WTI Cushing价差平均为每桶7美元，海湾原油出口11月仍高于战前水平的80%，而伊朗周四袭击至少8艘油轮为2月开战以来单日最多，油价本周料上涨约5%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
+      "tickers": [
+        "GS"
+      ],
+      "entities": [
+        "Goldman Sachs",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T03:20:00Z",
@@ -119,6 +486,68 @@
       "agent_id": "gemini_2"
     },
     {
+      "published_at_utc": "2026-12-18T02:58:27Z",
+      "published_at_bjt": "2026-12-18 10:58",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "日本央行加息25个基点至1.5%创31年新高，7比2通过、年内第三次加息",
+      "title_en": "BOJ raises interest rates to 31-year high",
+      "summary_zh": "日本央行周五以7比2投票将政策利率上调25个基点至1.5%，为1995年以来最高、也是年内第三次加息，委员Toichiro Asada与Ayano Sato主张维持不变，新利率12月21日起生效，行长植田和男将于北京时间14:30举行记者会。决议公布后日元涨幅收窄至约0.1%、报161.40，10年期日债收益率升6个基点至2.715%，日经225期货涨1%，显示加息已被充分定价、市场焦点转向2027年加息节奏。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Toichiro Asada",
+        "Ayano Sato"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T02:57:54Z",
+      "published_at_bjt": "2026-12-18 10:57",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "日本央行加息25个基点至1.5%创31年高位，以7比2投票通过",
+      "title_en": "BOJ raises interest rates to 31-year high",
+      "summary_zh": "日本央行周五将政策利率上调25个基点至1.5%，为31年高位，决策以7比2通过，审议委员浅田统一郎与佐藤绫野主张维持利率不变而投反对票。此举旨在防范通胀突破2%目标，行长植田和男将于北京时间14:30举行记者会说明决议，决议后日元约报161.40兑1美元、10年期日本国债收益率升6个基点至2.715%，市场聚焦2027年进一步加息节奏。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T02:27:15Z",
+      "published_at_bjt": "2026-12-18 10:27",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本拟2031年前分阶段上调企业税，为66.3万亿日元防卫开支筹资",
+      "title_en": "Japan eyes phased corporate tax hike by 2031 to help fund defence spending",
+      "summary_zh": "路透查阅的税制改革纲要草案显示，日本计划在2031财年前分阶段上调企业税率，以帮助筹措2027财年起五年66.3万亿日元（约4105.5亿美元）的防卫开支、较现行五年计划的43万亿日元大幅增加，并限制新增政府借款。到2031财年每年新增的4.6万亿日元防卫支出中，政府拟通过包括企业税上调在内的新税收措施筹集9000亿日元，细节将在明年底前敲定；日本现行标准实际企业税率已达29.74%、含今年4月引入的防卫附加税后为30.64%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/japan-eyes-phased-corporate-tax-hike-by-2031-help-fund-defence-spending-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Sanae Takaichi",
+        "Japan Ministry of Finance"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
       "published_at_utc": "2026-12-18T02:08:00Z",
       "published_at_bjt": "2026-12-18 10:08",
       "track": "energy_geo",
@@ -142,6 +571,70 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T01:58:11Z",
+      "published_at_bjt": "2026-12-18 09:58",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "油价早盘小幅回落但本周料涨5%，伊朗袭击油轮重燃供应风险溢价",
+      "title_en": "Oil slips but Middle East tanker attacks reboot risk premium",
+      "summary_zh": "周五早盘布伦特原油期货跌0.13%至每桶89.54美元、WTI跌0.12%至81.37美元，但在周三涨约3%、周四涨4%后，两大基准本周仍料上涨5%，自本周四个月低位反弹。伊朗周四在中东多地袭击至少8艘油轮、为2月美以对伊战争爆发以来单日最多，分析人士称袭击目前主要推高地缘风险溢价、尚未实质扰乱霍尔木兹海峡油流，俄罗斯炼油加工量则维持在苏联解体以来低位、约为产能一半。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz",
+        "OPEC"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T01:47:50Z",
+      "published_at_bjt": "2026-12-18 09:47",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "亚洲股市跟随美股科技反弹走高，MU展望不及高预期拖累纳指期货跌0.9%",
+      "title_en": "Asian stocks rise after US tech rally, yen frail before BOJ",
+      "summary_zh": "周五亚洲股市走高，日经225涨1.3%、韩国KOSPI涨0.3%、MSCI亚太指数涨1%，跟随隔夜纳指收涨逾4%的科技反弹，但MU称出口管制、中国消费需求疲弱与数据中心监管拖累部分芯片需求且营收展望不及投资者高预期，纳指期货早盘跌0.9%。日元报161.59、徘徊在7月以来最弱水平附近并料连续第四周下跌，欧元报1.0727、英镑报1.2785，市场在日本央行决议前紧盯植田对2027年利率路径的信号。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "Micron",
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T01:45:00Z",
+      "published_at_bjt": "2026-12-18 09:45",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "油价早盘小幅回落但周涨幅料达5%，伊朗单日袭击至少8艘油轮为开战以来最多",
+      "title_en": "Oil slips but Middle East tanker attacks reboot risk premium",
+      "summary_zh": "布伦特原油期货周五早盘下跌0.13%至每桶89.54美元，WTI原油下跌0.12%至81.37美元，但两大基准本周仍料上涨约5%，此前周四和周三分别大涨约4%和3%。伊朗周四在中东袭击至少8艘油轮、其中6艘载有原油，为2月美以与伊朗开战以来单日袭击数量最多，霍尔木兹海峡供应风险溢价再度升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T01:26:00Z",
@@ -170,6 +663,48 @@
       "agent_id": "gemini_2"
     },
     {
+      "published_at_utc": "2026-12-18T00:56:27Z",
+      "published_at_bjt": "2026-12-18 08:56",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日元徘徊161.59四个月低位，美元指数106.2料创2023年7月以来最长连涨",
+      "title_en": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+      "summary_zh": "周五亚洲时段美元兑日元报161.59、接近7月以来最弱水平并料连续第四周下跌，美元指数报106.2、本周涨0.5%料实现八周连涨，为2023年7月以来最长，欧元报1.0727、英镑报1.2785。市场几乎确信日本央行今日将政策利率由1.25%上调至1.5%创31年新高，但CME FedWatch显示美联储1月末再加息25个基点的概率达84%，美日利差难收窄令日元干预风险与抛压并存。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T00:55:11Z",
+      "published_at_bjt": "2026-12-18 08:55",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日元徘徊于161.59附近四个月低位，美元指数有望录得2023年以来最长连涨",
+      "title_en": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+      "summary_zh": "日元周五报161.59兑1美元，接近7月以来最弱水平并料连续第四周下跌，市场等待日本央行将政策利率由1.25%上调至1.5%、创31年高位的决议。美元指数报106.2、本周上涨0.5%，有望实现八周连涨、为2023年7月以来最长，联邦基金期货定价美联储1月下旬加息25个基点的概率达84%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
       "published_at_utc": "2026-12-18T00:37:00Z",
       "published_at_bjt": "2026-12-18 08:37",
       "track": "macro_cb",
@@ -189,6 +724,50 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T00:04:00Z",
+      "published_at_bjt": "2026-12-18 08:04",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "胜科工业与MU签长期供电协议，2028至2042年向其新加坡业务供应最高700兆瓦电力",
+      "title_en": "Sembcorp signs power supply deal with Micron, announces $1.9 billion project",
+      "summary_zh": "新加坡胜科工业周五表示，其子公司已与MU签署长期协议，将于2028年至2042年向MU新加坡业务供应最高700兆瓦电力，以支持其持续扩张。胜科关联公司Senoko Energy还将投资最高25亿新加坡元（约19.2亿美元）在新加坡北部新建两台燃气发电机组，合计装机约1吉瓦，预计2030年投运。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/sembcorp-signs-power-supply-deal-with-micron-announces-19-billion-project-2026-12-17/",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "Sembcorp Industries",
+        "Micron Technology",
+        "Senoko Energy"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T00:03:23Z",
+      "published_at_bjt": "2026-12-18 08:03",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "英国外交大臣米利班德周五赴柏林，与欧洲及中东外长谈伊朗冲突与霍尔木兹航运",
+      "title_en": "Britain's Miliband to visit Berlin on Friday for Iran talks",
+      "summary_zh": "英国政府称，外交大臣埃德·米利班德周五将前往柏林，与法国、德国、意大利及沙特阿拉伯、巴基斯坦、埃及、土耳其外长会谈，寻求外交解决伊朗冲突并恢复霍尔木兹海峡安全航行。英国外交部称米利班德将与国际伙伴共同加大对伊朗的外交压力、结束敌对行动，此前伊朗对商船的袭击已扰乱这一关键能源通道且外交努力陷入停滞。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Ed Miliband",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T00:03:00Z",
@@ -394,6 +973,27 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-17T21:01:00Z",
+      "published_at_bjt": "2026-12-18 05:01",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "MU第一财季营收636.1亿美元同比增366%，第二财季营收指引680亿美元超预期",
+      "title_en": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+      "summary_zh": "MU 2027财年第一财季营收达636.1亿美元，同比增长366%，调整后每股收益39.93美元，并预计第二财季营收为680亿美元、上下浮动15亿美元，高于LSEG汇总的分析师平均预期676.4亿美元。尽管业绩与指引均超预期，公司称出口管制、中国消费需求疲弱及数据中心监管正拖累部分芯片需求，纳斯达克指数期货在亚洲早盘下跌0.9%，AI内存需求的可持续性仍受市场审视。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "Micron Technology"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-17T20:40:00Z",
@@ -1372,27 +1972,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-17T08:56:00Z",
-      "published_at_bjt": "2026-12-17 16:56",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "台湾央行加息12.5个基点至2.125%，为2024年3月以来首次加息",
-      "title_en": "Taiwan central bank raises rates to 2.125% for first time since 2024",
-      "summary_zh": "台湾央行周四宣布将基准贴现率上调12.5个基点至2.125%，这是自2024年3月以来首次加息，结束了此前连续十个季度按兵不动的立场，符合市场普遍预期。此次紧缩主要受通胀担忧驱动，在美联储鹰派紧缩与能源价格高企背景下，将直接影响台币资金成本与台湾科技出口链的融资环境。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economic-indicators/taiwan-central-bank-raises-rates-to-2125-for-first-time-since-2024-93CH-5091890",
-      "tickers": [
-        "TSM"
-      ],
-      "entities": [
-        "Central Bank of the Republic of China (Taiwan)"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-17T08:50:14Z",
       "published_at_bjt": "2026-12-17 16:50",
       "track": "macro_cb",
@@ -1412,25 +1991,6 @@
       "agent_id": "muse_1"
     },
     {
-      "published_at_utc": "2026-12-17T08:50:00Z",
-      "published_at_bjt": "2026-12-17 16:50",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "台湾央行如预期加息12.5个基点至2.125%，为2024年3月以来首次加息",
-      "title_en": "Taiwan hikes benchmark interest rate, as expected",
-      "summary_zh": "台湾央行周四将政策利率上调12.5个基点至2.125%，符合Reuters调查中多数经济学家的预期，也是2024年3月以来的首次加息。台湾11月CPI同比上涨2.53%，连续第七个月高于2%的警戒水平，央行此次收紧旨在应对通胀压力，并将基准利率推至全球金融危机以来高位。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/asia/taiwan-hikes-benchmark-interest-rate-expected-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "Central Bank of the Republic of China (Taiwan)"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-17T08:35:49Z",
       "published_at_bjt": "2026-12-17 16:35",
       "track": "policy_regulation",
@@ -1446,122 +2006,6 @@
       "entities": [
         "China Ministry of Commerce",
         "European Union"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-17T08:09:00Z",
-      "published_at_bjt": "2026-12-17 16:09",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "ECB决议前欧股反弹：科技板块领涨2.4%，ASML与英飞凌等芯片股走强",
-      "title_en": "European shares rebound on tech boost ahead of ECB decision",
-      "summary_zh": "在欧洲央行（ECB）与英国央行利率决议公布前，泛欧STOXX 600指数周四盘中反弹0.63%至633.02点，此前周三跌近1%创三周新低。科技板块大涨2.4%（ASML、Aixtron与BE Semiconductor涨3.3%至5%，英飞凌涨4.4%、意法半导体涨5.4%），能源板块受中东油轮再遭袭击推升布伦特原油影响上涨1.4%，银行板块涨1.3%，市场正高度关注ECB年内第三次加息后的政策指引及欧元区11月通胀终值。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/european-shares-rebound-tech-boost-ahead-ecb-decision",
-      "tickers": [
-        "ASML",
-        "IFX",
-        "STM"
-      ],
-      "entities": [
-        "European Central Bank",
-        "Bank of England",
-        "STOXX 600",
-        "ASML",
-        "Infineon",
-        "STMicroelectronics"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T07:35:00Z",
-      "published_at_bjt": "2026-12-17 15:35",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Bloomberg",
-      "title_zh": "美国芯片出口管制与强美元夹击，东南亚股市自9月高点跌逾20%濒临熊市",
-      "title_en": "Southeast Asian stocks set for bear market on chip curbs, dollar",
-      "summary_zh": "MSCI东盟指数周四盘中跌达1%，较9月高点累计跌幅超过20%，外资今年以来已从除新加坡外的东南亚股市净流出逾140亿美元。美国针对新加坡、马来西亚、泰国和印尼采购先进AI芯片的新许可要求正冲击该地区数据中心投资热潮，法国外贸银行（Natixis）数据显示2023年以来当地银行提供了约480亿美元区域数据中心银团贷款中的约三分之一，星展集团股价因花旗降级一度下跌3.1%。",
-      "summary_en": "",
-      "url": "https://theedgemalaysia.com/node/830120",
-      "tickers": [],
-      "entities": [
-        "MSCI Asean Index",
-        "DBS Group",
-        "Citigroup",
-        "Natixis",
-        "YTL Power",
-        "Delta Electronics"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T06:43:00Z",
-      "published_at_bjt": "2026-12-17 14:43",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "菲律宾央行连续第五次加息25个基点至5.75%，本轮累计紧缩150个基点",
-      "title_en": "Philippine central bank raises key interest rate by 25 basis points",
-      "summary_zh": "菲律宾央行周四将基准利率上调25个基点至5.75%，为连续第五次加息，本轮累计紧缩达150个基点，且符合Reuters调查中27位经济学家里22位的预期。菲律宾11月通胀虽由10月的7.8%降至7.4%，仍远高于3.0%的目标，央行称核心通胀高企显示能源与食品涨价已扩散至其他商品和服务，亚洲新兴市场融资条件将继续承压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/asia/philippine-central-bank-raises-key-interest-rate-by-25-basis-points-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "Bangko Sentral ng Pilipinas"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T06:30:00Z",
-      "published_at_bjt": "2026-12-17 14:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "菲律宾央行连续第五次加息25个基点至5.75%",
-      "title_en": "Philippine central bank raises key interest rate by 25 basis points",
-      "summary_zh": "菲律宾央行将基准利率上调25个基点至5.75%，为连续第五次加息，本轮紧缩累计已达150个基点，符合路透调查中27名经济学家里22人的预期。11月通胀虽由10月的7.8%降至7.4%，仍远高于3.0%的目标，且三季度经济增长已放缓至2.1%，显示能源与食品价格压力正迫使央行在增长走弱时继续收紧。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/asia/philippine-central-bank-raises-key-interest-rate-by-25-basis-points-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "Bangko Sentral ng Pilipinas"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-17T05:52:00Z",
-      "published_at_bjt": "2026-12-17 13:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "WSJ",
-      "title_zh": "亚洲芯片股领涨收盘：台股涨3.8%、TSM涨3.5%，布伦特原油涨2%至87.94美元",
-      "title_en": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
-      "summary_zh": "亚洲科技股周四强势反弹，台湾加权指数收涨3.8%，TSM涨3.5%，韩国KOSPI涨1.9%、日经225涨2.8%，市场在消化MU与AAPL的85亿美元存储芯片协议及三星将美国半导体投资增至1330亿美元的消息。同期布伦特原油期货涨2.0%至每桶87.94美元、WTI涨2.0%至79.90美元，10年期美债收益率升至4.9320%，显示AI风险偏好回升的同时能源与利率压力仍在抬头。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c",
-      "tickers": [
-        "TSM",
-        "MU",
-        "AAPL"
-      ],
-      "entities": [
-        "TSMC",
-        "Micron",
-        "Apple",
-        "Samsung Electronics"
       ],
       "origin": "agent",
       "agent_id": "muse_1"
