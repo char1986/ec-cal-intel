@@ -1,14 +1,121 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T22:35:06Z",
-  "updated_at_bjt": "2026-12-19 06:35",
-  "total_items": 83,
+  "updated_at_utc": "2026-12-18T23:50:06Z",
+  "updated_at_bjt": "2026-12-19 07:50",
+  "total_items": 85,
   "buckets": {
+    "wire_gemini_2": "ok:27/27",
     "wire_muse_1": "ok:29/29",
-    "wire_muse_2": "ok:29/29",
-    "wire_gemini_2": "ok:25/25"
+    "wire_muse_2": "ok:29/29"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-18T23:27:00Z",
+      "published_at_bjt": "2026-12-19 07:27",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "舒默称新一届民主党主导国会将把AI监管与限制数据中心列为首要议程",
+      "title_en": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "summary_zh": "即将上任的美国参议院多数党领袖查克·舒默周五表示，明年1月民主党掌控的新一届国会将把为AI设立防护规范列为“最高优先事项”，并称委员会主席已着手研究在头6个月内推进强力AI监管、遏制数据中心扩张及降低电力成本的立法。不过任何新规均需获得总统特朗普批准，特朗普此前多次拒绝强制性AI立法，仅于9月与 Anthropic、Google 和 OpenAI 等企业达成被其称为“具道德约束力”的自愿外部审计协议。",
+      "summary_en": "",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/19/schumer-says-putting-guardrails-on-ai-will-top-democrats039-agenda-in-new-congress",
+      "tickers": [
+        "GOOGL",
+        "NVDA",
+        "MSFT",
+        "AMZN",
+        "META"
+      ],
+      "entities": [
+        "Chuck Schumer",
+        "Donald Trump",
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T21:35:00Z",
+      "published_at_bjt": "2026-12-19 05:35",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "也门胡塞武装宣称袭击沙特多处油气与电力设施，吉赞配电站起火",
+      "title_en": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+      "summary_zh": "与伊朗结盟的也门胡塞武装周五宣称对沙特利雅得、吉赞及东部省的2座炼油厂、2座发电站和1处天然气设施发动袭击，成为伊朗战争的并行战线。沙特主导联军随后证实吉赞地区 Al Madaya 市一座配电站遭空中投射物击中引发变压器起火并导致少量用户短暂断电，目前火势已受控、无人员伤亡且供电恢复；吉赞炼油厂原油加工能力为每日40万桶。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia?ref=latest",
+      "tickers": [],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Jazan refinery",
+        "Yahya Saree"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T21:30:00Z",
+      "published_at_bjt": "2026-12-19 05:30",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美股收盘连涨三日且标普纳指周线转涨，美光跌6.2%拖累芯片股",
+      "title_en": "Stocks close higher for third day but Micron weighs on chip rally",
+      "summary_zh": "周五美股收盘连续第三日走高，标普500指数涨1.46%（+104.73点）报7301.33点，纳指涨1.92%（+468.00点）报24888.18点，道指涨1.23%（+600.84点）报49574.63点，全部11个标普板块收涨；本周标普涨3.33%、纳指涨5.51%、道指涨1.19%，标普与道指录得三周来首周上涨，VIX恐慌指数降至17.39创11月4日以来最低收盘。当日创纪录的“三巫日”约8.3万亿美元股票挂钩期权到期带动美股成交269.9亿股（20日均值202.3亿股），但美光科技（MU）因预警出口管制、中国疲软和数据中心监管而收跌6.2%，令此前两日暴涨15.2%的费城半导体指数（SOX）仅微涨0.1%，英伟达收高、耐克因中国销售下滑跌6.7%。",
+      "summary_en": "",
+      "url": "https://whbl.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
+      "tickers": [
+        "MU",
+        "NVDA",
+        "MSFT",
+        "AAPL",
+        "NKE",
+        "CCL"
+      ],
+      "entities": [
+        "Micron Technology",
+        "Nvidia",
+        "Microsoft",
+        "Apple",
+        "Nike",
+        "Philadelphia Semiconductor Index",
+        "Asym Research"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T21:22:00Z",
+      "published_at_bjt": "2026-12-19 05:22",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "布伦特原油收于90.01美元创逾6%周涨幅，中东油轮遇袭引发供应担忧",
+      "title_en": "Oil set for weekly gain on Middle East tanker attacks",
+      "summary_zh": "周五国际油价收盘持稳，布伦特原油期货结算价涨0.4%（+0.36美元）报90.01美元/桶，本周累涨逾6%；美国WTI原油跌0.32%（-0.26美元）报81.25美元/桶，本周累涨逾5%。尽管伊朗周四袭击至少8艘油轮（其中6艘载有原油），但摩根大通报告称中东原油出口仍达战前水平的110%（伊朗海运出口实质归零），且中国与印度炼厂正因中东不确定性推迟签署2027年年度合同，同时俄罗斯12月上半月炼厂日均加工量徘徊在约330万桶的后苏联时代低位。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/oil-set-weekly-gain-middle-east-tanker-attacks",
+      "tickers": [],
+      "entities": [
+        "Brent Crude",
+        "WTI",
+        "JPMorgan",
+        "Iran",
+        "Iraq",
+        "Russia"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-18T21:21:00Z",
       "published_at_bjt": "2026-12-19 05:21",
@@ -140,6 +247,27 @@
         "Amazon",
         "Philadelphia Semiconductor Index",
         "Asym Research"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T19:58:00Z",
+      "published_at_bjt": "2026-12-19 03:58",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国环保署敲定放宽拜登时期重型卡车排放标准，称最高省180亿美元",
+      "title_en": "US EPA finalizes rules easing Biden-era heavy-truck requirements",
+      "summary_zh": "美国环保署（EPA）周五敲定最终规则，放宽2023年拜登政府通过的重型卡车及发动机排放法规，缩减排放保修要求并将更长使用寿命监管期限推迟至2031车型年，允许制造商在完成2027年合规发动机研发期间继续销售现款产品。EPA 署长 Lee Zeldin 称新规估计可节省高达180亿美元（每辆卡车最高省6000美元），同时氮氧化物（NOx）减排量仍可达拜登标准预期减排量的近90%，但环保组织警告此举将加剧污染。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/18/us-epa-finalizes-rules-easing-biden-era-heavy-truck-requirements/",
+      "tickers": [],
+      "entities": [
+        "US Environmental Protection Agency",
+        "Lee Zeldin",
+        "Environmental Defense Fund"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
@@ -1843,66 +1971,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-17T21:31:00Z",
-      "published_at_bjt": "2026-12-18 05:31",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "BNN Bloomberg",
-      "title_zh": "芯片与AI板块全面爆发带动美股暴涨收盘：纳指狂飙4.14%、标普500涨3.19%",
-      "title_en": "TSX today gains nearly 300 points, U.S. stock markets also rise",
-      "summary_zh": "周四美股在半导体与AI算力股带领下全线大涨收盘：标普500指数涨222.52点（+3.19%）报7,196.60点，纳斯达克综合指数飙升971.68点（+4.14%）报24,420.18点，道指涨约1,057点（+2.21%），NVDA收涨11.75%、AMD涨11.60%、AVGO涨7.87%、MU常规时段涨7.24%。同步走强的避险与商品资产中，2月原油期货涨2.97美元至80.91美元/桶，2月黄金期货大涨95.80美元至3,734.60美元/盎司，10年期美债收益率逼近5%关口。",
-      "summary_en": "",
-      "url": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/17/sptsx-composite-up-nearly-300-points-us-stock-markets-also-rally/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MU",
-        "GOOGL",
-        "META",
-        "TSLA"
-      ],
-      "entities": [
-        "S&P 500",
-        "Nasdaq Composite",
-        "Dow Jones Industrial Average",
-        "Nvidia",
-        "Micron Technology",
-        "AMD",
-        "Broadcom"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T21:12:00Z",
-      "published_at_bjt": "2026-12-18 05:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "美光Q1营收636.1亿美元创新高、Q2指引680亿美元超预期，并新增360亿美元回购授权",
-      "title_en": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
-      "summary_zh": "美光科技（MU）周四盘后公布2027财年Q1业绩，营收达创纪录的636.1亿美元（较去年同期的136.4亿美元暴增），GAAP毛利率86.7%、净利润472.1亿美元（非GAAP摊薄EPS为39.93美元），并预计Q2营收达680亿美元（正负15亿美元，高于LSEG一致预期的676.4亿美元）、调整后EPS为43.50美元（高于预期的42.22美元）及毛利率约87%。董事会同步批准将股票回购计划扩大360亿美元，公司同日还宣布250亿美元纽约州先进封装厂投资（前一日刚与AAPL扩大85亿美元美国存储芯片合作），但盘后股价受2028年DRAM供需及利润率可持续性担忧影响一度回落约2.5%。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/micron-forecasts-second-quarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
-      "tickers": [
-        "MU",
-        "AAPL"
-      ],
-      "entities": [
-        "Micron Technology",
-        "Samsung Electronics",
-        "SK Hynix",
-        "Apple",
-        "LSEG",
-        "Omdia"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-17T21:01:00Z",
       "published_at_bjt": "2026-12-18 05:01",
       "track": "ai_compute",
@@ -1922,33 +1990,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-17T20:16:00Z",
-      "published_at_bjt": "2026-12-18 04:16",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国能源部长：美中正就向华出口原油用于炼化展开初步磋商，仅限商业交易",
-      "title_en": "US in early talks to send oil to China for refining, energy secretary says",
-      "summary_zh": "美国能源部长克里斯·赖特于12月17日向路透社证实，美方正与中方就推动能源企业向中国出口原油用于炼化展开初步对话，但强调潜在协议属于“商业交易而非政府间协议”。赖特表示目前尚无具体出口量预估且谈判仍处早期阶段，而中国目前仍对美国原油征收20%关税，市场关注美中能否在1月10日贸易休战到期前释放实质性经贸缓和信号。",
-      "summary_en": "",
-      "url": "https://za.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-4634500",
-      "tickers": [
-        "XOM",
-        "CVX",
-        "WTI",
-        "BRENT"
-      ],
-      "entities": [
-        "Chris Wright",
-        "U.S. Department of Energy",
-        "Donald Trump",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
