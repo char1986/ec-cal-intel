@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T16:44:37Z",
-  "updated_at_bjt": "2026-12-20 00:44",
+  "updated_at_utc": "2026-12-19T18:05:54Z",
+  "updated_at_bjt": "2026-12-20 02:05",
   "window_hours": 48,
-  "total_items": 148,
+  "total_items": 142,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:44(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:41(drop:0)",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:1",
-    "cnbc_tech": "ok:25",
-    "nextgov_all": "ok:8",
+    "fed_press": "ok:0",
     "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:24",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:2",
+    "nextgov_all": "ok:8",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:31,new:0,fail:0",
-    "mix": "agent:93,official_rss:55"
+    "translation": "cached:30,new:0,fail:0",
+    "mix": "agent:90,official_rss:52"
   },
   "items": [
     {
@@ -3669,165 +3669,6 @@
         "The Information",
         "Amy Hood"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7ab4fbfc66e7",
-      "published_at_utc": "2026-12-17T18:01:52Z",
-      "published_at_bjt": "2026-12-18 02:01",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "在 OpenAI 热闹的 Skydive 发布几天后，Anthropic 宣布了新的语音功能",
-      "title_en": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
-      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "fe69a6bc1f83",
-      "published_at_utc": "2026-12-17T17:52:00Z",
-      "published_at_bjt": "2026-12-18 01:52",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "AP News",
-      "tier": 80,
-      "title_zh": "参议院听证会结束两党拟传唤贝森特与格里尔，司法部长称不知晓Alice Huang即将被诉",
-      "title_en": "The Latest: Commerce Secretary Lutnick says he expects Alice Huang will soon be indicted",
-      "translated": true,
-      "summary_zh": "持续逾三小时的商务部长卢特尼克听证会落幕，参议院银行委员会主席斯科特与民主党首席议员沃伦宣布将发联名信，要求财长贝森特与美国贸易代表格里尔出面作证；但美国司法部长托德·布兰奇随后明确表示自己并不知晓Alice Huang即将遭刑事起诉的消息，且未授权卢特尼克发表相关言论。卢特尼克在听证会上还披露，此前解除H20限制后中国无人采购导致NVDA先后计提40亿美元和85亿美元减记，而放行H200后NVDA实际对华售出12.7万颗用于非军事用途。",
-      "summary_en": "",
-      "url": "https://www.news4jax.com/news/politics/2026/12/17/the-latest-commerce-secretary-lutnick-will-testify-to-a-hostile-senate-seeking-answers-on-nvidia/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Howard Lutnick",
-        "Todd Blanche",
-        "Scott Bessent",
-        "Jamieson Greer",
-        "Tim Scott",
-        "Elizabeth Warren",
-        "Alice Huang",
-        "Nvidia"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "26857757300c",
-      "published_at_utc": "2026-12-17T17:20:39Z",
-      "published_at_bjt": "2026-12-18 01:20",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "Mistral AI 获得 2.29 亿欧元的国家支持债务融资",
-      "title_en": "Mistral AI secures €229m in state-backed debt funding",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Will be used to expand AI compute capacity",
-      "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "4b36ba80a644",
-      "published_at_utc": "2026-12-17T17:11:00Z",
-      "published_at_bjt": "2026-12-18 01:11",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "AP News",
-      "tier": 80,
-      "title_zh": "欧盟依据《数字服务法》对TikTok开出19.1亿欧元创纪录罚单，要求整改“成瘾性设计”",
-      "title_en": "TikTok fined $2 billion as EU targets features that keep users scrolling",
-      "translated": true,
-      "summary_zh": "欧盟委员会于12月17日依据《数字服务法》（DSA）对字节跳动旗下TikTok处以19.1亿欧元（约合20亿美元）的创纪录罚款，认定其“无限滑动”与自动播放等设计构成成瘾性风险并损害未成年人权益。欧盟同时勒令平台整改相关功能并限制未成年人夜间使用，强化欧洲对大型科技平台的合规监管压力；希腊亦将于2027年1月1日起率先禁止15岁以下未成年人注册社交媒体账户。",
-      "summary_en": "",
-      "url": "https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f",
-      "tickers": [],
-      "entities": [
-        "European Commission",
-        "TikTok",
-        "ByteDance",
-        "Digital Services Act"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "883d9f1a14d4",
-      "published_at_utc": "2026-12-17T17:01:17Z",
-      "published_at_bjt": "2026-12-18 01:01",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Lutnick为NVDA辩护称黄仁勋不应被起诉，NVDA股价大涨10%、市值增逾3000亿美元",
-      "title_en": "Nvidia shares jump as Lutnick defends China chip controls",
-      "translated": true,
-      "summary_zh": "美国商务部长Howard Lutnick在参议院听证会上表示，不认为NVDA首席执行官黄仁勋危害国家安全、知晓客户Megaspeed涉嫌走私芯片或应被起诉，并透露NVDA已获商务部批准向中国实体售出约12.7万颗H200芯片，NVDA股价周四随之大涨10%、市值有望单日增加逾3000亿美元。Lutnick同时称，特朗普政府贸易团队曾阻止商务部将DeepSeek、CXMT及100多家被标记为国家安全风险的企业列入贸易黑名单，商务部正起草要求芯片内置位置追踪及可远程禁用被转运至中国产品的规则，出口管制执行与对华芯片销售上限仍是NVDA估值的核心变量。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Howard Lutnick",
-        "Jensen Huang",
-        "Megaspeed",
-        "DeepSeek",
-        "CXMT",
-        "Scott Bessent"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "69febe57cd62",
-      "published_at_utc": "2026-12-17T17:00:38Z",
-      "published_at_bjt": "2026-12-18 01:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "埃隆·马斯克否认 SpaceX 正在与博通共同设计内部 AI 芯片的说法",
-      "title_en": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The CEO said the report was “not true”",
-      "url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
-      "tickers": [
-        "SPCX",
-        "AVGO"
-      ],
-      "entities": [],
       "also_reported_by": []
     },
     {
