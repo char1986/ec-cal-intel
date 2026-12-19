@@ -1,14 +1,36 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T02:05:07Z",
-  "updated_at_bjt": "2026-12-19 10:05",
-  "total_items": 84,
+  "updated_at_utc": "2026-12-19T02:20:06Z",
+  "updated_at_bjt": "2026-12-19 10:20",
+  "total_items": 87,
   "buckets": {
+    "wire_muse_1": "ok:31/31",
     "wire_gemini_2": "ok:29/29",
-    "wire_muse_2": "ok:27/27",
-    "wire_muse_1": "ok:28/28"
+    "wire_muse_2": "ok:27/27"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-19T01:13:00Z",
+      "published_at_bjt": "2026-12-19 09:13",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "加州法官初步裁定驳回TSLA请求，DMV认定其Autopilot等名称误导消费者",
+      "title_en": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
+      "summary_zh": "加州一名法官周五作出初步裁定，驳回TSLA要求推翻加州机动车管理局（DMV）认定的请求，DMV此前认定TSLA以“Autopilot”和“Full Self-Driving”等名称营销自动驾驶功能、误导消费者。该裁定令TSLA在加州面临的营销合规压力延续，若DMV认定最终成立，公司或须调整其驾驶辅助系统的命名与宣传口径。",
+      "summary_en": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
+      "tickers": [
+        "TSLA"
+      ],
+      "entities": [
+        "Tesla",
+        "California DMV"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-19T00:56:00Z",
       "published_at_bjt": "2026-12-19 08:56",
@@ -61,6 +83,30 @@
       "agent_id": "gemini_2"
     },
     {
+      "published_at_utc": "2026-12-19T00:34:00Z",
+      "published_at_bjt": "2026-12-19 08:34",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Bloomberg",
+      "title_zh": "AMZN拟支持Vistra在宾夕法尼亚新建多达12座小型核反应堆，总装机最高960兆瓦",
+      "title_en": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+      "summary_zh": "知情人士称，AMZN将支持Vistra（VST）在宾夕法尼亚州Beaver Valley核电站附近新建多达12座X-energy Xe-100小型模块化反应堆，总装机容量最高达960兆瓦。这一安排延续了大型科技公司为数据中心锁定核电供应的趋势，为Vistra的核电扩张与X-energy的SMR商业化提供关键客户背书。",
+      "summary_en": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+      "tickers": [
+        "AMZN",
+        "VST"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
       "published_at_utc": "2026-12-19T00:33:41Z",
       "published_at_bjt": "2026-12-19 08:33",
       "track": "policy_regulation",
@@ -87,6 +133,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-19T00:15:00Z",
+      "published_at_bjt": "2026-12-19 08:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Politico",
+      "title_zh": "特朗普暗示想再次罢免美联储理事Cook，并威胁起诉鲍威尔",
+      "title_en": "Trump suggests he wants to try again to fire Fed's Cook, citing interest rates",
+      "summary_zh": "美国总统特朗普周五晚在Truth Social发帖，暗示因美联储未更快降息而想再次罢免理事Lisa Cook，并威胁起诉主席鲍威尔。最高法院将于1月审理Cook罢免案，政府主张法院无权审查总统的罢免决定，美联储独立性与未来利率路径的政治不确定性因此进一步上升。",
+      "summary_en": "",
+      "url": "https://www.politico.com/news/2026/12/18/trump-fire-fed-cook-interest-rates-01221582",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Lisa Cook",
+        "Jerome Powell",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-18T23:27:24Z",
@@ -169,6 +237,26 @@
       "agent_id": "gemini_2"
     },
     {
+      "published_at_utc": "2026-12-18T23:14:00Z",
+      "published_at_bjt": "2026-12-19 07:14",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "SEC废除实施20年的股票trade-through规则，并要求交易所降低收费上限",
+      "title_en": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "summary_zh": "美国证券交易委员会（SEC）废除了实施约20年的股票trade-through规则，该规则是Reg NMS的核心条款、要求经纪商以最佳可得价格执行交易，SEC称其为多余监管且抑制创新。SEC同时要求交易所降低最高收费上限，主席Paul Atkins今年早些时候已表示考虑此举，美国股票市场结构与交易所收费模式面临重塑。",
+      "summary_en": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+      "tickers": [],
+      "entities": [
+        "SEC",
+        "Paul Atkins"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
       "published_at_utc": "2026-12-18T23:00:00Z",
       "published_at_bjt": "2026-12-19 07:00",
       "track": "energy_geo",
@@ -213,6 +301,31 @@
       "agent_id": "muse_2"
     },
     {
+      "published_at_utc": "2026-12-18T21:49:00Z",
+      "published_at_bjt": "2026-12-19 05:49",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Bloomberg",
+      "title_zh": "NVDA致信参议员称董事会曾就国家安全与贝森特等官员沟通，之后才批准黄仁勋复任",
+      "title_en": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+      "summary_zh": "NVDA在致参议员Cory Booker的信中称，董事会成员在批准黄仁勋重返CEO之前，曾与财政部长Scott Bessent、国家情报总监Jay Clayton等特朗普政府高官讨论国家与经济安全议题，副总统幕僚Cliff Sims于11月22日告知董事会复任黄仁勋不构成国家安全风险，公司次日宣布其复任。Booker要求NVDA在1月3日前回答17个问题、包括官员是否暗示黄仁勋不会承担刑事责任，参议院银行委员会主席Tim Scott周五另要求CIA及司法部、财政部、国务院保全与NVDA、Megaspeed相关的记录，NVDA面临的联邦与州级调查压力继续升级。",
+      "summary_en": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "Scott Bessent",
+        "Jay Clayton",
+        "Cory Booker",
+        "Jensen Huang"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
       "published_at_utc": "2026-12-18T21:35:00Z",
       "published_at_bjt": "2026-12-19 05:35",
       "track": "energy_geo",
@@ -233,6 +346,28 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T21:31:00Z",
+      "published_at_bjt": "2026-12-19 05:31",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "OpenAI推翻今夏安全部门改组，安全团队重新划归研究主管Mark Chen",
+      "title_en": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+      "summary_zh": "OpenAI研究主管Mark Chen重新直接统辖安全团队，安全主管Saachi Jain近几周改为向Chen汇报，推翻了今夏将研究与安全部门置于Mia Glaese之下的安排。此前负责安全的高管与部分研究员在模型护栏与第三方评估问题上发生冲突，此次回调显示OpenAI在模型发布节奏与安全审查的组织权衡上再次调整。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+      "tickers": [],
+      "entities": [
+        "OpenAI",
+        "Mark Chen",
+        "Saachi Jain",
+        "Mia Glaese"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-18T21:30:00Z",
@@ -638,27 +773,6 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
-      "title_en": "US consumer sentiment improves in December",
-      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "University of Michigan",
-        "Surveys of Consumers",
-        "Joanne Hsu"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T15:00:00Z",
-      "published_at_bjt": "2026-12-18 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
       "source": "University of Michigan Surveys of Consumers",
       "title_zh": "美国12月消费者信心终值56.4连升两月，一年期通胀预期降至3.5%",
       "title_en": "Final Results for December 2026",
@@ -693,6 +807,27 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T15:00:00Z",
+      "published_at_bjt": "2026-12-18 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
+      "title_en": "US consumer sentiment improves in December",
+      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "University of Michigan",
+        "Surveys of Consumers",
+        "Joanne Hsu"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T14:34:00Z",
@@ -891,6 +1026,31 @@
       "track_label": "华盛顿监管",
       "importance": 4,
       "source": "Reuters",
+      "title_zh": "独家：美国司法部曾试图问询BIS负责人Kessler，遭其拒绝回答NVDA芯片走私调查问题",
+      "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+      "summary_zh": "两名知情人士称，美国司法部数月前曾试图就NVDA芯片涉嫌走私至中国的调查问询商务部负责出口管制的副部长、BIS负责人Jeffrey Kessler，但Kessler拒绝回答；此事发生在Kessler曾要求查阅案件相关信息之后，三名前官员称BIS副部长要求查看执法案件信息虽可能合法却极不寻常。Kessler还被指要求下属事先向他报备所有与NVDA的接触、并亲自与NVDA总法律顾问Tim Teter一对一沟通，而BIS执法部门到2025年初已积累数十起涉及得克萨斯、俄勒冈、弗吉尼亚与加利福尼亚等州的NVDA芯片走私案件，司法部称其有数百起正在进行的出口管制调查，国会可能因此再次要求Kessler作证。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Jeffrey Kessler",
+        "Howard Lutnick",
+        "Bureau of Industry and Security",
+        "U.S. Department of Justice",
+        "Megaspeed"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T11:08:55Z",
+      "published_at_bjt": "2026-12-18 19:08",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
       "title_zh": "消息称美国司法部曾寻求问询BIS局长Kessler，其在NVDA芯片走私调查中拒绝答问",
       "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
       "summary_zh": "两名知情人士称，美国司法部官员数月前曾寻求问询负责出口管制的商务部工业与安全局（BIS）局长Jeffrey Kessler，了解其在涉嫌NVDA芯片走私至中国调查中的参与情况，起因是Kessler曾要求获取该案相关信息，但他拒绝回答司法部律师的问题。这一此前未报道的事件引发外界对商务部可能干预出口管制执法的进一步质疑，并可能促使国会再度要求Kessler作证，他此前未公开回应众议院外交事务委员会与对华特别委员会的两次作证请求。",
@@ -909,31 +1069,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T11:08:55Z",
-      "published_at_bjt": "2026-12-18 19:08",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "独家：美国司法部曾试图问询BIS负责人Kessler，遭其拒绝回答NVDA芯片走私调查问题",
-      "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-      "summary_zh": "两名知情人士称，美国司法部数月前曾试图就NVDA芯片涉嫌走私至中国的调查问询商务部负责出口管制的副部长、BIS负责人Jeffrey Kessler，但Kessler拒绝回答；此事发生在Kessler曾要求查阅案件相关信息之后，三名前官员称BIS副部长要求查看执法案件信息虽可能合法却极不寻常。Kessler还被指要求下属事先向他报备所有与NVDA的接触、并亲自与NVDA总法律顾问Tim Teter一对一沟通，而BIS执法部门到2025年初已积累数十起涉及得克萨斯、俄勒冈、弗吉尼亚与加利福尼亚等州的NVDA芯片走私案件，司法部称其有数百起正在进行的出口管制调查，国会可能因此再次要求Kessler作证。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Jeffrey Kessler",
-        "Howard Lutnick",
-        "Bureau of Industry and Security",
-        "U.S. Department of Justice",
-        "Megaspeed"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-18T11:08:00Z",
@@ -1734,29 +1869,6 @@
       "track_label": "能源地缘",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均7美元",
-      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
-      "summary_zh": "高盛周五表示，受船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续影响，航运成本在中东冲突解决前料维持高位，美国墨西哥湾至欧洲的原油运费2027年虽将回落但仍高于历史均值、上半年尤甚。高盛新模型预计2027年布伦特-WTI Cushing价差平均为每桶7美元，海湾原油出口11月仍高于战前水平的80%，而伊朗周四袭击至少8艘油轮为2月开战以来单日最多，油价本周料上涨约5%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
-      "tickers": [
-        "GS"
-      ],
-      "entities": [
-        "Goldman Sachs",
-        "Iran",
-        "Strait of Hormuz"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T03:34:41Z",
-      "published_at_bjt": "2026-12-18 11:34",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均每桶7美元",
       "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
       "summary_zh": "高盛周五表示，中东冲突解决前航运成本料维持高位，因船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续占用原油油轮运力，海湾石油出口11月仍高于战前水平的80%但较10月略降。高盛预计美国墨西哥湾沿岸至欧洲的原油运价2027年将下降但仍高于历史均值、上半年尤甚，其新模型预测2027年布伦特与WTI平均价差为每桶7美元，油轮及炼厂的运费与价差收益将继续受地缘溢价支撑。",
@@ -1772,6 +1884,29 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T03:34:41Z",
+      "published_at_bjt": "2026-12-18 11:34",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均7美元",
+      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "summary_zh": "高盛周五表示，受船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续影响，航运成本在中东冲突解决前料维持高位，美国墨西哥湾至欧洲的原油运费2027年虽将回落但仍高于历史均值、上半年尤甚。高盛新模型预计2027年布伦特-WTI Cushing价差平均为每桶7美元，海湾原油出口11月仍高于战前水平的80%，而伊朗周四袭击至少8艘油轮为2月开战以来单日最多，油价本周料上涨约5%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
+      "tickers": [
+        "GS"
+      ],
+      "entities": [
+        "Goldman Sachs",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T03:20:00Z",
@@ -1913,50 +2048,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-18T01:58:11Z",
-      "published_at_bjt": "2026-12-18 09:58",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "油价早盘小幅回落但本周料涨5%，伊朗袭击油轮重燃供应风险溢价",
-      "title_en": "Oil slips but Middle East tanker attacks reboot risk premium",
-      "summary_zh": "周五早盘布伦特原油期货跌0.13%至每桶89.54美元、WTI跌0.12%至81.37美元，但在周三涨约3%、周四涨4%后，两大基准本周仍料上涨5%，自本周四个月低位反弹。伊朗周四在中东多地袭击至少8艘油轮、为2月美以对伊战争爆发以来单日最多，分析人士称袭击目前主要推高地缘风险溢价、尚未实质扰乱霍尔木兹海峡油流，俄罗斯炼油加工量则维持在苏联解体以来低位、约为产能一半。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Iran",
-        "Strait of Hormuz",
-        "OPEC"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T01:47:50Z",
-      "published_at_bjt": "2026-12-18 09:47",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "亚洲股市跟随美股科技反弹走高，MU展望不及高预期拖累纳指期货跌0.9%",
-      "title_en": "Asian stocks rise after US tech rally, yen frail before BOJ",
-      "summary_zh": "周五亚洲股市走高，日经225涨1.3%、韩国KOSPI涨0.3%、MSCI亚太指数涨1%，跟随隔夜纳指收涨逾4%的科技反弹，但MU称出口管制、中国消费需求疲弱与数据中心监管拖累部分芯片需求且营收展望不及投资者高预期，纳指期货早盘跌0.9%。日元报161.59、徘徊在7月以来最弱水平附近并料连续第四周下跌，欧元报1.0727、英镑报1.2785，市场在日本央行决议前紧盯植田对2027年利率路径的信号。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [
-        "Micron",
-        "Bank of Japan",
-        "Kazuo Ueda"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
       "published_at_utc": "2026-12-18T01:45:00Z",
       "published_at_bjt": "2026-12-18 09:45",
       "track": "energy_geo",
@@ -1975,27 +2066,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T00:56:27Z",
-      "published_at_bjt": "2026-12-18 08:56",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "日元徘徊161.59四个月低位，美元指数106.2料创2023年7月以来最长连涨",
-      "title_en": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-      "summary_zh": "周五亚洲时段美元兑日元报161.59、接近7月以来最弱水平并料连续第四周下跌，美元指数报106.2、本周涨0.5%料实现八周连涨，为2023年7月以来最长，欧元报1.0727、英镑报1.2785。市场几乎确信日本央行今日将政策利率由1.25%上调至1.5%创31年新高，但CME FedWatch显示美联储1月末再加息25个基点的概率达84%，美日利差难收窄令日元干预风险与抛压并存。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
