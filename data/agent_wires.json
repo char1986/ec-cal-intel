@@ -1,14 +1,38 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T11:10:56Z",
-  "updated_at_bjt": "2026-12-19 19:10",
-  "total_items": 58,
+  "updated_at_utc": "2026-12-19T11:50:07Z",
+  "updated_at_bjt": "2026-12-19 19:50",
+  "total_items": 54,
   "buckets": {
+    "wire_gemini_2": "ok:22/22",
     "wire_muse_1": "ok:19/19",
-    "wire_muse_2": "ok:13/13",
-    "wire_gemini_2": "ok:26/26"
+    "wire_muse_2": "ok:13/13"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-19T10:45:00Z",
+      "published_at_bjt": "2026-12-19 18:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "SEC / Reuters",
+      "title_zh": "伯克希尔·哈撒韦披露12月16日至18日买入约382万股达美航空",
+      "title_en": "Berkshire Hathaway Buys About 3.82 Million Delta Air Lines Shares Between Dec 16-18 At Prices Ranging $79.4-$81.97/Share - SEC Filing",
+      "summary_zh": "据路透社援引 SEC 监管文件报道，伯克希尔·哈撒韦（BRK.B）在12月16日至18日期间以每股79.40至81.97美元的价格买入约382万股达美航空（DAL）股票，按成交价格区间估算涉资约3.03亿至3.13亿美元。该笔增持发生在高油价与中东地缘紧张持续背景下，凸显大型价值机构对北美航空板块龙头估值的配置动向。",
+      "summary_en": "",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U05L:0-berkshire-hathaway-buys-about-3-82-million-delta-air-lines-shares-between-dec-16-18-at-prices-ranging-79-4-81-97-share-sec-filing/",
+      "tickers": [
+        "BRK.B",
+        "DAL"
+      ],
+      "entities": [
+        "Berkshire Hathaway",
+        "Delta Air Lines",
+        "SEC"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-19T09:14:00Z",
       "published_at_bjt": "2026-12-19 17:14",
@@ -1188,31 +1212,6 @@
       "agent_id": "muse_1"
     },
     {
-      "published_at_utc": "2026-12-18T11:09:00Z",
-      "published_at_bjt": "2026-12-18 19:09",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "欧盘油价回调：布油跌1.3%报88.47美元、美油跌1.4%报80.36美元，俄炼油仍处低位",
-      "title_en": "Oil prices pull back after gains on Middle East tanker attacks",
-      "summary_zh": "在消化本周伊朗袭击中东油轮推升的涨幅后，12月18日09:29 GMT布伦特原油期货下跌1.19美元（-1.3%）至88.47美元/桶，美国WTI原油下跌1.15美元（-1.4%）至80.36美元/桶。行业消息称，受乌克兰无人机袭击影响，俄罗斯12月上半月炼油日均加工量维持在约330万桶的苏联解体后低位附近，供给侧扰动仍对油价构成底部支撑。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/oil-prices-pull-back-after-gains-middle-east-tanker-attacks",
-      "tickers": [
-        "BRENT",
-        "WTI"
-      ],
-      "entities": [
-        "Reuters",
-        "Iran",
-        "Russia",
-        "Ukraine"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-18T11:08:55Z",
       "published_at_bjt": "2026-12-18 19:08",
       "track": "policy_regulation",
@@ -1264,59 +1263,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-18T11:08:00Z",
-      "published_at_bjt": "2026-12-18 19:08",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "路透独家：美国司法部曾寻求讯问卢特尼克副手，查其是否介入英伟达芯片走私调查",
-      "title_en": "Exclusive-US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-      "summary_zh": "知情人士向路透社透露，美国司法部官员数月前曾试图讯问商务部工业与安全局（BIS）负责人杰弗里·凯斯勒，因其要求调阅英伟达芯片对华走私案相关信息，但凯斯勒当时拒绝回答；白宫官员称双方后经正式渠道会面。凯斯勒还曾要求下属所有涉英伟达沟通须提前向其报批并倾向与英伟达总法律顾问一对一接触，此举令国会进一步质疑商务部执法独立性，而BIS截至2025年初已在美国多州（得州、俄勒冈、弗吉尼亚与加州）立案数十起相关走私调查。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/18/exclusive-us-justice-department-sought-to-question-lutnick-lieutenant-over-role-in-nvidia-chip-smuggling-probe-sources-say/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Jeffrey Kessler",
-        "Howard Lutnick",
-        "U.S. Department of Justice",
-        "BIS",
-        "Nvidia",
-        "Megaspeed"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T11:03:00Z",
-      "published_at_bjt": "2026-12-18 19:03",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国年底回购利率定价4.34%压力可控，但41.1万亿美元债务上限将于明年2月逼近",
-      "title_en": "US funding markets face modest year-end stress, but debt ceiling risks loom",
-      "summary_zh": "12月18日路透社报道称，市场将12月31日至1月2日跨年回购利率定价在约4.34%（高于美联储4.0%—4.25%目标区间9个基点），但受美联储重启100亿美元准备金管理购债（RMP）、四季度国库券净增降至3170亿美元（前季4090亿美元）及常备回购工具（SRP）缓冲，年底流动性冲击预计可控。不过分析师警告，美国政府将于2027年2月触及41.1万亿美元债务上限，巴克莱预计明年一季度未计入美联储购债前的国债净发行约5000亿美元，短期利率波动风险仍存。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/18/us-funding-markets-face-modest-year-end-stress-but-debt-ceiling-risks-loom/",
-      "tickers": [
-        "US10Y",
-        "SOFR",
-        "DXY"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "U.S. Treasury",
-        "Barclays",
-        "Deutsche Bank",
-        "JPMorgan"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-18T11:00:01Z",
       "published_at_bjt": "2026-12-18 19:00",
       "track": "macro_cb",
@@ -1335,40 +1281,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T10:53:00Z",
-      "published_at_bjt": "2026-12-18 18:53",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美股期货盘前微跌、芯片股涨势暂歇：美光跌5.4%，今日迎来季度“三巫日”期权到期",
-      "title_en": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
-      "summary_zh": "继周四费城半导体指数大涨8.6%、纳指飙升4%后，12月18日美股盘前道指、标普500和纳斯达克100期货（05:26 ET）分别小跌0.03%、0.23%和0.51%，且今日叠加股指期货与期权季度“三巫日”到期，日内波动或加剧。美光科技因预警出口管制与需求转弱盘前跌5.4%，AMD跌2.1%、英特尔跌2.8%、博通跌1%；耐克因二季度营收不及预期且在华销售额创有记录以来最大跌幅盘前跌3%，巨头中微软涨1.1%、苹果涨0.4%、Alphabet跌0.6%。",
-      "summary_en": "",
-      "url": "https://www.streetinsider.com/Reuters/US+stock+futures+dip+as+chip+rally+pauses%3B+Micron%2C+Nike+slide+after+results/27493053.html",
-      "tickers": [
-        "MU",
-        "AMD",
-        "INTC",
-        "AVGO",
-        "MSFT",
-        "AAPL",
-        "GOOGL",
-        "NKE",
-        "SOX"
-      ],
-      "entities": [
-        "Micron Technology",
-        "Nike",
-        "AMD",
-        "Broadcom",
-        "Intel",
-        "Senate Banking Committee"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-18T10:51:26Z",
@@ -1392,33 +1304,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T10:36:00Z",
-      "published_at_bjt": "2026-12-18 18:36",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "路透：欧央行内部就通胀预测发生分歧，法国央行下调增长预期，STOXX 600涨0.40%",
-      "title_en": "European shares rise on financials, industrials strength",
-      "summary_zh": "泛欧STOXX 600指数于12月18日10:15 GMT上涨0.40%至639.10点，金融（银行+0.8%）与能源板块（+1.1%）领涨；Stellantis遭摩根大通下调评级至“减持”后大跌5.3%。知情人士向路透社透露，欧洲央行决策者在前一日会议上就通胀预测发生争论，部分官员认为幕僚高估了未来物价涨幅；同日法国央行以借贷成本上升、能源涨价及政治不确定性为由下调法国经济增长预期。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445",
-      "tickers": [
-        "STOXX",
-        "STLA",
-        "CAC40",
-        "SOGN"
-      ],
-      "entities": [
-        "ECB",
-        "Bank of France",
-        "Stellantis",
-        "JPMorgan"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
