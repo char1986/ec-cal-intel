@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T12:35:06Z",
-  "updated_at_bjt": "2026-12-19 20:35",
-  "total_items": 49,
+  "updated_at_utc": "2026-12-19T13:35:06Z",
+  "updated_at_bjt": "2026-12-19 21:35",
+  "total_items": 48,
   "buckets": {
+    "wire_muse_2": "ok:9/9",
     "wire_muse_1": "ok:17/17",
-    "wire_muse_2": "ok:10/10",
     "wire_gemini_2": "ok:22/22"
   },
   "items": [
@@ -990,6 +990,27 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
+      "title_en": "US consumer sentiment improves in December",
+      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "University of Michigan",
+        "Surveys of Consumers",
+        "Joanne Hsu"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T15:00:00Z",
+      "published_at_bjt": "2026-12-18 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "University of Michigan Surveys of Consumers",
       "title_zh": "美国12月消费者信心终值56.4连升两月，一年期通胀预期降至3.5%",
       "title_en": "Final Results for December 2026",
@@ -1024,27 +1045,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T15:00:00Z",
-      "published_at_bjt": "2026-12-18 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
-      "title_en": "US consumer sentiment improves in December",
-      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "University of Michigan",
-        "Surveys of Consumers",
-        "Joanne Hsu"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T14:34:00Z",
@@ -1166,27 +1166,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T12:00:00Z",
-      "published_at_bjt": "2026-12-18 20:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "ECB官员Wunsch称或需再加息一至两次，才能在2029年前使通胀回到2%",
-      "title_en": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
-      "summary_zh": "ECB管理委员会成员、比利时央行行长Pierre Wunsch周五表示，ECB周四公布的预测以市场预期的进一步紧缩为前提，若无新的冲击，这意味着还需再加息一至两次，才能在2029年前使通胀回到2%目标。他称当前政策仅为“略带限制性”，欧元自11月初以来兑美元贬值逾4%推高了核心通胀前景，但工资增长仍相对温和，通胀软着陆仍是基准情形。",
-      "summary_en": "",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
-      "tickers": [],
-      "entities": [
-        "European Central Bank",
-        "Pierre Wunsch",
-        "National Bank of Belgium"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
