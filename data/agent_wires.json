@@ -1,37 +1,35 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T21:05:06Z",
-  "updated_at_bjt": "2026-12-20 05:05",
-  "total_items": 36,
+  "updated_at_utc": "2026-12-19T22:35:06Z",
+  "updated_at_bjt": "2026-12-20 06:35",
+  "total_items": 32,
   "buckets": {
+    "wire_muse_1": "ok:8/8",
     "wire_muse_2": "ok:5/5",
-    "wire_gemini_2": "ok:19/19",
-    "wire_muse_1": "ok:12/12"
+    "wire_gemini_2": "ok:19/19"
   },
   "items": [
     {
-      "published_at_utc": "2026-12-19T13:29:41Z",
-      "published_at_bjt": "2026-12-19 21:29",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
+      "published_at_utc": "2026-12-19T19:47:18Z",
+      "published_at_bjt": "2026-12-20 03:47",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
       "source": "Reuters",
-      "title_zh": "台湾经济部门称将调查并走访被美国列入科技黑名单的台湾企业",
-      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
-      "summary_zh": "台湾经济部门周六表示，将分析被美国列入实体清单的10家台湾公司和2名个人的出口数据并走访相关企业，以确定其是否违反台湾贸易法规，并将采取适当行动防止非法出口与转运。美国商务部周五公布的《联邦公报》通知将47家实体列入贸易黑名单，其中包括3家中国公司，理由是国家安全与先进技术转运担忧，部分台湾实体和个人已被台湾地检署就相关案件起诉。",
+      "title_zh": "胡塞武装威胁袭击沙特红海港口并要求立即疏散，沙特联军称已处置Ras Isa港3艘违规船只",
+      "title_en": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+      "summary_zh": "也门胡塞武装周六在沙特主导联军针对也门Ras Isa港采取行动后，威胁袭击沙特阿拉伯红海港口，军事发言人Yahya Saree要求港口员工及周边人员立即疏散、航运公司立即撤出船只。联军称已处置3艘被指走私并向胡塞控制港口运送重要物资的船只，称其未经许可进入并滞留也门领海、绕过联合国检查核查机制但未提供更多细节，红海西岸港口与Bab el-Mandeb航运面临的袭击风险因此进一步上升。",
       "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
-      "tickers": [
-        "NVDA"
-      ],
+      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+      "tickers": [],
       "entities": [
-        "Taiwan Ministry of Economic Affairs",
-        "US Commerce Department",
-        "Nvidia",
-        "Megaspeed"
+        "Houthis",
+        "Saudi Arabia",
+        "Yahya Saree",
+        "Ras Isa"
       ],
       "origin": "agent",
-      "agent_id": "muse_2"
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-19T13:29:41Z",
@@ -56,6 +54,30 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-19T13:29:41Z",
+      "published_at_bjt": "2026-12-19 21:29",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "台湾经济部门称将调查并走访被美国列入科技黑名单的台湾企业",
+      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
+      "summary_zh": "台湾经济部门周六表示，将分析被美国列入实体清单的10家台湾公司和2名个人的出口数据并走访相关企业，以确定其是否违反台湾贸易法规，并将采取适当行动防止非法出口与转运。美国商务部周五公布的《联邦公报》通知将47家实体列入贸易黑名单，其中包括3家中国公司，理由是国家安全与先进技术转运担忧，部分台湾实体和个人已被台湾地检署就相关案件起诉。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Taiwan Ministry of Economic Affairs",
+        "US Commerce Department",
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-19T13:29:00Z",
@@ -681,31 +703,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-18T21:49:00Z",
-      "published_at_bjt": "2026-12-19 05:49",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Bloomberg",
-      "title_zh": "NVDA致信参议员称董事会曾就国家安全与贝森特等官员沟通，之后才批准黄仁勋复任",
-      "title_en": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
-      "summary_zh": "NVDA在致参议员Cory Booker的信中称，董事会成员在批准黄仁勋重返CEO之前，曾与财政部长Scott Bessent、国家情报总监Jay Clayton等特朗普政府高官讨论国家与经济安全议题，副总统幕僚Cliff Sims于11月22日告知董事会复任黄仁勋不构成国家安全风险，公司次日宣布其复任。Booker要求NVDA在1月3日前回答17个问题、包括官员是否暗示黄仁勋不会承担刑事责任，参议院银行委员会主席Tim Scott周五另要求CIA及司法部、财政部、国务院保全与NVDA、Megaspeed相关的记录，NVDA面临的联邦与州级调查压力继续升级。",
-      "summary_en": "",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nvidia",
-        "Scott Bessent",
-        "Jay Clayton",
-        "Cory Booker",
-        "Jensen Huang"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
       "published_at_utc": "2026-12-18T21:35:00Z",
       "published_at_bjt": "2026-12-19 05:35",
       "track": "energy_geo",
@@ -726,28 +723,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T21:31:00Z",
-      "published_at_bjt": "2026-12-19 05:31",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "OpenAI推翻今夏安全部门改组，安全团队重新划归研究主管Mark Chen",
-      "title_en": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
-      "summary_zh": "OpenAI研究主管Mark Chen重新直接统辖安全团队，安全主管Saachi Jain近几周改为向Chen汇报，推翻了今夏将研究与安全部门置于Mia Glaese之下的安排。此前负责安全的高管与部分研究员在模型护栏与第三方评估问题上发生冲突，此次回调显示OpenAI在模型发布节奏与安全审查的组织权衡上再次调整。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
-      "tickers": [],
-      "entities": [
-        "OpenAI",
-        "Mark Chen",
-        "Saachi Jain",
-        "Mia Glaese"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-18T21:30:00Z",
@@ -804,73 +779,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T21:21:00Z",
-      "published_at_bjt": "2026-12-19 05:21",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "WSJ",
-      "title_zh": "美股三连涨收官：纳指涨1.92%脱离修正区，标普500涨1.46%至7301.33",
-      "title_en": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
-      "summary_zh": "周五标普500涨104.73点或1.46%至7301.33，纳指涨468点或1.92%至24888.18、较11月20日低点反弹10%脱离修正区，道指涨600.84点或1.23%至49574.63，三大指数本周均收涨。MU因下季营收指引谨慎、PC与智能手机市场走软而跌6.2%，2年期美债收益率升2.6个基点至4.815%、10年期升0.6个基点至4.978%，美元指数涨0.4%，布伦特原油涨0.4%至每桶90.02美元且本周涨逾6%。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "Bank of Japan",
-        "European Central Bank"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T21:15:00Z",
-      "published_at_bjt": "2026-12-19 05:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "WSJ",
-      "title_zh": "Anthropic周五涨13%收155.07美元创历史新高，市值升至2.073万亿美元",
-      "title_en": "Anthropic Stock Soars on Nasdaq-100 Eve",
-      "summary_zh": "Anthropic周五跳涨13%收于155.07美元、创历史收盘新高，较11月IPO价高出逾85%，本周累计涨27%而其即将加入的Nasdaq-100同期涨5.8%，成交量约4.29亿股为11月19日上市首日以来最高。该股将于12月21日开盘前加入Nasdaq-100，Invesco QQQ等跟踪基金须买入以反映成分调整，Anthropic市值已升至2.073万亿美元、为Nasdaq-100中第七大市值。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Nasdaq-100",
-        "Invesco QQQ"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T19:15:39Z",
-      "published_at_bjt": "2026-12-19 03:15",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "胡塞武装称袭击沙特多地能源设施，涵盖利雅得、吉赞与东部省",
-      "title_en": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
-      "summary_zh": "也门胡塞武装周五称已袭击沙特境内多处油气设施与电站，目标包括利雅得和吉赞的两座炼厂、两座电站，以及东部省一处天然气设施；沙特主导的联军随后称吉赞一处配电站遭袭，沙特能源部消息人士称Al Madaya一座变压器起火、少量用户短暂断电后已恢复且无人受伤。沙特南部能源设施此前已屡遭导弹与无人机袭击，其中吉赞炼厂产能为40万桶/日，袭击扩大至首都与东部产油区令全球最大原油出口国的供应风险溢价再度上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Houthis",
-        "Saudi Arabia",
-        "Yahya Saree"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
