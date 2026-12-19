@@ -1,14 +1,37 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T09:52:21Z",
-  "updated_at_bjt": "2026-12-19 17:52",
-  "total_items": 64,
+  "updated_at_utc": "2026-12-19T10:50:06Z",
+  "updated_at_bjt": "2026-12-19 18:50",
+  "total_items": 61,
   "buckets": {
-    "wire_muse_1": "ok:22/22",
+    "wire_muse_2": "ok:13/13",
     "wire_gemini_2": "ok:26/26",
-    "wire_muse_2": "ok:16/16"
+    "wire_muse_1": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-19T09:14:00Z",
+      "published_at_bjt": "2026-12-19 17:14",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国财政部解除对6家公司和9艘油轮的制裁，此前指其走私伪装成伊拉克油的伊朗原油",
+      "title_en": "US Treasury lifts sanctions on six companies and nine tankers",
+      "summary_zh": "美国财政部周五解除对6家公司和9艘油轮的制裁，海外资产控制办公室（OFAC）将迪拜的Babylon Navigation DMCC及5家与其关联的马绍尔群岛公司移出制裁名单，通知中未说明原因。财政部2025年9月实施制裁时称，该网络将伊朗原油与伊拉克原油秘密混合并冒充纯伊拉克油出售以逃避制裁，其中多艘利比里亚旗油轮曾在海湾和伊拉克港口通过船对船转运参与混油。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/us-treasury-lifts-sanctions-six-companies-nine-tankers-2026-12-19/",
+      "tickers": [],
+      "entities": [
+        "US Treasury Department",
+        "Office of Foreign Assets Control",
+        "Babylon Navigation DMCC",
+        "Iran",
+        "Iraq"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-19T08:03:00Z",
       "published_at_bjt": "2026-12-19 16:03",
@@ -943,6 +966,27 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
+      "title_en": "US consumer sentiment improves in December",
+      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "University of Michigan",
+        "Surveys of Consumers",
+        "Joanne Hsu"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T15:00:00Z",
+      "published_at_bjt": "2026-12-18 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "University of Michigan Surveys of Consumers",
       "title_zh": "美国12月消费者信心终值56.4连升两月，一年期通胀预期降至3.5%",
       "title_en": "Final Results for December 2026",
@@ -977,27 +1021,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T15:00:00Z",
-      "published_at_bjt": "2026-12-18 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
-      "title_en": "US consumer sentiment improves in December",
-      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "University of Michigan",
-        "Surveys of Consumers",
-        "Joanne Hsu"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T14:34:00Z",
@@ -1196,31 +1219,6 @@
       "track_label": "华盛顿监管",
       "importance": 4,
       "source": "Reuters",
-      "title_zh": "独家：美国司法部曾试图问询BIS负责人Kessler，遭其拒绝回答NVDA芯片走私调查问题",
-      "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-      "summary_zh": "两名知情人士称，美国司法部数月前曾试图就NVDA芯片涉嫌走私至中国的调查问询商务部负责出口管制的副部长、BIS负责人Jeffrey Kessler，但Kessler拒绝回答；此事发生在Kessler曾要求查阅案件相关信息之后，三名前官员称BIS副部长要求查看执法案件信息虽可能合法却极不寻常。Kessler还被指要求下属事先向他报备所有与NVDA的接触、并亲自与NVDA总法律顾问Tim Teter一对一沟通，而BIS执法部门到2025年初已积累数十起涉及得克萨斯、俄勒冈、弗吉尼亚与加利福尼亚等州的NVDA芯片走私案件，司法部称其有数百起正在进行的出口管制调查，国会可能因此再次要求Kessler作证。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Jeffrey Kessler",
-        "Howard Lutnick",
-        "Bureau of Industry and Security",
-        "U.S. Department of Justice",
-        "Megaspeed"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T11:08:55Z",
-      "published_at_bjt": "2026-12-18 19:08",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
       "title_zh": "消息称美国司法部曾寻求问询BIS局长Kessler，其在NVDA芯片走私调查中拒绝答问",
       "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
       "summary_zh": "两名知情人士称，美国司法部官员数月前曾寻求问询负责出口管制的商务部工业与安全局（BIS）局长Jeffrey Kessler，了解其在涉嫌NVDA芯片走私至中国调查中的参与情况，起因是Kessler曾要求获取该案相关信息，但他拒绝回答司法部律师的问题。这一此前未报道的事件引发外界对商务部可能干预出口管制执法的进一步质疑，并可能促使国会再度要求Kessler作证，他此前未公开回应众议院外交事务委员会与对华特别委员会的两次作证请求。",
@@ -1239,6 +1237,31 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-18T11:08:55Z",
+      "published_at_bjt": "2026-12-18 19:08",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "独家：美国司法部曾试图问询BIS负责人Kessler，遭其拒绝回答NVDA芯片走私调查问题",
+      "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+      "summary_zh": "两名知情人士称，美国司法部数月前曾试图就NVDA芯片涉嫌走私至中国的调查问询商务部负责出口管制的副部长、BIS负责人Jeffrey Kessler，但Kessler拒绝回答；此事发生在Kessler曾要求查阅案件相关信息之后，三名前官员称BIS副部长要求查看执法案件信息虽可能合法却极不寻常。Kessler还被指要求下属事先向他报备所有与NVDA的接触、并亲自与NVDA总法律顾问Tim Teter一对一沟通，而BIS执法部门到2025年初已积累数十起涉及得克萨斯、俄勒冈、弗吉尼亚与加利福尼亚等州的NVDA芯片走私案件，司法部称其有数百起正在进行的出口管制调查，国会可能因此再次要求Kessler作证。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Jeffrey Kessler",
+        "Howard Lutnick",
+        "Bureau of Industry and Security",
+        "U.S. Department of Justice",
+        "Megaspeed"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-18T11:08:00Z",
@@ -1420,48 +1443,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-18T10:33:33Z",
-      "published_at_bjt": "2026-12-18 18:33",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "英国央行委员Mann主张尽早加息防范通胀风险，称上行风险下更紧政策是必要的",
-      "title_en": "Bank of England's Mann favours early rate hikes to see off inflation risks",
-      "summary_zh": "英国央行货币政策委员Catherine Mann周五公布的讲话称，若通胀风险偏向上行，即使这些风险最终没有兑现，央行也应尽早采取更紧的货币政策立场，她指出工人要求更高薪酬与企业提价转嫁过去通胀对英国央行基准通胀预测构成“明确的上行风险”。Mann是本周英国央行以5比4维持利率不变时投票支持加息的少数派之一，她11月曾支持加息50个基点，本周支持再加息25个基点，反映其总体加息50个基点的偏好。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/uk/bank-englands-mann-favours-early-rate-hikes-see-off-inflation-risks-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Bank of England",
-        "Catherine Mann",
-        "Andrew Bailey"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T10:05:00Z",
-      "published_at_bjt": "2026-12-18 18:05",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "ECB官员Kazimir称可能仍需进一步加息，不挑战市场对明年6月前再加息一次的定价",
-      "title_en": "ECB's Kazimir says more policy tightening may be needed",
-      "summary_zh": "斯洛伐克央行行长兼ECB管理委员会成员Peter Kazimir周五在博客中表示，尽管快速的价格上涨尚未广泛传导至工资制定，顽固的通胀仍可能要求ECB进一步加息，并称最新展望显示“可能需要更多行动”。他指出市场预计明年上半年将进一步紧缩、6月前完成一次完整的加息，他没有理由挑战这一评估，但实际通胀数据尚未显示价格与工资的广泛加速，年末的价格与工资调整将是ECB下一步决策的关键输入。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/europe/ecbs-kazimir-says-more-policy-tightening-may-be-needed-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "European Central Bank",
-        "Peter Kazimir",
-        "National Bank of Slovakia"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-18T10:03:59Z",
       "published_at_bjt": "2026-12-18 18:03",
       "track": "macro_cb",
@@ -1481,47 +1462,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T10:00:00Z",
-      "published_at_bjt": "2026-12-18 18:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "德国央行大幅上调通胀预期，2027年德国通胀料达3.2%、高于此前预测的2.7%",
-      "title_en": "Bundesbank sees sharply higher German inflation",
-      "summary_zh": "德国央行周五公布的新经济预测显示，德国2027年通胀率料达3.2%，高于今年的2.7%及六个月前预测的2.7%，随后2028年和2029年分别回落至2.6%和2.1%，未来数年仍可能无法回到ECB 2%的目标。德国央行同时将2027年经济增长预期由0.8%上调至1.1%，行长Joachim Nagel称政府支出增加、出口回升与私人国内需求逐步恢复将驱动经济上行，但剔除能源与食品的核心通胀下降缓慢、劳动力成本上升将带来强劲的国内价格压力。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/europe/bundesbank-sees-sharply-higher-german-inflation-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Bundesbank",
-        "European Central Bank",
-        "Joachim Nagel"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T09:50:00Z",
-      "published_at_bjt": "2026-12-18 17:50",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "消息称ECB官员就上调通胀预测激烈争论，部分官员质疑工作人员高估未来物价涨幅",
-      "title_en": "ECB policymakers sparred over higher inflation projections, sources say",
-      "summary_zh": "知情人士称，ECB官员在周四会议上就其通胀预测及相关风险激烈争论，部分官员认为工作人员高估了未来物价涨幅，并特别质疑德国央行对德国的预测数字，因其对欧元区平均水平影响显著。与会人士称官员们对明年初进一步加息持开放态度，以防能源价格引发的通胀激增在欧元区广泛蔓延，但少数官员原本希望将通胀前景风险描述为“平衡”，最终各方同意在对外沟通中强调预测的不确定性及上行风险已有所缓和。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/ecb-policymakers-sparred-over-higher-inflation-projections-sources-say-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "European Central Bank",
-        "Bundesbank"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T09:35:22Z",
