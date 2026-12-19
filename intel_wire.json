@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T10:50:42Z",
-  "updated_at_bjt": "2026-12-19 18:50",
+  "updated_at_utc": "2026-12-19T11:11:24Z",
+  "updated_at_bjt": "2026-12-19 19:11",
   "window_hours": 48,
-  "total_items": 188,
+  "total_items": 185,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:61(drop:0)",
+    "agent_wires": "ok:agent:58(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:2",
-    "dcd_rss": "ok:20",
-    "cnbc_tech": "ok:29",
     "nextgov_all": "ok:9",
+    "dcd_rss": "ok:20",
+    "eia_energy": "ok:2",
     "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:29",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:34,new:1,fail:0",
-    "mix": "agent:111,official_rss:77"
+    "translation": "cached:36,new:1,fail:0",
+    "mix": "agent:108,official_rss:77"
   },
   "items": [
     {
@@ -3219,6 +3219,29 @@
       "also_reported_by": []
     },
     {
+      "id": "65e2868ba251",
+      "published_at_utc": "2026-12-17T21:33:21Z",
+      "published_at_bjt": "2026-12-18 05:33",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "纽约市议会就送货法案进行投票 亚马逊已奋斗数月",
+      "title_en": "NYC Council passes delivery bill that targets Amazon’s package network",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "tickers": [
+        "AMZN"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "13d6a033b575",
       "published_at_utc": "2026-12-17T21:31:00Z",
       "published_at_bjt": "2026-12-18 05:31",
@@ -4505,6 +4528,29 @@
       "also_reported_by": []
     },
     {
+      "id": "fd6076db1d16",
+      "published_at_utc": "2026-12-17T12:17:23Z",
+      "published_at_bjt": "2026-12-17 20:17",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "TikTok 因“有害”、令人上瘾的应用程序设计被欧盟罚款 20 亿美元",
+      "title_en": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "tickers": [],
+      "entities": [
+        "ByteDance"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "1236c069acce",
       "published_at_utc": "2026-12-17T12:16:00Z",
       "published_at_bjt": "2026-12-17 20:16",
@@ -4681,147 +4727,6 @@
         "GOOG"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "a2fd7ac27a32",
-      "published_at_utc": "2026-12-17T11:10:00Z",
-      "published_at_bjt": "2026-12-17 19:10",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "欧盟对TikTok开出19.1亿欧元创纪录罚单，勒令关闭无限滚动等成瘾设计",
-      "title_en": "TikTok fined €1.91 billion by EU over harmful addictive designs",
-      "translated": true,
-      "summary_zh": "欧盟以有害成瘾设计为由对字节跳动旗下TikTok罚款19.1亿欧元（约20.4亿美元），为《数字服务法》迄今最大罚单，并勒令其关闭无限滚动、实施有效屏幕时间休息、禁止未成年人在夜间使用，TikTok须在明年5月前提交整改行动计划，否则面临每日最高达全球平均日营业额5%的追加罚款。TikTok在欧盟拥有1.89亿用户，公司表示强烈反对并将向法院挑战该决定，此案为社交平台成瘾设计监管树立先例。",
-      "summary_en": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
-      "url": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "TikTok",
-        "ByteDance",
-        "European Commission"
-      ],
-      "also_reported_by": [
-        "CNBC"
-      ]
-    },
-    {
-      "id": "cbb03d01778f",
-      "published_at_utc": "2026-12-17T11:07:05Z",
-      "published_at_bjt": "2026-12-17 19:07",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "欧洲数据中心初创公司 Calcore 获得 3100 万欧元种子前融资",
-      "title_en": "European data center startup Calcore secures €31m in pre-seed funding",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Company targeting modular builds at energy-rich sites",
-      "url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "7f407b4997e5",
-      "published_at_utc": "2026-12-17T11:02:00Z",
-      "published_at_bjt": "2026-12-17 19:02",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "The Guardian",
-      "tier": 40,
-      "title_zh": "美商务部长卢特尼克面临参议院质询，聚焦家族关联机构持有的约10亿美元英伟达股份",
-      "title_en": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
-      "translated": true,
-      "summary_zh": "美国商务部长霍华德·卢特尼克周四将出席参议院银行委员会听证会，接受两党议员关于先进AI芯片流入中国及是否涉嫌优待其子执掌的前东家Cantor Fitzgerald的质询，共和党参议员称必要时已授权发出传票。该机构目前持有约10亿美元NVDA股票（称主要为客户对冲），其客户涵盖Tether、宾州40亿美元数据中心合资顾问方Newmark及澳洲数据中心运营商Iren，参议员还追问商务部为何推迟至11月才收紧海外数据中心限制并将新加坡Megaspeed列入黑名单。",
-      "summary_en": "",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-      "tickers": [
-        "NVDA",
-        "IREN"
-      ],
-      "entities": [
-        "Howard Lutnick",
-        "Cantor Fitzgerald",
-        "Nvidia",
-        "Tether",
-        "Megaspeed",
-        "US Senate Banking Committee"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "65e2868ba251",
-      "published_at_utc": "2026-12-17T11:00:01Z",
-      "published_at_bjt": "2026-12-17 19:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "纽约市议会就送货法案进行投票 亚马逊已奋斗数月",
-      "title_en": "New York City Council votes on delivery bill Amazon has fought for months",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "tickers": [
-        "AMZN"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "5062dc494718",
-      "published_at_utc": "2026-12-17T10:53:00Z",
-      "published_at_bjt": "2026-12-17 18:53",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美股盘前纳指期货涨1.92%、英伟达反弹5%，市场静待美光财报",
-      "title_en": "Wall St futures rise as chips extend rally; Micron results awaited",
-      "translated": true,
-      "summary_zh": "美股周四盘前三大期指集体走高，截至美东时间4:50，道指期货涨286点（+0.6%）、标普500期货涨1.25%、纳斯达克100期货大涨504点（+1.92%），芯片股连续第二日反弹：NVDA盘前涨5%（此前周二收于较10月历史高点跌约50%的位置），AMD涨4.1%、MU在盘后财报前涨3.6%、Intel涨3.4%、AVGO涨1.9%。与此同时，美财长贝森特周三明确表示美国不会向中国出售比NVDA H200更先进的AI芯片，CME FedWatch显示市场对美联储明年1月再加息25个基点的押注概率达80%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
-      "tickers": [
-        "NVDA",
-        "MU",
-        "AMD",
-        "AVGO",
-        "INTC",
-        "AAPL"
-      ],
-      "entities": [
-        "Micron Technology",
-        "Nvidia",
-        "AMD",
-        "Broadcom",
-        "Intel",
-        "Scott Bessent",
-        "Federal Reserve",
-        "Advanced Micro Devices",
-        "Micron",
-        "Apple"
-      ],
       "also_reported_by": []
     }
   ]
