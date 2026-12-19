@@ -1,14 +1,38 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T14:35:07Z",
-  "updated_at_bjt": "2026-12-19 22:35",
+  "updated_at_utc": "2026-12-19T15:09:47Z",
+  "updated_at_bjt": "2026-12-19 23:09",
   "total_items": 49,
   "buckets": {
+    "wire_muse_2": "ok:9/9",
     "wire_gemini_2": "ok:24/24",
-    "wire_muse_1": "ok:16/16",
-    "wire_muse_2": "ok:9/9"
+    "wire_muse_1": "ok:16/16"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-19T13:29:41Z",
+      "published_at_bjt": "2026-12-19 21:29",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "台湾经济部门称将调查并走访被美国列入科技黑名单的台湾企业",
+      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
+      "summary_zh": "台湾经济部门周六表示，将分析被美国列入实体清单的10家台湾公司和2名个人的出口数据并走访相关企业，以确定其是否违反台湾贸易法规，并将采取适当行动防止非法出口与转运。美国商务部周五公布的《联邦公报》通知将47家实体列入贸易黑名单，其中包括3家中国公司，理由是国家安全与先进技术转运担忧，部分台湾实体和个人已被台湾地检署就相关案件起诉。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Taiwan Ministry of Economic Affairs",
+        "US Commerce Department",
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-19T13:29:00Z",
       "published_at_bjt": "2026-12-19 21:29",
@@ -1116,27 +1140,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T15:00:00Z",
-      "published_at_bjt": "2026-12-18 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
-      "title_en": "US consumer sentiment improves in December",
-      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "University of Michigan",
-        "Surveys of Consumers",
-        "Joanne Hsu"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T14:34:00Z",
