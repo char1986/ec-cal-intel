@@ -1,49 +1,47 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T02:05:44Z",
-  "updated_at_bjt": "2026-12-19 10:05",
+  "updated_at_utc": "2026-12-19T02:20:39Z",
+  "updated_at_bjt": "2026-12-19 10:20",
   "window_hours": 48,
-  "total_items": 191,
+  "total_items": 196,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:84(drop:0)",
+    "agent_wires": "ok:agent:87(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:10",
     "dcd_rss": "ok:20",
+    "nextgov_all": "ok:10",
     "eia_energy": "ok:2",
-    "cnbc_markets": "ok:4",
     "cnbc_tech": "ok:30",
+    "cnbc_markets": "ok:4",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:35,new:0,fail:0",
-    "mix": "agent:114,official_rss:77"
+    "mix": "agent:119,official_rss:77"
   },
   "items": [
     {
-      "id": "24522458fcc0",
-      "published_at_utc": "2026-12-19T00:56:00Z",
-      "published_at_bjt": "2026-12-19 08:56",
+      "id": "2f7e964b4092",
+      "published_at_utc": "2026-12-19T01:13:00Z",
+      "published_at_bjt": "2026-12-19 09:13",
       "track": "ai_compute",
       "track_label": "AI与算力",
       "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
+      "agent_id": "muse_1",
+      "importance": 3,
       "source": "Bloomberg",
       "tier": 80,
-      "title_zh": "亚马逊计划支持 Vistra 宾州核电厂建设12座新一代小型反应堆",
-      "title_en": "Amazon plans to back Vistra nuclear project in Pennsylvania",
+      "title_zh": "加州法官初步裁定驳回TSLA请求，DMV认定其Autopilot等名称误导消费者",
+      "title_en": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
       "translated": true,
-      "summary_zh": "据彭博社报道，亚马逊（AMZN）计划投资在 Vistra Corp. 位于宾夕法尼亚州的 Beaver Valley 核电厂建设12座下一代小型模块化反应堆，以支撑其持续扩张的AI算力基础设施用电需求。此外，亚马逊还在寻求就该核电厂现有反应堆达成一项为期20年的购电协议，但目前尚无已签署的正式协议对外公布。",
+      "summary_zh": "加州一名法官周五作出初步裁定，驳回TSLA要求推翻加州机动车管理局（DMV）认定的请求，DMV此前认定TSLA以“Autopilot”和“Full Self-Driving”等名称营销自动驾驶功能、误导消费者。该裁定令TSLA在加州面临的营销合规压力延续，若DMV认定最终成立，公司或须调整其驾驶辅助系统的命名与宣传口径。",
       "summary_en": "",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47U006:0-amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania-bloomberg-news/",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
       "tickers": [
-        "AMZN",
-        "VST"
+        "TSLA"
       ],
       "entities": [
-        "Amazon",
-        "Vistra Corp.",
-        "Beaver Valley nuclear plant"
+        "Tesla",
+        "California DMV"
       ],
       "also_reported_by": []
     },
@@ -76,6 +74,62 @@
         "Megaspeed",
         "Nvidia",
         "Lee Jae Myung"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "2533140730d4",
+      "published_at_utc": "2026-12-19T00:34:00Z",
+      "published_at_bjt": "2026-12-19 08:34",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "AMZN拟支持Vistra在宾夕法尼亚新建多达12座小型核反应堆，总装机最高960兆瓦",
+      "title_en": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+      "translated": true,
+      "summary_zh": "知情人士称，AMZN将支持Vistra（VST）在宾夕法尼亚州Beaver Valley核电站附近新建多达12座X-energy Xe-100小型模块化反应堆，总装机容量最高达960兆瓦。这一安排延续了大型科技公司为数据中心锁定核电供应的趋势，为Vistra的核电扩张与X-energy的SMR商业化提供关键客户背书。",
+      "summary_en": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+      "tickers": [
+        "AMZN",
+        "VST"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Vistra Corp.",
+        "Beaver Valley nuclear plant"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "26e76b6b33a2",
+      "published_at_utc": "2026-12-19T00:15:00Z",
+      "published_at_bjt": "2026-12-19 08:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Politico",
+      "tier": 60,
+      "title_zh": "特朗普暗示想再次罢免美联储理事Cook，并威胁起诉鲍威尔",
+      "title_en": "Trump suggests he wants to try again to fire Fed's Cook, citing interest rates",
+      "translated": true,
+      "summary_zh": "美国总统特朗普周五晚在Truth Social发帖，暗示因美联储未更快降息而想再次罢免理事Lisa Cook，并威胁起诉主席鲍威尔。最高法院将于1月审理Cook罢免案，政府主张法院无权审查总统的罢免决定，美联储独立性与未来利率路径的政治不确定性因此进一步上升。",
+      "summary_en": "",
+      "url": "https://www.politico.com/news/2026/12/18/trump-fire-fed-cook-interest-rates-01221582",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Lisa Cook",
+        "Jerome Powell",
+        "Federal Reserve"
       ],
       "also_reported_by": []
     },
@@ -135,6 +189,30 @@
       "entities": [
         "Oracle",
         "OpenAI"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "971c90ab181f",
+      "published_at_utc": "2026-12-18T23:14:00Z",
+      "published_at_bjt": "2026-12-19 07:14",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "SEC废除实施20年的股票trade-through规则，并要求交易所降低收费上限",
+      "title_en": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "translated": true,
+      "summary_zh": "美国证券交易委员会（SEC）废除了实施约20年的股票trade-through规则，该规则是Reg NMS的核心条款、要求经纪商以最佳可得价格执行交易，SEC称其为多余监管且抑制创新。SEC同时要求交易所降低最高收费上限，主席Paul Atkins今年早些时候已表示考虑此举，美国股票市场结构与交易所收费模式面临重塑。",
+      "summary_en": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+      "tickers": [],
+      "entities": [
+        "SEC",
+        "Paul Atkins"
       ],
       "also_reported_by": []
     },
@@ -233,6 +311,61 @@
         "Lee Jae Myung",
         "South Korea",
         "US troops in South Korea"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "fbafd40acfe0",
+      "published_at_utc": "2026-12-18T21:49:00Z",
+      "published_at_bjt": "2026-12-19 05:49",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "NVDA致信参议员称董事会曾就国家安全与贝森特等官员沟通，之后才批准黄仁勋复任",
+      "title_en": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+      "translated": true,
+      "summary_zh": "NVDA在致参议员Cory Booker的信中称，董事会成员在批准黄仁勋重返CEO之前，曾与财政部长Scott Bessent、国家情报总监Jay Clayton等特朗普政府高官讨论国家与经济安全议题，副总统幕僚Cliff Sims于11月22日告知董事会复任黄仁勋不构成国家安全风险，公司次日宣布其复任。Booker要求NVDA在1月3日前回答17个问题、包括官员是否暗示黄仁勋不会承担刑事责任，参议院银行委员会主席Tim Scott周五另要求CIA及司法部、财政部、国务院保全与NVDA、Megaspeed相关的记录，NVDA面临的联邦与州级调查压力继续升级。",
+      "summary_en": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "Scott Bessent",
+        "Jay Clayton",
+        "Cory Booker",
+        "Jensen Huang"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "6606a2ca3e03",
+      "published_at_utc": "2026-12-18T21:31:00Z",
+      "published_at_bjt": "2026-12-19 05:31",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "OpenAI推翻今夏安全部门改组，安全团队重新划归研究主管Mark Chen",
+      "title_en": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+      "translated": true,
+      "summary_zh": "OpenAI研究主管Mark Chen重新直接统辖安全团队，安全主管Saachi Jain近几周改为向Chen汇报，推翻了今夏将研究与安全部门置于Mia Glaese之下的安排。此前负责安全的高管与部分研究员在模型护栏与第三方评估问题上发生冲突，此次回调显示OpenAI在模型发布节奏与安全审查的组织权衡上再次调整。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+      "tickers": [],
+      "entities": [
+        "OpenAI",
+        "Mark Chen",
+        "Saachi Jain",
+        "Mia Glaese"
       ],
       "also_reported_by": []
     },
