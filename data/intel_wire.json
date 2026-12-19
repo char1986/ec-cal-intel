@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T03:35:36Z",
-  "updated_at_bjt": "2026-12-19 11:35",
+  "updated_at_utc": "2026-12-19T04:35:45Z",
+  "updated_at_bjt": "2026-12-19 12:35",
   "window_hours": 48,
-  "total_items": 198,
+  "total_items": 197,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:85(drop:0)",
+    "agent_wires": "ok:agent:84(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
+    "cnbc_markets": "ok:3",
     "cnbc_tech": "ok:30",
     "nextgov_all": "ok:10",
-    "cnbc_markets": "ok:4",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:35,new:0,fail:0",
-    "mix": "agent:121,official_rss:77"
+    "translation": "cached:34,new:0,fail:0",
+    "mix": "agent:121,official_rss:76"
   },
   "items": [
     {
@@ -5067,27 +5067,6 @@
         "Apple",
         "Samsung Electronics"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "0defe3842e22",
-      "published_at_utc": "2026-12-17T03:52:12Z",
-      "published_at_bjt": "2026-12-17 11:52",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "新加坡11月非石油出口增速大幅下滑，大幅低于预期",
-      "title_en": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
