@@ -1,14 +1,62 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T14:05:07Z",
-  "updated_at_bjt": "2026-12-19 22:05",
+  "updated_at_utc": "2026-12-19T14:35:07Z",
+  "updated_at_bjt": "2026-12-19 22:35",
   "total_items": 49,
   "buckets": {
-    "wire_muse_1": "ok:16/16",
     "wire_gemini_2": "ok:24/24",
+    "wire_muse_1": "ok:16/16",
     "wire_muse_2": "ok:9/9"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-19T13:29:00Z",
+      "published_at_bjt": "2026-12-19 21:29",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "台湾宣布调查被列入美国新科技黑名单的10家台企及2名个人",
+      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
+      "summary_zh": "美国商务部周五发布《联邦公报》将47个实体（含3家中国企业、10家台湾企业及2名个人）列入出口管制实体清单，台湾经济部周六表示将核查涉事台企出口数据并实地访查，以厘清是否违反贸易规定并防止非法转运。此次收紧出口管制正值新加坡Megaspeed因涉嫌将英伟达芯片走私至中国遭美新调查之际，部分被点名台企及个人此前已遭台湾地检署起诉。",
+      "summary_en": "",
+      "url": "https://www.933thedrive.com/2026/12/19/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Taiwan Ministry of Economic Affairs",
+        "US Commerce Department",
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-19T13:11:00Z",
+      "published_at_bjt": "2026-12-19 21:11",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters / The Straits Times",
+      "title_zh": "罗马尼亚总统指控俄方无人机袭击黑海3艘商船，自10月来已有18艘遇袭",
+      "title_en": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+      "summary_zh": "罗马尼亚总统尼库绍尔·丹周六表示，俄罗斯“毫无疑问”是周五袭击苏利纳运河附近3艘商船的幕后黑手，其中2艘在罗领海内遇袭（含巴拿马籍油化船ORIS SOFI，火势已扑灭且船员安全），第3艘在领海外1海里遭袭致船长失踪、1名水手受伤。苏利纳运河连接黑海与多瑙河，是乌克兰粮食和食用油核心出口通道，自10月以来北约成员国罗马尼亚与保加利亚沿海已有18艘船只遇袭。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea",
+      "tickers": [],
+      "entities": [
+        "Romania",
+        "Russia",
+        "NATO",
+        "Sulina Canal",
+        "Black Sea",
+        "ORIS SOFI"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-19T13:05:00Z",
       "published_at_bjt": "2026-12-19 21:05",
@@ -1137,59 +1185,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T14:26:00Z",
-      "published_at_bjt": "2026-12-18 22:26",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 5,
-      "source": "Bloomberg",
-      "title_zh": "纽约联储主席威廉姆斯：AI投资“先拉需求后增供给”推升通胀，利率或需进一步上调",
-      "title_en": "NY Fed's Williams says stronger demand means interest rates must go higher",
-      "summary_zh": "纽约联储主席约翰·威廉姆斯12月18日表示，AI投资热潮正在“先创造需求、后形成供给”，推升近期通胀压力，意味着短期及中期货币政策需维持更强限制性并上调利率以保持供需平衡，长期则可能推高中性利率。他补充称，尽管近期市场因AI资本开支担忧而剧烈波动，但大型科技公司明年的支出计划基本已定；美联储上周刚以12比0全票加息25个基点至4.00%—4.25%，点阵图中值预计2027年再加息50个基点。",
-      "summary_en": "",
-      "url": "https://qz.com/ny-fed-williams-higher-rates-ai-demand-121826",
-      "tickers": [
-        "US10Y",
-        "DXY",
-        "NDX",
-        "NVDA"
-      ],
-      "entities": [
-        "John Williams",
-        "Federal Reserve",
-        "FOMC",
-        "Bloomberg"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T14:06:00Z",
-      "published_at_bjt": "2026-12-18 22:06",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "哈塞特称白宫将很快提交美联储理事库克相关报告，由特朗普决定后续举措",
-      "title_en": "Trump to review White House report on Fed's Cook “soon,” Hassett says",
-      "summary_zh": "白宫经济顾问凯文·哈塞特12月18日接受CNBC采访时表示，白宫将在本周早些时候举行的内部听证会后很快向总统特朗普提交针对美联储理事莉萨·库克的事实调查报告，并由总统决定下一步行动。库克此前缺席了涉及抵押贷款申请陈述争议的听证会，其律师指责该程序不公且意在将其免职，事件持续牵动市场对美联储独立性的关注。",
-      "summary_en": "",
-      "url": "https://whtc.com/2026/12/18/trump-to-review-white-house-report-on-feds-cook-soon-hassett-says/",
-      "tickers": [
-        "DXY",
-        "US10Y"
-      ],
-      "entities": [
-        "Kevin Hassett",
-        "Lisa Cook",
-        "Donald Trump",
-        "Federal Reserve",
-        "CNBC"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
