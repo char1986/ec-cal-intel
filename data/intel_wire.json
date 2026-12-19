@@ -1,24 +1,51 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T02:20:39Z",
-  "updated_at_bjt": "2026-12-19 10:20",
+  "updated_at_utc": "2026-12-19T02:50:44Z",
+  "updated_at_bjt": "2026-12-19 10:50",
   "window_hours": 48,
-  "total_items": 196,
+  "total_items": 198,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:87(drop:0)",
+    "agent_wires": "ok:agent:88(drop:0)",
+    "nextgov_all": "ok:10",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:10",
     "eia_energy": "ok:2",
     "cnbc_tech": "ok:30",
     "cnbc_markets": "ok:4",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:35,new:0,fail:0",
-    "mix": "agent:119,official_rss:77"
+    "mix": "agent:121,official_rss:77"
   },
   "items": [
+    {
+      "id": "22aa6bcac3bc",
+      "published_at_utc": "2026-12-19T02:18:00Z",
+      "published_at_bjt": "2026-12-19 10:18",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Anthropic 扩大 Claude 安全防护，下一代 Opus 将封锁预训练研究请求",
+      "title_en": "Anthropic expands Claude safeguards, to block pretraining research",
+      "translated": true,
+      "summary_zh": "Anthropic 周五宣布扩大 Claude 在AI研究领域的使用防护限制，将在下一代 Opus 模型中拦截涉及大模型预训练研究的请求，涵盖各种规模模型的训练数据、分词器、模型架构、优化器与缩放定律等领域，以防AI能力出现快速且难以控制的跃升。该公司还将调整公开发布模型的训练方式，放缓其在此类研究上的能力提升速度，力求避免新模型在此领域远超 Claude Opus 5.5 水平。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "Claude Opus 5.5"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "2f7e964b4092",
       "published_at_utc": "2026-12-19T01:13:00Z",
@@ -42,6 +69,36 @@
       "entities": [
         "Tesla",
         "California DMV"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "9fbfc2b74dcf",
+      "published_at_utc": "2026-12-19T01:06:00Z",
+      "published_at_bjt": "2026-12-19 09:06",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "SEC",
+      "tier": 40,
+      "title_zh": "美国 SEC 正式废除实施逾20年的美股“订单保护规则” Rule 611 与 Rule 610(e)",
+      "title_en": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "translated": true,
+      "summary_zh": "美国证券交易委员会（SEC）周五通过最终修正案（第2026-136号公告），正式废除2005年颁布的 Regulation NMS 第611条（“订单保护/禁止穿透交易规则”）及第610(e)条（锁定与交叉报价限制），并同步修订全美最优买卖报价（NBBO）及“订单规模基准”定义，新规将在《联邦公报》发布180天后生效。SEC 主席 Paul S. Atkins 表示，废除上述限制将提升市场效率、促进券商竞争并降低大额机构订单执行成本，同时散户平均成交质量预计不会出现显著变化。",
+      "summary_en": "",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "tickers": [
+        "NDAQ",
+        "ICE",
+        "CBOE"
+      ],
+      "entities": [
+        "US Securities and Exchange Commission",
+        "Paul S. Atkins",
+        "Regulation NMS",
+        "NBBO"
       ],
       "also_reported_by": []
     },
