@@ -1,38 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T16:35:06Z",
-  "updated_at_bjt": "2026-12-20 00:35",
-  "total_items": 44,
+  "updated_at_utc": "2026-12-19T18:05:06Z",
+  "updated_at_bjt": "2026-12-20 02:05",
+  "total_items": 41,
   "buckets": {
+    "wire_muse_1": "ok:12/12",
     "wire_muse_2": "ok:7/7",
-    "wire_gemini_2": "ok:22/22",
-    "wire_muse_1": "ok:15/15"
+    "wire_gemini_2": "ok:22/22"
   },
   "items": [
-    {
-      "published_at_utc": "2026-12-19T13:29:41Z",
-      "published_at_bjt": "2026-12-19 21:29",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "台湾经济部门称将调查并走访被美国列入科技黑名单的台湾企业",
-      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
-      "summary_zh": "台湾经济部门周六表示，将分析被美国列入实体清单的10家台湾公司和2名个人的出口数据并走访相关企业，以确定其是否违反台湾贸易法规，并将采取适当行动防止非法出口与转运。美国商务部周五公布的《联邦公报》通知将47家实体列入贸易黑名单，其中包括3家中国公司，理由是国家安全与先进技术转运担忧，部分台湾实体和个人已被台湾地检署就相关案件起诉。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Taiwan Ministry of Economic Affairs",
-        "US Commerce Department",
-        "Nvidia",
-        "Megaspeed"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
     {
       "published_at_utc": "2026-12-19T13:29:41Z",
       "published_at_bjt": "2026-12-19 21:29",
@@ -56,6 +32,30 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-19T13:29:41Z",
+      "published_at_bjt": "2026-12-19 21:29",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "台湾经济部门称将调查并走访被美国列入科技黑名单的台湾企业",
+      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
+      "summary_zh": "台湾经济部门周六表示，将分析被美国列入实体清单的10家台湾公司和2名个人的出口数据并走访相关企业，以确定其是否违反台湾贸易法规，并将采取适当行动防止非法出口与转运。美国商务部周五公布的《联邦公报》通知将47家实体列入贸易黑名单，其中包括3家中国公司，理由是国家安全与先进技术转运担忧，部分台湾实体和个人已被台湾地检署就相关案件起诉。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Taiwan Ministry of Economic Affairs",
+        "US Commerce Department",
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-19T13:29:00Z",
@@ -1006,76 +1006,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T17:49:00Z",
-      "published_at_bjt": "2026-12-19 01:49",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "CNBC",
-      "title_zh": "美国商务部将47家实体列入出口管制黑名单，包括Megaspeed印尼公司",
-      "title_en": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "summary_zh": "美国商务部周五以国家安全为由将47家公司列入BIS实体清单，包括Megaspeed的印尼公司，以及在马来西亚和新加坡运营的Aolani Cloud、ZData Computility与ZData Cloud Technology，部分被列实体位于中国；此举发生在商务部长Howard Lutnick就NVDA先进芯片被转运至中国在参议院银行委员会作证的次日，参议员Chris Van Hollen此前指出2026年仅7家公司被列入清单、远低于2024年的494家。被列实体今后获取受美国出口管制的技术须取得许可证，东南亚云服务商承接NVDA芯片与远程算力的合规风险和交付不确定性进一步上升。",
-      "summary_en": "",
-      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Megaspeed",
-        "Aolani Cloud",
-        "ZData",
-        "Bureau of Industry and Security",
-        "Howard Lutnick"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T17:36:06Z",
-      "published_at_bjt": "2026-12-19 01:36",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Schumer称AI护栏为新国会最高优先，民主党拟首六个月推进立法并限制数据中心",
-      "title_en": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-      "summary_zh": "即将出任参议院多数党领袖的Chuck Schumer周五表示，为AI设置护栏必须是1月接管国会的民主党人的“最高优先事项”，各委员会主席已在研究在新国会首六个月推出强力AI护栏立法，并同时推进阻止数据中心扩张、降低电价的法案。这一转向与此前共和党主导国会优先发展、拒绝限制AI的做法明显不同，且任何新规大概率仍需总统Donald Trump批准，Trump此前多次拒绝强制AI监管、仅在9月与Anthropic、Google和OpenAI等达成由外部审计评估安全措施的自愿协议，AI与数据中心产业链的合规和扩产节奏因此面临实质收紧风险。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Chuck Schumer",
-        "Donald Trump",
-        "Anthropic",
-        "Google",
-        "OpenAI"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-18T16:25:25Z",
-      "published_at_bjt": "2026-12-19 00:25",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "欧盟与英国料周一同意电动车原产地规则再延两年，避免1月起10%关税",
-      "title_en": "EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say",
-      "summary_zh": "三名知情人士称，欧盟与英国预计周一同意将脱欧后电动车贸易协定的原产地规则再推迟两年，车企可继续凭2026年供应商声明在双方之间贸易电动车至2028年底，部分大批量厂商还可通过“会计隔离”把出口至其他市场的电池计入欧盟—英国出货、延至2029年底，从而避免原定1月生效的10%进口关税。原规则要求电动车含45%欧盟或英国成分、电池电芯与电池包本地含量达50%至60%，行业团体估计若2027年征税将对英国对欧盟出口造成4亿欧元关税、对欧盟对英国出口造成14亿欧元关税，欧盟成员国已于周四批准该协议，欧盟—英国伙伴关系理事会预计周一正式通过。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/retail-consumer/eu-uk-expected-agree-two-year-delay-post-brexit-ev-trade-deal-avoid-tariffs-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "European Union",
-        "United Kingdom",
-        "European Automobile Manufacturers' Association",
-        "Society of Motor Manufacturers and Traders"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
