@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T07:36:28Z",
-  "updated_at_bjt": "2026-12-19 15:36",
+  "updated_at_utc": "2026-12-19T08:06:43Z",
+  "updated_at_bjt": "2026-12-19 16:06",
   "window_hours": 48,
-  "total_items": 194,
+  "total_items": 195,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:70(drop:0)",
+    "agent_wires": "ok:agent:66(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:2",
-    "cnbc_tech": "ok:30",
-    "cnbc_markets": "ok:3",
     "nextgov_all": "ok:9",
+    "eia_energy": "ok:2",
+    "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:30",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:36,new:0,fail:0",
-    "mix": "agent:117,official_rss:77"
+    "mix": "agent:118,official_rss:77"
   },
   "items": [
     {
@@ -38,6 +38,32 @@
       "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "3c0a77201d7e",
+      "published_at_utc": "2026-12-19T03:57:00Z",
+      "published_at_bjt": "2026-12-19 11:57",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "UKMTO",
+      "tier": 40,
+      "title_zh": "UKMTO周报：霍尔木兹海峡航运量仍较战前低80%，曼德海峡航运量降23%",
+      "title_en": "Strait of Hormuz shipping traffic remains 80% below pre-war levels: UKMTO",
+      "translated": true,
+      "summary_zh": "据英国海上贸易行动办公室（UKMTO）最新周报，截至12月16日的7天内，霍尔木兹海峡航运交通量仍较战前低约80%，经核实通行船只174艘（含119艘油轮），同期记录12起海上安全事件（其中8起位于霍尔木兹海峡、3起在阿拉伯湾、1起在阿曼湾）。与此同时，受胡塞武装7月22日封锁影响，曼德海峡航运量较封锁前下降约23%，本周更录得红海及曼德海峡区域114天以来首起商船遇袭事件。",
+      "summary_en": "",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Strait of Hormuz",
+        "Bab Al Mandeb",
+        "Houthis"
+      ],
       "also_reported_by": []
     },
     {
@@ -268,7 +294,8 @@
         "Cliff Sims",
         "Harvey Jones",
         "Tim Scott",
-        "Megaspeed"
+        "Megaspeed",
+        "Tim Teter"
       ],
       "also_reported_by": []
     },
@@ -2466,7 +2493,7 @@
       "also_reported_by": []
     },
     {
-      "id": "272ade53ead4",
+      "id": "f3113d5d5768",
       "published_at_utc": "2026-12-18T07:02:00Z",
       "published_at_bjt": "2026-12-18 15:02",
       "track": "macro_cb",
