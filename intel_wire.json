@@ -1,39 +1,67 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T01:35:41Z",
-  "updated_at_bjt": "2026-12-19 09:35",
+  "updated_at_utc": "2026-12-19T02:05:44Z",
+  "updated_at_bjt": "2026-12-19 10:05",
   "window_hours": 48,
-  "total_items": 188,
+  "total_items": 191,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:82(drop:0)",
+    "agent_wires": "ok:agent:84(drop:0)",
     "fed_press": "ok:0",
+    "nextgov_all": "ok:10",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
-    "cnbc_tech": "ok:30",
-    "nextgov_all": "ok:10",
     "cnbc_markets": "ok:4",
+    "cnbc_tech": "ok:30",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:35,new:0,fail:0",
-    "mix": "agent:111,official_rss:77"
+    "mix": "agent:114,official_rss:77"
   },
   "items": [
     {
-      "id": "47520d76f019",
-      "published_at_utc": "2026-12-19T00:33:41Z",
-      "published_at_bjt": "2026-12-19 08:33",
+      "id": "24522458fcc0",
+      "published_at_utc": "2026-12-19T00:56:00Z",
+      "published_at_bjt": "2026-12-19 08:56",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "亚马逊计划支持 Vistra 宾州核电厂建设12座新一代小型反应堆",
+      "title_en": "Amazon plans to back Vistra nuclear project in Pennsylvania",
+      "translated": true,
+      "summary_zh": "据彭博社报道，亚马逊（AMZN）计划投资在 Vistra Corp. 位于宾夕法尼亚州的 Beaver Valley 核电厂建设12座下一代小型模块化反应堆，以支撑其持续扩张的AI算力基础设施用电需求。此外，亚马逊还在寻求就该核电厂现有反应堆达成一项为期20年的购电协议，但目前尚无已签署的正式协议对外公布。",
+      "summary_en": "",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47U006:0-amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania-bloomberg-news/",
+      "tickers": [
+        "AMZN",
+        "VST"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra Corp.",
+        "Beaver Valley nuclear plant"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "30d00720f2ec",
+      "published_at_utc": "2026-12-19T00:55:00Z",
+      "published_at_bjt": "2026-12-19 08:55",
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
+      "agent_id": "gemini_2",
+      "importance": 4,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "特朗普称Bessent与Lutnick已就对华NVDA芯片出口限制分歧达成一致",
+      "title_zh": "特朗普称贝森特与卢特尼克已“理顺”对华英伟达芯片出口管制分歧",
       "title_en": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
       "translated": true,
-      "summary_zh": "特朗普周五在海湖庄园表示，他与商务部长Howard Lutnick、财政部长Scott Bessent及白宫幕僚长Stephen Miller会面后，两位部长已就高科技NVDA芯片对华出口限制的分歧“理顺”并达成“团结”，此前一天Lutnick在国会作证时将争议性对华芯片出口决定归咎于Bessent与美国贸易代表Jamieson Greer。分歧核心是新加坡Megaspeed为何未被列入商务部贸易黑名单，Bessent称财政部数月来支持列入、商务部拖延了进程，Lutnick则称责任在Bessent与Greer，国会议员仍在追问该公司涉嫌协助向中国走私先进NVDA芯片一事。",
+      "summary_zh": "美国总统特朗普周五在佛州海湖莊园（韩国总统李在明国事访问期间）向记者表示，他与白宫幕僚长 Stephen Miller 共同参加了商务部长卢特尼克与财政部长贝森特的会晤，双方已“理顺”对华出口高科技英伟达（NVDA）芯片限制的分歧并展现“团结”。此前卢特尼克周四在国会作证时将新加坡公司 Megaspeed 未被及时列入贸易黑名单的责任归咎于贝森特和美国贸易代表 Greer，而贝森特则称财政部数月来一直支持拉黑该公司但遭商务部拖延。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/",
       "tickers": [
@@ -43,8 +71,8 @@
         "Donald Trump",
         "Howard Lutnick",
         "Scott Bessent",
-        "Stephen Miller",
         "Jamieson Greer",
+        "Stephen Miller",
         "Megaspeed",
         "Nvidia",
         "Lee Jae Myung"
@@ -81,6 +109,58 @@
         "Harvey Jones",
         "Tim Scott",
         "Megaspeed"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "3c0f1dc0137a",
+      "published_at_utc": "2026-12-18T23:27:00Z",
+      "published_at_bjt": "2026-12-19 07:27",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "甲骨文为 OpenAI 建造的新墨西哥州数据中心天然气管道再度延期三个月",
+      "title_en": "Oracle-OpenAI Data Center Gas Pipeline Delayed For Three Months",
+      "translated": true,
+      "summary_zh": "据彭博社报道，为甲骨文（ORCL）在新墨西哥州给 OpenAI 建设的大型AI数据中心供电所需的天然气管道再次延期三个月。供电配套设施的反复延期进一步凸显超大规模AI数据中心建设面临的能源与基础设施交付瓶颈。",
+      "summary_en": "",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1IN:0-oracle-openai-data-center-gas-pipeline-delayed-for-three-months-bloomberg-news/",
+      "tickers": [
+        "ORCL"
+      ],
+      "entities": [
+        "Oracle",
+        "OpenAI"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "7d290c4d4668",
+      "published_at_utc": "2026-12-18T23:00:00Z",
+      "published_at_bjt": "2026-12-19 07:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "US Department of State",
+      "tier": 40,
+      "title_zh": "美国国务院依据第13846号行政令制裁伊朗石油与石化贸易网络",
+      "title_en": "Sanctioning Iran's Trade in Petroleum Products and Petrochemical Products",
+      "translated": true,
+      "summary_zh": "美国国务院周五依据第13846号行政令发布声明，作为“经济放逐行动”（Operation Economic Outcast）的一部分，对涉及伊朗石油及石化产品贸易的多方主体实施制裁，包括1家报关行、1家船运代理、2家船舶管理公司、3名个人，并将1艘船只列为冻结资产。此外，美方还就伊朗原产石油与石化产品贸易制裁了8家实体和1名个人，旨在切断伊朗政权的能源资金来源。",
+      "summary_en": "",
+      "url": "https://ir.usembassy.gov/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+      "tickers": [],
+      "entities": [
+        "US Department of State",
+        "Operation Economic Outcast",
+        "Executive Order 13846",
+        "Iran"
       ],
       "also_reported_by": []
     },
@@ -2553,7 +2633,7 @@
       "also_reported_by": []
     },
     {
-      "id": "439abdbba595",
+      "id": "e99582dec61a",
       "published_at_utc": "2026-12-18T00:37:00Z",
       "published_at_bjt": "2026-12-18 08:37",
       "track": "macro_cb",
