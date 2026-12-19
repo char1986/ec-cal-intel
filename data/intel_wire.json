@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T00:19:48Z",
-  "updated_at_bjt": "2026-12-19 08:19",
+  "updated_at_utc": "2026-12-19T00:36:32Z",
+  "updated_at_bjt": "2026-12-19 08:36",
   "window_hours": 48,
   "total_items": 189,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:85(drop:0)",
+    "agent_wires": "ok:agent:84(drop:0)",
+    "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
-    "fed_press": "ok:0",
-    "cnbc_markets": "ok:4",
-    "cnbc_tech": "ok:30",
     "nextgov_all": "ok:10",
+    "cnbc_tech": "ok:30",
+    "cnbc_markets": "ok:4",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:35,new:0,fail:0",
-    "mix": "agent:109,official_rss:80"
+    "mix": "agent:110,official_rss:79"
   },
   "items": [
     {
@@ -404,29 +404,6 @@
       "also_reported_by": []
     },
     {
-      "id": "f1e0ddd2ecbe",
-      "published_at_utc": "2026-12-18T18:09:50Z",
-      "published_at_bjt": "2026-12-19 02:09",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Lutnick 参议院听证会后，商务部将 Megaspeed Indonesia 等数十家实体列入黑名单",
-      "title_en": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
       "id": "55a4ec4799d8",
       "published_at_utc": "2026-12-18T18:00:46Z",
       "published_at_bjt": "2026-12-19 02:00",
@@ -475,6 +452,35 @@
         "Megaspeed Indonesia",
         "Nvidia",
         "Jensen Huang"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f1e0ddd2ecbe",
+      "published_at_utc": "2026-12-18T17:49:00Z",
+      "published_at_bjt": "2026-12-19 01:49",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "美国商务部将47家实体列入出口管制黑名单，包括Megaspeed印尼公司",
+      "title_en": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "translated": true,
+      "summary_zh": "美国商务部周五以国家安全为由将47家公司列入BIS实体清单，包括Megaspeed的印尼公司，以及在马来西亚和新加坡运营的Aolani Cloud、ZData Computility与ZData Cloud Technology，部分被列实体位于中国；此举发生在商务部长Howard Lutnick就NVDA先进芯片被转运至中国在参议院银行委员会作证的次日，参议员Chris Van Hollen此前指出2026年仅7家公司被列入清单、远低于2024年的494家。被列实体今后获取受美国出口管制的技术须取得许可证，东南亚云服务商承接NVDA芯片与远程算力的合规风险和交付不确定性进一步上升。",
+      "summary_en": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Aolani Cloud",
+        "ZData",
+        "Bureau of Industry and Security",
+        "Howard Lutnick"
       ],
       "also_reported_by": []
     },
