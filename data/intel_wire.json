@@ -1,24 +1,52 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T11:41:31Z",
-  "updated_at_bjt": "2026-12-19 19:41",
+  "updated_at_utc": "2026-12-19T11:50:42Z",
+  "updated_at_bjt": "2026-12-19 19:50",
   "window_hours": 48,
-  "total_items": 182,
+  "total_items": 181,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:58(drop:0)",
+    "agent_wires": "ok:agent:54(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
     "cnbc_markets": "ok:2",
-    "nextgov_all": "ok:9",
     "cnbc_tech": "ok:29",
+    "nextgov_all": "ok:9",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:37,new:0,fail:0",
-    "mix": "agent:106,official_rss:76"
+    "mix": "agent:106,official_rss:75"
   },
   "items": [
+    {
+      "id": "703399408476",
+      "published_at_utc": "2026-12-19T10:45:00Z",
+      "published_at_bjt": "2026-12-19 18:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "SEC / Reuters",
+      "tier": 80,
+      "title_zh": "伯克希尔·哈撒韦披露12月16日至18日买入约382万股达美航空",
+      "title_en": "Berkshire Hathaway Buys About 3.82 Million Delta Air Lines Shares Between Dec 16-18 At Prices Ranging $79.4-$81.97/Share - SEC Filing",
+      "translated": true,
+      "summary_zh": "据路透社援引 SEC 监管文件报道，伯克希尔·哈撒韦（BRK.B）在12月16日至18日期间以每股79.40至81.97美元的价格买入约382万股达美航空（DAL）股票，按成交价格区间估算涉资约3.03亿至3.13亿美元。该笔增持发生在高油价与中东地缘紧张持续背景下，凸显大型价值机构对北美航空板块龙头估值的配置动向。",
+      "summary_en": "",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U05L:0-berkshire-hathaway-buys-about-3-82-million-delta-air-lines-shares-between-dec-16-18-at-prices-ranging-79-4-81-97-share-sec-filing/",
+      "tickers": [
+        "BRK.B",
+        "DAL"
+      ],
+      "entities": [
+        "Berkshire Hathaway",
+        "Delta Air Lines",
+        "SEC"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "2e0a658a0ee7",
       "published_at_utc": "2026-12-19T09:46:52Z",
@@ -4594,53 +4622,6 @@
       "url": "https://www.datacenterdynamics.com/en/news/ai-clouds-roman-ai-and-featherless-launch/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "5b985e1fed56",
-      "published_at_utc": "2026-12-17T11:48:16Z",
-      "published_at_bjt": "2026-12-17 19:48",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "伦敦 Colt DCS 数据中心已做好投入使用的准备",
-      "title_en": "Colt DCS data center in London reaches ready for service",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "31MW London 4 launches a year later than planned",
-      "url": "https://www.datacenterdynamics.com/en/news/colt-dcs-data-center-in-london-reaches-ready-for-service/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "a16550b7a18e",
-      "published_at_utc": "2026-12-17T11:42:00Z",
-      "published_at_bjt": "2026-12-17 19:42",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "富士康证实报警并开除员工：近100颗NVDA芯片在台湾工厂被盗售往香港与中国内地",
-      "title_en": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
-      "translated": true,
-      "summary_zh": "富士康表示已就内部违规向警方报案并开除涉事员工，此前台湾媒体报道其子公司鸿佰新竹工厂近100颗NVDA芯片被盗、价值逾2000万新台币（约60.5万美元）并被售往香港与中国内地，至少10名主管与员工涉嫌参与。富士康称正全力配合调查并强化内控、运营未受影响，但此事叠加Megaspeed芯片转运案，进一步加剧美国对亚洲供应链伙伴出口管制漏洞的审查压力。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-taiwan-2026-12-17/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Foxconn",
-        "Ingrasys"
-      ],
       "also_reported_by": []
     }
   ]
