@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T20:06:58Z",
-  "updated_at_bjt": "2026-12-20 04:06",
+  "updated_at_utc": "2026-12-19T20:36:03Z",
+  "updated_at_bjt": "2026-12-20 04:36",
   "window_hours": 48,
-  "total_items": 139,
+  "total_items": 135,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:41(drop:0)",
+    "agent_wires": "ok:agent:38(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:8",
+    "nextgov_all": "ok:6",
     "cnbc_tech": "ok:23",
-    "eia_energy": "ok:1",
     "cnbc_markets": "ok:1",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:28,new:0,fail:0",
-    "mix": "agent:89,official_rss:50"
+    "translation": "cached:26,new:0,fail:0",
+    "mix": "agent:87,official_rss:48"
   },
   "items": [
     {
@@ -3496,106 +3496,6 @@
         "Strait of Hormuz",
         "Haitham Al Ghais"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d7dc43384dc3",
-      "published_at_utc": "2026-12-17T20:22:00Z",
-      "published_at_bjt": "2026-12-18 04:22",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Nextgov",
-      "tier": 60,
-      "title_zh": "参议员质疑 Nvidia 的监管，卢特尼克为商务部的芯片出口管制辩护",
-      "title_en": "Lutnick defends Commerce’s chip export controls as senators question Nvidia oversight",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The Commerce secretary previewed a proposed chip-tracking requirement as lawmakers criticized the department’s handling of the Megaspeed case and pressed for tougher export control laws.",
-      "url": "https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "09053109e32c",
-      "published_at_utc": "2026-12-17T20:20:00Z",
-      "published_at_bjt": "2026-12-18 04:20",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普称对美联储主席沃什“迄今感到失望”，称降息可助政府迅速偿债",
-      "title_en": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
-      "translated": true,
-      "summary_zh": "美国总统特朗普周四表示，他对美联储主席沃什迄今的表现感到失望，并称美国应拥有全球最低利率，降息可让政府迅速偿还债务。沃什今年5月由特朗普提名上任以来美联储已两次加息，包括上周加息25个基点，理由是通胀压力持续，白宫与美联储的紧张关系再度升温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/commodities/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Kevin Warsh",
-        "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7e6732119b11",
-      "published_at_utc": "2026-12-17T20:16:00Z",
-      "published_at_bjt": "2026-12-18 04:16",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国能源部长：美中正就向华出口原油用于炼化展开初步磋商，仅限商业交易",
-      "title_en": "US in early talks to send oil to China for refining, energy secretary says",
-      "translated": true,
-      "summary_zh": "美国能源部长克里斯·赖特于12月17日向路透社证实，美方正与中方就推动能源企业向中国出口原油用于炼化展开初步对话，但强调潜在协议属于“商业交易而非政府间协议”。赖特表示目前尚无具体出口量预估且谈判仍处早期阶段，而中国目前仍对美国原油征收20%关税，市场关注美中能否在1月10日贸易休战到期前释放实质性经贸缓和信号。",
-      "summary_en": "",
-      "url": "https://za.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-4634500",
-      "tickers": [
-        "XOM",
-        "CVX",
-        "WTI",
-        "BRENT"
-      ],
-      "entities": [
-        "Chris Wright",
-        "U.S. Department of Energy",
-        "Donald Trump",
-        "China"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "8ff1170874b1",
-      "published_at_utc": "2026-12-17T20:11:00Z",
-      "published_at_bjt": "2026-12-18 04:11",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Nextgov",
-      "tier": 60,
-      "title_zh": "国防公司目前可以使用中国的 AI，但新规则可能即将出台",
-      "title_en": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Congress and the White House eye restrictions and disclosure requirements.",
-      "url": "https://www.nextgov.com/defense/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417873/",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     },
     {
