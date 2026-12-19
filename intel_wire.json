@@ -1,24 +1,51 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T04:35:45Z",
-  "updated_at_bjt": "2026-12-19 12:35",
+  "updated_at_utc": "2026-12-19T04:50:47Z",
+  "updated_at_bjt": "2026-12-19 12:50",
   "window_hours": 48,
-  "total_items": 197,
+  "total_items": 198,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:84(drop:0)",
+    "agent_wires": "ok:agent:83(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
+    "dcd_rss": "ok:20",
+    "nextgov_all": "ok:9",
     "cnbc_markets": "ok:3",
     "cnbc_tech": "ok:30",
-    "nextgov_all": "ok:10",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:34,new:0,fail:0",
-    "mix": "agent:121,official_rss:76"
+    "mix": "agent:122,official_rss:76"
   },
   "items": [
+    {
+      "id": "e9e4759f0b2b",
+      "published_at_utc": "2026-12-19T03:40:00Z",
+      "published_at_bjt": "2026-12-19 11:40",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普政府推进对以色列近70亿美元进攻性军售，参院民主党高层强烈反对",
+      "title_en": "Trump administration said advancing $7B arms package for Israel; senior congressional Dems object",
+      "translated": true,
+      "summary_zh": "据路透社援引《纽约时报》获得的美国国务院文件报道，特朗普政府已正式通知国会，将突破参议院外交关系委员会首席民主党人 Jeanne Shaheen 等议员的长期搁置，推进向以色列出售近70亿美元进攻性武器（含数万枚重型炸弹及空袭设备）。Shaheen 在声明中谴责国务院绕过国会审查向以色列运送60亿美元进攻性武器并敦促撤回决定；该军售通知正值特朗普预计下周在佛罗里达州会见以色列新任总理 Gadi Eisenkot 之前。",
+      "summary_en": "",
+      "url": "https://www.timesofisrael.com/liveblog_entry/trump-administration-said-advancing-7b-arms-package-for-israel-senior-congressional-dems-object/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "US Department of State",
+        "Jeanne Shaheen",
+        "Gadi Eisenkot",
+        "Israel"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "22aa6bcac3bc",
       "published_at_utc": "2026-12-19T02:18:00Z",
@@ -2629,7 +2656,7 @@
       "also_reported_by": []
     },
     {
-      "id": "8abb3ec7b1fd",
+      "id": "ec67a998172e",
       "published_at_utc": "2026-12-18T03:20:00Z",
       "published_at_bjt": "2026-12-18 11:20",
       "track": "macro_cb",
