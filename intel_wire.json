@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T15:10:23Z",
-  "updated_at_bjt": "2026-12-19 23:10",
+  "updated_at_utc": "2026-12-19T15:35:41Z",
+  "updated_at_bjt": "2026-12-19 23:35",
   "window_hours": 48,
-  "total_items": 152,
+  "total_items": 150,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:49(drop:0)",
+    "agent_wires": "ok:agent:48(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "nextgov_all": "ok:8",
-    "eia_energy": "ok:1",
-    "ecb_press": "ok:2",
-    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:25",
+    "eia_energy": "ok:1",
+    "cnbc_markets": "ok:1",
+    "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:31,new:0,fail:0",
-    "mix": "agent:95,official_rss:57"
+    "mix": "agent:94,official_rss:56"
   },
   "items": [
     {
@@ -63,7 +63,7 @@
       "translated": true,
       "summary_zh": "罗马尼亚总统尼库绍尔·丹周六表示，俄罗斯“毫无疑问”是周五袭击苏利纳运河附近3艘商船的幕后黑手，其中2艘在罗领海内遇袭（含巴拿马籍油化船ORIS SOFI，火势已扑灭且船员安全），第3艘在领海外1海里遭袭致船长失踪、1名水手受伤。苏利纳运河连接黑海与多瑙河，是乌克兰粮食和食用油核心出口通道，自10月以来北约成员国罗马尼亚与保加利亚沿海已有18艘船只遇袭。",
       "summary_en": "",
-      "url": "https://www.straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea",
+      "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
       "tickers": [],
       "entities": [
         "Romania",
@@ -71,9 +71,13 @@
         "NATO",
         "Sulina Canal",
         "Black Sea",
-        "ORIS SOFI"
+        "ORIS SOFI",
+        "Nicusor Dan",
+        "Ukraine"
       ],
-      "also_reported_by": []
+      "also_reported_by": [
+        "Reuters"
+      ]
     },
     {
       "id": "7eed7d7993c5",
@@ -3902,52 +3906,6 @@
         "Beth Hammack",
         "Federal Reserve"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "5c1f78e0219f",
-      "published_at_utc": "2026-12-17T15:35:00Z",
-      "published_at_bjt": "2026-12-17 23:35",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美联储古尔斯比警告AI数据中心建设正推升持久性通胀风险",
-      "title_en": "Fed's Goolsbee warns AI-driven demand is fueling persistent inflation risks",
-      "translated": true,
-      "summary_zh": "芝加哥联储主席古尔斯比（2027年拥有FOMC投票权）周四在CNBC节目中表示，美国利率路径取决于通胀能否切实回落至2%目标，尽管能源与关税压力渐退，但AI数据中心建设引发的“过热、需求驱动型通胀”正叠加恶化的服务业物价，并在过去六个月外溢至消费电子等下游领域。他未对近期利率动作作出预先承诺，仅强调“全部问题都在通胀一侧”，而市场正等待下周公布的11月核心PCE（预期升至3.4%）并广泛定价美联储明年1月再度加息。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/feds-goolsbee-warns-aidriven-demand-is-fueling-persistent-inflation-risks-5093069",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "Austan Goolsbee",
-        "FOMC"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a1b9742376e8",
-      "published_at_utc": "2026-12-17T15:28:41Z",
-      "published_at_bjt": "2026-12-17 23:28",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "从停车场到服务器机架",
-      "title_en": "From the parking lot to the server rack",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "A closer look at layered data center security",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/from-the-parking-lot-to-the-server-rack/",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
