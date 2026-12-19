@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T05:38:01Z",
-  "updated_at_bjt": "2026-12-19 13:38",
+  "updated_at_utc": "2026-12-19T06:05:43Z",
+  "updated_at_bjt": "2026-12-19 14:05",
   "window_hours": 48,
-  "total_items": 198,
+  "total_items": 197,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:82(drop:0)",
+    "agent_wires": "ok:agent:80(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "nextgov_all": "ok:9",
+    "eia_energy": "ok:2",
     "cnbc_tech": "ok:29",
     "cnbc_markets": "ok:3",
-    "eia_energy": "ok:2",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:34,new:0,fail:0",
-    "mix": "agent:122,official_rss:76"
+    "translation": "cached:35,new:0,fail:0",
+    "mix": "agent:121,official_rss:76"
   },
   "items": [
     {
@@ -4173,6 +4173,27 @@
       ]
     },
     {
+      "id": "4c7d062e85db",
+      "published_at_utc": "2026-12-17T13:06:02Z",
+      "published_at_bjt": "2026-12-17 21:06",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "华尔街对 AI 债务越来越警惕。这是它仍将资助的项目",
+      "title_en": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "a489cb01ccde",
       "published_at_utc": "2026-12-17T12:56:43Z",
       "published_at_bjt": "2026-12-17 20:56",
@@ -5042,57 +5063,6 @@
         "Strait of Hormuz",
         "India",
         "China"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "4c7d062e85db",
-      "published_at_utc": "2026-12-17T06:00:01Z",
-      "published_at_bjt": "2026-12-17 14:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "华尔街对 AI 债务越来越警惕。这是它仍将资助的项目",
-      "title_en": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "f1c5246bf0c7",
-      "published_at_utc": "2026-12-17T05:52:00Z",
-      "published_at_bjt": "2026-12-17 13:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "WSJ",
-      "tier": 80,
-      "title_zh": "亚洲芯片股领涨收盘：台股涨3.8%、TSM涨3.5%，布伦特原油涨2%至87.94美元",
-      "title_en": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
-      "translated": true,
-      "summary_zh": "亚洲科技股周四强势反弹，台湾加权指数收涨3.8%，TSM涨3.5%，韩国KOSPI涨1.9%、日经225涨2.8%，市场在消化MU与AAPL的85亿美元存储芯片协议及三星将美国半导体投资增至1330亿美元的消息。同期布伦特原油期货涨2.0%至每桶87.94美元、WTI涨2.0%至79.90美元，10年期美债收益率升至4.9320%，显示AI风险偏好回升的同时能源与利率压力仍在抬头。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c",
-      "tickers": [
-        "TSM",
-        "MU",
-        "AAPL"
-      ],
-      "entities": [
-        "TSMC",
-        "Micron",
-        "Apple",
-        "Samsung Electronics"
       ],
       "also_reported_by": []
     }
