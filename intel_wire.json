@@ -1,24 +1,80 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T14:05:42Z",
-  "updated_at_bjt": "2026-12-19 22:05",
+  "updated_at_utc": "2026-12-19T14:35:43Z",
+  "updated_at_bjt": "2026-12-19 22:35",
   "window_hours": 48,
-  "total_items": 159,
+  "total_items": 157,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:49(drop:0)",
-    "dcd_rss": "ok:20",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
+    "cnbc_tech": "ok:25",
     "nextgov_all": "ok:8",
-    "cnbc_tech": "ok:26",
-    "ecb_press": "ok:2",
     "cnbc_markets": "ok:2",
+    "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:33,new:0,fail:0",
-    "mix": "agent:98,official_rss:61"
+    "mix": "agent:97,official_rss:60"
   },
   "items": [
+    {
+      "id": "9d4125b40217",
+      "published_at_utc": "2026-12-19T13:29:00Z",
+      "published_at_bjt": "2026-12-19 21:29",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "台湾宣布调查被列入美国新科技黑名单的10家台企及2名个人",
+      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
+      "translated": true,
+      "summary_zh": "美国商务部周五发布《联邦公报》将47个实体（含3家中国企业、10家台湾企业及2名个人）列入出口管制实体清单，台湾经济部周六表示将核查涉事台企出口数据并实地访查，以厘清是否违反贸易规定并防止非法转运。此次收紧出口管制正值新加坡Megaspeed因涉嫌将英伟达芯片走私至中国遭美新调查之际，部分被点名台企及个人此前已遭台湾地检署起诉。",
+      "summary_en": "",
+      "url": "https://www.933thedrive.com/2026/12/19/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Taiwan Ministry of Economic Affairs",
+        "US Commerce Department",
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "2df3ddcd9c50",
+      "published_at_utc": "2026-12-19T13:11:00Z",
+      "published_at_bjt": "2026-12-19 21:11",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters / The Straits Times",
+      "tier": 80,
+      "title_zh": "罗马尼亚总统指控俄方无人机袭击黑海3艘商船，自10月来已有18艘遇袭",
+      "title_en": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+      "translated": true,
+      "summary_zh": "罗马尼亚总统尼库绍尔·丹周六表示，俄罗斯“毫无疑问”是周五袭击苏利纳运河附近3艘商船的幕后黑手，其中2艘在罗领海内遇袭（含巴拿马籍油化船ORIS SOFI，火势已扑灭且船员安全），第3艘在领海外1海里遭袭致船长失踪、1名水手受伤。苏利纳运河连接黑海与多瑙河，是乌克兰粮食和食用油核心出口通道，自10月以来北约成员国罗马尼亚与保加利亚沿海已有18艘船只遇袭。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea",
+      "tickers": [],
+      "entities": [
+        "Romania",
+        "Russia",
+        "NATO",
+        "Sulina Canal",
+        "Black Sea",
+        "ORIS SOFI"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "7eed7d7993c5",
       "published_at_utc": "2026-12-19T13:05:00Z",
@@ -3562,6 +3618,29 @@
       "also_reported_by": []
     },
     {
+      "id": "ae5f3edc096e",
+      "published_at_utc": "2026-12-17T18:54:19Z",
+      "published_at_bjt": "2026-12-18 02:54",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "卢特尼克证词实时更新：商务部长参议院质询开始",
+      "title_en": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "9a3346b86ea7",
       "published_at_utc": "2026-12-17T18:23:25Z",
       "published_at_bjt": "2026-12-18 02:23",
@@ -3995,130 +4074,6 @@
         "Nvidia",
         "US Senate Banking Committee"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "65857e99a1fe",
-      "published_at_utc": "2026-12-17T14:35:00Z",
-      "published_at_bjt": "2026-12-17 22:35",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "芯片股连涨第二日带动美股高开：标普500开盘涨1.17%、纳指涨1.85%",
-      "title_en": "Wall St opens higher on chips boost; Lutnick testimony in focus",
-      "translated": true,
-      "summary_zh": "在近期大幅抛售后，受芯片板块连续第二日反弹带动，周四美股三大指数集体高开：道指涨313.8点（+0.65%）报48,230.27点，标普500指数涨81.4点（+1.17%）报7,055.47点，纳斯达克综合指数涨432.6点（+1.85%）报23,881.12点。市场同步消化商务部长卢特尼克在参议院就AI芯片对华出口管制进行的听证证词，盘初科技与算力股买盘情绪明显回暖。",
-      "summary_en": "",
-      "url": "https://wkzo.com/2026/12/17/wall-st-opens-higher-on-chips-boost-lutnick-testimony-in-focus/",
-      "tickers": [
-        "NVDA",
-        "MU",
-        "AMD",
-        "AVGO"
-      ],
-      "entities": [
-        "S&P 500",
-        "Nasdaq Composite",
-        "Dow Jones Industrial Average",
-        "Howard Lutnick"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d802089339cb",
-      "published_at_utc": "2026-12-17T14:30:01Z",
-      "published_at_bjt": "2026-12-17 22:30",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "摩根大通的超级富豪银行家正在招募一小支 AI 代理队伍",
-      "title_en": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "cebf5dacc431",
-      "published_at_utc": "2026-12-17T14:28:23Z",
-      "published_at_bjt": "2026-12-17 22:28",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "MU宣布投资250亿美元在纽约州Marcy建美国首个先进封装厂，面向未来HBM产品",
-      "title_en": "Micron plans $25 billion US chip packaging site in New York",
-      "translated": true,
-      "summary_zh": "MU周四宣布将投资250亿美元在纽约州Marcy建设其美国首个先进封装厂，用于未来高带宽内存（HBM）产品。这一大额资本开支将扩充美国本土HBM封装产能，消息公布于MU盘后财报发布之前，AI内存供应链的美国本土化布局进一步加速。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [
-        "Micron Technology"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "fdeb69721790",
-      "published_at_utc": "2026-12-17T14:23:00Z",
-      "published_at_bjt": "2026-12-17 22:23",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Nikkei Asia",
-      "tier": 60,
-      "title_zh": "欧洲央行年内第三次加息25个基点至2.75%，并上调2027年通胀预期至3.1%",
-      "title_en": "ECB raises interest rates again under 'cloud of uncertainty'",
-      "translated": true,
-      "summary_zh": "欧洲央行周四将存款利率上调25个基点至2.75%，为年内第三次加息，以应对能源价格引发的通胀激增，并警告物价涨幅可能更高、为进一步紧缩敞开大门。ECB同时将2027年通胀预期由2.5%上调至3.1%，通胀回归2%目标的时间由2027年底推迟至2028年，欧元区融资条件将继续收紧。",
-      "summary_en": "",
-      "url": "https://asia.nikkei.com/economy/ecb-raises-interest-rates-again-under-cloud-of-uncertainty",
-      "tickers": [],
-      "entities": [
-        "European Central Bank",
-        "Christine Lagarde"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ae5f3edc096e",
-      "published_at_utc": "2026-12-17T14:07:31Z",
-      "published_at_bjt": "2026-12-17 22:07",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "卢特尼克证词实时更新：商务部长参议院质询开始",
-      "title_en": "Lutnick testimony live updates: Commerce secretary's Senate grilling begins",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
