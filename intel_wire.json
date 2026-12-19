@@ -1,24 +1,72 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T09:52:53Z",
-  "updated_at_bjt": "2026-12-19 17:52",
+  "updated_at_utc": "2026-12-19T10:50:42Z",
+  "updated_at_bjt": "2026-12-19 18:50",
   "window_hours": 48,
-  "total_items": 187,
+  "total_items": 188,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:64(drop:0)",
+    "agent_wires": "ok:agent:61(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
-    "cnbc_tech": "ok:30",
     "eia_energy": "ok:2",
-    "cnbc_markets": "ok:2",
+    "dcd_rss": "ok:20",
+    "cnbc_tech": "ok:29",
     "nextgov_all": "ok:9",
+    "cnbc_markets": "ok:2",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:35,new:0,fail:0",
-    "mix": "agent:110,official_rss:77"
+    "translation": "cached:34,new:1,fail:0",
+    "mix": "agent:111,official_rss:77"
   },
   "items": [
+    {
+      "id": "2e0a658a0ee7",
+      "published_at_utc": "2026-12-19T09:46:52Z",
+      "published_at_bjt": "2026-12-19 17:46",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "仅盗版控制台版本的 GTA VI 如何在 PC 上运行，部分归功于 AI",
+      "title_en": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "f14a4ab8c2ef",
+      "published_at_utc": "2026-12-19T09:14:00Z",
+      "published_at_bjt": "2026-12-19 17:14",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国财政部解除对6家公司和9艘油轮的制裁，此前指其走私伪装成伊拉克油的伊朗原油",
+      "title_en": "US Treasury lifts sanctions on six companies and nine tankers",
+      "translated": true,
+      "summary_zh": "美国财政部周五解除对6家公司和9艘油轮的制裁，海外资产控制办公室（OFAC）将迪拜的Babylon Navigation DMCC及5家与其关联的马绍尔群岛公司移出制裁名单，通知中未说明原因。财政部2025年9月实施制裁时称，该网络将伊朗原油与伊拉克原油秘密混合并冒充纯伊拉克油出售以逃避制裁，其中多艘利比里亚旗油轮曾在海湾和伊拉克港口通过船对船转运参与混油。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/us-treasury-lifts-sanctions-six-companies-nine-tankers-2026-12-19/",
+      "tickers": [],
+      "entities": [
+        "US Treasury Department",
+        "Office of Foreign Assets Control",
+        "Babylon Navigation DMCC",
+        "Iran",
+        "Iraq"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "67c31672c8b5",
       "published_at_utc": "2026-12-19T08:03:00Z",
@@ -4366,6 +4414,29 @@
       "also_reported_by": []
     },
     {
+      "id": "f1e6c59c5860",
+      "published_at_utc": "2026-12-17T12:40:35Z",
+      "published_at_bjt": "2026-12-17 20:40",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "参议院银行业主席蒂姆·斯科特询问卢特尼克，美国在阻止先进的英伟达芯片进入中国方面是否太慢",
+      "title_en": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "fe8e6f743bea",
       "published_at_utc": "2026-12-17T12:30:47Z",
       "published_at_bjt": "2026-12-17 20:30",
@@ -4751,53 +4822,6 @@
         "Micron",
         "Apple"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b0d9eb585d43",
-      "published_at_utc": "2026-12-17T10:30:01Z",
-      "published_at_bjt": "2026-12-17 18:30",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "CNBC 调查发现，政府参与挑选首席执行官遭到了压倒性的反对",
-      "title_en": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
-      "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-      "tickers": [
-        "INTC",
-        "NVDA"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "f1e6c59c5860",
-      "published_at_utc": "2026-12-17T10:00:01Z",
-      "published_at_bjt": "2026-12-17 18:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "参议院银行业主席蒂姆·斯科特询问卢特尼克，美国在阻止先进的英伟达芯片进入中国方面是否太慢",
-      "title_en": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
-      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
