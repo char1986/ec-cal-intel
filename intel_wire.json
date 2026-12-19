@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T18:05:54Z",
-  "updated_at_bjt": "2026-12-20 02:05",
+  "updated_at_utc": "2026-12-19T20:06:58Z",
+  "updated_at_bjt": "2026-12-20 04:06",
   "window_hours": 48,
-  "total_items": 142,
+  "total_items": 139,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:41(drop:0)",
-    "dcd_rss": "ok:20",
     "fed_press": "ok:0",
-    "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:24",
-    "eia_energy": "ok:1",
-    "ecb_press": "ok:2",
+    "dcd_rss": "ok:20",
     "nextgov_all": "ok:8",
+    "cnbc_tech": "ok:23",
+    "eia_energy": "ok:1",
+    "cnbc_markets": "ok:1",
+    "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:30,new:0,fail:0",
-    "mix": "agent:90,official_rss:52"
+    "translation": "cached:28,new:0,fail:0",
+    "mix": "agent:89,official_rss:50"
   },
   "items": [
     {
@@ -3596,79 +3596,6 @@
       "url": "https://www.nextgov.com/defense/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417873/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "3e7d5adc8c1e",
-      "published_at_utc": "2026-12-17T19:53:03Z",
-      "published_at_bjt": "2026-12-18 03:53",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "OpenAI 在预期 IPO 之前发布新职位，关注散户投资者",
-      "title_en": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
-      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "tickers": [],
-      "entities": [
-        "OpenAI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ae5f3edc096e",
-      "published_at_utc": "2026-12-17T18:54:19Z",
-      "published_at_bjt": "2026-12-18 02:54",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "卢特尼克证词实时更新：商务部长参议院质询开始",
-      "title_en": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "9a3346b86ea7",
-      "published_at_utc": "2026-12-17T18:23:25Z",
-      "published_at_bjt": "2026-12-18 02:23",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "MSFT Copilot订阅增速骤降：9月季净增约500万，远低于上季1300万",
-      "title_en": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
-      "translated": true,
-      "summary_zh": "The Information引述两名知情人士称，Microsoft 365 Copilot截至9月底订阅用户约3800万，9月季净增约500万、环比增长15%，远低于6月季约1300万的净增，为今年1月开始披露该数据以来最慢的季度增长。MSFT在10月财报中未披露该数字、打破此前三季惯例，报道称大客户折扣曾将每用户月费由通常30美元降至1美元，显示企业AI工具竞争加剧下Copilot的变现质量面临质疑。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/",
-      "tickers": [
-        "MSFT"
-      ],
-      "entities": [
-        "Microsoft",
-        "The Information",
-        "Amy Hood"
-      ],
       "also_reported_by": []
     },
     {
