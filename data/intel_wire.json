@@ -1,24 +1,56 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T00:36:32Z",
-  "updated_at_bjt": "2026-12-19 08:36",
+  "updated_at_utc": "2026-12-19T01:35:41Z",
+  "updated_at_bjt": "2026-12-19 09:35",
   "window_hours": 48,
-  "total_items": 189,
+  "total_items": 188,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:84(drop:0)",
+    "agent_wires": "ok:agent:82(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
-    "nextgov_all": "ok:10",
     "cnbc_tech": "ok:30",
+    "nextgov_all": "ok:10",
     "cnbc_markets": "ok:4",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:35,new:0,fail:0",
-    "mix": "agent:110,official_rss:79"
+    "mix": "agent:111,official_rss:77"
   },
   "items": [
+    {
+      "id": "47520d76f019",
+      "published_at_utc": "2026-12-19T00:33:41Z",
+      "published_at_bjt": "2026-12-19 08:33",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普称Bessent与Lutnick已就对华NVDA芯片出口限制分歧达成一致",
+      "title_en": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+      "translated": true,
+      "summary_zh": "特朗普周五在海湖庄园表示，他与商务部长Howard Lutnick、财政部长Scott Bessent及白宫幕僚长Stephen Miller会面后，两位部长已就高科技NVDA芯片对华出口限制的分歧“理顺”并达成“团结”，此前一天Lutnick在国会作证时将争议性对华芯片出口决定归咎于Bessent与美国贸易代表Jamieson Greer。分歧核心是新加坡Megaspeed为何未被列入商务部贸易黑名单，Bessent称财政部数月来支持列入、商务部拖延了进程，Lutnick则称责任在Bessent与Greer，国会议员仍在追问该公司涉嫌协助向中国走私先进NVDA芯片一事。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Howard Lutnick",
+        "Scott Bessent",
+        "Stephen Miller",
+        "Jamieson Greer",
+        "Megaspeed",
+        "Nvidia",
+        "Lee Jae Myung"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "818ec69c6a7a",
       "published_at_utc": "2026-12-18T23:27:24Z",
@@ -4784,53 +4816,6 @@
       "summary_en": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
       "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
       "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "06d55f814af6",
-      "published_at_utc": "2026-12-17T01:34:16Z",
-      "published_at_bjt": "2026-12-17 09:34",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "美国和韩国官员否认华盛顿希望从三星分一杯羹的说法",
-      "title_en": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-      "tickers": [],
-      "entities": [
-        "Samsung"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "80c9392d06ea",
-      "published_at_utc": "2026-12-17T01:22:57Z",
-      "published_at_bjt": "2026-12-17 09:22",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "微软和亚马逊加入特朗普自愿 AI 安全协议",
-      "title_en": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "tickers": [
-        "AMZN",
-        "MSFT"
-      ],
       "entities": [],
       "also_reported_by": []
     }
