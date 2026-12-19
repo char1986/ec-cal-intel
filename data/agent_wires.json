@@ -1,14 +1,35 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T13:35:06Z",
-  "updated_at_bjt": "2026-12-19 21:35",
-  "total_items": 48,
+  "updated_at_utc": "2026-12-19T14:05:07Z",
+  "updated_at_bjt": "2026-12-19 22:05",
+  "total_items": 49,
   "buckets": {
-    "wire_muse_2": "ok:9/9",
-    "wire_muse_1": "ok:17/17",
-    "wire_gemini_2": "ok:22/22"
+    "wire_muse_1": "ok:16/16",
+    "wire_gemini_2": "ok:24/24",
+    "wire_muse_2": "ok:9/9"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-19T13:05:00Z",
+      "published_at_bjt": "2026-12-19 21:05",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "也门胡塞武装称周六再次袭击沙特西南部吉赞地区三座发电站",
+      "title_en": "Yemen's Houthis say they hit three power stations in Saudi Arabia's Jazan region, no Saudi confirmation",
+      "summary_zh": "据路透社报道，与伊朗结盟的也门胡塞武装周六宣称袭击了沙特西南部吉赞地区的3座发电站，目前沙特方面尚未立即证实相关袭击。此前一天胡塞武装已宣称打击沙特利雅得、吉赞及东部省的多处油气与电力设施，红海及阿拉伯半岛能源基础设施风险持续升温。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabias-jazan-region-no-saudi-confirmation",
+      "tickers": [],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Jazan"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-19T10:45:00Z",
       "published_at_bjt": "2026-12-19 18:45",
@@ -29,6 +50,29 @@
         "Berkshire Hathaway",
         "Delta Air Lines",
         "SEC"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-19T09:32:00Z",
+      "published_at_bjt": "2026-12-19 17:32",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国财政部解除对6家公司及9艘油轮的制裁，此前涉伊朗原油混装指控",
+      "title_en": "US Treasury lifts sanctions on six companies and nine tankers",
+      "summary_zh": "据路透社报道，美国财政部外国资产控制办公室（OFAC）已将总部位于迪拜的 Babylon Navigation DMCC 及其5家马绍尔群岛关联公司，连同9艘油轮（包括悬挂利比里亚国旗的 Adena、Liliana 与 Camilla）移出制裁名单，公告未说明移除原因。上述实体及船只于2025年9月因被指在海湾及伊拉克港口将伊朗原油与伊拉克原油混装以规避制裁而遭美方列入黑名单。",
+      "summary_en": "",
+      "url": "https://www.timesofisrael.com/liveblog_entry/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
+      "tickers": [],
+      "entities": [
+        "US Treasury Department",
+        "OFAC",
+        "Babylon Navigation DMCC",
+        "Iran",
+        "Iraq"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
@@ -990,27 +1034,6 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
-      "title_en": "US consumer sentiment improves in December",
-      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "University of Michigan",
-        "Surveys of Consumers",
-        "Joanne Hsu"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T15:00:00Z",
-      "published_at_bjt": "2026-12-18 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
       "source": "University of Michigan Surveys of Consumers",
       "title_zh": "美国12月消费者信心终值56.4连升两月，一年期通胀预期降至3.5%",
       "title_en": "Final Results for December 2026",
@@ -1045,6 +1068,27 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-18T15:00:00Z",
+      "published_at_bjt": "2026-12-18 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国12月密歇根大学消费者信心终值升至56.4，高于初值55.7与市场预期",
+      "title_en": "US consumer sentiment improves in December",
+      "summary_zh": "密歇根大学消费者调查显示，美国12月消费者信心指数终值升至56.4，高于初值55.7、11月终值51.5以及Reuters调查经济学家预期的55.7。未来一年通胀预期维持在3.5%、低于11月的3.7%，未来五年通胀预期维持在3.2%、低于11月的3.3%，但调查负责人Joanne Hsu称消费者对经济路径仍感知到相当大的不确定性，信心回升仍属试探性。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "University of Michigan",
+        "Surveys of Consumers",
+        "Joanne Hsu"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-18T14:34:00Z",
@@ -1146,26 +1190,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T13:30:00Z",
-      "published_at_bjt": "2026-12-18 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "U.S. Bureau of Economic Analysis",
-      "title_zh": "美国三季度经常账户赤字扩大39%至3614亿美元，占GDP比重升至4.4%",
-      "title_en": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-      "summary_zh": "美国经济分析局公布，三季度经常账户赤字较修正后的二季度2600亿美元扩大1014亿美元、增幅39.0%至3614亿美元，占当季名义GDP比重由3.2%升至4.4%，主要因货物贸易赤字扩大，进口及收入支付合计增至1.80万亿美元而出口及收入所得 降至1.44万亿美元。美国净国际投资头寸三季度末为负23.18万亿美元、较二季度末负22.43万亿美元进一步恶化，显示外部融资需求上升，在美债收益率接近5%之际对美元与长端利率的支撑与压力并存。",
-      "summary_en": "",
-      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
-      "tickers": [],
-      "entities": [
-        "U.S. Bureau of Economic Analysis",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
