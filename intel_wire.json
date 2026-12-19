@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T20:36:03Z",
-  "updated_at_bjt": "2026-12-20 04:36",
+  "updated_at_utc": "2026-12-19T21:05:42Z",
+  "updated_at_bjt": "2026-12-20 05:05",
   "window_hours": 48,
-  "total_items": 135,
+  "total_items": 134,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:38(drop:0)",
+    "agent_wires": "ok:agent:36(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:6",
-    "cnbc_tech": "ok:23",
-    "cnbc_markets": "ok:1",
     "eia_energy": "ok:1",
+    "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:23",
+    "nextgov_all": "ok:6",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:26,new:0,fail:0",
-    "mix": "agent:87,official_rss:48"
+    "mix": "agent:86,official_rss:48"
   },
   "items": [
     {
@@ -3469,32 +3469,6 @@
         "Apple",
         "LSEG",
         "Omdia"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "8b736b25caf4",
-      "published_at_utc": "2026-12-17T20:40:00Z",
-      "published_at_bjt": "2026-12-18 04:40",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "WSJ",
-      "tier": 80,
-      "title_zh": "油价连续第二日大涨，布伦特原油涨4%至89.66美元，伊朗加大对商船袭击",
-      "title_en": "Oil Extends Rally as Iran Steps Up Attacks on Shipping",
-      "translated": true,
-      "summary_zh": "布伦特原油期货周四上涨4%至每桶89.66美元，WTI原油结算价上涨4%至81.51美元、重返80美元上方，因伊朗对中东商船的袭击显著升级，威胁霍尔木兹海峡及海湾地区能源出口。美国原油库存上周六周来首次下降亦显示市场趋紧，OPEC秘书长本周驳斥全球供应过剩预测，称明年仍有被压抑的需求。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c",
-      "tickers": [],
-      "entities": [
-        "Iran",
-        "OPEC",
-        "Strait of Hormuz",
-        "Haitham Al Ghais"
       ],
       "also_reported_by": []
     },
