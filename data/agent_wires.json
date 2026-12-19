@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T18:05:06Z",
-  "updated_at_bjt": "2026-12-20 02:05",
-  "total_items": 41,
+  "updated_at_utc": "2026-12-19T20:35:27Z",
+  "updated_at_bjt": "2026-12-20 04:35",
+  "total_items": 38,
   "buckets": {
+    "wire_gemini_2": "ok:19/19",
     "wire_muse_1": "ok:12/12",
-    "wire_muse_2": "ok:7/7",
-    "wire_gemini_2": "ok:22/22"
+    "wire_muse_2": "ok:7/7"
   },
   "items": [
     {
@@ -883,83 +883,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T20:00:00Z",
-      "published_at_bjt": "2026-12-19 04:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普政府同意向小型进口商扩大非法关税退税，规模最高达300亿美元",
-      "title_en": "US agrees to extend Trump tariff refunds for smaller importers",
-      "summary_zh": "美国特朗普政府周五在曼哈顿联邦法官 Richard Eaton 主持的集体诉讼中同意启动退税程序，为今年2月被美国最高法院裁定违宪的 IEEPA 关税中此前未获退款的小型进口商提供退税，潜在规模最高达300亿美元；截至11月24日，美国海关已退还估计1660亿美元非法关税中的1380亿美元。协议给予政府60天时间升级电子退税系统以接入更多进口商，同时政府仍在考虑就非起诉进口商是否具备退税资格提出上诉，并继续依据其他法律授权推进包括11月宣布的对14个主要贸易伙伴加征的新关税。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Richard Eaton",
-        "US Supreme Court",
-        "IEEPA"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T20:00:00Z",
-      "published_at_bjt": "2026-12-19 04:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美股迎创纪录8.3万亿美元三巫日普涨，美光预警拖累费城半导体指数回落",
-      "title_en": "Equities climb in broad rally but Micron warning weighs on semis",
-      "summary_zh": "周五美股在创纪录约8.3万亿美元股票挂钩期权到期（“三巫日”）之际连续第三日普涨，标普500指数涨1.34%（+96.34点）报7292.94点，纳指涨1.55%（+378.29点）报24798.46点，道指涨1.29%（+631.88点）报49605.84点，全部11个标普板块收高，特斯拉涨3.4%、亚马逊涨2.6%，微软与苹果均涨近3%。但美光科技（MU）因预警美国出口管制、中国市场疲软及更严格的数据中心监管而大跌6.3%，拖累此前两日暴涨15.2%的费城半导体指数（SOX）微跌0.2%，英伟达抹平早盘跌幅后转涨1%。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
-      "tickers": [
-        "MU",
-        "NVDA",
-        "MSFT",
-        "AAPL",
-        "TSLA",
-        "AMZN",
-        "NKE"
-      ],
-      "entities": [
-        "Micron Technology",
-        "Nvidia",
-        "Microsoft",
-        "Apple",
-        "Tesla",
-        "Amazon",
-        "Philadelphia Semiconductor Index",
-        "Asym Research"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T19:58:00Z",
-      "published_at_bjt": "2026-12-19 03:58",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国环保署敲定放宽拜登时期重型卡车排放标准，称最高省180亿美元",
-      "title_en": "US EPA finalizes rules easing Biden-era heavy-truck requirements",
-      "summary_zh": "美国环保署（EPA）周五敲定最终规则，放宽2023年拜登政府通过的重型卡车及发动机排放法规，缩减排放保修要求并将更长使用寿命监管期限推迟至2031车型年，允许制造商在完成2027年合规发动机研发期间继续销售现款产品。EPA 署长 Lee Zeldin 称新规估计可节省高达180亿美元（每辆卡车最高省6000美元），同时氮氧化物（NOx）减排量仍可达拜登标准预期减排量的近90%，但环保组织警告此举将加剧污染。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/18/us-epa-finalizes-rules-easing-biden-era-heavy-truck-requirements/",
-      "tickers": [],
-      "entities": [
-        "US Environmental Protection Agency",
-        "Lee Zeldin",
-        "Environmental Defense Fund"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-18T19:15:39Z",
