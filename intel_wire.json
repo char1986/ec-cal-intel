@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T11:11:24Z",
-  "updated_at_bjt": "2026-12-19 19:11",
+  "updated_at_utc": "2026-12-19T11:41:31Z",
+  "updated_at_bjt": "2026-12-19 19:41",
   "window_hours": 48,
-  "total_items": 185,
+  "total_items": 182,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:58(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:9",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:2",
     "cnbc_markets": "ok:2",
+    "nextgov_all": "ok:9",
     "cnbc_tech": "ok:29",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:36,new:1,fail:0",
-    "mix": "agent:108,official_rss:77"
+    "translation": "cached:37,new:0,fail:0",
+    "mix": "agent:106,official_rss:76"
   },
   "items": [
     {
@@ -4641,92 +4641,6 @@
         "Foxconn",
         "Ingrasys"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "6284a5e9ed6e",
-      "published_at_utc": "2026-12-17T11:36:00Z",
-      "published_at_bjt": "2026-12-17 19:36",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美参议院银行委员会威胁强制传唤英伟达董事长与总法律顾问作证",
-      "title_en": "US Senate panel threatens to compel Nvidia board to testify on China chip exports",
-      "translated": true,
-      "summary_zh": "美国参议院银行委员会主席蒂姆·斯科特周四上午表示，若NVDA董事长Harvey Jones与总法律顾问Tim Teter拒绝自愿出席公开听证，委员会将投票“强制”传唤其作证，同时要求负责监管出口管制委员会的三名独立董事（Suzanne Nora Johnson、Stephen Neal、John Dabiri）及商务部出口管制官员Jeffrey Kessler出席。这标志着国会两党对NVDA芯片对华出口合规的审查已从CEO黄仁勋扩展至整个董事会与公司治理层面。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/17/exclusive-us-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "US Senate Banking Committee",
-        "Tim Scott",
-        "Elizabeth Warren",
-        "Nvidia",
-        "Harvey Jones",
-        "Tim Teter",
-        "Jeffrey Kessler"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d65c87986f56",
-      "published_at_utc": "2026-12-17T11:33:00Z",
-      "published_at_bjt": "2026-12-17 19:33",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美参院银行委员会将要求NVDA董事会主席及3名董事就出口管制公开作证",
-      "title_en": "US Senate panel to seek testimony from Nvidia board chair, directors, aide says",
-      "translated": true,
-      "summary_zh": "参议院银行委员会共和党主席Tim Scott与首席民主党人Elizabeth Warren将共同要求NVDA董事会主席Harvey Jones及3名负责出口管制监督的董事出席公开听证，并同时传唤公司总法律顾问Tim Teter与商务部出口管制负责人Jeffrey Kessler。该委员会在推进限制对华技术出口立法中扮演关键角色，此举显示尽管特朗普力挺黄仁勋，国会对NVDA的跨党派审查正从管理层升级至董事会层面。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Tim Scott",
-        "Elizabeth Warren",
-        "Harvey Jones",
-        "Howard Lutnick",
-        "Nvidia",
-        "Tim Teter",
-        "Jeffrey Kessler",
-        "US Senate Banking Committee"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a743bb567c14",
-      "published_at_utc": "2026-12-17T11:12:02Z",
-      "published_at_bjt": "2026-12-17 19:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "比尔基础设施公司在俄克拉荷马州塔尔萨郊外的数据中心封顶",
-      "title_en": "Beale Infrastructure tops out data center outside Tulsa, Oklahoma",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Google set to lease campus",
-      "url": "https://www.datacenterdynamics.com/en/news/beale-infrastructure-tops-out-data-center-outside-tulsa-oklahoma/",
-      "tickers": [
-        "GOOG"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
