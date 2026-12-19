@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T15:35:41Z",
-  "updated_at_bjt": "2026-12-19 23:35",
+  "updated_at_utc": "2026-12-19T16:20:44Z",
+  "updated_at_bjt": "2026-12-20 00:20",
   "window_hours": 48,
-  "total_items": 150,
+  "total_items": 148,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:48(drop:0)",
+    "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
-    "nextgov_all": "ok:8",
-    "cnbc_tech": "ok:25",
     "eia_energy": "ok:1",
+    "nextgov_all": "ok:8",
     "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:25",
     "ecb_press": "ok:2",
+    "dcd_rss": "ok:20",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:31,new:0,fail:0",
-    "mix": "agent:94,official_rss:56"
+    "mix": "agent:93,official_rss:55"
   },
   "items": [
     {
@@ -48,7 +48,7 @@
       "also_reported_by": []
     },
     {
-      "id": "2df3ddcd9c50",
+      "id": "112c85197bc4",
       "published_at_utc": "2026-12-19T13:11:00Z",
       "published_at_bjt": "2026-12-19 21:11",
       "track": "energy_geo",
@@ -3831,27 +3831,6 @@
       "also_reported_by": []
     },
     {
-      "id": "cb65e4620610",
-      "published_at_utc": "2026-12-17T16:20:29Z",
-      "published_at_bjt": "2026-12-18 00:20",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "伊顿推出 NeoCore 中压固态变压器系统",
-      "title_en": "Eaton launches NeoCore medium-voltage solid state transformer system",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Tailored for use in AI data centers",
-      "url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
       "id": "f33b0ffe5a7d",
       "published_at_utc": "2026-12-17T16:00:00Z",
       "published_at_bjt": "2026-12-18 00:00",
@@ -3872,40 +3851,6 @@
         "MU"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "10c4a3d5dbbd",
-      "published_at_utc": "2026-12-17T15:44:00Z",
-      "published_at_bjt": "2026-12-17 23:44",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "费城半导体指数飙涨5.6%领跑美股，英伟达涨8.5%、哈马克释放进一步加息信号",
-      "title_en": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus",
-      "translated": true,
-      "summary_zh": "美东时间周四上午10:02，标普500指数涨2.14%报7,123.53点、纳指大涨2.93%报24,135.65点、道指涨1.16%报48,471.82点，VIX恐慌指数回落2.4点至一周低位；费城半导体指数（.SOX）大涨5.6%创12月3日以来新高，NVDA飙升8.5%有望录得11月23日黄仁勋复职以来最大单日涨幅，META与GOOGL分别涨4.1%和3.5%。宏观面上，美国上周初请失业金人数创逾57年新低，克利夫兰联储主席哈马克周四表态预计未来仍将进一步加息，强化市场对2027年继续紧缩的预期。",
-      "summary_en": "",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus",
-      "tickers": [
-        "NVDA",
-        "META",
-        "GOOGL",
-        "MU",
-        "MRNA",
-        "LEN"
-      ],
-      "entities": [
-        "S&P 500",
-        "Nasdaq Composite",
-        "PHLX Semiconductor Index",
-        "Beth Hammack",
-        "Federal Reserve"
-      ],
       "also_reported_by": []
     }
   ]
