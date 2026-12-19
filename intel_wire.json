@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T09:26:38Z",
-  "updated_at_bjt": "2026-12-19 17:26",
+  "updated_at_utc": "2026-12-19T09:52:53Z",
+  "updated_at_bjt": "2026-12-19 17:52",
   "window_hours": 48,
-  "total_items": 191,
+  "total_items": 187,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:65(drop:0)",
+    "agent_wires": "ok:agent:64(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:2",
     "cnbc_tech": "ok:30",
+    "eia_energy": "ok:2",
     "cnbc_markets": "ok:2",
     "nextgov_all": "ok:9",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
     "translation": "cached:35,new:0,fail:0",
-    "mix": "agent:114,official_rss:77"
+    "mix": "agent:110,official_rss:77"
   },
   "items": [
     {
@@ -4798,118 +4798,6 @@
         "NVDA"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "a741e20914ae",
-      "published_at_utc": "2026-12-17T09:50:00Z",
-      "published_at_bjt": "2026-12-17 17:50",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "贝森特称美国不会向中国出售比NVDA H200更先进的AI芯片，但上限将随新一代产品上移",
-      "title_en": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-      "translated": true,
-      "summary_zh": "美国财政部长贝森特周三表示，美国不会向中国出售比NVDA H200更先进的AI芯片，特朗普已在H200划下“非常明确的红线”，但该上限预计将随NVDA与AMD推出新一代处理器而上移。贝森特称台湾生产全球97%的高价值芯片，特朗普致力于将其中30%至50%的产能迁回美国，TSM周四确认将在得克萨斯州投资226亿美元新建2纳米工厂。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "TSM"
-      ],
-      "entities": [
-        "Scott Bessent",
-        "Nvidia",
-        "Advanced Micro Devices",
-        "TSMC"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a188effa5415",
-      "published_at_utc": "2026-12-17T09:48:00Z",
-      "published_at_bjt": "2026-12-17 17:48",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中东油轮连遭无人机袭击，布伦特原油续涨至87.57美元/桶",
-      "title_en": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-      "translated": true,
-      "summary_zh": "截至格林威治时间08:54，布伦特原油期货上涨1.39美元（+1.6%）至每桶87.57美元，WTI原油期货涨1.37美元（+1.8%）至79.71美元，延续周三约3%的反弹势头。此前无人机袭击了阿联酋富查伊拉附近的3艘油轮（致1名船员受伤）及伊拉克巴士拉港附近的3艘油轮，伊朗革命卫队海军亦宣称霍尔木兹海峡有4艘油轮起火，叠加海湾地区原油出口仅维持在战前80%至90%水平，市场对供应中断的担忧再度升温。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
-      "tickers": [],
-      "entities": [
-        "Strait of Hormuz",
-        "Fujairah",
-        "Basra",
-        "Iran",
-        "Iraq"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "5f1ce88324a1",
-      "published_at_utc": "2026-12-17T09:47:54Z",
-      "published_at_bjt": "2026-12-17 17:47",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美众院民主党领袖启动NVDA新调查，质疑司法部与FBI在芯片走私案中庇护黄仁勋",
-      "title_en": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
-      "translated": true,
-      "summary_zh": "众议院司法委员会首席民主党人Jamie Raskin周三晚致信司法部长Todd Blanche与FBI局长Kash Patel，要求说明为何黄仁勋与NVDA未成为芯片走私调查的主要目标，并要求两部门相关负责人接受笔录访谈、12月30日前答复。此举恰在商务部长Howard Lutnick周四就先进芯片出口管制赴参议院银行委员会作证前夕，且民主党将于1月3日接管两院委员会及传票权，NVDA面临的国会监管压力明显升级。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Jamie Raskin",
-        "Jensen Huang",
-        "Howard Lutnick",
-        "US Department of Justice",
-        "FBI",
-        "Nvidia"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "05ee8afb97c1",
-      "published_at_utc": "2026-12-17T09:31:00Z",
-      "published_at_bjt": "2026-12-17 17:31",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国商务部称中美将努力延长贸易休战，协议将于1月10日到期",
-      "title_en": "China and US will work to extend trade truce, Chinese ministry says",
-      "translated": true,
-      "summary_zh": "中国商务部周四表示，中美将努力延长贸易休战，此时距协议1月10日到期已不足一个月，该协议可避免美国对中国商品的关税升至20%的约定税率以上，并包含北京对包括部分稀土在内的关键矿产的出口管制豁免。双方尚未落实各自削减300亿美元非战略进口商品关税的协议，技术、出口管制与国家安全摩擦仍在持续。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "China Ministry of Commerce",
-        "Donald Trump",
-        "Xi Jinping"
-      ],
       "also_reported_by": []
     }
   ]
