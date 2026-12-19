@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T22:35:06Z",
-  "updated_at_bjt": "2026-12-20 06:35",
-  "total_items": 32,
+  "updated_at_utc": "2026-12-19T23:20:06Z",
+  "updated_at_bjt": "2026-12-20 07:20",
+  "total_items": 28,
   "buckets": {
+    "wire_gemini_2": "ok:15/15",
     "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:5/5",
-    "wire_gemini_2": "ok:19/19"
+    "wire_muse_2": "ok:5/5"
   },
   "items": [
     {
@@ -659,28 +659,6 @@
       "agent_id": "muse_1"
     },
     {
-      "published_at_utc": "2026-12-18T23:00:00Z",
-      "published_at_bjt": "2026-12-19 07:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "US Department of State",
-      "title_zh": "美国国务院依据第13846号行政令制裁伊朗石油与石化贸易网络",
-      "title_en": "Sanctioning Iran's Trade in Petroleum Products and Petrochemical Products",
-      "summary_zh": "美国国务院周五依据第13846号行政令发布声明，作为“经济放逐行动”（Operation Economic Outcast）的一部分，对涉及伊朗石油及石化产品贸易的多方主体实施制裁，包括1家报关行、1家船运代理、2家船舶管理公司、3名个人，并将1艘船只列为冻结资产。此外，美方还就伊朗原产石油与石化产品贸易制裁了8家实体和1名个人，旨在切断伊朗政权的能源资金来源。",
-      "summary_en": "",
-      "url": "https://ir.usembassy.gov/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-      "tickers": [],
-      "entities": [
-        "US Department of State",
-        "Operation Economic Outcast",
-        "Executive Order 13846",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-18T21:52:11Z",
       "published_at_bjt": "2026-12-19 05:52",
       "track": "policy_regulation",
@@ -701,84 +679,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T21:35:00Z",
-      "published_at_bjt": "2026-12-19 05:35",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "也门胡塞武装宣称袭击沙特多处油气与电力设施，吉赞配电站起火",
-      "title_en": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
-      "summary_zh": "与伊朗结盟的也门胡塞武装周五宣称对沙特利雅得、吉赞及东部省的2座炼油厂、2座发电站和1处天然气设施发动袭击，成为伊朗战争的并行战线。沙特主导联军随后证实吉赞地区 Al Madaya 市一座配电站遭空中投射物击中引发变压器起火并导致少量用户短暂断电，目前火势已受控、无人员伤亡且供电恢复；吉赞炼油厂原油加工能力为每日40万桶。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia?ref=latest",
-      "tickers": [],
-      "entities": [
-        "Houthis",
-        "Saudi Arabia",
-        "Jazan refinery",
-        "Yahya Saree"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T21:30:00Z",
-      "published_at_bjt": "2026-12-19 05:30",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美股收盘连涨三日且标普纳指周线转涨，美光跌6.2%拖累芯片股",
-      "title_en": "Stocks close higher for third day but Micron weighs on chip rally",
-      "summary_zh": "周五美股收盘连续第三日走高，标普500指数涨1.46%（+104.73点）报7301.33点，纳指涨1.92%（+468.00点）报24888.18点，道指涨1.23%（+600.84点）报49574.63点，全部11个标普板块收涨；本周标普涨3.33%、纳指涨5.51%、道指涨1.19%，标普与道指录得三周来首周上涨，VIX恐慌指数降至17.39创11月4日以来最低收盘。当日创纪录的“三巫日”约8.3万亿美元股票挂钩期权到期带动美股成交269.9亿股（20日均值202.3亿股），但美光科技（MU）因预警出口管制、中国疲软和数据中心监管而收跌6.2%，令此前两日暴涨15.2%的费城半导体指数（SOX）仅微涨0.1%，英伟达收高、耐克因中国销售下滑跌6.7%。",
-      "summary_en": "",
-      "url": "https://whbl.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
-      "tickers": [
-        "MU",
-        "NVDA",
-        "MSFT",
-        "AAPL",
-        "NKE",
-        "CCL"
-      ],
-      "entities": [
-        "Micron Technology",
-        "Nvidia",
-        "Microsoft",
-        "Apple",
-        "Nike",
-        "Philadelphia Semiconductor Index",
-        "Asym Research"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T21:22:00Z",
-      "published_at_bjt": "2026-12-19 05:22",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "布伦特原油收于90.01美元创逾6%周涨幅，中东油轮遇袭引发供应担忧",
-      "title_en": "Oil set for weekly gain on Middle East tanker attacks",
-      "summary_zh": "周五国际油价收盘持稳，布伦特原油期货结算价涨0.4%（+0.36美元）报90.01美元/桶，本周累涨逾6%；美国WTI原油跌0.32%（-0.26美元）报81.25美元/桶，本周累涨逾5%。尽管伊朗周四袭击至少8艘油轮（其中6艘载有原油），但摩根大通报告称中东原油出口仍达战前水平的110%（伊朗海运出口实质归零），且中国与印度炼厂正因中东不确定性推迟签署2027年年度合同，同时俄罗斯12月上半月炼厂日均加工量徘徊在约330万桶的后苏联时代低位。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/oil-set-weekly-gain-middle-east-tanker-attacks",
-      "tickers": [],
-      "entities": [
-        "Brent Crude",
-        "WTI",
-        "JPMorgan",
-        "Iran",
-        "Iraq",
-        "Russia"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
