@@ -1,24 +1,57 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-18T23:50:37Z",
-  "updated_at_bjt": "2026-12-19 07:50",
+  "updated_at_utc": "2026-12-19T00:05:41Z",
+  "updated_at_bjt": "2026-12-19 08:05",
   "window_hours": 48,
   "total_items": 189,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:85(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
-    "nextgov_all": "ok:10",
     "eia_energy": "ok:2",
     "cnbc_tech": "ok:30",
-    "cnbc_markets": "ok:5",
+    "nextgov_all": "ok:10",
+    "cnbc_markets": "ok:4",
     "ecb_press": "ok:4",
-    "sec_edgar": "ok:sec_31_tickers:3",
-    "translation": "cached:36,new:0,fail:0",
-    "mix": "agent:107,official_rss:82"
+    "dcd_rss": "ok:20",
+    "sec_edgar": "ok:sec_31_tickers:2",
+    "translation": "cached:35,new:0,fail:0",
+    "mix": "agent:109,official_rss:80"
   },
   "items": [
+    {
+      "id": "818ec69c6a7a",
+      "published_at_utc": "2026-12-18T23:27:24Z",
+      "published_at_bjt": "2026-12-19 07:27",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "NVDA董事会称复职黄仁勋前曾咨询美国国家安全官员，参议员要求1月3日前答复17个问题",
+      "title_en": "Nvidia board consulted US national security officials before Huang's return",
+      "translated": true,
+      "summary_zh": "NVDA董事会在12月16日致参议员Cory Booker的信中表示，11月12日至16日部分董事及代表曾与国家情报总监Jay Clayton、财政部长Scott Bessent等高级官员讨论国家与经济安全，副总统JD Vance的国家安全顾问Cliff Sims于11月22日告知董事会，恢复黄仁勋职务不构成国家安全风险，公司次日宣布其复职。Booker指出NVDA的回复未提及特朗普，要求与董事长Harvey Jones会面并在1月3日前答复17个问题，包括官员是否暗示黄仁勋不会承担刑事责任；参议院银行委员会主席Tim Scott周五还要求CIA及司法部、财政部、国务院保存与NVDA、Megaspeed及其子公司有关的记录。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Cory Booker",
+        "Jay Clayton",
+        "Scott Bessent",
+        "Cliff Sims",
+        "Harvey Jones",
+        "Tim Scott",
+        "Megaspeed"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "84b94b8493e6",
       "published_at_utc": "2026-12-18T22:13:40Z",
@@ -63,6 +96,32 @@
       "url": "https://www.nextgov.com/digital-government/2026/12/hhs-claims-over-42-billion-fiscal-2025-medicare-savings/417905/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "58c0876eb74d",
+      "published_at_utc": "2026-12-18T21:52:11Z",
+      "published_at_bjt": "2026-12-19 05:52",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普威胁若韩国不为驻韩美军多付费并消除对美贸易顺差，将撤走驻韩美军",
+      "title_en": "Trump threatens to pull troops from South Korea unless Seoul pays more",
+      "translated": true,
+      "summary_zh": "特朗普周五在与韩国总统李在明会晤前威胁称，除非首尔为驻韩美军支付更多费用并消除对美贸易顺差，否则美国将撤走驻韩美军，他称美国对韩贸易逆差达900亿美元、华盛顿为韩国提供“免费军事”保护，并称驻韩美军有4.5万人，实际人数约为2.85万人。李在明回应称，韩国正按特朗普的要求持续提高国防预算，长期目标是国防开支占GDP的3.5%，并表示韩国将自行保卫国家、双方当天还会再讨论此事。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more-2026-12-18/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Lee Jae Myung",
+        "South Korea",
+        "US troops in South Korea"
+      ],
       "also_reported_by": []
     },
     {
@@ -4765,50 +4824,6 @@
       "tickers": [
         "AMZN",
         "MSFT"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "e09796dda681",
-      "published_at_utc": "2026-12-17T00:01:01Z",
-      "published_at_bjt": "2026-12-17 08:01",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "欧洲主要央行准备效仿美联储年底加息",
-      "title_en": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "0c45e6c0a9f4",
-      "published_at_utc": "2026-12-16T16:00:00Z",
-      "published_at_bjt": "2026-12-17 00:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "SEC EDGAR",
-      "tier": 100,
-      "title_zh": "[SEC 10-K] AVGO（博通）提交年度财报",
-      "title_en": "AVGO (Broadcom) files SEC Form 10-K",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Official SEC EDGAR 10-K filing dated 2026-12-16 for Broadcom (AVGO).",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-      "tickers": [
-        "AVGO"
       ],
       "entities": [],
       "also_reported_by": []
