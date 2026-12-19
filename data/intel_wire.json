@@ -1,24 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T06:05:43Z",
-  "updated_at_bjt": "2026-12-19 14:05",
+  "updated_at_utc": "2026-12-19T06:35:42Z",
+  "updated_at_bjt": "2026-12-19 14:35",
   "window_hours": 48,
-  "total_items": 197,
+  "total_items": 198,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:80(drop:0)",
+    "agent_wires": "ok:agent:75(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:9",
     "eia_energy": "ok:2",
-    "cnbc_tech": "ok:29",
     "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:30",
+    "nextgov_all": "ok:9",
     "ecb_press": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:35,new:0,fail:0",
-    "mix": "agent:121,official_rss:76"
+    "translation": "cached:35,new:1,fail:0",
+    "mix": "agent:121,official_rss:77"
   },
   "items": [
+    {
+      "id": "c2577acbc83a",
+      "published_at_utc": "2026-12-19T06:00:01Z",
+      "published_at_bjt": "2026-12-19 14:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "各国竞相建造小型核反应堆。他们对于谁应该付钱存在分歧",
+      "title_en": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "e9e4759f0b2b",
       "published_at_utc": "2026-12-19T03:40:00Z",
@@ -2570,7 +2591,7 @@
       "also_reported_by": []
     },
     {
-      "id": "292b33e9b340",
+      "id": "9dce3278d496",
       "published_at_utc": "2026-12-18T05:13:00Z",
       "published_at_bjt": "2026-12-18 13:13",
       "track": "macro_cb",
