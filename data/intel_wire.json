@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T10:50:43Z",
-  "updated_at_bjt": "2026-12-20 18:50",
+  "updated_at_utc": "2026-12-20T11:05:40Z",
+  "updated_at_bjt": "2026-12-20 19:05",
   "window_hours": 48,
-  "total_items": 96,
+  "total_items": 93,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:17(drop:0)",
-    "fed_press": "err:HTTPError",
-    "eia_energy": "ok:1",
-    "nextgov_all": "ok:4",
+    "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:16",
+    "nextgov_all": "ok:4",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:58,official_rss:38"
+    "mix": "agent:55,official_rss:38"
   },
   "items": [
     {
@@ -51,9 +51,7 @@
         "Xi Jinping",
         "gallium"
       ],
-      "also_reported_by": [
-        "Reuters"
-      ]
+      "also_reported_by": []
     },
     {
       "id": "ade27944648b",
@@ -2409,99 +2407,6 @@
         "Megaspeed",
         "Bureau of Industry and Security",
         "US Justice Department"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "52dd98f6f73e",
-      "published_at_utc": "2026-12-18T11:03:00Z",
-      "published_at_bjt": "2026-12-18 19:03",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国年底回购利率定价4.34%压力可控，但41.1万亿美元债务上限将于明年2月逼近",
-      "title_en": "US funding markets face modest year-end stress, but debt ceiling risks loom",
-      "translated": true,
-      "summary_zh": "12月18日路透社报道称，市场将12月31日至1月2日跨年回购利率定价在约4.34%（高于美联储4.0%—4.25%目标区间9个基点），但受美联储重启100亿美元准备金管理购债（RMP）、四季度国库券净增降至3170亿美元（前季4090亿美元）及常备回购工具（SRP）缓冲，年底流动性冲击预计可控。不过分析师警告，美国政府将于2027年2月触及41.1万亿美元债务上限，巴克莱预计明年一季度未计入美联储购债前的国债净发行约5000亿美元，短期利率波动风险仍存。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/18/us-funding-markets-face-modest-year-end-stress-but-debt-ceiling-risks-loom/",
-      "tickers": [
-        "US10Y",
-        "SOFR",
-        "DXY"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "U.S. Treasury",
-        "Barclays",
-        "Deutsche Bank",
-        "JPMorgan"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "74431e90be99",
-      "published_at_utc": "2026-12-18T11:00:01Z",
-      "published_at_bjt": "2026-12-18 19:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "CBI调查：英国制造业产出预期由+1骤降至-8，售价预期升至5月以来最高",
-      "title_en": "UK manufacturers expect output to fall, prices to rise, CBI says",
-      "translated": true,
-      "summary_zh": "英国工业联合会（CBI）周五公布的调查显示，英国制造业工业订单差值由11月的-12微降至-15，接近长期均值，但未来三个月产出预期由+1大幅降至-8，制造商预计订单减少、产出下滑。企业售价预期同时跃升至5月以来最高且远高于均值，该调查于11月24日至12月11日进行、共236家制造企业参与，将成为英国央行判断英国通胀压力的重要参考。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/uk/uk-manufacturers-expect-output-fall-prices-rise-cbi-says-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Confederation of British Industry",
-        "Bank of England"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "49a4ae8e613c",
-      "published_at_utc": "2026-12-18T10:53:00Z",
-      "published_at_bjt": "2026-12-18 18:53",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美股期货盘前微跌、芯片股涨势暂歇：美光跌5.4%，今日迎来季度“三巫日”期权到期",
-      "title_en": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
-      "translated": true,
-      "summary_zh": "继周四费城半导体指数大涨8.6%、纳指飙升4%后，12月18日美股盘前道指、标普500和纳斯达克100期货（05:26 ET）分别小跌0.03%、0.23%和0.51%，且今日叠加股指期货与期权季度“三巫日”到期，日内波动或加剧。美光科技因预警出口管制与需求转弱盘前跌5.4%，AMD跌2.1%、英特尔跌2.8%、博通跌1%；耐克因二季度营收不及预期且在华销售额创有记录以来最大跌幅盘前跌3%，巨头中微软涨1.1%、苹果涨0.4%、Alphabet跌0.6%。",
-      "summary_en": "",
-      "url": "https://www.streetinsider.com/Reuters/US+stock+futures+dip+as+chip+rally+pauses%3B+Micron%2C+Nike+slide+after+results/27493053.html",
-      "tickers": [
-        "MU",
-        "AMD",
-        "INTC",
-        "AVGO",
-        "MSFT",
-        "AAPL",
-        "GOOGL",
-        "NKE",
-        "SOX"
-      ],
-      "entities": [
-        "Micron Technology",
-        "Nike",
-        "AMD",
-        "Broadcom",
-        "Intel",
-        "Senate Banking Committee"
       ],
       "also_reported_by": []
     }
