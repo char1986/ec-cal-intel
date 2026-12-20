@@ -1,14 +1,36 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T06:20:06Z",
-  "updated_at_bjt": "2026-12-20 14:20",
-  "total_items": 12,
+  "updated_at_utc": "2026-12-20T07:50:06Z",
+  "updated_at_bjt": "2026-12-20 15:50",
+  "total_items": 13,
   "buckets": {
-    "wire_gemini_2": "ok:7/7",
+    "wire_gemini_2": "ok:8/8",
     "wire_muse_1": "ok:3/3",
     "wire_muse_2": "ok:2/2"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-20T06:18:00Z",
+      "published_at_bjt": "2026-12-20 14:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Bloomberg / The Business Times",
+      "title_zh": "中国11月广义财政支出同比收缩4.2%，年度预算执行进度不足79%创疫情以来最慢",
+      "title_en": "China returns to fiscal austerity with growth goal in reach",
+      "summary_zh": "据彭博社基于中国财政部数据测算，中国11月广义财政支出继10月增长4.7%后再度同比下降4.2%，前11个月累计广义支出同比收缩超3%，年度预算执行进度不足79%（创疫情以来最慢），土地出让收入同比跌22.5%至近2.3万亿元。高盛经济学家指出，因2026年4.5%—5%的增长目标基本稳操胜券，部分四季度筹集资金可能留待2027年一季度释放，而中央财办副主任韩文秀重申2027年将实施更积极财政政策并严控地方隐性债务。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/china-returns-fiscal-austerity-growth-goal-reach",
+      "tickers": [],
+      "entities": [
+        "China Ministry of Finance",
+        "Han Wenxiu",
+        "Goldman Sachs",
+        "Bloomberg"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-20T02:00:00Z",
       "published_at_bjt": "2026-12-20 10:00",
