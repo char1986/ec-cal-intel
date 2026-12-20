@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T05:05:37Z",
-  "updated_at_bjt": "2026-12-20 13:05",
+  "updated_at_utc": "2026-12-20T06:20:41Z",
+  "updated_at_bjt": "2026-12-20 14:20",
   "window_hours": 48,
-  "total_items": 113,
+  "total_items": 109,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:13(drop:0)",
+    "agent_wires": "ok:agent:12(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "nextgov_all": "ok:4",
-    "cnbc_markets": "ok:0",
     "eia_energy": "ok:1",
+    "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:17",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:23,new:0,fail:0",
-    "mix": "agent:72,official_rss:41"
+    "mix": "agent:68,official_rss:41"
   },
   "items": [
     {
@@ -2810,140 +2810,6 @@
         "Bank of Japan",
         "Kazuo Ueda",
         "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "3951f59f198f",
-      "published_at_utc": "2026-12-18T06:08:00Z",
-      "published_at_bjt": "2026-12-18 14:08",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透独家：华为2027年AI芯片出货目标翻倍至超200万颗，但HBM短缺与中芯良率掣肘",
-      "title_en": "Huawei targets over two million AI chips in 2027 but memory shortage threatens goal",
-      "translated": true,
-      "summary_zh": "三名知情人士向路透社透露，华为已向供应商给出2027年AI芯片出货量超200万颗的规划目标，较2026年昇腾芯片超100万颗的出货量翻倍，趁英伟达因合规调查暂停对华部分AI芯片出货之机抢占市场。但受美国HBM出口管制及本土产能限制，华为已要求部分客户自备高带宽内存；摩根士丹利估算中芯国际约400平方毫米AI芯片良率逾40%、长鑫存储HBM3E良率约40%，本土HBM3E产能2027年仅够支撑约80万颗AI加速器。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "MU"
-      ],
-      "entities": [
-        "Huawei",
-        "Nvidia",
-        "SMIC",
-        "CXMT",
-        "TSMC",
-        "Morgan Stanley",
-        "Megaspeed",
-        "Eric Xu",
-        "Huawei Technologies"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "36825b254598",
-      "published_at_utc": "2026-12-18T05:45:19Z",
-      "published_at_bjt": "2026-12-18 13:45",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "JPMorgan与Bank of America参与融资日本支持的210亿美元美国芯片项目",
-      "title_en": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
-      "translated": true,
-      "summary_zh": "日本国际协力银行（JBIC）周五表示，JPMorgan Chase与Bank of America将与JBIC共同为纽约州两座半导体工厂项目融资，项目总价值最高210亿美元、由GlobalFoundries运营，属于日本以5500亿美元对美投资换取美国下调对日关税的承诺一部分。首轮融资总额4.12亿美元，其中JBIC出资三分之一、两家美国银行出资其余部分且由日本贸易保险（NEXI）担保，美国贷款机构的参与有助于缓解日本三大行因长期美元融资成本高而不愿出资造成的资金约束。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/jpmorgan-bofa-help-finance-21-billion-japan-backed-us-chip-project-2026-12-18/",
-      "tickers": [
-        "GFS",
-        "JPM",
-        "BAC"
-      ],
-      "entities": [
-        "JPMorgan Chase",
-        "Bank of America",
-        "JBIC",
-        "GlobalFoundries",
-        "Japan Bank for International Cooperation",
-        "Nippon Export and Investment Insurance"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9a4d1959e0bc",
-      "published_at_utc": "2026-12-18T05:19:00Z",
-      "published_at_bjt": "2026-12-18 13:19",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透调查：受美联储加息掣肘，中国LPR下周一料连续第19个月按兵不动，中美利差扩至350bp",
-      "title_en": "China seen holding lending rates for 19th month as Fed tightening looms",
-      "translated": true,
-      "summary_zh": "路透社调查的所有26家机构一致预计，中国人民银行下周一将连续第19个月维持1年期LPR在3.00%、5年期以上LPR在3.50%不变。在银行净息差偏低且美联储本月已加息并暗示2027年至少再加息两次的背景下，中美10年期国债利差周五走阔至350个基点（逼近9月361个基点的纪录高位），外部紧缩制约国内进一步降息空间。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/18/china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms/",
-      "tickers": [
-        "USDCNY",
-        "US10Y",
-        "CN10Y"
-      ],
-      "entities": [
-        "People's Bank of China",
-        "Federal Reserve",
-        "ING"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9dce3278d496",
-      "published_at_utc": "2026-12-18T05:13:00Z",
-      "published_at_bjt": "2026-12-18 13:13",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "亚股随美股科技反弹走高但纳指期货跌0.9%，10年期美债逼近5%关口、美元指数报105.97",
-      "title_en": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
-      "translated": true,
-      "summary_zh": "受隔夜美股科技反弹带动，12月18日MSCI亚太指数涨0.6%、日经225涨1.2%、韩国KOSPI涨0.2%，但美光盘后跌约7%并拖累纳斯达克期货跌0.9%。汇债商品方面，日元报161.17仍面临连续第四周下跌及干预风险，欧元报1.0734料连跌九周，美元指数报105.97（全年有望涨约8%），10年期美债收益率升1.2个基点至4.983%，布伦特原油报89.57美元/桶（年内涨47%）。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-      "tickers": [
-        "USDJPY",
-        "DXY",
-        "US10Y",
-        "EURUSD",
-        "N225",
-        "KOSPI",
-        "MU",
-        "BRENT"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Federal Reserve",
-        "Micron Technology",
-        "ECB",
-        "Bank of England",
-        "Micron",
-        "Kazuo Ueda"
       ],
       "also_reported_by": []
     }
