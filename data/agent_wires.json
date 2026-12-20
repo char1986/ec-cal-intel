@@ -1,14 +1,38 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T15:05:11Z",
-  "updated_at_bjt": "2026-12-20 23:05",
-  "total_items": 18,
+  "updated_at_utc": "2026-12-20T15:35:06Z",
+  "updated_at_bjt": "2026-12-20 23:35",
+  "total_items": 19,
   "buckets": {
+    "wire_muse_1": "ok:2/2",
     "wire_muse_2": "ok:6/6",
-    "wire_gemini_2": "ok:11/11",
-    "wire_muse_1": "ok:1/1"
+    "wire_gemini_2": "ok:11/11"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-20T15:02:40Z",
+      "published_at_bjt": "2026-12-20 23:02",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "伊拉克巴士拉港船对船装载区2艘油轮遭无人机袭击，UKMTO称一艘油轮在Al Faw以南22.5海里受损",
+      "title_en": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+      "summary_zh": "安全与港口消息人士周日表示，伊拉克巴士拉港船对船装载区2艘油轮遭无人机袭击，伊拉克武装部队总司令媒体办公室称一架不明无人机击中马绍尔群岛籍油轮SHT2的烟囱并使其坠海，碎片落到附近锚泊的巴拿马籍油轮OPHELIA1上，无人员伤亡报告。英国海事贸易行动办公室（UKMTO）同日称，一艘油轮在伊拉克Al Faw以南22.5海里遭不明投射物击中并受损、已发出求救信号，尚不清楚是否为SHT2事件，巴士拉原油装载与波斯湾北部航运的保险及出口中断风险因此进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/",
+      "tickers": [],
+      "entities": [
+        "SHT2",
+        "OPHELIA1",
+        "UKMTO",
+        "Basra",
+        "Al Faw",
+        "Iraq"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-20T14:30:00Z",
       "published_at_bjt": "2026-12-20 22:30",
