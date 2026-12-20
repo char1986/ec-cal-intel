@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T07:50:46Z",
-  "updated_at_bjt": "2026-12-20 15:50",
+  "updated_at_utc": "2026-12-20T08:35:47Z",
+  "updated_at_bjt": "2026-12-20 16:35",
   "window_hours": 48,
-  "total_items": 103,
+  "total_items": 101,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:13(drop:0)",
-    "dcd_rss": "ok:20",
+    "agent_wires": "ok:agent:12(drop:0)",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
-    "cnbc_tech": "ok:17",
     "cnbc_markets": "ok:0",
-    "ecb_press": "ok:2",
     "nextgov_all": "ok:4",
+    "cnbc_tech": "ok:17",
+    "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:23,new:0,fail:0",
-    "mix": "agent:62,official_rss:41"
+    "mix": "agent:60,official_rss:41"
   },
   "items": [
     {
@@ -2601,62 +2601,6 @@
       "also_reported_by": [
         "ECB"
       ]
-    },
-    {
-      "id": "d8573cc7786c",
-      "published_at_utc": "2026-12-18T08:27:00Z",
-      "published_at_bjt": "2026-12-18 16:27",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "欧股开盘稳中有升：STOXX 600涨0.17%，美光财报拖累纳指期货跌0.7%及欧股半导体承压",
-      "title_en": "European shares steady as investors digest ECB decision; Novo Nordisk gains",
-      "translated": true,
-      "summary_zh": "在消化欧洲央行前一日加息25个基点并上调2027年通胀预测的决定后，泛欧STOXX 600指数于12月18日08:06 GMT微涨0.17%至637.61点，诺和诺德受FDA批准新一代减重药带动涨3.4%，领涨医疗保健板块（+0.6%）。但科技反弹动能减弱，受美光科技业绩指引不及市场高预期影响，纳斯达克期货跌0.7%，欧股科技板块小跌0.1%，半导体材料商Soitec跌2%垫底。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/18/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains/",
-      "tickers": [
-        "STOXX",
-        "MU",
-        "NVO",
-        "SOIT"
-      ],
-      "entities": [
-        "ECB",
-        "Novo Nordisk",
-        "FDA",
-        "Micron Technology",
-        "Soitec"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "caf1e360ec32",
-      "published_at_utc": "2026-12-18T07:57:07Z",
-      "published_at_bjt": "2026-12-18 15:57",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "德国11月生产者价格同比涨8.5%超预期，为2023年2月以来最快",
-      "title_en": "German producer prices rise at fastest pace in over three years in November",
-      "translated": true,
-      "summary_zh": "德国联邦统计局周五公布，11月生产者价格同比上涨8.5%，高于路透调查预期的8.0%，并从10月的8.1%进一步加速，为2023年2月以来最快增速，主因是中东冲突推高能源价格。能源价格同比大涨19.5%、石油产品价格跳涨45.9%，剔除能源后生产者价格同比仍涨3.8%（10月为3.6%），显示出厂端通胀压力仍在向下游传导，支撑ECB昨日加息后保留进一步紧缩的选项。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/german-producer-prices-rise-fastest-pace-over-three-years-november-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Destatis",
-        "European Central Bank"
-      ],
-      "also_reported_by": []
     }
   ]
 }
