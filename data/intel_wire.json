@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T01:20:40Z",
-  "updated_at_bjt": "2026-12-20 09:20",
+  "updated_at_utc": "2026-12-20T01:35:41Z",
+  "updated_at_bjt": "2026-12-20 09:35",
   "window_hours": 48,
-  "total_items": 119,
+  "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:19(drop:0)",
+    "agent_wires": "ok:agent:18(drop:0)",
     "fed_press": "ok:0",
+    "nextgov_all": "ok:4",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
     "cnbc_tech": "ok:17",
-    "nextgov_all": "ok:4",
     "cnbc_markets": "ok:1",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:78,official_rss:41"
+    "mix": "agent:77,official_rss:41"
   },
   "items": [
     {
@@ -3081,36 +3081,6 @@
         "Strait of Hormuz",
         "IEA",
         "OPEC"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7202de137de8",
-      "published_at_utc": "2026-12-18T01:26:00Z",
-      "published_at_bjt": "2026-12-18 09:26",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美光电话会预警出口管制与消费电子疲弱拖累需求，盘后跌幅扩大至逾6%",
-      "title_en": "Micron flags chip demand pressure from export controls, China weakness",
-      "translated": true,
-      "summary_zh": "美光科技（MU）CEO桑杰·梅赫罗特拉在业绩电话会上警告称，出口管制许可、数据中心监管与融资限制以及中国消费市场疲弱，预计将使2027至2028年行业整体潜在市场规模（TAM）承压“个位数百分比”；公司并预计2026年智能手机出货量将大幅下滑且PC出货同步下降（对NAND冲击大于紧缺的DRAM），消费端复苏需待2027年下半年。受Q2指引中值暗示环比增速由Q1的约17%放缓至约7%影响，MU盘后股价跌幅扩大至逾6%（公司同时披露自12月9日启动回购以来本季已回购约190亿美元）。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/business/micron-flags-pressure-on-chip-demand-from-export-controls-china-weakness?ref=latest-headlines",
-      "tickers": [
-        "MU",
-        "AAPL"
-      ],
-      "entities": [
-        "Micron Technology",
-        "Sanjay Mehrotra",
-        "Manish Bhatia",
-        "LSEG",
-        "Third Bridge"
       ],
       "also_reported_by": []
     }
