@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T03:20:41Z",
-  "updated_at_bjt": "2026-12-20 11:20",
+  "updated_at_utc": "2026-12-20T03:35:43Z",
+  "updated_at_bjt": "2026-12-20 11:35",
   "window_hours": 48,
-  "total_items": 114,
+  "total_items": 113,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:16(drop:0)",
+    "agent_wires": "ok:agent:15(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
-    "nextgov_all": "ok:4",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:17",
     "ecb_press": "ok:2",
+    "nextgov_all": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:73,official_rss:41"
+    "mix": "agent:72,official_rss:41"
   },
   "items": [
     {
@@ -2945,33 +2945,6 @@
       "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "1930dd9aaabf",
-      "published_at_utc": "2026-12-18T03:34:41Z",
-      "published_at_bjt": "2026-12-18 11:34",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "高盛称中东冲突解决前航运成本将维持高位，2027年布伦特-WTI价差料平均7美元",
-      "title_en": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
-      "translated": true,
-      "summary_zh": "高盛周五表示，受船对船转运、伊朗油轮船队遭封锁及霍尔木兹海峡航行风险持续影响，航运成本在中东冲突解决前料维持高位，美国墨西哥湾至欧洲的原油运费2027年虽将回落但仍高于历史均值、上半年尤甚。高盛新模型预计2027年布伦特-WTI Cushing价差平均为每桶7美元，海湾原油出口11月仍高于战前水平的80%，而伊朗周四袭击至少8艘油轮为2月开战以来单日最多，油价本周料上涨约5%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-2026-12-18/",
-      "tickers": [
-        "GS"
-      ],
-      "entities": [
-        "Goldman Sachs",
-        "Iran",
-        "Strait of Hormuz"
-      ],
       "also_reported_by": []
     }
   ]
