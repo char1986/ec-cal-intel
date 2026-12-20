@@ -1,14 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T14:05:10Z",
-  "updated_at_bjt": "2026-12-20 22:05",
-  "total_items": 15,
+  "updated_at_utc": "2026-12-20T15:05:11Z",
+  "updated_at_bjt": "2026-12-20 23:05",
+  "total_items": 18,
   "buckets": {
-    "wire_muse_1": "ok:1/1",
-    "wire_muse_2": "ok:4/4",
-    "wire_gemini_2": "ok:10/10"
+    "wire_muse_2": "ok:6/6",
+    "wire_gemini_2": "ok:11/11",
+    "wire_muse_1": "ok:1/1"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-20T14:30:00Z",
+      "published_at_bjt": "2026-12-20 22:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters / The Straits Times",
+      "title_zh": "乌克兰称发动逾20次打击致克里米亚大桥铁路线受损，交通已全面中断",
+      "title_en": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+      "summary_zh": "据路透社周日报道，乌克兰总参谋部宣布发动多阶段行动，对连接俄罗斯本土与克里米亚的刻赤大桥（克里米亚大桥）铁路段实施了超过20次打击，造成桥拱、桥墩、结构接头及轨道受损，叠加此前公路段被毁，通往克里米亚的所有交通联络已全面中断。俄方尚未就此公开置评；双方在美方主导的和谈进展寥寥之际持续升级对彼此关键基础设施的打击，黑海地区地缘风险溢价进一步承压。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says",
+      "tickers": [],
+      "entities": [
+        "Crimean Bridge",
+        "Ukraine General Staff",
+        "Yevhenii Khmara",
+        "Russia",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-20T14:27:37Z",
+      "published_at_bjt": "2026-12-20 22:27",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "乌克兰称新一轮打击令克里米亚大桥运输完全中断，铁路部分遭逾20次打击",
+      "title_en": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+      "summary_zh": "乌克兰总参谋部称，乌军多阶段行动对连接俄罗斯与克里米亚的克里米亚大桥铁路部分实施逾20次打击，损坏桥拱、支撑柱、结构接头和轨道，目前通往克里米亚的全部运输联系已完全中断。此前乌军上月袭击已摧毁该桥公路部分，铁路再遭重创将进一步挤压俄军后勤补给，俄罗斯尚未就周日袭击公开置评。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
+      "tickers": [],
+      "entities": [
+        "Ukraine",
+        "Russia",
+        "Crimean Bridge",
+        "Kerch Bridge",
+        "Yevhenii Khmara"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-20T14:13:00Z",
+      "published_at_bjt": "2026-12-20 22:13",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "Alphabet首次欧盟国别税务披露：爱尔兰以外欧盟所得税仅3.62亿美元，欧洲销售约1000亿美元",
+      "title_en": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+      "summary_zh": "Alphabet在欧盟新规要求的首次公开国别税务申报中披露，2025年在爱尔兰以外欧盟地区缴纳所得税仅3.62亿美元，同期欧洲销售约1000亿美元，且该地区利润仅12亿美元。公司经爱尔兰子公司渠道销售欧洲业务，在爱尔兰报告利润62亿美元并缴税11亿美元，披露凸显欧盟打击利润转移逾十年后大型科技公司税负分布仍高度集中。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/media-telecom/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100-billion-european-2026-12-20/",
+      "tickers": [
+        "GOOGL"
+      ],
+      "entities": [
+        "Alphabet",
+        "Google",
+        "European Union",
+        "Ireland"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-20T12:03:22Z",
       "published_at_bjt": "2026-12-20 20:03",
