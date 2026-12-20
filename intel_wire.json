@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T03:35:43Z",
-  "updated_at_bjt": "2026-12-20 11:35",
+  "updated_at_utc": "2026-12-20T05:05:37Z",
+  "updated_at_bjt": "2026-12-20 13:05",
   "window_hours": 48,
   "total_items": 113,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:15(drop:0)",
+    "agent_wires": "ok:agent:13(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
+    "nextgov_all": "ok:4",
+    "cnbc_markets": "ok:0",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:17",
     "ecb_press": "ok:2",
-    "nextgov_all": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:22,new:0,fail:0",
+    "translation": "cached:23,new:0,fail:0",
     "mix": "agent:72,official_rss:41"
   },
   "items": [
@@ -1969,6 +1969,27 @@
       "also_reported_by": []
     },
     {
+      "id": "cb3aca4ccdae",
+      "published_at_utc": "2026-12-18T12:36:59Z",
+      "published_at_bjt": "2026-12-18 20:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "当 AI 改变工作时，管理者如何指导他们的团队",
+      "title_en": "How managers can coach their teams as AI changes the job",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "39daf2bf3088",
       "published_at_utc": "2026-12-18T12:21:48Z",
       "published_at_bjt": "2026-12-18 20:21",
@@ -2924,27 +2945,6 @@
         "Micron",
         "Kazuo Ueda"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "cb3aca4ccdae",
-      "published_at_utc": "2026-12-18T05:01:01Z",
-      "published_at_bjt": "2026-12-18 13:01",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "当 AI 改变工作时，管理者如何指导他们的团队",
-      "title_en": "How managers can coach their teams as AI changes the job",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
