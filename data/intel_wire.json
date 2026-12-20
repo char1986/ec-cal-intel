@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T01:35:41Z",
-  "updated_at_bjt": "2026-12-20 09:35",
+  "updated_at_utc": "2026-12-20T02:05:42Z",
+  "updated_at_bjt": "2026-12-20 10:05",
   "window_hours": 48,
   "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:18(drop:0)",
+    "agent_wires": "ok:agent:16(drop:0)",
     "fed_press": "ok:0",
     "nextgov_all": "ok:4",
     "dcd_rss": "ok:20",
