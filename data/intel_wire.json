@@ -1,24 +1,75 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T08:38:54Z",
-  "updated_at_bjt": "2026-12-20 16:38",
+  "updated_at_utc": "2026-12-20T09:05:45Z",
+  "updated_at_bjt": "2026-12-20 17:05",
   "window_hours": 48,
-  "total_items": 101,
+  "total_items": 102,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:12(drop:0)",
+    "agent_wires": "ok:agent:14(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:4",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
+    "dcd_rss": "ok:20",
     "cnbc_markets": "ok:0",
-    "ecb_press": "ok:2",
     "cnbc_tech": "ok:17",
+    "nextgov_all": "ok:4",
+    "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:23,new:0,fail:0",
-    "mix": "agent:60,official_rss:41"
+    "mix": "agent:61,official_rss:41"
   },
   "items": [
+    {
+      "id": "97767795f30f",
+      "published_at_utc": "2026-12-20T08:50:44Z",
+      "published_at_bjt": "2026-12-20 16:50",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊朗议会批准Hamid Bovard出任石油部长，称逾80%受损产能48小时内恢复",
+      "title_en": "Iran's parliament approves Hamid Bovard as oil minister",
+      "translated": true,
+      "summary_zh": "伊朗议会周日批准Hamid Bovard出任石油部长，他自10月前任辞职后一直代理该职，此前曾任伊朗国家石油公司首席执行官。Bovard称，伊朗因与美国战争损失的生产能力中超过80%将在未来48小时内恢复；总统Masoud Pezeshkian表示，德黑兰正规划在国内炼油并寻找替代出口路径，以应对美国海军封锁对海运出口的限制。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/irans-parliament-approves-hamid-bovard-oil-minister-2026-12-20/",
+      "tickers": [],
+      "entities": [
+        "Hamid Bovard",
+        "National Iranian Oil Company",
+        "Masoud Pezeshkian",
+        "Iran"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f876f6ceefb5",
+      "published_at_utc": "2026-12-20T08:49:00Z",
+      "published_at_bjt": "2026-12-20 16:49",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国参议院阻挡国防授权法案推进，同时批准延长FISA监控授权",
+      "title_en": "US Senate blocks defense policy bill; approves FISA renewal",
+      "translated": true,
+      "summary_zh": "美国参议院周日以56票对42票拒绝推进下一年度国防政策法案（NDAA），距推进所需的60票还差4票，共和党领导层赶在民主党1月3日接管国会前通过该法案的努力受挫。参议院同时批准延长FISA监控授权，但NDAA年内是否会再次尝试表决仍不明确。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/",
+      "tickers": [],
+      "entities": [
+        "US Senate",
+        "National Defense Authorization Act",
+        "FISA"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "e6a9e208bf07",
       "published_at_utc": "2026-12-20T06:18:00Z",
@@ -2576,31 +2627,6 @@
         "Bundesbank"
       ],
       "also_reported_by": []
-    },
-    {
-      "id": "b5cb944ee28f",
-      "published_at_utc": "2026-12-18T09:00:00Z",
-      "published_at_bjt": "2026-12-18 17:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "European Central Bank",
-      "tier": 100,
-      "title_zh": "ECB工资追踪指标显示2027年协商工资涨2.7%，高于2026年的2.3%",
-      "title_en": "ECB wage tracker at 2.7% in 2027",
-      "translated": true,
-      "summary_zh": "欧洲央行周五更新工资追踪指标，2027年协商工资增速为2.7%、高于2026年的2.3%，主要因2024年一次性支付的基数效应消退，剔除一次性支付后2027年为2.8%，显示工资压力大体稳定。与11月发布相比，2027年一季度指标上修0.1个百分点、三季度上修0.3个百分点，反映上月新签协议的影响，在ECB昨日年内第三次加息后，这组数据是观察能源冲击是否引发工资—价格二轮效应的关键标尺。",
-      "summary_en": "",
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "tickers": [],
-      "entities": [
-        "European Central Bank"
-      ],
-      "also_reported_by": [
-        "ECB"
-      ]
     }
   ]
 }
