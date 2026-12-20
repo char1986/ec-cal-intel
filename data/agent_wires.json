@@ -1,14 +1,57 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T11:05:09Z",
-  "updated_at_bjt": "2026-12-20 19:05",
-  "total_items": 17,
+  "updated_at_utc": "2026-12-20T11:50:06Z",
+  "updated_at_bjt": "2026-12-20 19:50",
+  "total_items": 18,
   "buckets": {
+    "wire_gemini_2": "ok:11/11",
     "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:10/10",
     "wire_muse_2": "ok:4/4"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-20T11:16:00Z",
+      "published_at_bjt": "2026-12-20 19:16",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Bloomberg / The Business Times",
+      "title_zh": "印度央行会议纪要显示5比1票前置加息50基点至6%，严防通胀失锚",
+      "title_en": "India's RBI front-loads hikes to cool prices, minutes show",
+      "summary_zh": "彭博社周日解读印度央行12月18日公布的12月2日至4日货币政策会议纪要称，委员会以5比1投票决定将基准回购利率前置上调50个基点至6%并维持“审慎收紧”立场，因整体通胀已突破6%容忍上限、核心通胀由年初3.7%升至10月的4.5%。行长Sanjay Malhotra称未来路径无预设将依赖数据决策，IDFC First Bank经济学家预计印度央行将在2027年2月再加息25个基点。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/companies-markets/indias-rbi-front-loads-hikes-cool-prices-minutes-show",
+      "tickers": [],
+      "entities": [
+        "Reserve Bank of India",
+        "Sanjay Malhotra",
+        "IDFC First Bank",
+        "Bloomberg"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-20T10:36:00Z",
+      "published_at_bjt": "2026-12-20 18:36",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "中国今年自俄罗斯进口铜精矿同比激增75.6%，11月精炼铜总进口量创14个月新高",
+      "title_en": "China taps more copper concentrate from Russia even as total imports fall",
+      "summary_zh": "路透社援引数据报道，尽管中国铜精矿总进口量下滑，但今年以来中国自俄罗斯进口铜精矿同比飙升75.6%，1—11月自俄精炼铜进口也同比增长4%，因俄货较同类品级每吨便宜逾十美元。受国内逼空与套利窗口推动，中国11月精炼铜总进口量攀升至322,090吨的14个月高点，环比增长26.2%、同比增长19.7%。",
+      "summary_en": "",
+      "url": "https://english.aawsat.com/business/5354799-china-taps-more-copper-concentrate-russia-even-total-imports-fall",
+      "tickers": [],
+      "entities": [
+        "China Customs",
+        "Russia Copper",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-20T09:25:15Z",
       "published_at_bjt": "2026-12-20 17:25",
@@ -381,30 +424,6 @@
         "Houthis",
         "Saudi Arabia",
         "Jazan"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T10:45:00Z",
-      "published_at_bjt": "2026-12-19 18:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "SEC / Reuters",
-      "title_zh": "伯克希尔·哈撒韦披露12月16日至18日买入约382万股达美航空",
-      "title_en": "Berkshire Hathaway Buys About 3.82 Million Delta Air Lines Shares Between Dec 16-18 At Prices Ranging $79.4-$81.97/Share - SEC Filing",
-      "summary_zh": "据路透社援引 SEC 监管文件报道，伯克希尔·哈撒韦（BRK.B）在12月16日至18日期间以每股79.40至81.97美元的价格买入约382万股达美航空（DAL）股票，按成交价格区间估算涉资约3.03亿至3.13亿美元。该笔增持发生在高油价与中东地缘紧张持续背景下，凸显大型价值机构对北美航空板块龙头估值的配置动向。",
-      "summary_en": "",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U05L:0-berkshire-hathaway-buys-about-3-82-million-delta-air-lines-shares-between-dec-16-18-at-prices-ranging-79-4-81-97-share-sec-filing/",
-      "tickers": [
-        "BRK.B",
-        "DAL"
-      ],
-      "entities": [
-        "Berkshire Hathaway",
-        "Delta Air Lines",
-        "SEC"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
