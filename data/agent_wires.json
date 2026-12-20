@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T21:05:06Z",
-  "updated_at_bjt": "2026-12-21 05:05",
+  "updated_at_utc": "2026-12-20T22:35:06Z",
+  "updated_at_bjt": "2026-12-21 06:35",
   "total_items": 23,
   "buckets": {
+    "wire_muse_1": "ok:2/2",
     "wire_muse_2": "ok:7/7",
-    "wire_gemini_2": "ok:14/14",
-    "wire_muse_1": "ok:2/2"
+    "wire_gemini_2": "ok:14/14"
   },
   "items": [
     {
@@ -59,6 +59,33 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-20T17:26:05Z",
+      "published_at_bjt": "2026-12-21 01:26",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Bloomberg Government",
+      "title_zh": "美国参议院一致通过AI芯片出口管制一揽子法案，众议院周一表决，NVDA与ASML首当其冲",
+      "title_en": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
+      "summary_zh": "美国参议院周日凌晨以一致同意方式通过新的出口管制立法，将AI Overwatch Act、Chip Security Act与Match Act版本打包，旨在限制中国获取先进AI芯片与芯片制造设备，协商文本尚未公布、众议院定于周一审议。该法案源于NVDA先进芯片被指流入中国的争议，若众议院通过并成法，国会将直接介入先进芯片出口许可、企业须强化芯片追踪防走私，盟友也被要求收紧包括ASML浸没式DUV光刻机在内的设备对华销售，NVDA与ASML的对华业务面临实质收紧。",
+      "summary_en": "",
+      "url": "https://news.bgov.com/bloomberg-government-news/chips-export-controls-pass-senate-head-to-house-for-votes-2",
+      "tickers": [
+        "NVDA",
+        "ASML"
+      ],
+      "entities": [
+        "US Senate",
+        "US House of Representatives",
+        "AI Overwatch Act",
+        "Chip Security Act",
+        "Match Act",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-20T16:11:00Z",
@@ -533,28 +560,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T19:47:18Z",
-      "published_at_bjt": "2026-12-20 03:47",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "胡塞武装威胁袭击沙特红海港口并要求立即疏散，沙特联军称已处置Ras Isa港3艘违规船只",
-      "title_en": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-      "summary_zh": "也门胡塞武装周六在沙特主导联军针对也门Ras Isa港采取行动后，威胁袭击沙特阿拉伯红海港口，军事发言人Yahya Saree要求港口员工及周边人员立即疏散、航运公司立即撤出船只。联军称已处置3艘被指走私并向胡塞控制港口运送重要物资的船只，称其未经许可进入并滞留也门领海、绕过联合国检查核查机制但未提供更多细节，红海西岸港口与Bab el-Mandeb航运面临的袭击风险因此进一步上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
-      "tickers": [],
-      "entities": [
-        "Houthis",
-        "Saudi Arabia",
-        "Yahya Saree",
-        "Ras Isa"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
