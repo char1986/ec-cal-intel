@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T05:05:06Z",
-  "updated_at_bjt": "2026-12-20 13:05",
-  "total_items": 13,
+  "updated_at_utc": "2026-12-20T06:20:06Z",
+  "updated_at_bjt": "2026-12-20 14:20",
+  "total_items": 12,
   "buckets": {
+    "wire_gemini_2": "ok:7/7",
     "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:8/8",
     "wire_muse_2": "ok:2/2"
   },
   "items": [
@@ -289,33 +289,6 @@
         "Free-Iliad Group",
         "Altice France",
         "SFR"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T05:20:00Z",
-      "published_at_bjt": "2026-12-19 13:20",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "英伟达董事会披露在黄仁勋复职前曾咨询美方国安官员，参院要求多部门保全记录",
-      "title_en": "Nvidia board consulted US national security officials before Huang's return",
-      "summary_zh": "据路透社援引致国会信函报道，英伟达（NVDA）董事会在让 CEO 黄仁勋复职前曾咨询特朗普政府高级国家安全及经济安全官员，并获保证其不对美国国家安全构成威胁。参议院银行委员会主席 Tim Scott 周五致函要求 CIA 及司法部、财政部、国务院保全涉及英伟达与 Megaspeed 及其子公司的记录，并警告若董事长 Harvey Jones 和总法律顾问 Tim Teter 拒绝自愿出席，将考虑强制传唤作证。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nvidia",
-        "Jensen Huang",
-        "Harvey Jones",
-        "Tim Teter",
-        "Tim Scott",
-        "Cory Booker",
-        "Megaspeed"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
