@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T03:35:07Z",
-  "updated_at_bjt": "2026-12-20 11:35",
-  "total_items": 15,
+  "updated_at_utc": "2026-12-20T05:05:06Z",
+  "updated_at_bjt": "2026-12-20 13:05",
+  "total_items": 13,
   "buckets": {
     "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:10/10",
+    "wire_gemini_2": "ok:8/8",
     "wire_muse_2": "ok:2/2"
   },
   "items": [
@@ -316,51 +316,6 @@
         "Tim Scott",
         "Cory Booker",
         "Megaspeed"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T03:57:00Z",
-      "published_at_bjt": "2026-12-19 11:57",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "UKMTO",
-      "title_zh": "UKMTO周报：霍尔木兹海峡航运量仍较战前低80%，曼德海峡航运量降23%",
-      "title_en": "Strait of Hormuz shipping traffic remains 80% below pre-war levels: UKMTO",
-      "summary_zh": "据英国海上贸易行动办公室（UKMTO）最新周报，截至12月16日的7天内，霍尔木兹海峡航运交通量仍较战前低约80%，经核实通行船只174艘（含119艘油轮），同期记录12起海上安全事件（其中8起位于霍尔木兹海峡、3起在阿拉伯湾、1起在阿曼湾）。与此同时，受胡塞武装7月22日封锁影响，曼德海峡航运量较封锁前下降约23%，本周更录得红海及曼德海峡区域114天以来首起商船遇袭事件。",
-      "summary_en": "",
-      "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300",
-      "tickers": [],
-      "entities": [
-        "UKMTO",
-        "Strait of Hormuz",
-        "Bab Al Mandeb",
-        "Houthis"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T03:40:00Z",
-      "published_at_bjt": "2026-12-19 11:40",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "特朗普政府推进对以色列近70亿美元进攻性军售，参院民主党高层强烈反对",
-      "title_en": "Trump administration said advancing $7B arms package for Israel; senior congressional Dems object",
-      "summary_zh": "据路透社援引《纽约时报》获得的美国国务院文件报道，特朗普政府已正式通知国会，将突破参议院外交关系委员会首席民主党人 Jeanne Shaheen 等议员的长期搁置，推进向以色列出售近70亿美元进攻性武器（含数万枚重型炸弹及空袭设备）。Shaheen 在声明中谴责国务院绕过国会审查向以色列运送60亿美元进攻性武器并敦促撤回决定；该军售通知正值特朗普预计下周在佛罗里达州会见以色列新任总理 Gadi Eisenkot 之前。",
-      "summary_en": "",
-      "url": "https://www.timesofisrael.com/liveblog_entry/trump-administration-said-advancing-7b-arms-package-for-israel-senior-congressional-dems-object/",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "US Department of State",
-        "Jeanne Shaheen",
-        "Gadi Eisenkot",
-        "Israel"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
