@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T02:05:42Z",
-  "updated_at_bjt": "2026-12-20 10:05",
+  "updated_at_utc": "2026-12-20T02:12:13Z",
+  "updated_at_bjt": "2026-12-20 10:12",
   "window_hours": 48,
-  "total_items": 118,
+  "total_items": 117,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:16(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:4",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
     "cnbc_tech": "ok:17",
     "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:4",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:77,official_rss:41"
+    "mix": "agent:76,official_rss:41"
   },
   "items": [
     {
@@ -3051,36 +3051,6 @@
       "entities": [
         "Sanae Takaichi",
         "Japan Ministry of Finance"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "481597b1b9b3",
-      "published_at_utc": "2026-12-18T02:08:00Z",
-      "published_at_bjt": "2026-12-18 10:08",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "亚盘油价小幅回吐但周线仍有望涨5%，俄炼油加工量徘徊于苏联解体后低位",
-      "title_en": "Oil slips but Middle East tanker attacks reboot risk premium",
-      "translated": true,
-      "summary_zh": "截至格林威治时间01:45，布伦特原油期货微跌0.12美元（-0.13%）报89.54美元/桶，WTI原油期货跌0.10美元（-0.12%）报81.37美元/桶；此前两日连涨（周四涨4%、周三涨约3%）令两大基准本周仍有望录得约5%涨幅。与此同时，受乌克兰无人机袭击影响，12月上旬俄罗斯炼油厂日均加工量维持在约45万公吨（约330万桶，约为名义产能一半）的苏联解体后低位，IEA数据显示俄罗斯11月原油产量环比骤降近9%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Brent Crude",
-        "WTI Crude",
-        "Russia",
-        "Ukraine",
-        "Iran",
-        "Strait of Hormuz",
-        "IEA",
-        "OPEC"
       ],
       "also_reported_by": []
     }
