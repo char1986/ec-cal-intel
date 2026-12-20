@@ -1,24 +1,52 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T15:08:22Z",
-  "updated_at_bjt": "2026-12-20 23:08",
+  "updated_at_utc": "2026-12-20T15:35:42Z",
+  "updated_at_bjt": "2026-12-20 23:35",
   "window_hours": 48,
-  "total_items": 68,
+  "total_items": 67,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:18(drop:0)",
-    "fed_press": "ok:0",
-    "dcd_rss": "ok:15",
+    "agent_wires": "ok:agent:19(drop:0)",
     "eia_energy": "ok:0",
+    "dcd_rss": "ok:15",
+    "fed_press": "ok:0",
+    "cnbc_tech": "ok:10",
     "nextgov_all": "ok:4",
     "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:11",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:15,new:0,fail:0",
-    "mix": "agent:50,official_rss:18"
+    "mix": "agent:49,official_rss:18"
   },
   "items": [
+    {
+      "id": "af713571c21a",
+      "published_at_utc": "2026-12-20T15:02:40Z",
+      "published_at_bjt": "2026-12-20 23:02",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊拉克巴士拉港船对船装载区2艘油轮遭无人机袭击，UKMTO称一艘油轮在Al Faw以南22.5海里受损",
+      "title_en": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+      "translated": true,
+      "summary_zh": "安全与港口消息人士周日表示，伊拉克巴士拉港船对船装载区2艘油轮遭无人机袭击，伊拉克武装部队总司令媒体办公室称一架不明无人机击中马绍尔群岛籍油轮SHT2的烟囱并使其坠海，碎片落到附近锚泊的巴拿马籍油轮OPHELIA1上，无人员伤亡报告。英国海事贸易行动办公室（UKMTO）同日称，一艘油轮在伊拉克Al Faw以南22.5海里遭不明投射物击中并受损、已发出求救信号，尚不清楚是否为SHT2事件，巴士拉原油装载与波斯湾北部航运的保险及出口中断风险因此进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/",
+      "tickers": [],
+      "entities": [
+        "SHT2",
+        "OPHELIA1",
+        "UKMTO",
+        "Basra",
+        "Al Faw",
+        "Iraq"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "329608eaebf2",
       "published_at_utc": "2026-12-20T14:30:00Z",
@@ -1780,62 +1808,6 @@
       "url": "https://www.datacenterdynamics.com/en/news/locals-warn-about-lack-of-impact-assessment-on-planned-lombardy-data-center/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "483a0c596455",
-      "published_at_utc": "2026-12-18T15:19:00Z",
-      "published_at_bjt": "2026-12-18 23:19",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国12月密歇根消费者信心终值升至56.4创10个月新高，1年通胀预期稳在3.5%",
-      "title_en": "US consumer sentiment improves in December",
-      "translated": true,
-      "summary_zh": "密歇根大学12月18日公布的12月消费者信心指数终值升至56.4，高于初值及路透调查预期的55.7（环比涨9.5%），其中现况指数升至52.9、预期指数升至58.7。通胀预期方面，1年期通胀预期终值持平初值于3.5%（低于11月的3.7%），5年期通胀预期持平初值于3.2%（低于11月的3.3%），但调查主任称消费者对经济路径仍存明显不确定性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
-      "tickers": [
-        "DXY",
-        "US10Y",
-        "SPX"
-      ],
-      "entities": [
-        "University of Michigan",
-        "Joanne Hsu",
-        "Federal Reserve",
-        "Surveys of Consumers"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "83261ee796ba",
-      "published_at_utc": "2026-12-18T15:15:00Z",
-      "published_at_bjt": "2026-12-18 23:15",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "消息称美联储暂停与利比亚央行交易，利比亚约三分之二可动用外储被冻结、进口融资承压",
-      "title_en": "Libya faces import-financing squeeze after US suspends central bank transfers",
-      "translated": true,
-      "summary_zh": "三名利比亚官员与一名美国官员称，美国联邦储备系统今秋暂停与利比亚中央银行的交易，限制其动用数十亿美元外汇储备，起因是11月新行长Fawzi Abu Khazam的任命程序，利比亚第纳尔非官方汇率已由10月的约9第纳尔兑1美元跌至近12第纳尔。官员称美联储持有利比亚约三分之二可动用外汇储备，利比亚央行已无法从其美联储账户提款或转账，依赖信用证的食品与消费品进口融资面临挤压，尽管石油收入仍在纽约的利比亚外国银行账户累积。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/africa/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Central Bank of Libya",
-        "Federal Reserve",
-        "Fawzi Abu Khazam",
-        "Libyan Foreign Bank"
-      ],
       "also_reported_by": []
     }
   ]
