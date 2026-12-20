@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-19T23:20:44Z",
-  "updated_at_bjt": "2026-12-20 07:20",
+  "updated_at_utc": "2026-12-20T00:05:35Z",
+  "updated_at_bjt": "2026-12-20 08:05",
   "window_hours": 48,
-  "total_items": 126,
+  "total_items": 121,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:28(drop:0)",
-    "nextgov_all": "ok:4",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:26(drop:0)",
     "dcd_rss": "ok:20",
-    "cnbc_tech": "ok:20",
-    "cnbc_markets": "ok:1",
+    "fed_press": "ok:0",
     "eia_energy": "ok:1",
+    "nextgov_all": "ok:4",
+    "cnbc_tech": "ok:17",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:2",
-    "sec_edgar": "ok:sec_31_tickers:2",
+    "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:82,official_rss:44"
+    "mix": "agent:80,official_rss:41"
   },
   "items": [
     {
@@ -2404,6 +2404,29 @@
       "also_reported_by": []
     },
     {
+      "id": "a22f0b7c0f1d",
+      "published_at_utc": "2026-12-18T10:25:10Z",
+      "published_at_bjt": "2026-12-18 18:25",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "美光科技的盈利表现出色，收入增长了四倍多。库存仍下跌",
+      "title_en": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "4912c1c750d1",
       "published_at_utc": "2026-12-18T10:05:00Z",
       "published_at_bjt": "2026-12-18 18:05",
@@ -3140,150 +3163,6 @@
         "Capital Economics",
         "Kazuo Ueda"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "126c3e7d42b4",
-      "published_at_utc": "2026-12-18T00:04:00Z",
-      "published_at_bjt": "2026-12-18 08:04",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "胜科工业与MU签长期供电协议，2028至2042年向其新加坡业务供应最高700兆瓦电力",
-      "title_en": "Sembcorp signs power supply deal with Micron, announces $1.9 billion project",
-      "translated": true,
-      "summary_zh": "新加坡胜科工业周五表示，其子公司已与MU签署长期协议，将于2028年至2042年向MU新加坡业务供应最高700兆瓦电力，以支持其持续扩张。胜科关联公司Senoko Energy还将投资最高25亿新加坡元（约19.2亿美元）在新加坡北部新建两台燃气发电机组，合计装机约1吉瓦，预计2030年投运。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/sembcorp-signs-power-supply-deal-with-micron-announces-19-billion-project-2026-12-17/",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [
-        "Sembcorp Industries",
-        "Micron Technology",
-        "Senoko Energy"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "1a35922dc1ac",
-      "published_at_utc": "2026-12-18T00:03:23Z",
-      "published_at_bjt": "2026-12-18 08:03",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "英国外交大臣米利班德周五赴柏林，与欧洲及中东外长谈伊朗冲突与霍尔木兹航运",
-      "title_en": "Britain's Miliband to visit Berlin on Friday for Iran talks",
-      "translated": true,
-      "summary_zh": "英国政府称，外交大臣埃德·米利班德周五将前往柏林，与法国、德国、意大利及沙特阿拉伯、巴基斯坦、埃及、土耳其外长会谈，寻求外交解决伊朗冲突并恢复霍尔木兹海峡安全航行。英国外交部称米利班德将与国际伙伴共同加大对伊朗的外交压力、结束敌对行动，此前伊朗对商船的袭击已扰乱这一关键能源通道且外交努力陷入停滞。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Ed Miliband",
-        "Iran",
-        "Strait of Hormuz"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d38ae8c7a6eb",
-      "published_at_utc": "2026-12-18T00:00:10Z",
-      "published_at_bjt": "2026-12-18 08:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "日本核心通胀飙升至一年来最高水平，市场等待 BOJ 决定",
-      "title_en": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "59e84da08d07",
-      "published_at_utc": "2026-12-17T23:33:36Z",
-      "published_at_bjt": "2026-12-18 07:33",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "埃隆·马斯克 (Elon Musk) 与 SpaceXSI 就马里兰州男子赌博成瘾和自杀提起诉讼",
-      "title_en": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
-      "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-      "tickers": [
-        "SPCX"
-      ],
-      "entities": [
-        "xAI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a22f0b7c0f1d",
-      "published_at_utc": "2026-12-17T23:21:06Z",
-      "published_at_bjt": "2026-12-18 07:21",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "美光科技的盈利表现出色，收入增长了四倍多。库存仍下跌",
-      "title_en": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "f33b0ffe5a7d",
-      "published_at_utc": "2026-12-17T16:00:00Z",
-      "published_at_bjt": "2026-12-18 00:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "SEC EDGAR",
-      "tier": 100,
-      "title_zh": "[SEC 8-K] MU（美光科技）提交重大事项公告（Item 2.02,9.01）",
-      "title_en": "MU (Micron Technology) files SEC Form 8-K (Items 2.02,9.01)",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Official SEC EDGAR 8-K filing dated 2026-12-17 for Micron Technology (MU).",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
