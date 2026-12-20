@@ -1,14 +1,40 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T02:05:06Z",
-  "updated_at_bjt": "2026-12-20 10:05",
+  "updated_at_utc": "2026-12-20T03:20:06Z",
+  "updated_at_bjt": "2026-12-20 11:20",
   "total_items": 16,
   "buckets": {
+    "wire_gemini_2": "ok:10/10",
     "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:2/2",
-    "wire_gemini_2": "ok:10/10"
+    "wire_muse_2": "ok:2/2"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-20T02:00:00Z",
+      "published_at_bjt": "2026-12-20 10:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Jiji / The Japan Times",
+      "title_zh": "美国将3家日本AI企业及Megaspeed印尼子公司列入出口管制清单，含英伟达投资的Ubitus",
+      "title_en": "U.S. adds three Japanese companies to export control list",
+      "summary_zh": "美国商务部新列入出口管制实体清单的47个实体和个人中，首次明确包含3家总部位于东京的日本企业——Ubitus（2024年获英伟达投资，去年入选日本经产省Blackwell云服务补贴）、Visual Technology和NHP Solution，以及新加坡数据中心运营商Megaspeed International的印尼子公司。美方指控上述企业涉嫌将先进半导体及服务器转移给未授权终端用户用于前沿超级智能研发，实际上禁止了未经许可的美国商品与技术出口。",
+      "summary_en": "",
+      "url": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Ubitus",
+        "Visual Technology",
+        "NHP Solution",
+        "Megaspeed International",
+        "Nvidia",
+        "US Commerce Department"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-19T19:47:18Z",
       "published_at_bjt": "2026-12-20 03:47",
@@ -335,29 +361,6 @@
         "Jeanne Shaheen",
         "Gadi Eisenkot",
         "Israel"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T02:18:00Z",
-      "published_at_bjt": "2026-12-19 10:18",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Anthropic 扩大 Claude 安全防护，下一代 Opus 将封锁预训练研究请求",
-      "title_en": "Anthropic expands Claude safeguards, to block pretraining research",
-      "summary_zh": "Anthropic 周五宣布扩大 Claude 在AI研究领域的使用防护限制，将在下一代 Opus 模型中拦截涉及大模型预训练研究的请求，涵盖各种规模模型的训练数据、分词器、模型架构、优化器与缩放定律等领域，以防AI能力出现快速且难以控制的跃升。该公司还将调整公开发布模型的训练方式，放缓其在此类研究上的能力提升速度，力求避免新模型在此领域远超 Claude Opus 5.5 水平。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude",
-        "Claude Opus 5.5"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
