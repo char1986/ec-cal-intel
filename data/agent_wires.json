@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T13:35:06Z",
-  "updated_at_bjt": "2026-12-20 21:35",
-  "total_items": 17,
+  "updated_at_utc": "2026-12-20T14:05:10Z",
+  "updated_at_bjt": "2026-12-20 22:05",
+  "total_items": 15,
   "buckets": {
+    "wire_muse_1": "ok:1/1",
     "wire_muse_2": "ok:4/4",
-    "wire_gemini_2": "ok:10/10",
-    "wire_muse_1": "ok:3/3"
+    "wire_gemini_2": "ok:10/10"
   },
   "items": [
     {
@@ -353,53 +353,6 @@
         "Saudi Arabia",
         "Yahya Saree",
         "Ras Isa"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-19T13:29:41Z",
-      "published_at_bjt": "2026-12-19 21:29",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "台湾经济部门将调查美国新黑名单上的10家台湾公司，配合打击AI芯片走私",
-      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
-      "summary_zh": "台湾经济部门周六表示，将分析出口数据并走访被美国商务部列入实体清单的10家台湾公司与2名个人，以主动判定其是否违反台湾贸易规定，其中部分实体与个人已遭台湾地方检察机关就相关案件起诉。美国周五公布的清单共列47家实体、含3家中国公司，背景是新加坡Megaspeed涉嫌将NVDA芯片走私至中国遭美新两国调查，台湾方面称将与美国继续合作打击非法出口与转运，NVDA先进芯片的亚洲转运链合规审查因此进一步收紧。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Taiwan Ministry of Economic Affairs",
-        "Nvidia",
-        "Megaspeed",
-        "US Commerce Department"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-19T13:11:21Z",
-      "published_at_bjt": "2026-12-19 21:11",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "罗马尼亚总统称周五3艘黑海商船遭俄无人机袭击，乌克兰主要出口航道风险上升",
-      "title_en": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-      "summary_zh": "罗马尼亚总统Nicusor Dan周六在安全简报后表示，周五在罗马尼亚领海内及附近遭无人机袭击的3艘商船“毫无疑问”是俄罗斯自克里米亚半岛发射的无人机所为，其中2艘在罗马尼亚水域起火后已扑灭、船员无恙，另1艘在领海外1海里处被击中、船长失踪且1名水手受伤。3艘船均在连接黑海与多瑙河的Sulina运河附近遇袭，该航道已成为全球最大粮食与食用油出口国之一乌克兰的主要出口路线，且自10月以来已有18艘船在北约成员国罗马尼亚与保加利亚沿岸遇袭，黑海航运保险与粮食出口风险溢价面临进一步上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
-      "tickers": [],
-      "entities": [
-        "Nicusor Dan",
-        "Russia",
-        "Romania",
-        "NATO",
-        "Ukraine"
       ],
       "origin": "agent",
       "agent_id": "muse_1"
