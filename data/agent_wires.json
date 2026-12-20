@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T00:35:07Z",
-  "updated_at_bjt": "2026-12-20 08:35",
-  "total_items": 24,
+  "updated_at_utc": "2026-12-20T01:20:06Z",
+  "updated_at_bjt": "2026-12-20 09:20",
+  "total_items": 19,
   "buckets": {
+    "wire_gemini_2": "ok:10/10",
     "wire_muse_1": "ok:6/6",
-    "wire_muse_2": "ok:3/3",
-    "wire_gemini_2": "ok:15/15"
+    "wire_muse_2": "ok:3/3"
   },
   "items": [
     {
@@ -408,83 +408,6 @@
       "agent_id": "muse_1"
     },
     {
-      "published_at_utc": "2026-12-19T01:06:00Z",
-      "published_at_bjt": "2026-12-19 09:06",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "SEC",
-      "title_zh": "美国 SEC 正式废除实施逾20年的美股“订单保护规则” Rule 611 与 Rule 610(e)",
-      "title_en": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "summary_zh": "美国证券交易委员会（SEC）周五通过最终修正案（第2026-136号公告），正式废除2005年颁布的 Regulation NMS 第611条（“订单保护/禁止穿透交易规则”）及第610(e)条（锁定与交叉报价限制），并同步修订全美最优买卖报价（NBBO）及“订单规模基准”定义，新规将在《联邦公报》发布180天后生效。SEC 主席 Paul S. Atkins 表示，废除上述限制将提升市场效率、促进券商竞争并降低大额机构订单执行成本，同时散户平均成交质量预计不会出现显著变化。",
-      "summary_en": "",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "tickers": [
-        "NDAQ",
-        "ICE",
-        "CBOE"
-      ],
-      "entities": [
-        "US Securities and Exchange Commission",
-        "Paul S. Atkins",
-        "Regulation NMS",
-        "NBBO"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T00:56:00Z",
-      "published_at_bjt": "2026-12-19 08:56",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Bloomberg",
-      "title_zh": "亚马逊计划支持 Vistra 宾州核电厂建设12座新一代小型反应堆",
-      "title_en": "Amazon plans to back Vistra nuclear project in Pennsylvania",
-      "summary_zh": "据彭博社报道，亚马逊（AMZN）计划投资在 Vistra Corp. 位于宾夕法尼亚州的 Beaver Valley 核电厂建设12座下一代小型模块化反应堆，以支撑其持续扩张的AI算力基础设施用电需求。此外，亚马逊还在寻求就该核电厂现有反应堆达成一项为期20年的购电协议，但目前尚无已签署的正式协议对外公布。",
-      "summary_en": "",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47U006:0-amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania-bloomberg-news/",
-      "tickers": [
-        "AMZN",
-        "VST"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra Corp.",
-        "Beaver Valley nuclear plant"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T00:55:00Z",
-      "published_at_bjt": "2026-12-19 08:55",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "特朗普称贝森特与卢特尼克已“理顺”对华英伟达芯片出口管制分歧",
-      "title_en": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
-      "summary_zh": "美国总统特朗普周五在佛州海湖莊园（韩国总统李在明国事访问期间）向记者表示，他与白宫幕僚长 Stephen Miller 共同参加了商务部长卢特尼克与财政部长贝森特的会晤，双方已“理顺”对华出口高科技英伟达（NVDA）芯片限制的分歧并展现“团结”。此前卢特尼克周四在国会作证时将新加坡公司 Megaspeed 未被及时列入贸易黑名单的责任归咎于贝森特和美国贸易代表 Greer，而贝森特则称财政部数月来一直支持拉黑该公司但遭商务部拖延。",
-      "summary_en": "",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0Z6:0-trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Howard Lutnick",
-        "Scott Bessent",
-        "Jamieson Greer",
-        "Stephen Miller",
-        "Megaspeed",
-        "Nvidia"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-19T00:34:00Z",
       "published_at_bjt": "2026-12-19 08:34",
       "track": "ai_compute",
@@ -535,57 +458,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T23:27:00Z",
-      "published_at_bjt": "2026-12-19 07:27",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Bloomberg",
-      "title_zh": "甲骨文为 OpenAI 建造的新墨西哥州数据中心天然气管道再度延期三个月",
-      "title_en": "Oracle-OpenAI Data Center Gas Pipeline Delayed For Three Months",
-      "summary_zh": "据彭博社报道，为甲骨文（ORCL）在新墨西哥州给 OpenAI 建设的大型AI数据中心供电所需的天然气管道再次延期三个月。供电配套设施的反复延期进一步凸显超大规模AI数据中心建设面临的能源与基础设施交付瓶颈。",
-      "summary_en": "",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1IN:0-oracle-openai-data-center-gas-pipeline-delayed-for-three-months-bloomberg-news/",
-      "tickers": [
-        "ORCL"
-      ],
-      "entities": [
-        "Oracle",
-        "OpenAI"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-18T23:27:00Z",
-      "published_at_bjt": "2026-12-19 07:27",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "舒默称新一届民主党主导国会将把AI监管与限制数据中心列为首要议程",
-      "title_en": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-      "summary_zh": "即将上任的美国参议院多数党领袖查克·舒默周五表示，明年1月民主党掌控的新一届国会将把为AI设立防护规范列为“最高优先事项”，并称委员会主席已着手研究在头6个月内推进强力AI监管、遏制数据中心扩张及降低电力成本的立法。不过任何新规均需获得总统特朗普批准，特朗普此前多次拒绝强制性AI立法，仅于9月与 Anthropic、Google 和 OpenAI 等企业达成被其称为“具道德约束力”的自愿外部审计协议。",
-      "summary_en": "",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/19/schumer-says-putting-guardrails-on-ai-will-top-democrats039-agenda-in-new-congress",
-      "tickers": [
-        "GOOGL",
-        "NVDA",
-        "MSFT",
-        "AMZN",
-        "META"
-      ],
-      "entities": [
-        "Chuck Schumer",
-        "Donald Trump",
-        "Anthropic",
-        "Google",
-        "OpenAI"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
