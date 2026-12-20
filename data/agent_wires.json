@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T07:50:06Z",
-  "updated_at_bjt": "2026-12-20 15:50",
-  "total_items": 13,
+  "updated_at_utc": "2026-12-20T08:35:09Z",
+  "updated_at_bjt": "2026-12-20 16:35",
+  "total_items": 12,
   "buckets": {
-    "wire_gemini_2": "ok:8/8",
+    "wire_gemini_2": "ok:7/7",
     "wire_muse_1": "ok:3/3",
     "wire_muse_2": "ok:2/2"
   },
@@ -288,32 +288,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T08:03:00Z",
-      "published_at_bjt": "2026-12-19 16:03",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Bouygues领衔财团签署203.5亿欧元约束性协议收购Altice旗下SFR",
-      "title_en": "Bouygues-led consortium signs $21.70 billion deal to buy SFR from Altice France",
-      "summary_zh": "据路透社报道，Bouygues Telecom、Free-Iliad Group 与 Orange 周六与 Altice France 签署约束性收购协议并与工会达成集体协议，将以总企业价值203.5亿欧元（约合217.0亿美元）联合收购法国电信运营商 SFR。收购份额维持 Bouygues Telecom 约42%（含7.5亿欧元签约预付款）、Free-Iliad 约31%、Orange 约27%，交易尚待监管批准，预计于2027年底前完成。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/bouygues-led-consortium-signs-2170-billion-deal-buy-sfr-altice-france",
-      "tickers": [
-        "EN.PA",
-        "ORA.PA"
-      ],
-      "entities": [
-        "Bouygues Telecom",
-        "Orange",
-        "Free-Iliad Group",
-        "Altice France",
-        "SFR"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
