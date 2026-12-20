@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T01:35:05Z",
-  "updated_at_bjt": "2026-12-20 09:35",
-  "total_items": 18,
+  "updated_at_utc": "2026-12-20T02:05:06Z",
+  "updated_at_bjt": "2026-12-20 10:05",
+  "total_items": 16,
   "buckets": {
+    "wire_muse_1": "ok:4/4",
     "wire_muse_2": "ok:2/2",
-    "wire_gemini_2": "ok:10/10",
-    "wire_muse_1": "ok:6/6"
+    "wire_gemini_2": "ok:10/10"
   },
   "items": [
     {
@@ -38,30 +38,6 @@
       "track_label": "华盛顿监管",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "台湾经济部门称将调查并走访被美国列入科技黑名单的台湾企业",
-      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
-      "summary_zh": "台湾经济部门周六表示，将分析被美国列入实体清单的10家台湾公司和2名个人的出口数据并走访相关企业，以确定其是否违反台湾贸易法规，并将采取适当行动防止非法出口与转运。美国商务部周五公布的《联邦公报》通知将47家实体列入贸易黑名单，其中包括3家中国公司，理由是国家安全与先进技术转运担忧，部分台湾实体和个人已被台湾地检署就相关案件起诉。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Taiwan Ministry of Economic Affairs",
-        "US Commerce Department",
-        "Nvidia",
-        "Megaspeed"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T13:29:41Z",
-      "published_at_bjt": "2026-12-19 21:29",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "台湾经济部门将调查美国新黑名单上的10家台湾公司，配合打击AI芯片走私",
       "title_en": "Taiwan to investigate companies named in new US tech blacklist",
       "summary_zh": "台湾经济部门周六表示，将分析出口数据并走访被美国商务部列入实体清单的10家台湾公司与2名个人，以主动判定其是否违反台湾贸易规定，其中部分实体与个人已遭台湾地方检察机关就相关案件起诉。美国周五公布的清单共列47家实体、含3家中国公司，背景是新加坡Megaspeed涉嫌将NVDA芯片走私至中国遭美新两国调查，台湾方面称将与美国继续合作打击非法出口与转运，NVDA先进芯片的亚洲转运链合规审查因此进一步收紧。",
@@ -78,6 +54,30 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-19T13:29:41Z",
+      "published_at_bjt": "2026-12-19 21:29",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "台湾经济部门称将调查并走访被美国列入科技黑名单的台湾企业",
+      "title_en": "Taiwan to investigate companies named in new US tech blacklist",
+      "summary_zh": "台湾经济部门周六表示，将分析被美国列入实体清单的10家台湾公司和2名个人的出口数据并走访相关企业，以确定其是否违反台湾贸易法规，并将采取适当行动防止非法出口与转运。美国商务部周五公布的《联邦公报》通知将47家实体列入贸易黑名单，其中包括3家中国公司，理由是国家安全与先进技术转运担忧，部分台湾实体和个人已被台湾地检署就相关案件起诉。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Taiwan Ministry of Economic Affairs",
+        "US Commerce Department",
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-19T13:29:00Z",
@@ -381,52 +381,6 @@
         "Anthropic",
         "Claude",
         "Sam McCandlish"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-19T01:13:00Z",
-      "published_at_bjt": "2026-12-19 09:13",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "加州法官初步裁定驳回TSLA请求，DMV认定其Autopilot等名称误导消费者",
-      "title_en": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
-      "summary_zh": "加州一名法官周五作出初步裁定，驳回TSLA要求推翻加州机动车管理局（DMV）认定的请求，DMV此前认定TSLA以“Autopilot”和“Full Self-Driving”等名称营销自动驾驶功能、误导消费者。该裁定令TSLA在加州面临的营销合规压力延续，若DMV认定最终成立，公司或须调整其驾驶辅助系统的命名与宣传口径。",
-      "summary_en": "",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
-      "tickers": [
-        "TSLA"
-      ],
-      "entities": [
-        "Tesla",
-        "California DMV"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-19T00:34:00Z",
-      "published_at_bjt": "2026-12-19 08:34",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Bloomberg",
-      "title_zh": "AMZN拟支持Vistra在宾夕法尼亚新建多达12座小型核反应堆，总装机最高960兆瓦",
-      "title_en": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
-      "summary_zh": "知情人士称，AMZN将支持Vistra（VST）在宾夕法尼亚州Beaver Valley核电站附近新建多达12座X-energy Xe-100小型模块化反应堆，总装机容量最高达960兆瓦。这一安排延续了大型科技公司为数据中心锁定核电供应的趋势，为Vistra的核电扩张与X-energy的SMR商业化提供关键客户背书。",
-      "summary_en": "",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
-      "tickers": [
-        "AMZN",
-        "VST"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy"
       ],
       "origin": "agent",
       "agent_id": "muse_1"
