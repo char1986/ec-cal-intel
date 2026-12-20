@@ -1,14 +1,44 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T19:50:06Z",
-  "updated_at_bjt": "2026-12-21 03:50",
-  "total_items": 22,
+  "updated_at_utc": "2026-12-20T21:05:06Z",
+  "updated_at_bjt": "2026-12-21 05:05",
+  "total_items": 23,
   "buckets": {
+    "wire_muse_2": "ok:7/7",
     "wire_gemini_2": "ok:14/14",
-    "wire_muse_1": "ok:2/2",
-    "wire_muse_2": "ok:6/6"
+    "wire_muse_1": "ok:2/2"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-20T19:58:00Z",
+      "published_at_bjt": "2026-12-21 03:58",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美国参议院一致通过芯片出口管制法案，周一送众议院审议，NVDA与ASML首当其冲",
+      "title_en": "US Senate passes export-control legislation amid Nvidia concerns",
+      "summary_zh": "美国参议院周日一致通过出口管制法案包，合并AI Overwatch Act、Chip Security Act与MATCH Act，赋予国会对先进芯片出口的管辖权、要求企业追踪芯片以打击走私，并要求美国盟友进一步限制向中国出售包括ASML DUV浸没式光刻机在内的芯片制造设备。法案将于周一送交众议院审议，参议院民主党领袖Schumer明言法案直指NVDA，若众议院通过将显著收紧中国获取先进AI算力的渠道并加大NVDA、ASML的合规与销售压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "tickers": [
+        "NVDA",
+        "ASML"
+      ],
+      "entities": [
+        "US Senate",
+        "Nvidia",
+        "ASML",
+        "Jensen Huang",
+        "Chuck Schumer",
+        "AI Overwatch Act",
+        "Chip Security Act",
+        "MATCH Act",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-20T18:13:00Z",
       "published_at_bjt": "2026-12-21 02:13",
