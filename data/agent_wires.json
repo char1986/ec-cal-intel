@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T03:20:06Z",
-  "updated_at_bjt": "2026-12-20 11:20",
-  "total_items": 16,
+  "updated_at_utc": "2026-12-20T03:35:07Z",
+  "updated_at_bjt": "2026-12-20 11:35",
+  "total_items": 15,
   "buckets": {
+    "wire_muse_1": "ok:3/3",
     "wire_gemini_2": "ok:10/10",
-    "wire_muse_1": "ok:4/4",
     "wire_muse_2": "ok:2/2"
   },
   "items": [
@@ -364,29 +364,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T02:01:15Z",
-      "published_at_bjt": "2026-12-19 10:01",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "Anthropic扩大Claude护栏：下一代Opus将封锁大模型预训练研究",
-      "title_en": "Anthropic expands Claude safeguards, to block pretraining research",
-      "summary_zh": "Anthropic周五宣布扩大Claude用于AI研究的护栏，下一代Opus模型起将对所有用户默认封锁大语言模型预训练研究，涵盖预训练数据、分词器、模型架构、优化器与扩展规律等全部模型规模，并自11月Claude Fable 5.2起已调整公开模型的训练方式、放慢其在LLM研发上的进步速度，目标是令其在该领域不大幅超越Claude Opus 5.5。公司称此举意在阻止“算力倍增器”算法扩散以免变相绕过芯片出口管制，并披露已将下一次重大预训练运行推迟至少六周以加强权重安全与对齐，同时支持对所有前沿开发者立法设置60至90天等待期并赋予政府叫停训练或发布之权，ANT的模型能力释放节奏与客户可用性因此面临实质收紧。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude",
-        "Sam McCandlish"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
