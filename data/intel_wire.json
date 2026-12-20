@@ -1,24 +1,75 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T11:05:40Z",
-  "updated_at_bjt": "2026-12-20 19:05",
+  "updated_at_utc": "2026-12-20T11:50:41Z",
+  "updated_at_bjt": "2026-12-20 19:50",
   "window_hours": 48,
-  "total_items": 93,
+  "total_items": 91,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:17(drop:0)",
+    "agent_wires": "ok:agent:18(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:16",
-    "nextgov_all": "ok:4",
     "eia_energy": "ok:1",
+    "cnbc_markets": "ok:0",
+    "cnbc_tech": "ok:15",
+    "nextgov_all": "ok:4",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:55,official_rss:38"
+    "translation": "cached:21,new:0,fail:0",
+    "mix": "agent:54,official_rss:37"
   },
   "items": [
+    {
+      "id": "8c7d7a61120c",
+      "published_at_utc": "2026-12-20T11:16:00Z",
+      "published_at_bjt": "2026-12-20 19:16",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Bloomberg / The Business Times",
+      "tier": 80,
+      "title_zh": "印度央行会议纪要显示5比1票前置加息50基点至6%，严防通胀失锚",
+      "title_en": "India's RBI front-loads hikes to cool prices, minutes show",
+      "translated": true,
+      "summary_zh": "彭博社周日解读印度央行12月18日公布的12月2日至4日货币政策会议纪要称，委员会以5比1投票决定将基准回购利率前置上调50个基点至6%并维持“审慎收紧”立场，因整体通胀已突破6%容忍上限、核心通胀由年初3.7%升至10月的4.5%。行长Sanjay Malhotra称未来路径无预设将依赖数据决策，IDFC First Bank经济学家预计印度央行将在2027年2月再加息25个基点。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/companies-markets/indias-rbi-front-loads-hikes-cool-prices-minutes-show",
+      "tickers": [],
+      "entities": [
+        "Reserve Bank of India",
+        "Sanjay Malhotra",
+        "IDFC First Bank",
+        "Bloomberg"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "aa21b16f034b",
+      "published_at_utc": "2026-12-20T10:36:00Z",
+      "published_at_bjt": "2026-12-20 18:36",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国今年自俄罗斯进口铜精矿同比激增75.6%，11月精炼铜总进口量创14个月新高",
+      "title_en": "China taps more copper concentrate from Russia even as total imports fall",
+      "translated": true,
+      "summary_zh": "路透社援引数据报道，尽管中国铜精矿总进口量下滑，但今年以来中国自俄罗斯进口铜精矿同比飙升75.6%，1—11月自俄精炼铜进口也同比增长4%，因俄货较同类品级每吨便宜逾十美元。受国内逼空与套利窗口推动，中国11月精炼铜总进口量攀升至322,090吨的14个月高点，环比增长26.2%、同比增长19.7%。",
+      "summary_en": "",
+      "url": "https://english.aawsat.com/business/5354799-china-taps-more-copper-concentrate-russia-even-total-imports-fall",
+      "tickers": [],
+      "entities": [
+        "China Customs",
+        "Russia Copper",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "c2d82ef9c891",
       "published_at_utc": "2026-12-20T09:25:00Z",
@@ -1475,6 +1526,29 @@
       "also_reported_by": []
     },
     {
+      "id": "c00125bf4084",
+      "published_at_utc": "2026-12-18T16:00:00Z",
+      "published_at_bjt": "2026-12-19 00:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 4,
+      "source": "SEC EDGAR",
+      "tier": 100,
+      "title_zh": "[SEC 10-Q] MU（美光科技）提交季度财报",
+      "title_en": "MU (Micron Technology) files SEC Form 10-Q",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Official SEC EDGAR 10-Q filing dated 2026-12-18 for Micron Technology (MU).",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "d11001b7dff1",
       "published_at_utc": "2026-12-18T15:58:38Z",
       "published_at_bjt": "2026-12-18 23:58",
@@ -2272,141 +2346,6 @@
         "European Central Bank",
         "Pierre Wunsch",
         "National Bank of Belgium"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "cd72e8d0398b",
-      "published_at_utc": "2026-12-18T11:14:04Z",
-      "published_at_bjt": "2026-12-18 19:14",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "美光科技盈利测试推动股市上涨",
-      "title_en": "Micron earnings test tech-fueled stock market rally",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Thursday's bumper tech-led rally in U.S. stock indexes is at risk from a sharp drop in Micron shares in extended trading.",
-      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "c00125bf4084",
-      "published_at_utc": "2026-12-18T11:12:07Z",
-      "published_at_bjt": "2026-12-18 19:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "SEC EDGAR",
-      "tier": 100,
-      "title_zh": "[SEC 10-Q] MU（美光科技）提交季度财报",
-      "title_en": "MU (Micron Technology) files SEC Form 10-Q",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Official SEC EDGAR 10-Q filing dated 2026-12-18 for Micron Technology (MU).",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "ebb6f5daa0e6",
-      "published_at_utc": "2026-12-18T11:10:06Z",
-      "published_at_bjt": "2026-12-18 19:10",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "MU盘前跌近5%至814.48美元，JPMorgan目标价由1540美元大幅下调至1075美元",
-      "title_en": "Micron shares slide as export curbs, weak China demand cloud outlook",
-      "translated": true,
-      "summary_zh": "MU周五盘前跌近5%至814.48美元，因公司在财报后警告美国出口管制、中国消费需求走软与数据中心监管趋严正拖累部分存储芯片需求，今年智能手机出货降幅将大于此前预期、PC出货料亦下降，投资者担忧AI需求推高的存储价格难以持续。Morgan Stanley将MU目标价由1080美元下调至1000美元、JPMorgan由1540美元大幅下调至1075美元（两家均维持增持），尽管公司下季营收指引680亿美元（±15亿美元）仍略高于市场预期的676.4亿美元，且股价今年仍涨逾200%、较6月纪录高点已回落近30%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [
-        "Micron",
-        "Morgan Stanley",
-        "J.P. Morgan",
-        "Micron Technology"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "3dd1d9a999f2",
-      "published_at_utc": "2026-12-18T11:09:00Z",
-      "published_at_bjt": "2026-12-18 19:09",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "欧盘油价回调：布油跌1.3%报88.47美元、美油跌1.4%报80.36美元，俄炼油仍处低位",
-      "title_en": "Oil prices pull back after gains on Middle East tanker attacks",
-      "translated": true,
-      "summary_zh": "在消化本周伊朗袭击中东油轮推升的涨幅后，12月18日09:29 GMT布伦特原油期货下跌1.19美元（-1.3%）至88.47美元/桶，美国WTI原油下跌1.15美元（-1.4%）至80.36美元/桶。行业消息称，受乌克兰无人机袭击影响，俄罗斯12月上半月炼油日均加工量维持在约330万桶的苏联解体后低位附近，供给侧扰动仍对油价构成底部支撑。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/oil-prices-pull-back-after-gains-middle-east-tanker-attacks",
-      "tickers": [
-        "BRENT",
-        "WTI"
-      ],
-      "entities": [
-        "Reuters",
-        "Iran",
-        "Russia",
-        "Ukraine"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "647bc07fcd11",
-      "published_at_utc": "2026-12-18T11:08:00Z",
-      "published_at_bjt": "2026-12-18 19:08",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透独家：美国司法部曾寻求讯问卢特尼克副手，查其是否介入英伟达芯片走私调查",
-      "title_en": "Exclusive-US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-      "translated": true,
-      "summary_zh": "知情人士向路透社透露，美国司法部官员数月前曾试图讯问商务部工业与安全局（BIS）负责人杰弗里·凯斯勒，因其要求调阅英伟达芯片对华走私案相关信息，但凯斯勒当时拒绝回答；白宫官员称双方后经正式渠道会面。凯斯勒还曾要求下属所有涉英伟达沟通须提前向其报批并倾向与英伟达总法律顾问一对一接触，此举令国会进一步质疑商务部执法独立性，而BIS截至2025年初已在美国多州（得州、俄勒冈、弗吉尼亚与加州）立案数十起相关走私调查。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Jeffrey Kessler",
-        "Howard Lutnick",
-        "U.S. Department of Justice",
-        "BIS",
-        "Nvidia",
-        "Megaspeed",
-        "Bureau of Industry and Security",
-        "US Justice Department"
       ],
       "also_reported_by": []
     }
