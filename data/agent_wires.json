@@ -1,14 +1,35 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T16:35:16Z",
-  "updated_at_bjt": "2026-12-21 00:35",
-  "total_items": 20,
+  "updated_at_utc": "2026-12-20T19:50:06Z",
+  "updated_at_bjt": "2026-12-21 03:50",
+  "total_items": 22,
   "buckets": {
-    "wire_gemini_2": "ok:12/12",
+    "wire_gemini_2": "ok:14/14",
     "wire_muse_1": "ok:2/2",
     "wire_muse_2": "ok:6/6"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-20T18:13:00Z",
+      "published_at_bjt": "2026-12-21 02:13",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "AFP / The Straits Times",
+      "title_zh": "伊朗因天然气短缺宣布12月22日关闭全国政府办公及学校以节约燃料",
+      "title_en": "Iran to shut government on Dec 22 over gas shortages",
+      "summary_zh": "据伊朗国家媒体援引内阁决定报道，为应对严峻天然气短缺，伊朗将于12月22日关闭全国所有政府办公室、国营中心及中小学以节约能源，仅保留部分银行营业及高校线上授课。自2月下旬中东战事打击伊朗能源与天然气设施以来，叠加冬季取暖需求激增，伊朗近期已多次宣布临时放假和电力配给，国内能源供给压力持续凸显。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Iran Cabinet",
+        "AFP"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-20T16:11:00Z",
       "published_at_bjt": "2026-12-21 00:11",
@@ -35,6 +56,30 @@
         "CHIP Security Act",
         "AI Overwatch Act",
         "MATCH Act"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-20T15:45:00Z",
+      "published_at_bjt": "2026-12-20 23:45",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters / gCaptain",
+      "title_zh": "伊拉克巴士拉港船对船装载区两艘油轮遭无人机击中，波斯湾航运风险再升级",
+      "title_en": "Two Oil Tankers Struck By Drone At Iraq's Basra Ports",
+      "summary_zh": "据路透社周日援引安全与港口消息人士报道，一架不明无人机在伊拉克巴士拉港船对船（STS）原油装载区击中马绍尔群岛籍油轮SHT2的烟囱，碎片同时波及附近停泊的巴拿马籍油轮OPHELIA1，目前暂无人员伤亡报告。英国海上贸易行动办公室（UKMTO）同日通报称，伊拉克Al Faw以南约22.5海里处一艘油轮遭不明抛射物击中受损，波斯湾北部原油装运通道安全形势持续恶化。",
+      "summary_en": "",
+      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+      "tickers": [],
+      "entities": [
+        "Basra Ports",
+        "UKMTO",
+        "SHT2",
+        "OPHELIA1",
+        "Iraq",
+        "Reuters"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
