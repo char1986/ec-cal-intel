@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T10:35:06Z",
-  "updated_at_bjt": "2026-12-20 18:35",
-  "total_items": 14,
+  "updated_at_utc": "2026-12-20T10:50:07Z",
+  "updated_at_bjt": "2026-12-20 18:50",
+  "total_items": 17,
   "buckets": {
+    "wire_gemini_2": "ok:10/10",
     "wire_muse_2": "ok:4/4",
-    "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:7/7"
+    "wire_muse_1": "ok:3/3"
   },
   "items": [
     {
@@ -30,6 +30,55 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-20T09:25:00Z",
+      "published_at_bjt": "2026-12-20 17:25",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters / The Business Times",
+      "title_zh": "中国11月向美国出口505公斤镓，为2023年6月实施管制以来首次恢复对美发运",
+      "title_en": "China records first shipment of gallium to the US since 2023",
+      "summary_zh": "中国海关总署周日公布数据显示，11月中国向美国出口了505公斤未锻造及已锻造镓，为2023年6月以来首次对美发运；同期中国镓出口总量环比激增783%至7.509吨，创2025年12月以来单月新高。镓广泛用于半导体、通信及国防领域，此次放行发生在11月中美深圳元首会晤前后，被视为双方贸易休战下关键矿产摩擦阶段性缓和的实质信号。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/china-records-first-shipment-gallium-us-2023",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "AVGO",
+        "AMD"
+      ],
+      "entities": [
+        "China General Administration of Customs",
+        "Gallium",
+        "US-China Trade",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-20T09:10:00Z",
+      "published_at_bjt": "2026-12-20 17:10",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters / Les Echos",
+      "title_zh": "法国检方称法国互助信贷Arkea银行遭网络盗窃金额达2.2亿欧元，较此前估测翻倍",
+      "title_en": "French prosecutors put Credit Mutuel Arkea cyber heist at 220 million euros, Les Echos reports",
+      "summary_zh": "据法国《回声报》报道并经路透社转引，法国检方测算黑客上月对法国互助信贷银行集团（Credit Mutuel Arkea）发动的网络盗窃涉案金额高达2.2亿欧元。该金额是该行上月自行披露约1亿欧元损失估测的两倍以上，凸显欧洲金融基础设施面临的网络安全与操作风险上升。",
+      "summary_en": "",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47V01H:0-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-at-220-million-euros-les-echos-reports/",
+      "tickers": [],
+      "entities": [
+        "Credit Mutuel Arkea",
+        "French Prosecutors",
+        "Les Echos",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-20T08:50:44Z",
@@ -73,6 +122,58 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-20T08:46:00Z",
+      "published_at_bjt": "2026-12-20 16:46",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国参议院56比42票否决推进国防授权法案（NDAA），距60票门槛差4票",
+      "title_en": "US Senate blocks defense policy bill; approves FISA renewal",
+      "summary_zh": "美国参议院周日以56票赞成、42票反对的结果未能推进《国防授权法案》（NDAA），距离60票的程序性门槛尚差4票，同时批准了《涉外情报监视法》（FISA）续期。目前尚不清楚参议院能否在年底前重新表决NDAA，相关国防开支与涉华科技/安全条款落地节奏面临推迟风险。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/politics-news/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-5096927",
+      "tickers": [],
+      "entities": [
+        "US Senate",
+        "NDAA",
+        "FISA",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-20T07:25:00Z",
+      "published_at_bjt": "2026-12-20 15:25",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国参议院确认第一资本高管出任CFPB局长，同步通过SEC与CFTC新委员任命",
+      "title_en": "Senate confirms Trump's CFPB choice Johnson and other nominees",
+      "summary_zh": "在明年1月民主党重新掌控参议院前，美国参议院连夜以50比47票打包确认了103项特朗普提名，包括第一资本（COF）高管Brian Johnson出任消费者金融保护局（CFPB）局长，以及SEC和CFTC各两名新委员。另在单独表决中，参议院以51比47票否决了FTC委员提名人Christopher Mufarrige；Johnson上任后将有60天时间决定是否执行裁撤约三分之二CFPB岗位的计划。",
+      "summary_en": "",
+      "url": "https://www.tbsnews.net/worldbiz/usa/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-1638071",
+      "tickers": [
+        "COF",
+        "JPM",
+        "BAC",
+        "C",
+        "WFC"
+      ],
+      "entities": [
+        "CFPB",
+        "SEC",
+        "CFTC",
+        "FTC",
+        "Brian Johnson",
+        "US Senate"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-20T06:18:00Z",
@@ -304,29 +405,6 @@
         "Berkshire Hathaway",
         "Delta Air Lines",
         "SEC"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-19T09:32:00Z",
-      "published_at_bjt": "2026-12-19 17:32",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国财政部解除对6家公司及9艘油轮的制裁，此前涉伊朗原油混装指控",
-      "title_en": "US Treasury lifts sanctions on six companies and nine tankers",
-      "summary_zh": "据路透社报道，美国财政部外国资产控制办公室（OFAC）已将总部位于迪拜的 Babylon Navigation DMCC 及其5家马绍尔群岛关联公司，连同9艘油轮（包括悬挂利比里亚国旗的 Adena、Liliana 与 Camilla）移出制裁名单，公告未说明移除原因。上述实体及船只于2025年9月因被指在海湾及伊拉克港口将伊朗原油与伊拉克原油混装以规避制裁而遭美方列入黑名单。",
-      "summary_en": "",
-      "url": "https://www.timesofisrael.com/liveblog_entry/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
-      "tickers": [],
-      "entities": [
-        "US Treasury Department",
-        "OFAC",
-        "Babylon Navigation DMCC",
-        "Iran",
-        "Iraq"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
