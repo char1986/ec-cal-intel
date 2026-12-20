@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T00:35:42Z",
-  "updated_at_bjt": "2026-12-20 08:35",
+  "updated_at_utc": "2026-12-20T01:20:40Z",
+  "updated_at_bjt": "2026-12-20 09:20",
   "window_hours": 48,
-  "total_items": 121,
+  "total_items": 119,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:24(drop:0)",
+    "agent_wires": "ok:agent:19(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
     "dcd_rss": "ok:20",
+    "eia_energy": "ok:1",
+    "cnbc_tech": "ok:17",
     "nextgov_all": "ok:4",
     "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:17",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:80,official_rss:41"
+    "mix": "agent:78,official_rss:41"
   },
   "items": [
     {
@@ -396,7 +396,7 @@
       "also_reported_by": []
     },
     {
-      "id": "30d00720f2ec",
+      "id": "47520d76f019",
       "published_at_utc": "2026-12-19T00:55:00Z",
       "published_at_bjt": "2026-12-19 08:55",
       "track": "policy_regulation",
@@ -3111,57 +3111,6 @@
         "Manish Bhatia",
         "LSEG",
         "Third Bridge"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "894326982913",
-      "published_at_utc": "2026-12-18T00:56:27Z",
-      "published_at_bjt": "2026-12-18 08:56",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日元徘徊161.59四个月低位，美元指数106.2料创2023年7月以来最长连涨",
-      "title_en": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-      "translated": true,
-      "summary_zh": "周五亚洲时段美元兑日元报161.59、接近7月以来最弱水平并料连续第四周下跌，美元指数报106.2、本周涨0.5%料实现八周连涨，为2023年7月以来最长，欧元报1.0727、英镑报1.2785。市场几乎确信日本央行今日将政策利率由1.25%上调至1.5%创31年新高，但CME FedWatch显示美联储1月末再加息25个基点的概率达84%，美日利差难收窄令日元干预风险与抛压并存。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda",
-        "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "e99582dec61a",
-      "published_at_utc": "2026-12-18T00:37:00Z",
-      "published_at_bjt": "2026-12-18 08:37",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本11月核心CPI同比升至2.6%创一年新高，强化日本央行加息至1.5%预期",
-      "title_en": "Japan's core consumer inflation jumps in November",
-      "translated": true,
-      "summary_zh": "官方数据显示，日本11月剔除生鲜食品后的核心CPI同比上涨2.6%（高于10月的2.2%，符合市场中值预期），创2025年11月以来最快增速并连续第三个月高于央行2%目标，部分受政府水电补贴退出推动；剔除生鲜食品与能源后的指标同比持平于2.2%。数据巩固了日本央行在今日结束的议息会议上加息25个基点至1.5%（1995年以来31年新高）的预期，路透调查显示经济学家预计明年3月底前将再加息至1.75%、2028年前达2%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/japans-core-consumer-inflation-jumps-november-2026-12-17/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Japan",
-        "Capital Economics",
-        "Kazuo Ueda"
       ],
       "also_reported_by": []
     }
