@@ -1,24 +1,54 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T02:12:13Z",
-  "updated_at_bjt": "2026-12-20 10:12",
+  "updated_at_utc": "2026-12-20T03:20:41Z",
+  "updated_at_bjt": "2026-12-20 11:20",
   "window_hours": 48,
-  "total_items": 117,
+  "total_items": 114,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:16(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
-    "cnbc_tech": "ok:17",
-    "cnbc_markets": "ok:1",
     "nextgov_all": "ok:4",
+    "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:17",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:76,official_rss:41"
+    "mix": "agent:73,official_rss:41"
   },
   "items": [
+    {
+      "id": "58ca531195a3",
+      "published_at_utc": "2026-12-20T02:00:00Z",
+      "published_at_bjt": "2026-12-20 10:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Jiji / The Japan Times",
+      "tier": 40,
+      "title_zh": "美国将3家日本AI企业及Megaspeed印尼子公司列入出口管制清单，含英伟达投资的Ubitus",
+      "title_en": "U.S. adds three Japanese companies to export control list",
+      "translated": true,
+      "summary_zh": "美国商务部新列入出口管制实体清单的47个实体和个人中，首次明确包含3家总部位于东京的日本企业——Ubitus（2024年获英伟达投资，去年入选日本经产省Blackwell云服务补贴）、Visual Technology和NHP Solution，以及新加坡数据中心运营商Megaspeed International的印尼子公司。美方指控上述企业涉嫌将先进半导体及服务器转移给未授权终端用户用于前沿超级智能研发，实际上禁止了未经许可的美国商品与技术出口。",
+      "summary_en": "",
+      "url": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Ubitus",
+        "Visual Technology",
+        "NHP Solution",
+        "Megaspeed International",
+        "Nvidia",
+        "US Commerce Department"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "a3f57ee8c67b",
       "published_at_utc": "2026-12-19T19:47:18Z",
@@ -312,7 +342,7 @@
       "also_reported_by": []
     },
     {
-      "id": "22aa6bcac3bc",
+      "id": "f0f20102c415",
       "published_at_utc": "2026-12-19T02:18:00Z",
       "published_at_bjt": "2026-12-19 10:18",
       "track": "ai_compute",
@@ -2941,116 +2971,6 @@
         "Goldman Sachs",
         "Iran",
         "Strait of Hormuz"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ec67a998172e",
-      "published_at_utc": "2026-12-18T03:20:00Z",
-      "published_at_bjt": "2026-12-18 11:20",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本央行以7比2加息25个基点至1.5%创31年新高，释放2027年继续加息信号",
-      "title_en": "Bank of Japan hikes interest rates to 31-year high",
-      "translated": true,
-      "summary_zh": "日本央行在12月18日结束的议息会议上以7比2投票结果将短期政策利率上调25个基点至1.5%，创1995年以来最高水平，两名偏鸽派委员浅田统一郎与佐藤绫乃投下反对票主张按兵不动。央行声明称潜在通胀基本符合2%目标且金融环境仍宽松，为2027年进一步加息留出空间，继6月和9月后加快紧缩节奏；但该利率仍远低于美联储4.00%—4.25%区间，路透调查预计2027年3月底前升至1.75%、2028年前达2%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/",
-      "tickers": [
-        "USDJPY",
-        "JGB10Y",
-        "N225"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda",
-        "Toichiro Asada",
-        "Ayano Sato",
-        "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "50f7af3d8304",
-      "published_at_utc": "2026-12-18T03:18:00Z",
-      "published_at_bjt": "2026-12-18 11:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本央行加息落地后日元回吐涨幅至161.40，10年期日债收益率升6个基点至2.715%",
-      "title_en": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
-      "translated": true,
-      "summary_zh": "日本央行按市场预期加息25个基点后，截至02:59 GMT日元兑美元回吐早盘0.3%涨幅、收窄至上涨0.1%报161.40，反映利差压力仍在；10年期日本国债收益率早盘上行6个基点至2.715%。受隔夜美股AI芯片股大涨带动，日经225指数早盘收涨1%，决议公布后日经期货小幅扩大涨幅至1%，市场焦点转向植田和男06:30 GMT新闻发布会。",
-      "summary_en": "",
-      "url": "https://www.channelnewsasia.com/business/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-6724721",
-      "tickers": [
-        "USDJPY",
-        "JGB10Y",
-        "N225"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda",
-        "Nikkei 225"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "14c55675a0a1",
-      "published_at_utc": "2026-12-18T02:58:27Z",
-      "published_at_bjt": "2026-12-18 10:58",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本央行加息25个基点至1.5%创31年新高，7比2通过、年内第三次加息",
-      "title_en": "BOJ raises interest rates to 31-year high",
-      "translated": true,
-      "summary_zh": "日本央行周五以7比2投票将政策利率上调25个基点至1.5%，为1995年以来最高、也是年内第三次加息，委员Toichiro Asada与Ayano Sato主张维持不变，新利率12月21日起生效，行长植田和男将于北京时间14:30举行记者会。决议公布后日元涨幅收窄至约0.1%、报161.40，10年期日债收益率升6个基点至2.715%，日经225期货涨1%，显示加息已被充分定价、市场焦点转向2027年加息节奏。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda",
-        "Toichiro Asada",
-        "Ayano Sato"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b219ffb7b400",
-      "published_at_utc": "2026-12-18T02:27:15Z",
-      "published_at_bjt": "2026-12-18 10:27",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本拟2031年前分阶段上调企业税，为66.3万亿日元防卫开支筹资",
-      "title_en": "Japan eyes phased corporate tax hike by 2031 to help fund defence spending",
-      "translated": true,
-      "summary_zh": "路透查阅的税制改革纲要草案显示，日本计划在2031财年前分阶段上调企业税率，以帮助筹措2027财年起五年66.3万亿日元（约4105.5亿美元）的防卫开支、较现行五年计划的43万亿日元大幅增加，并限制新增政府借款。到2031财年每年新增的4.6万亿日元防卫支出中，政府拟通过包括企业税上调在内的新税收措施筹集9000亿日元，细节将在明年底前敲定；日本现行标准实际企业税率已达29.74%、含今年4月引入的防卫附加税后为30.64%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/asia/japan-eyes-phased-corporate-tax-hike-by-2031-help-fund-defence-spending-2026-12-18/",
-      "tickers": [],
-      "entities": [
-        "Sanae Takaichi",
-        "Japan Ministry of Finance"
       ],
       "also_reported_by": []
     }
