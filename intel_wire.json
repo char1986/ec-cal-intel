@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T19:29:42Z",
-  "updated_at_bjt": "2026-12-21 03:29",
+  "updated_at_utc": "2026-12-20T19:50:55Z",
+  "updated_at_bjt": "2026-12-21 03:50",
   "window_hours": 48,
-  "total_items": 56,
+  "total_items": 57,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:20(drop:0)",
+    "agent_wires": "ok:agent:22(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:2",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:10",
-    "nextgov_all": "ok:5",
     "cnbc_markets": "ok:0",
+    "nextgov_all": "ok:4",
     "ecb_press": "ok:0",
+    "cnbc_tech": "ok:10",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:7,new:3,fail:0",
-    "mix": "agent:44,official_rss:12"
+    "translation": "cached:9,new:0,fail:0",
+    "mix": "agent:45,official_rss:12"
   },
   "items": [
     {
@@ -89,6 +89,31 @@
       "also_reported_by": []
     },
     {
+      "id": "52b21b734c32",
+      "published_at_utc": "2026-12-20T18:13:00Z",
+      "published_at_bjt": "2026-12-21 02:13",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "AFP / The Straits Times",
+      "tier": 40,
+      "title_zh": "伊朗因天然气短缺宣布12月22日关闭全国政府办公及学校以节约燃料",
+      "title_en": "Iran to shut government on Dec 22 over gas shortages",
+      "translated": true,
+      "summary_zh": "据伊朗国家媒体援引内阁决定报道，为应对严峻天然气短缺，伊朗将于12月22日关闭全国所有政府办公室、国营中心及中小学以节约能源，仅保留部分银行营业及高校线上授课。自2月下旬中东战事打击伊朗能源与天然气设施以来，叠加冬季取暖需求激增，伊朗近期已多次宣布临时放假和电力配给，国内能源供给压力持续凸显。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Iran Cabinet",
+        "AFP"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "4c6945ac420b",
       "published_at_utc": "2026-12-20T16:11:00Z",
       "published_at_bjt": "2026-12-21 00:11",
@@ -146,9 +171,13 @@
         "UKMTO",
         "Basra",
         "Al Faw",
-        "Iraq"
+        "Iraq",
+        "Basra Ports",
+        "Reuters"
       ],
-      "also_reported_by": []
+      "also_reported_by": [
+        "Reuters / gCaptain"
+      ]
     },
     {
       "id": "329608eaebf2",
