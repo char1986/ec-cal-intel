@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T15:05:48Z",
-  "updated_at_bjt": "2026-12-20 23:05",
+  "updated_at_utc": "2026-12-20T15:08:22Z",
+  "updated_at_bjt": "2026-12-20 23:08",
   "window_hours": 48,
-  "total_items": 69,
+  "total_items": 68,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:18(drop:0)",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:15",
     "eia_energy": "ok:0",
     "nextgov_all": "ok:4",
-    "dcd_rss": "ok:16",
-    "ecb_press": "ok:0",
-    "cnbc_tech": "ok:11",
     "cnbc_markets": "ok:0",
+    "cnbc_tech": "ok:11",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:16,new:0,fail:0",
-    "mix": "agent:50,official_rss:19"
+    "translation": "cached:15,new:0,fail:0",
+    "mix": "agent:50,official_rss:18"
   },
   "items": [
     {
-      "id": "942130d85e9b",
+      "id": "329608eaebf2",
       "published_at_utc": "2026-12-20T14:30:00Z",
       "published_at_bjt": "2026-12-20 22:30",
       "track": "energy_geo",
@@ -1836,27 +1836,6 @@
         "Fawzi Abu Khazam",
         "Libyan Foreign Bank"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "1be57fd64340",
-      "published_at_utc": "2026-12-18T15:06:38Z",
-      "published_at_bjt": "2026-12-18 23:06",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "ERCOT 将德克萨斯州数据中心电网连接研究结果推迟至 2027 年 10 月",
-      "title_en": "ERCOT pushes Texas data center grid connection study results back to October 2027",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Expects to undertake the studies from April to October next year",
-      "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
