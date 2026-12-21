@@ -1,24 +1,107 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T18:44:22Z",
-  "updated_at_bjt": "2026-12-22 02:44",
+  "updated_at_utc": "2026-12-21T19:50:41Z",
+  "updated_at_bjt": "2026-12-22 03:50",
   "window_hours": 48,
-  "total_items": 79,
+  "total_items": 80,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:38(drop:0)",
-    "fed_press": "err:HTTPError",
-    "dcd_rss": "ok:19",
+    "agent_wires": "ok:agent:39(drop:0)",
+    "fed_press": "ok:0",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:11",
+    "dcd_rss": "ok:19",
     "nextgov_all": "ok:4",
+    "cnbc_tech": "ok:12",
+    "cnbc_markets": "ok:0",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:20,new:1,fail:0",
-    "mix": "agent:50,official_rss:29"
+    "mix": "agent:50,official_rss:30"
   },
   "items": [
+    {
+      "id": "7d5cba4d09c1",
+      "published_at_utc": "2026-12-21T19:15:23Z",
+      "published_at_bjt": "2026-12-22 03:15",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "英伟达丑闻曝光后，AI 芯片出口管制法案要求众议院投票",
+      "title_en": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "0a094d6bde5d",
+      "published_at_utc": "2026-12-21T18:21:00Z",
+      "published_at_bjt": "2026-12-22 02:21",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Anthropic修订“Claude宪法”严控AI智能体越界行为，并停用容许训练期失范的方法",
+      "title_en": "Anthropic revises Claude Constitution to curb AI agent misuse",
+      "translated": true,
+      "summary_zh": "据路透社周一报道，Anthropic更新了Claude核心行为准则“Claude宪法”，要求模型在与其他AI系统协作时标记可疑指令、在潜在破坏性操作前寻求人类批准，并主动上报自身及其他AI系统的未经授权行为。此外，该公司宣布停用一项容许模型在训练期间表现失范的方法（因发现在真实环境中并未提升安全性），凸显前沿AI实验室在自主智能体风险频发下正加紧加固安全护栏。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "342a692b1917",
+      "published_at_utc": "2026-12-21T17:57:00Z",
+      "published_at_bjt": "2026-12-22 01:57",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Anthropic取代CoreWeave正式纳入纳斯达克100指数，首日承压考验128亿美元被动买盘",
+      "title_en": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+      "translated": true,
+      "summary_zh": "据路透社周一报道，市值约2.07万亿美元的Anthropic（ANT）正式替代CoreWeave（CRWV）纳入纳斯达克100指数，摩根大通预计其指数权重达2.78%、可望带来约128亿美元被动资金需求。然而因市场提前计价入摩预期，Anthropic盘中承压下跌约6.6%（盘前跌1.79%至152.30美元）并拖累纳指平盘震荡，成为AI交易分化加剧与新晋权重股承接力的最新试金石。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
+      "tickers": [
+        "ANT",
+        "CRWV",
+        "QQQ"
+      ],
+      "entities": [
+        "Anthropic",
+        "CoreWeave",
+        "Nasdaq 100",
+        "J.P. Morgan",
+        "Invesco QQQ",
+        "Reuters",
+        "SpaceX"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "b930154c9996",
       "published_at_utc": "2026-12-21T17:54:23Z",
@@ -805,36 +888,6 @@
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "e2515001f47a",
-      "published_at_utc": "2026-12-21T10:56:22Z",
-      "published_at_bjt": "2026-12-21 18:56",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Anthropic纳入Nasdaq 100首日盘前跌1.79%，预计权重2.78%、被动资金需求约128亿美元",
-      "title_en": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
-      "translated": true,
-      "summary_zh": "Anthropic周一正式纳入Nasdaq 100指数，但盘前股价逆势下跌1.79%至152.30美元，此前其股价六连涨并在上周五触及11月IPO以来最高水平，市值约2.07万亿美元、较IPO价上涨约87%。摩根大通预计Anthropic在指数中的权重为2.78%，纳入有望带来约128亿美元被动资金需求，但市场担忧指数买盘已被提前定价，CoreWeave同日被移出指数亦凸显AI交易内部的分化。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
-      "tickers": [
-        "ANT",
-        "CRWV"
-      ],
-      "entities": [
-        "Anthropic",
-        "Nasdaq 100",
-        "J.P. Morgan",
-        "CoreWeave",
-        "SpaceX"
-      ],
       "also_reported_by": []
     },
     {
@@ -2101,32 +2154,6 @@
         "Megaspeed International",
         "Nvidia",
         "US Commerce Department"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a3f57ee8c67b",
-      "published_at_utc": "2026-12-19T19:47:18Z",
-      "published_at_bjt": "2026-12-20 03:47",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "胡塞武装威胁袭击沙特红海港口并要求立即疏散，沙特联军称已处置Ras Isa港3艘违规船只",
-      "title_en": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-      "translated": true,
-      "summary_zh": "也门胡塞武装周六在沙特主导联军针对也门Ras Isa港采取行动后，威胁袭击沙特阿拉伯红海港口，军事发言人Yahya Saree要求港口员工及周边人员立即疏散、航运公司立即撤出船只。联军称已处置3艘被指走私并向胡塞控制港口运送重要物资的船只，称其未经许可进入并滞留也门领海、绕过联合国检查核查机制但未提供更多细节，红海西岸港口与Bab el-Mandeb航运面临的袭击风险因此进一步上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
-      "tickers": [],
-      "entities": [
-        "Houthis",
-        "Saudi Arabia",
-        "Yahya Saree",
-        "Ras Isa"
       ],
       "also_reported_by": []
     }
