@@ -1,14 +1,62 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T06:05:06Z",
-  "updated_at_bjt": "2026-12-21 14:05",
-  "total_items": 33,
+  "updated_at_utc": "2026-12-21T07:20:06Z",
+  "updated_at_bjt": "2026-12-21 15:20",
+  "total_items": 34,
   "buckets": {
-    "wire_muse_2": "ok:9/9",
-    "wire_gemini_2": "ok:20/20",
-    "wire_muse_1": "ok:4/4"
+    "wire_gemini_2": "ok:21/21",
+    "wire_muse_1": "ok:4/4",
+    "wire_muse_2": "ok:9/9"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-21T06:38:00Z",
+      "published_at_bjt": "2026-12-21 14:38",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters / The Straits Times",
+      "title_zh": "法国检方称法国互助信贷Arkea银行遭黑客窃资初步估损2.2亿欧元，较此前翻倍",
+      "title_en": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
+      "summary_zh": "据路透社援引巴黎检方消息，法国互助信贷Arkea银行（Credit Mutuel Arkea）此前遭遇的黑客攻击初步估损达2.2亿欧元，较该行11月公布的1亿欧元翻倍有余，且检方强调该数字并非最终损失。黑客涉嫌利用IT服务商漏洞于11月1日至3日转移资金并兑换为加密货币；目前已有9人接受正式调查（其中5人被审前羁押），事件凸显欧洲银行业供应链网络安全风险。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/europe/french-prosecutors-say-eu220-million-estimate-for-credit-mutuel-arkea-cyber-heist-not-final",
+      "tickers": [],
+      "entities": [
+        "Credit Mutuel Arkea",
+        "Paris Public Prosecutor",
+        "Les Echos",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T05:53:00Z",
+      "published_at_bjt": "2026-12-21 13:53",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters / FT",
+      "title_zh": "英伟达参投Nscale为Anthropic建数据中心发生局部坍塌，450亿美元算力协议承压",
+      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+      "summary_zh": "据路透社援引《金融时报》周一报道，英伟达支持的英国AI基础设施公司Nscale在西弗吉尼亚州为Anthropic建设的数据中心（Monarch Compute Campus）12月初因大风发生部分钢结构坍塌，损毁移动起重机及至少两台叉车，现场当时无人。该园区是Nscale与Anthropic价值450亿美元AI算力协议的核心载体，Anthropic已给予明年2月的融资期限（逾期可终止合同），此次事故叠加此前洪水和停工令令项目交付与融资风险进一步升温。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/21/nscales-data-centre-for-anthropic-suffered-partial-collapse-days-before-work-halt-ft-reports/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nscale",
+        "Anthropic",
+        "Nvidia",
+        "Monarch Compute Campus",
+        "Financial Times",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-21T05:41:32Z",
       "published_at_bjt": "2026-12-21 13:41",
@@ -771,28 +819,6 @@
         "FTC",
         "Brian Johnson",
         "US Senate"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T06:18:00Z",
-      "published_at_bjt": "2026-12-20 14:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Bloomberg / The Business Times",
-      "title_zh": "中国11月广义财政支出同比收缩4.2%，年度预算执行进度不足79%创疫情以来最慢",
-      "title_en": "China returns to fiscal austerity with growth goal in reach",
-      "summary_zh": "据彭博社基于中国财政部数据测算，中国11月广义财政支出继10月增长4.7%后再度同比下降4.2%，前11个月累计广义支出同比收缩超3%，年度预算执行进度不足79%（创疫情以来最慢），土地出让收入同比跌22.5%至近2.3万亿元。高盛经济学家指出，因2026年4.5%—5%的增长目标基本稳操胜券，部分四季度筹集资金可能留待2027年一季度释放，而中央财办副主任韩文秀重申2027年将实施更积极财政政策并严控地方隐性债务。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/china-returns-fiscal-austerity-growth-goal-reach",
-      "tickers": [],
-      "entities": [
-        "China Ministry of Finance",
-        "Han Wenxiu",
-        "Goldman Sachs",
-        "Bloomberg"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
