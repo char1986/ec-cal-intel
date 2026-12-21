@@ -1,24 +1,89 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T09:35:38Z",
-  "updated_at_bjt": "2026-12-21 17:35",
+  "updated_at_utc": "2026-12-21T10:20:37Z",
+  "updated_at_bjt": "2026-12-21 18:20",
   "window_hours": 48,
-  "total_items": 45,
+  "total_items": 48,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:33(drop:0)",
-    "fed_press": "ok:0",
-    "dcd_rss": "ok:2",
+    "agent_wires": "ok:agent:31(drop:0)",
+    "dcd_rss": "ok:5",
     "eia_energy": "ok:0",
-    "nextgov_all": "ok:2",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:7",
+    "nextgov_all": "ok:2",
+    "fed_press": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:38,official_rss:7"
+    "translation": "cached:2,new:3,fail:0",
+    "mix": "agent:38,official_rss:10"
   },
   "items": [
+    {
+      "id": "6f56e4bbc9ee",
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "亚马逊与瑞致达和 X-energy 合作开发宾夕法尼亚州海狸谷核电站的 960MW SMR 项目",
+      "title_en": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Signs 1.872GW PPA with Vistra for entire capacity of existing Beaver Valley nuclear plant",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+      "tickers": [
+        "AMZN"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "2b5f1bf880b7",
+      "published_at_utc": "2026-12-21T09:37:25Z",
+      "published_at_bjt": "2026-12-21 17:37",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "Granite 在丹麦哥本哈根部署集装箱数据中心",
+      "title_en": "Granite deploys containerized data center in Copenhagen, Denmark",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Company's first container deployment",
+      "url": "https://www.datacenterdynamics.com/en/news/granite-deploys-containerized-data-center-in-copenhagen-denmark/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "a74077f50c64",
+      "published_at_utc": "2026-12-21T09:36:21Z",
+      "published_at_bjt": "2026-12-21 17:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "立陶宛将耗资1.3亿欧元建造AI超级计算机",
+      "title_en": "Lithuania to build €130 million AI supercomputer",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Telecentras to host new AI cluster",
+      "url": "https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "f4169eadd99c",
       "published_at_utc": "2026-12-21T08:41:00Z",
@@ -881,7 +946,7 @@
       "also_reported_by": []
     },
     {
-      "id": "c2d82ef9c891",
+      "id": "dc47b40726e6",
       "published_at_utc": "2026-12-20T09:25:00Z",
       "published_at_bjt": "2026-12-20 17:25",
       "track": "ai_compute",
@@ -912,7 +977,9 @@
         "Xi Jinping",
         "gallium"
       ],
-      "also_reported_by": []
+      "also_reported_by": [
+        "Reuters"
+      ]
     },
     {
       "id": "998e4b456d56",
@@ -1137,6 +1204,27 @@
       "also_reported_by": []
     },
     {
+      "id": "2e0a658a0ee7",
+      "published_at_utc": "2026-12-19T14:59:19Z",
+      "published_at_bjt": "2026-12-19 22:59",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "仅盗版控制台版本的 GTA VI 如何在 PC 上运行，部分归功于 AI",
+      "title_en": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "d8c23d9f55de",
       "published_at_utc": "2026-12-19T13:29:00Z",
       "published_at_bjt": "2026-12-19 21:29",
@@ -1247,27 +1335,6 @@
         "Delta Air Lines",
         "SEC"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "2e0a658a0ee7",
-      "published_at_utc": "2026-12-19T09:46:52Z",
-      "published_at_bjt": "2026-12-19 17:46",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "仅盗版控制台版本的 GTA VI 如何在 PC 上运行，部分归功于 AI",
-      "title_en": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
