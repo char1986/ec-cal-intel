@@ -1,24 +1,58 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T05:20:42Z",
-  "updated_at_bjt": "2026-12-21 13:20",
+  "updated_at_utc": "2026-12-21T06:05:42Z",
+  "updated_at_bjt": "2026-12-21 14:05",
   "window_hours": 48,
   "total_items": 43,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:32(drop:0)",
+    "agent_wires": "ok:agent:33(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:2",
-    "eia_energy": "ok:0",
-    "cnbc_tech": "ok:8",
     "nextgov_all": "ok:2",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:0",
+    "cnbc_tech": "ok:7",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:3,new:0,fail:0",
-    "mix": "agent:35,official_rss:8"
+    "translation": "cached:2,new:0,fail:0",
+    "mix": "agent:36,official_rss:7"
   },
   "items": [
+    {
+      "id": "a245a7eee9fa",
+      "published_at_utc": "2026-12-21T05:41:32Z",
+      "published_at_bjt": "2026-12-21 13:41",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "新加坡称已找到对Megaspeed进一步行动的法律依据，财政部任命法定调查员彻查四家公司",
+      "title_en": "Singapore has legal basis for action against Megaspeed, minister says",
+      "translated": true,
+      "summary_zh": "新加坡高级部长K. Shanmugam周一表示，总检察署过去两周经法律分析已找到对Megaspeed采取进一步行动的依据，相关公告可能在数日内发布；财政部同时任命Nicky Tan Ng Kuang为具法定权力的调查员，调查Megaspeed及Monster Investment、Aurica、Luxuriate Your Life三家公司。Megaspeed此前已被美国列入黑名单，路透此前披露其录得133亿美元受美国对华出口管制的NVDA AI芯片合同，新加坡执法升级将进一步收紧经第三国转运先进AI芯片的渠道。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/litigation/singapore-has-legal-basis-action-against-megaspeed-minister-says-2026-12-21/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Nvidia",
+        "K. Shanmugam",
+        "Singapore Attorney-General's Chambers",
+        "Singapore Ministry of Finance",
+        "Nicky Tan Ng Kuang",
+        "Monster Investment",
+        "Aurica",
+        "Luxuriate Your Life",
+        "China"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "e86d53fbbcb0",
       "published_at_utc": "2026-12-21T04:40:00Z",
@@ -1174,27 +1208,6 @@
         "Altice France",
         "SFR"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c2577acbc83a",
-      "published_at_utc": "2026-12-19T06:00:01Z",
-      "published_at_bjt": "2026-12-19 14:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "各国竞相建造小型核反应堆。他们对于谁应该付钱存在分歧",
-      "title_en": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
