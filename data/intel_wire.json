@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T01:55:22Z",
-  "updated_at_bjt": "2026-12-21 09:55",
+  "updated_at_utc": "2026-12-21T02:05:38Z",
+  "updated_at_bjt": "2026-12-21 10:05",
   "window_hours": 48,
-  "total_items": 40,
+  "total_items": 41,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:28(drop:0)",
-    "fed_press": "ok:0",
-    "nextgov_all": "ok:2",
+    "agent_wires": "ok:agent:29(drop:0)",
     "dcd_rss": "ok:2",
-    "cnbc_tech": "ok:7",
+    "fed_press": "ok:0",
     "eia_energy": "ok:0",
+    "nextgov_all": "ok:2",
+    "cnbc_tech": "ok:7",
     "cnbc_markets": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:2,new:1,fail:0",
-    "mix": "agent:33,official_rss:7"
+    "translation": "cached:3,new:0,fail:0",
+    "mix": "agent:34,official_rss:7"
   },
   "items": [
     {
@@ -70,6 +70,30 @@
         "Nvidia",
         "Megaspeed International",
         "US BIS"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "cd321790ca35",
+      "published_at_utc": "2026-12-21T00:43:43Z",
+      "published_at_bjt": "2026-12-21 08:43",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "UKMTO",
+      "tier": 40,
+      "title_zh": "霍尔木兹海峡再有一艘油轮船艏遭不明投射物击中起火，为一夜内第二艘遇袭船只，UKMTO发布257-26号警告",
+      "title_en": "UKMTO WARNING 257-26 - ATTACK",
+      "translated": true,
+      "summary_zh": "英国海事贸易行动办公室（UKMTO）北京时间08:43发布257-26号警告称，一艘油轮船长报告船艏遭不明投射物击中并引发火灾，火势已被扑灭，无人员伤亡或环境影响报告，事件发生于北京时间07:15。这是继此前一艘散货船在霍尔木兹海峡遇袭起火后一夜内第二艘被击中的船只，显示海湾航运袭击仍在加密，周一亚洲时段布伦特原油已升至90美元上方，海峡通航与战争险成本面临进一步上行压力。",
+      "summary_en": "",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261220-ukmto_warning_257_26.pdf?rev=f9bd697800f349a78efbe7553f440ad7",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Strait of Hormuz"
       ],
       "also_reported_by": []
     },
