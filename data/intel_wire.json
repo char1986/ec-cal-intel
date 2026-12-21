@@ -1,24 +1,101 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T19:50:41Z",
-  "updated_at_bjt": "2026-12-22 03:50",
+  "updated_at_utc": "2026-12-21T21:05:43Z",
+  "updated_at_bjt": "2026-12-22 05:05",
   "window_hours": 48,
-  "total_items": 80,
+  "total_items": 83,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:39(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
     "dcd_rss": "ok:19",
     "nextgov_all": "ok:4",
-    "cnbc_tech": "ok:12",
+    "eia_energy": "ok:1",
+    "cnbc_tech": "ok:14",
     "cnbc_markets": "ok:0",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:20,new:1,fail:0",
-    "mix": "agent:50,official_rss:30"
+    "translation": "cached:20,new:2,fail:0",
+    "mix": "agent:51,official_rss:32"
   },
   "items": [
+    {
+      "id": "076ada66d2b8",
+      "published_at_utc": "2026-12-21T20:57:21Z",
+      "published_at_bjt": "2026-12-22 04:57",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "随着安全争论的加剧，Anthropic 和 OpenAI 宣布推出新型号",
+      "title_en": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c49b7481a2dc",
+      "published_at_utc": "2026-12-21T20:09:14Z",
+      "published_at_bjt": "2026-12-22 04:09",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "英伟达首席执行官黄仁勋誓言将“不懈地”努力以重新获得信任。这是他写给员工的节日信",
+      "title_en": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "b90abb12d2e0",
+      "published_at_utc": "2026-12-21T19:46:00Z",
+      "published_at_bjt": "2026-12-22 03:46",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国众议院通过法案，禁止预测市场就战争、恐怖主义与暗杀开设投注",
+      "title_en": "US House adopts ban on prediction markets for war and terrorism",
+      "translated": true,
+      "summary_zh": "美国众议院周一通过法案，禁止包括热门预测市场在内的衍生品交易场所就恐怖主义、暗杀、战争、美国军事行动或类似活动开设投注，该法案此前已于11月在参议院通过，下一步将送交总统签署。法案未触及作为行业支柱的体育预测市场，但将把CFTC现有的酌情封禁权升级为一揽子法定禁令，Polymarket、Kalshi等平台的冲突类合约面临全面下架压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/government/us-house-adopts-ban-prediction-markets-war-terrorism-2026-12-21/",
+      "tickers": [],
+      "entities": [
+        "US House",
+        "US Senate",
+        "Polymarket",
+        "Kalshi",
+        "CFTC",
+        "Adam Schiff"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "7d5cba4d09c1",
       "published_at_utc": "2026-12-21T19:15:23Z",
