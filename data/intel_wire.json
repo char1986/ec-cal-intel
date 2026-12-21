@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T07:35:41Z",
-  "updated_at_bjt": "2026-12-21 15:35",
+  "updated_at_utc": "2026-12-21T08:36:04Z",
+  "updated_at_bjt": "2026-12-21 16:36",
   "window_hours": 48,
-  "total_items": 45,
+  "total_items": 44,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:35(drop:0)",
-    "dcd_rss": "ok:2",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
+    "dcd_rss": "ok:2",
     "cnbc_tech": "ok:7",
     "cnbc_markets": "ok:0",
+    "eia_energy": "ok:0",
     "nextgov_all": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:2,new:0,fail:0",
-    "mix": "agent:38,official_rss:7"
+    "translation": "cached:1,new:0,fail:0",
+    "mix": "agent:37,official_rss:7"
   },
   "items": [
     {
@@ -1237,36 +1237,6 @@
         "Iran",
         "Iraq",
         "Office of Foreign Assets Control"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "67c31672c8b5",
-      "published_at_utc": "2026-12-19T08:03:00Z",
-      "published_at_bjt": "2026-12-19 16:03",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Bouygues领衔财团签署203.5亿欧元约束性协议收购Altice旗下SFR",
-      "title_en": "Bouygues-led consortium signs $21.70 billion deal to buy SFR from Altice France",
-      "translated": true,
-      "summary_zh": "据路透社报道，Bouygues Telecom、Free-Iliad Group 与 Orange 周六与 Altice France 签署约束性收购协议并与工会达成集体协议，将以总企业价值203.5亿欧元（约合217.0亿美元）联合收购法国电信运营商 SFR。收购份额维持 Bouygues Telecom 约42%（含7.5亿欧元签约预付款）、Free-Iliad 约31%、Orange 约27%，交易尚待监管批准，预计于2027年底前完成。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/bouygues-led-consortium-signs-2170-billion-deal-buy-sfr-altice-france",
-      "tickers": [
-        "EN.PA",
-        "ORA.PA"
-      ],
-      "entities": [
-        "Bouygues Telecom",
-        "Orange",
-        "Free-Iliad Group",
-        "Altice France",
-        "SFR"
       ],
       "also_reported_by": []
     }
