@@ -1,24 +1,77 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T02:05:38Z",
-  "updated_at_bjt": "2026-12-21 10:05",
+  "updated_at_utc": "2026-12-21T03:20:42Z",
+  "updated_at_bjt": "2026-12-21 11:20",
   "window_hours": 48,
-  "total_items": 41,
+  "total_items": 44,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:29(drop:0)",
-    "dcd_rss": "ok:2",
+    "agent_wires": "ok:agent:31(drop:0)",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:2",
     "eia_energy": "ok:0",
     "nextgov_all": "ok:2",
-    "cnbc_tech": "ok:7",
     "cnbc_markets": "ok:0",
+    "cnbc_tech": "ok:8",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:3,new:0,fail:0",
-    "mix": "agent:34,official_rss:7"
+    "translation": "cached:3,new:1,fail:0",
+    "mix": "agent:36,official_rss:8"
   },
   "items": [
+    {
+      "id": "37ee997fd01b",
+      "published_at_utc": "2026-12-21T02:30:00Z",
+      "published_at_bjt": "2026-12-21 10:30",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "The Business Times",
+      "tier": 40,
+      "title_zh": "新加坡依《公司法》委任资深清盘人Nicky Tan彻查Megaspeed及另外三家涉芯企业",
+      "title_en": "Veteran liquidator Nicky Tan appointed inspector to lead investigation into Megaspeed, three other companies",
+      "translated": true,
+      "summary_zh": "据新加坡《商业时报》周一报道，新加坡当局已根据《公司法》正式委任资深清盘人Nicky Tan担任审查员，就涉嫌参与非法转移先进半导体一事对Megaspeed及另外三家相关公司展开全面调查。此举标志着英伟达AI芯片流向争议的跨国执法调查实质升级，后续或进一步影响东南亚数据中心采购与美国出口许可审批节奏。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/singapore/veteran-liquidator-nicky-tan-appointed-inspector-lead-investigation-megaspeed-three-other-companies",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "AVGO"
+      ],
+      "entities": [
+        "Nicky Tan",
+        "Megaspeed International",
+        "Singapore",
+        "Nvidia"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "9cd172363247",
+      "published_at_utc": "2026-12-21T02:02:34Z",
+      "published_at_bjt": "2026-12-21 10:02",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Nvidia的客户Megaspeed可能在新加坡面临进一步的法律行动",
+      "title_en": "Nvidia customer Megaspeed could face further action in Singapore",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "46f876ec38f0",
       "published_at_utc": "2026-12-21T01:35:58Z",
@@ -39,6 +92,56 @@
       "tickers": [],
       "entities": [
         "OpenAI"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "eabb898d16c2",
+      "published_at_utc": "2026-12-21T01:15:00Z",
+      "published_at_bjt": "2026-12-21 09:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国12月LPR连续第19个月按兵不动，1年期维持3.00%、5年期维持3.50%",
+      "title_en": "China holds lending benchmarks in December for 19th successive month",
+      "translated": true,
+      "summary_zh": "据路透社周一报道，中国央行公布12月贷款市场报价利率（LPR），1年期维持在3.00%、5年期以上维持在3.50%，为连续第19个月保持不变，完全符合路透社调查的26名市场受访者一致预期。尽管地产与内需仍待提振，但中美汇率利差及银行净息差约束令央行继续保持定力，市场关注重点转向2027年初财政发力与结构性货币工具。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391",
+      "tickers": [],
+      "entities": [
+        "PBOC",
+        "China LPR",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "29003c250916",
+      "published_at_utc": "2026-12-21T01:03:00Z",
+      "published_at_bjt": "2026-12-21 09:03",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters / The Straits Times",
+      "tier": 80,
+      "title_zh": "UKMTO称霍尔木兹海峡一艘散货船和一艘油轮分别遭抛射物击中起火",
+      "title_en": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+      "translated": true,
+      "summary_zh": "据路透社援引英国海上贸易行动办公室（UKMTO）周一通报，霍尔木兹海峡发生两起独立遇袭事件，一艘散货船右舷后部及一艘油轮船首分别遭不明抛射物击中并引发火灾，其中油轮火势已被扑灭，目前均无人员伤亡或环境污染报告。霍尔木兹海峡战前承载全球约五分之一的原油和液化天然气海运量，连续袭击事件进一步支撑布伦特原油维持90美元上方高位。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/middle-east/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Strait of Hormuz",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -1116,34 +1219,6 @@
         "Jeanne Shaheen",
         "Gadi Eisenkot",
         "Israel"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "f0f20102c415",
-      "published_at_utc": "2026-12-19T02:18:00Z",
-      "published_at_bjt": "2026-12-19 10:18",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Anthropic 扩大 Claude 安全防护，下一代 Opus 将封锁预训练研究请求",
-      "title_en": "Anthropic expands Claude safeguards, to block pretraining research",
-      "translated": true,
-      "summary_zh": "Anthropic 周五宣布扩大 Claude 在AI研究领域的使用防护限制，将在下一代 Opus 模型中拦截涉及大模型预训练研究的请求，涵盖各种规模模型的训练数据、分词器、模型架构、优化器与缩放定律等领域，以防AI能力出现快速且难以控制的跃升。该公司还将调整公开发布模型的训练方式，放缓其在此类研究上的能力提升速度，力求避免新模型在此领域远超 Claude Opus 5.5 水平。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude",
-        "Claude Opus 5.5",
-        "Sam McCandlish"
       ],
       "also_reported_by": []
     }
