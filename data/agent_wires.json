@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T16:35:07Z",
-  "updated_at_bjt": "2026-12-22 00:35",
-  "total_items": 38,
+  "updated_at_utc": "2026-12-21T16:50:06Z",
+  "updated_at_bjt": "2026-12-22 00:50",
+  "total_items": 37,
   "buckets": {
+    "wire_gemini_2": "ok:19/19",
     "wire_muse_2": "ok:12/12",
-    "wire_muse_1": "ok:6/6",
-    "wire_gemini_2": "ok:20/20"
+    "wire_muse_1": "ok:6/6"
   },
   "items": [
     {
@@ -32,6 +32,35 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T15:27:00Z",
+      "published_at_bjt": "2026-12-21 23:27",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美国众议院定于周一表决全面芯片出口管制法案，半导体设备股承压下挫",
+      "title_en": "US House to vote on sweeping chips export-control legislation",
+      "summary_zh": "据路透社周一华盛顿报道，继美国参议院周日全票通过芯片出口管制立法后，众议院定于周一就该全面法案进行表决，赋予国会对先进芯片出口的监督权、强制企业追踪芯片以防走私，并要求美国盟友进一步限制对华半导体设备销售。受立法推进冲击，美股半导体设备股盘中明显承压（KLAC跌约4.9%、AMAT跌约4.3%、LRCX跌约3.9%），市场紧盯法案最终落地对英伟达及全球半导体设备供应链的影响。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "KLAC",
+        "AMAT",
+        "LRCX",
+        "ASML"
+      ],
+      "entities": [
+        "US House of Representatives",
+        "US Senate",
+        "Nvidia",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-21T15:23:00Z",
@@ -911,60 +940,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-20T16:11:00Z",
-      "published_at_bjt": "2026-12-21 00:11",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "AFP / The Straits Times",
-      "title_zh": "美国参议院通过三项芯片出口管制法案，拟强制芯片定位核查并施压盟友跟进",
-      "title_en": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-      "summary_zh": "在英伟达丑闻发酵后，美国参议院两党议员于12月20日通过三项收紧芯片出口管制的法案，包括要求核查出口芯片位置并强制上报流向异常的《CHIP Security Act》、扩大国会对商务部芯片出口审批监督权的《AI Overwatch Act》，以及要求盟友对华实施同类限制否则可能面临美芯断供的《MATCH Act》。三项法案预计12月21日交由众议院表决，若圣诞休会前未获通过则须在新国会1月就职后推倒重来；荷兰及欧盟对《MATCH Act》表示强烈反对。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "ASML",
-        "AVGO",
-        "AMD"
-      ],
-      "entities": [
-        "US Senate",
-        "US House of Representatives",
-        "Nvidia",
-        "CHIP Security Act",
-        "AI Overwatch Act",
-        "MATCH Act"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T15:45:00Z",
-      "published_at_bjt": "2026-12-20 23:45",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters / gCaptain",
-      "title_zh": "伊拉克巴士拉港船对船装载区两艘油轮遭无人机击中，波斯湾航运风险再升级",
-      "title_en": "Two Oil Tankers Struck By Drone At Iraq's Basra Ports",
-      "summary_zh": "据路透社周日援引安全与港口消息人士报道，一架不明无人机在伊拉克巴士拉港船对船（STS）原油装载区击中马绍尔群岛籍油轮SHT2的烟囱，碎片同时波及附近停泊的巴拿马籍油轮OPHELIA1，目前暂无人员伤亡报告。英国海上贸易行动办公室（UKMTO）同日通报称，伊拉克Al Faw以南约22.5海里处一艘油轮遭不明抛射物击中受损，波斯湾北部原油装运通道安全形势持续恶化。",
-      "summary_en": "",
-      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
-      "tickers": [],
-      "entities": [
-        "Basra Ports",
-        "UKMTO",
-        "SHT2",
-        "OPHELIA1",
-        "Iraq",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
