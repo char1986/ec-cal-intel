@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T07:20:45Z",
-  "updated_at_bjt": "2026-12-21 15:20",
+  "updated_at_utc": "2026-12-21T07:35:41Z",
+  "updated_at_bjt": "2026-12-21 15:35",
   "window_hours": 48,
   "total_items": 45,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:34(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:35(drop:0)",
     "dcd_rss": "ok:2",
-    "cnbc_tech": "ok:7",
+    "fed_press": "ok:0",
     "eia_energy": "ok:0",
+    "cnbc_tech": "ok:7",
+    "cnbc_markets": "ok:0",
     "nextgov_all": "ok:2",
     "ecb_press": "ok:0",
-    "cnbc_markets": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:2,new:0,fail:0",
     "mix": "agent:38,official_rss:7"
@@ -46,35 +46,38 @@
       "also_reported_by": []
     },
     {
-      "id": "8d6d48963d36",
-      "published_at_utc": "2026-12-21T05:53:00Z",
-      "published_at_bjt": "2026-12-21 13:53",
+      "id": "adc1d21a0c79",
+      "published_at_utc": "2026-12-21T05:52:57Z",
+      "published_at_bjt": "2026-12-21 13:52",
       "track": "ai_compute",
       "track_label": "AI与算力",
       "origin": "agent",
-      "agent_id": "gemini_2",
+      "agent_id": "muse_2",
       "importance": 4,
-      "source": "Reuters / FT",
+      "source": "Reuters",
       "tier": 80,
-      "title_zh": "英伟达参投Nscale为Anthropic建数据中心发生局部坍塌，450亿美元算力协议承压",
+      "title_zh": "FT：Nscale为Anthropic在建的西弗吉尼亚数据中心12月初局部坍塌，450亿美元算力协议融资承压",
       "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
       "translated": true,
-      "summary_zh": "据路透社援引《金融时报》周一报道，英伟达支持的英国AI基础设施公司Nscale在西弗吉尼亚州为Anthropic建设的数据中心（Monarch Compute Campus）12月初因大风发生部分钢结构坍塌，损毁移动起重机及至少两台叉车，现场当时无人。该园区是Nscale与Anthropic价值450亿美元AI算力协议的核心载体，Anthropic已给予明年2月的融资期限（逾期可终止合同），此次事故叠加此前洪水和停工令令项目交付与融资风险进一步升温。",
+      "summary_zh": "据FT援引知情人士报道，NVDA支持的AI基础设施公司Nscale为Anthropic在西弗吉尼亚州在建的数据中心12月初发生局部结构坍塌，一处建筑钢框架在大风中倒塌，损坏一台移动起重机和至少两台叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方450亿美元AI算力协议的核心项目，但Nscale融资受阻、已暂停施工并预计2027年一季度复工，Anthropic此前要求其在2月前落实融资，否则可终止合同，坍塌事件进一步加大交付与融资风险。",
       "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/21/nscales-data-centre-for-anthropic-suffered-partial-collapse-days-before-work-halt-ft-reports/",
+      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
       "tickers": [
-        "NVDA",
-        "ANT"
+        "ANT",
+        "NVDA"
       ],
       "entities": [
         "Nscale",
         "Anthropic",
         "Nvidia",
-        "Monarch Compute Campus",
         "Financial Times",
+        "Monarch Compute Campus",
+        "West Virginia",
         "Reuters"
       ],
-      "also_reported_by": []
+      "also_reported_by": [
+        "Reuters / FT"
+      ]
     },
     {
       "id": "a245a7eee9fa",
