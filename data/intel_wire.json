@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T12:05:59Z",
-  "updated_at_bjt": "2026-12-21 20:05",
+  "updated_at_utc": "2026-12-21T12:37:32Z",
+  "updated_at_bjt": "2026-12-21 20:37",
   "window_hours": 48,
-  "total_items": 57,
+  "total_items": 58,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:33(drop:0)",
+    "agent_wires": "ok:agent:34(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
-    "eia_energy": "ok:0",
-    "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:8",
     "nextgov_all": "ok:2",
+    "eia_energy": "ok:0",
+    "cnbc_tech": "ok:8",
+    "cnbc_markets": "ok:0",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:7,new:3,fail:0",
-    "mix": "agent:42,official_rss:15"
+    "translation": "cached:10,new:0,fail:0",
+    "mix": "agent:43,official_rss:15"
   },
   "items": [
     {
@@ -254,6 +254,37 @@
         "X-energy",
         "Beaver Valley",
         "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b8e3ac2ca0ab",
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "PRNewswire",
+      "tier": 40,
+      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
+      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+      "translated": true,
+      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "tickers": [
+        "AMZN",
+        "VST",
+        "XE"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Beaver Valley Nuclear Power Plant",
+        "PJM"
       ],
       "also_reported_by": []
     },
