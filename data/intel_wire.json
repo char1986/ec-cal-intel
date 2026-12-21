@@ -1,24 +1,70 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T14:20:42Z",
-  "updated_at_bjt": "2026-12-21 22:20",
+  "updated_at_utc": "2026-12-21T14:51:09Z",
+  "updated_at_bjt": "2026-12-21 22:51",
   "window_hours": 48,
-  "total_items": 62,
+  "total_items": 66,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:36(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:37(drop:0)",
     "dcd_rss": "ok:10",
-    "nextgov_all": "ok:2",
+    "fed_press": "ok:0",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:9",
     "ecb_press": "ok:3",
+    "nextgov_all": "ok:2",
+    "cnbc_tech": "ok:11",
+    "cnbc_markets": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:12,new:2,fail:0",
-    "mix": "agent:43,official_rss:19"
+    "translation": "cached:14,new:2,fail:0",
+    "mix": "agent:45,official_rss:21"
   },
   "items": [
+    {
+      "id": "d53df483b6ff",
+      "published_at_utc": "2026-12-21T14:49:34Z",
+      "published_at_bjt": "2026-12-21 22:49",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "亚马逊与 Instinct 达成 AI 购物协议，结束对外部代理商的禁令",
+      "title_en": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "tickers": [
+        "AMZN"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "5cc12daa97a5",
+      "published_at_utc": "2026-12-21T14:37:49Z",
+      "published_at_bjt": "2026-12-21 22:37",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "OpenAI 推出 Voyager，为精选公司带来先进的模型和功能",
+      "title_en": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
+      "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "tickers": [],
+      "entities": [
+        "OpenAI"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "fd381c94b7f0",
       "published_at_utc": "2026-12-21T14:01:16Z",
@@ -38,6 +84,69 @@
       "url": "https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "c09185e2015e",
+      "published_at_utc": "2026-12-21T13:51:00Z",
+      "published_at_bjt": "2026-12-21 21:51",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters / Axios",
+      "tier": 80,
+      "title_zh": "OpenAI与Anthropic据报探讨以数百万美元交易出售未发布前沿模型访问权限",
+      "title_en": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+      "translated": true,
+      "summary_zh": "据路透社援引Axios周一报道，知情人士称OpenAI与Anthropic均已向部分客户抛出以数百万美元交易出售未公开发布模型访问权限的方案。这一商业化尝试反映出头部AI实验室正加速将前沿研发能力直接变现以覆盖高昂的算力资本开支，同时也引发外界对未发布模型安全边界与监管审查的关注。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-float-selling-access-to-unreleased-models-in-multimillion-dollar-deals-axios-reports-5098340",
+      "tickers": [
+        "MSFT",
+        "AMZN",
+        "GOOGL",
+        "NVDA",
+        "ANT"
+      ],
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Axios",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "d87f6a3f8346",
+      "published_at_utc": "2026-12-21T13:48:00Z",
+      "published_at_bjt": "2026-12-21 21:48",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国消费金融巨头Capital One拟以9.93亿美元溢价32.5%收购Cars.com加码汽车金融",
+      "title_en": "US lender Capital One to buy Cars.com in $993 million auto-finance push",
+      "translated": true,
+      "summary_zh": "据路透社周一报道，美国消费信贷巨头Capital One同意以约9.93亿美元全现金收购在线汽车交易平台Cars.com，每股作价17美元较上周五收盘价12.83美元溢价32.5%，推动Cars.com盘前股价飙升逾30%。交易预计于2027年第一季度完成，将把Cars.com经销商网络与Capital One的Auto Navigator融资平台深度整合，凸显美国银行业正加速通过线上交易场景抢占汽车信贷份额。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/us-lender-capital-one-to-buy-carscom-in-993-million-autofinance-push-5098341",
+      "tickers": [
+        "COF",
+        "CARS"
+      ],
+      "entities": [
+        "Capital One Financial",
+        "Cars.com",
+        "Richard D. Fairbank",
+        "Morgan Stanley",
+        "Evercore",
+        "Reuters"
+      ],
       "also_reported_by": []
     },
     {
