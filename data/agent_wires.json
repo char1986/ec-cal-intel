@@ -1,14 +1,63 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T12:36:51Z",
-  "updated_at_bjt": "2026-12-21 20:36",
-  "total_items": 34,
+  "updated_at_utc": "2026-12-21T13:35:08Z",
+  "updated_at_bjt": "2026-12-21 21:35",
+  "total_items": 36,
   "buckets": {
-    "wire_muse_1": "ok:6/6",
-    "wire_muse_2": "ok:9/9",
-    "wire_gemini_2": "ok:19/19"
+    "wire_muse_2": "ok:11/11",
+    "wire_gemini_2": "ok:19/19",
+    "wire_muse_1": "ok:6/6"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-21T12:21:00Z",
+      "published_at_bjt": "2026-12-21 20:21",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧央行管委Santos Pereira称通胀二轮效应受控，但警示约60%中间品通胀超4%及北欧气库历史低位",
+      "title_en": "ECB's Santos Pereira says inflation's second-round effects are contained",
+      "summary_zh": "据路透社周一马德里报道，欧洲央行管委兼葡萄牙央行行长Alvaro Santos Pereira表示，尽管能源价格上涨推高通胀超预期，但通胀尚未出现显著二轮效应且整体受控。不过他警告欧元区约60%的中间品通胀已高于4%，叠加航运成本飙升及北欧天然气库存处于历史低位，若遇寒潮推高用气需求仍面临显著物价上行风险。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/ecbs-santos-pereira-says-inflations-secondround-effects-are-contained-5098081",
+      "tickers": [],
+      "entities": [
+        "European Central Bank",
+        "Alvaro Santos Pereira",
+        "Bank of Portugal",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T12:00:00Z",
+      "published_at_bjt": "2026-12-21 20:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Business Wire",
+      "title_zh": "黑石BXDC完成约50亿美元AWS数据中心组合收购，647MW容量12年租回AMZN",
+      "title_en": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Stabilized Data Center Portfolio",
+      "summary_zh": "Blackstone Digital Infrastructure Trust（BXDC）宣布完成收购与AWS两家合资企业75%多数股权，交易估值约50亿美元、初始资本化率7.0%，组合含印第安纳州北部与密西西比州13栋新建数据中心、合计647MW IT容量。该交易11月16日已签约，AWS将全部容量租回12年并保留约25%股权，交割显示超大规模云厂商正通过出售多数股权回收数据中心资本、同时锁定长期使用权。",
+      "summary_en": "",
+      "url": "https://www.businesswire.com/news/home/20261220175251/en/",
+      "tickers": [
+        "BXDC",
+        "AMZN",
+        "BX"
+      ],
+      "entities": [
+        "Blackstone Digital Infrastructure Trust",
+        "Amazon Web Services",
+        "Blackstone",
+        "Indiana",
+        "Mississippi"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-21T11:39:19Z",
       "published_at_bjt": "2026-12-21 19:39",
@@ -32,6 +81,32 @@
         "As You Sow",
         "Public Citizen",
         "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T11:15:00Z",
+      "published_at_bjt": "2026-12-21 19:15",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "PR Newswire",
+      "title_zh": "Energy Fuels购入约1048吨澳大利亚独居石精矿，扩充美国稀土永磁供应链原料",
+      "title_en": "Energy Fuels Announces Australian Monazite Purchase Agreement to Support Rare Earth Magnet Supply Chain",
+      "summary_zh": "Energy Fuels宣布向一家澳大利亚全球矿砂生产商采购约1,048公吨独居石精矿，预计2027年初运抵犹他州White Mesa Mill，采购与运输安排曾与美国国务院官员协作。原料将支撑2027年年中启动的稀土加工，分离的NdPr氧化物再送往韩国金属厂制成金属与磁合金，强化美国主导、绕开中国的稀土永磁供应链。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/energy-fuels-announces-australian-monazite-purchase-agreement-to-support-rare-earth-magnet-supply-chain-302972561.html",
+      "tickers": [
+        "UUUU"
+      ],
+      "entities": [
+        "Energy Fuels",
+        "White Mesa Mill",
+        "U.S. State Department",
+        "Vacuumschmelze",
+        "Australia",
+        "South Korea"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
@@ -140,6 +215,34 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "AMZN签20年近1900MW核电购电协议，并出资推进Vistra与X-energy的960MW小型堆项目",
+      "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
+      "summary_zh": "Vistra、AMZN与X-energy宣布在宾夕法尼亚州Beaver Valley核电站推进12台Xe-100小型模块化反应堆项目，目标新增960MW无碳容量，AMZN出资支持可行性、设计与许可工作并将在项目落地后长期购电；同时AMZN另签20年协议，购买该站现有近1,900MW容量。该项目是AMZN与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，凸显AI数据中心对全天候电力的争夺，Vistra盘前一度上涨约4.3%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/",
+      "tickers": [
+        "AMZN",
+        "VST",
+        "XE"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Beaver Valley Nuclear Power Plant",
+        "PJM",
+        "Pennsylvania"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-21T10:00:00Z",
@@ -273,29 +376,6 @@
       "track_label": "AI与算力",
       "importance": 4,
       "source": "Reuters",
-      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
-      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nscale",
-        "Anthropic",
-        "Financial Times"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-21T05:52:57Z",
-      "published_at_bjt": "2026-12-21 13:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
       "title_zh": "FT：Nscale为Anthropic在建的西弗吉尼亚数据中心12月初局部坍塌，450亿美元算力协议融资承压",
       "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
       "summary_zh": "据FT援引知情人士报道，NVDA支持的AI基础设施公司Nscale为Anthropic在西弗吉尼亚州在建的数据中心12月初发生局部结构坍塌，一处建筑钢框架在大风中倒塌，损坏一台移动起重机和至少两台叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方450亿美元AI算力协议的核心项目，但Nscale融资受阻、已暂停施工并预计2027年一季度复工，Anthropic此前要求其在2月前落实融资，否则可终止合同，坍塌事件进一步加大交付与融资风险。",
@@ -315,6 +395,29 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T05:52:57Z",
+      "published_at_bjt": "2026-12-21 13:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
+      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nscale",
+        "Anthropic",
+        "Financial Times"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T05:41:32Z",
@@ -803,52 +906,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T12:03:22Z",
-      "published_at_bjt": "2026-12-20 20:03",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "FT：OpenAI贷款方收紧条件，芯片抵押贷款期限或由5年缩至3年",
-      "title_en": "OpenAI faces harsher demands from lenders, FT reports",
-      "summary_zh": "据FT援引知情人士报道，OpenAI的贷款方因对其信用状况担忧加剧而收紧标准，部分芯片抵押贷款期限要求由通常的5年缩短至最短3年，私人信贷机构还要求在设备租赁到期前全额偿还。OpenAI预计2026年现金消耗450亿美元、2027年再消耗400亿美元，融资条件收紧将加大其算力与基础设施扩张的资金压力。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/",
-      "tickers": [],
-      "entities": [
-        "OpenAI",
-        "Financial Times"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T12:03:00Z",
-      "published_at_bjt": "2026-12-20 20:03",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters / Financial Times",
-      "title_zh": "FT：市场担忧OpenAI信用风险，贷款方收紧算力融资条款并要求缩短期限",
-      "title_en": "OpenAI faces harsher demands from lenders, FT reports",
-      "summary_zh": "据英国《金融时报》周日报道并经路透社转引，出于对OpenAI偿债能力的担忧加剧，贷款机构正对其施加更严苛的融资条件，包括缩短贷款融资合同期限。报道指出OpenAI要么证明营收增速迎来拐点、要么出售算力产能以履行合约承诺；此前The Information披露该公司2026年预计烧钱450亿美元（高于早先250亿美元预期），2027年还将消耗400亿美元，而其上月刚以1.25万亿美元估值融资约110亿美元。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
-      "tickers": [
-        "MSFT",
-        "NVDA",
-        "ORCL",
-        "AVGO"
-      ],
-      "entities": [
-        "OpenAI",
-        "Financial Times",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
