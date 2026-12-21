@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T09:20:40Z",
-  "updated_at_bjt": "2026-12-21 17:20",
+  "updated_at_utc": "2026-12-21T09:35:38Z",
+  "updated_at_bjt": "2026-12-21 17:35",
   "window_hours": 48,
-  "total_items": 46,
+  "total_items": 45,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:32(drop:0)",
+    "agent_wires": "ok:agent:33(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:2",
     "eia_energy": "ok:0",
+    "nextgov_all": "ok:2",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:7",
-    "nextgov_all": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:39,official_rss:7"
+    "mix": "agent:38,official_rss:7"
   },
   "items": [
     {
@@ -110,25 +110,25 @@
       "track": "ai_compute",
       "track_label": "AI与算力",
       "origin": "agent",
-      "agent_id": "muse_2",
+      "agent_id": "muse_1",
       "importance": 4,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "FT：Nscale为Anthropic在建的西弗吉尼亚数据中心12月初局部坍塌，450亿美元算力协议融资承压",
+      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
       "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
       "translated": true,
-      "summary_zh": "据FT援引知情人士报道，NVDA支持的AI基础设施公司Nscale为Anthropic在西弗吉尼亚州在建的数据中心12月初发生局部结构坍塌，一处建筑钢框架在大风中倒塌，损坏一台移动起重机和至少两台叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方450亿美元AI算力协议的核心项目，但Nscale融资受阻、已暂停施工并预计2027年一季度复工，Anthropic此前要求其在2月前落实融资，否则可终止合同，坍塌事件进一步加大交付与融资风险。",
+      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
       "summary_en": "",
       "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
       "tickers": [
-        "ANT",
-        "NVDA"
+        "NVDA",
+        "ANT"
       ],
       "entities": [
         "Nscale",
         "Anthropic",
-        "Nvidia",
         "Financial Times",
+        "Nvidia",
         "Monarch Compute Campus",
         "West Virginia",
         "Reuters"
@@ -1268,34 +1268,6 @@
       "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "f14a4ab8c2ef",
-      "published_at_utc": "2026-12-19T09:32:00Z",
-      "published_at_bjt": "2026-12-19 17:32",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国财政部解除对6家公司及9艘油轮的制裁，此前涉伊朗原油混装指控",
-      "title_en": "US Treasury lifts sanctions on six companies and nine tankers",
-      "translated": true,
-      "summary_zh": "据路透社报道，美国财政部外国资产控制办公室（OFAC）已将总部位于迪拜的 Babylon Navigation DMCC 及其5家马绍尔群岛关联公司，连同9艘油轮（包括悬挂利比里亚国旗的 Adena、Liliana 与 Camilla）移出制裁名单，公告未说明移除原因。上述实体及船只于2025年9月因被指在海湾及伊拉克港口将伊朗原油与伊拉克原油混装以规避制裁而遭美方列入黑名单。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/us-treasury-lifts-sanctions-six-companies-nine-tankers-2026-12-19/",
-      "tickers": [],
-      "entities": [
-        "US Treasury Department",
-        "OFAC",
-        "Babylon Navigation DMCC",
-        "Iran",
-        "Iraq",
-        "Office of Foreign Assets Control"
-      ],
       "also_reported_by": []
     }
   ]
