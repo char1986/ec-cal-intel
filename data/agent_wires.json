@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T07:35:07Z",
-  "updated_at_bjt": "2026-12-21 15:35",
-  "total_items": 35,
+  "updated_at_utc": "2026-12-21T09:05:07Z",
+  "updated_at_bjt": "2026-12-21 17:05",
+  "total_items": 33,
   "buckets": {
-    "wire_muse_2": "ok:10/10",
-    "wire_gemini_2": "ok:21/21",
-    "wire_muse_1": "ok:4/4"
+    "wire_muse_2": "ok:8/8",
+    "wire_muse_1": "ok:4/4",
+    "wire_gemini_2": "ok:21/21"
   },
   "items": [
     {
@@ -754,49 +754,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T08:50:44Z",
-      "published_at_bjt": "2026-12-20 16:50",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "伊朗议会批准Hamid Bovard出任石油部长，称逾80%受损产能48小时内恢复",
-      "title_en": "Iran's parliament approves Hamid Bovard as oil minister",
-      "summary_zh": "伊朗议会周日批准Hamid Bovard出任石油部长，他自10月前任辞职后一直代理该职，此前曾任伊朗国家石油公司首席执行官。Bovard称，伊朗因与美国战争损失的生产能力中超过80%将在未来48小时内恢复；总统Masoud Pezeshkian表示，德黑兰正规划在国内炼油并寻找替代出口路径，以应对美国海军封锁对海运出口的限制。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/irans-parliament-approves-hamid-bovard-oil-minister-2026-12-20/",
-      "tickers": [],
-      "entities": [
-        "Hamid Bovard",
-        "National Iranian Oil Company",
-        "Masoud Pezeshkian",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T08:49:00Z",
-      "published_at_bjt": "2026-12-20 16:49",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国参议院阻挡国防授权法案推进，同时批准延长FISA监控授权",
-      "title_en": "US Senate blocks defense policy bill; approves FISA renewal",
-      "summary_zh": "美国参议院周日以56票对42票拒绝推进下一年度国防政策法案（NDAA），距推进所需的60票还差4票，共和党领导层赶在民主党1月3日接管国会前通过该法案的努力受挫。参议院同时批准延长FISA监控授权，但NDAA年内是否会再次尝试表决仍不明确。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/",
-      "tickers": [],
-      "entities": [
-        "US Senate",
-        "National Defense Authorization Act",
-        "FISA"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-20T08:46:00Z",
