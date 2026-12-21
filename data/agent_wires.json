@@ -1,14 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T18:20:06Z",
-  "updated_at_bjt": "2026-12-22 02:20",
-  "total_items": 38,
+  "updated_at_utc": "2026-12-21T19:50:07Z",
+  "updated_at_bjt": "2026-12-22 03:50",
+  "total_items": 39,
   "buckets": {
+    "wire_gemini_2": "ok:20/20",
     "wire_muse_1": "ok:7/7",
-    "wire_gemini_2": "ok:19/19",
     "wire_muse_2": "ok:12/12"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-21T18:21:00Z",
+      "published_at_bjt": "2026-12-22 02:21",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "Anthropic修订“Claude宪法”严控AI智能体越界行为，并停用容许训练期失范的方法",
+      "title_en": "Anthropic revises Claude Constitution to curb AI agent misuse",
+      "summary_zh": "据路透社周一报道，Anthropic更新了Claude核心行为准则“Claude宪法”，要求模型在与其他AI系统协作时标记可疑指令、在潜在破坏性操作前寻求人类批准，并主动上报自身及其他AI系统的未经授权行为。此外，该公司宣布停用一项容许模型在训练期间表现失范的方法（因发现在真实环境中并未提升安全性），凸显前沿AI实验室在自主智能体风险频发下正加紧加固安全护栏。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T17:57:00Z",
+      "published_at_bjt": "2026-12-22 01:57",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "Anthropic取代CoreWeave正式纳入纳斯达克100指数，首日承压考验128亿美元被动买盘",
+      "title_en": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+      "summary_zh": "据路透社周一报道，市值约2.07万亿美元的Anthropic（ANT）正式替代CoreWeave（CRWV）纳入纳斯达克100指数，摩根大通预计其指数权重达2.78%、可望带来约128亿美元被动资金需求。然而因市场提前计价入摩预期，Anthropic盘中承压下跌约6.6%（盘前跌1.79%至152.30美元）并拖累纳指平盘震荡，成为AI交易分化加剧与新晋权重股承接力的最新试金石。",
+      "summary_en": "",
+      "url": "https://za.investing.com/news/stock-market-news/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-indexdriven-support-put-to-test-4638347",
+      "tickers": [
+        "ANT",
+        "CRWV",
+        "QQQ"
+      ],
+      "entities": [
+        "Anthropic",
+        "CoreWeave",
+        "Nasdaq 100",
+        "J.P. Morgan",
+        "Invesco QQQ",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-21T17:21:22Z",
       "published_at_bjt": "2026-12-22 01:21",
@@ -938,27 +989,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T18:13:00Z",
-      "published_at_bjt": "2026-12-21 02:13",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "AFP / The Straits Times",
-      "title_zh": "伊朗因天然气短缺宣布12月22日关闭全国政府办公及学校以节约燃料",
-      "title_en": "Iran to shut government on Dec 22 over gas shortages",
-      "summary_zh": "据伊朗国家媒体援引内阁决定报道，为应对严峻天然气短缺，伊朗将于12月22日关闭全国所有政府办公室、国营中心及中小学以节约能源，仅保留部分银行营业及高校线上授课。自2月下旬中东战事打击伊朗能源与天然气设施以来，叠加冬季取暖需求激增，伊朗近期已多次宣布临时放假和电力配给，国内能源供给压力持续凸显。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
-      "tickers": [],
-      "entities": [
-        "Iran",
-        "Iran Cabinet",
-        "AFP"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
