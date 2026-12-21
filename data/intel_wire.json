@@ -1,24 +1,48 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T00:05:43Z",
-  "updated_at_bjt": "2026-12-21 08:05",
+  "updated_at_utc": "2026-12-21T00:35:43Z",
+  "updated_at_bjt": "2026-12-21 08:35",
   "window_hours": 48,
-  "total_items": 40,
+  "total_items": 39,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:24(drop:0)",
+    "agent_wires": "ok:agent:25(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
-    "dcd_rss": "ok:2",
     "nextgov_all": "ok:2",
+    "dcd_rss": "ok:2",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:2,new:0,fail:0",
-    "mix": "agent:34,official_rss:6"
+    "mix": "agent:33,official_rss:6"
   },
   "items": [
+    {
+      "id": "aea43fe461bf",
+      "published_at_utc": "2026-12-20T23:35:22Z",
+      "published_at_bjt": "2026-12-21 07:35",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "霍尔木兹海峡一艘散货船遭不明投射物击中起火，UKMTO通报",
+      "title_en": "Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says",
+      "translated": true,
+      "summary_zh": "英国海事贸易行动办公室（UKMTO）周一通报，一艘位于霍尔木兹海峡的散货船船长报告船体右舷船尾遭不明投射物击中并引发火灾，Reuters于北京时间07:35发布该消息。此次袭击发生在周日伊拉克巴士拉港2艘油轮遭无人机袭击之后，显示海湾航运遇袭仍在延续，周一亚洲时段原油与航运保险的风险溢价面临进一步上行压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "11d8b539f6e6",
       "published_at_utc": "2026-12-20T23:01:10Z",
@@ -1074,62 +1098,6 @@
         "Megaspeed",
         "Nvidia",
         "Lee Jae Myung"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "2533140730d4",
-      "published_at_utc": "2026-12-19T00:34:00Z",
-      "published_at_bjt": "2026-12-19 08:34",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "AMZN拟支持Vistra在宾夕法尼亚新建多达12座小型核反应堆，总装机最高960兆瓦",
-      "title_en": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
-      "translated": true,
-      "summary_zh": "知情人士称，AMZN将支持Vistra（VST）在宾夕法尼亚州Beaver Valley核电站附近新建多达12座X-energy Xe-100小型模块化反应堆，总装机容量最高达960兆瓦。这一安排延续了大型科技公司为数据中心锁定核电供应的趋势，为Vistra的核电扩张与X-energy的SMR商业化提供关键客户背书。",
-      "summary_en": "",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
-      "tickers": [
-        "AMZN",
-        "VST"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy",
-        "Vistra Corp.",
-        "Beaver Valley nuclear plant"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "26e76b6b33a2",
-      "published_at_utc": "2026-12-19T00:15:00Z",
-      "published_at_bjt": "2026-12-19 08:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Politico",
-      "tier": 60,
-      "title_zh": "特朗普暗示想再次罢免美联储理事Cook，并威胁起诉鲍威尔",
-      "title_en": "Trump suggests he wants to try again to fire Fed's Cook, citing interest rates",
-      "translated": true,
-      "summary_zh": "美国总统特朗普周五晚在Truth Social发帖，暗示因美联储未更快降息而想再次罢免理事Lisa Cook，并威胁起诉主席鲍威尔。最高法院将于1月审理Cook罢免案，政府主张法院无权审查总统的罢免决定，美联储独立性与未来利率路径的政治不确定性因此进一步上升。",
-      "summary_en": "",
-      "url": "https://www.politico.com/news/2026/12/18/trump-fire-fed-cook-interest-rates-01221582",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Lisa Cook",
-        "Jerome Powell",
-        "Federal Reserve"
       ],
       "also_reported_by": []
     }
