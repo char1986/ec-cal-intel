@@ -1,24 +1,53 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-20T22:45:01Z",
-  "updated_at_bjt": "2026-12-21 06:45",
+  "updated_at_utc": "2026-12-21T00:05:43Z",
+  "updated_at_bjt": "2026-12-21 08:05",
   "window_hours": 48,
-  "total_items": 44,
+  "total_items": 40,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:23(drop:0)",
-    "dcd_rss": "ok:2",
+    "agent_wires": "ok:agent:24(drop:0)",
     "fed_press": "ok:0",
+    "eia_energy": "ok:0",
+    "dcd_rss": "ok:2",
     "nextgov_all": "ok:2",
     "cnbc_markets": "ok:0",
-    "eia_energy": "ok:0",
     "cnbc_tech": "ok:6",
     "ecb_press": "ok:0",
-    "sec_edgar": "ok:sec_31_tickers:1",
+    "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:2,new:0,fail:0",
-    "mix": "agent:37,official_rss:7"
+    "mix": "agent:34,official_rss:6"
   },
   "items": [
+    {
+      "id": "11d8b539f6e6",
+      "published_at_utc": "2026-12-20T23:01:10Z",
+      "published_at_bjt": "2026-12-21 07:01",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "沙特领导联盟称胡塞武装袭击南部Jazan工业港码头，红海港口风险再升温",
+      "title_en": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+      "translated": true,
+      "summary_zh": "沙特领导的联盟周一称，也门胡塞武装袭击了沙特南部Jazan基础与下游工业城港口的一处码头，路透报道未披露伤亡或损坏程度。此前周日一架胡塞无人机已击中吉达Khazeen Gas Co设施，胡塞武装此前一天还威胁打击吉达港及沙特所有红海港口，袭击范围扩大将进一步推高红海航运与沙特能源设施的风险溢价。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthis-attack-pier-jazan-city-industrial-port-2026-12-20/",
+      "tickers": [],
+      "entities": [
+        "Houthis",
+        "Saudi-led coalition",
+        "Jazan City for Primary and Downstream Industries",
+        "Saudi Arabia",
+        "Red Sea",
+        "Khazeen Gas Co",
+        "Jeddah"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "23b1e063234f",
       "published_at_utc": "2026-12-20T21:03:41Z",
@@ -1102,139 +1131,6 @@
         "Jerome Powell",
         "Federal Reserve"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "818ec69c6a7a",
-      "published_at_utc": "2026-12-18T23:27:24Z",
-      "published_at_bjt": "2026-12-19 07:27",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "NVDA董事会称复职黄仁勋前曾咨询美国国家安全官员，参议员要求1月3日前答复17个问题",
-      "title_en": "Nvidia board consulted US national security officials before Huang's return",
-      "translated": true,
-      "summary_zh": "NVDA董事会在12月16日致参议员Cory Booker的信中表示，11月12日至16日部分董事及代表曾与国家情报总监Jay Clayton、财政部长Scott Bessent等高级官员讨论国家与经济安全，副总统JD Vance的国家安全顾问Cliff Sims于11月22日告知董事会，恢复黄仁勋职务不构成国家安全风险，公司次日宣布其复职。Booker指出NVDA的回复未提及特朗普，要求与董事长Harvey Jones会面并在1月3日前答复17个问题，包括官员是否暗示黄仁勋不会承担刑事责任；参议院银行委员会主席Tim Scott周五还要求CIA及司法部、财政部、国务院保存与NVDA、Megaspeed及其子公司有关的记录。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nvidia",
-        "Jensen Huang",
-        "Cory Booker",
-        "Jay Clayton",
-        "Scott Bessent",
-        "Cliff Sims",
-        "Harvey Jones",
-        "Tim Scott",
-        "Megaspeed",
-        "Tim Teter"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "3c0f1dc0137a",
-      "published_at_utc": "2026-12-18T23:27:00Z",
-      "published_at_bjt": "2026-12-19 07:27",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "甲骨文为 OpenAI 建造的新墨西哥州数据中心天然气管道再度延期三个月",
-      "title_en": "Oracle-OpenAI Data Center Gas Pipeline Delayed For Three Months",
-      "translated": true,
-      "summary_zh": "据彭博社报道，为甲骨文（ORCL）在新墨西哥州给 OpenAI 建设的大型AI数据中心供电所需的天然气管道再次延期三个月。供电配套设施的反复延期进一步凸显超大规模AI数据中心建设面临的能源与基础设施交付瓶颈。",
-      "summary_en": "",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1IN:0-oracle-openai-data-center-gas-pipeline-delayed-for-three-months-bloomberg-news/",
-      "tickers": [
-        "ORCL"
-      ],
-      "entities": [
-        "Oracle",
-        "OpenAI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "971c90ab181f",
-      "published_at_utc": "2026-12-18T23:14:00Z",
-      "published_at_bjt": "2026-12-19 07:14",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "SEC废除实施20年的股票trade-through规则，并要求交易所降低收费上限",
-      "title_en": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-      "translated": true,
-      "summary_zh": "美国证券交易委员会（SEC）废除了实施约20年的股票trade-through规则，该规则是Reg NMS的核心条款、要求经纪商以最佳可得价格执行交易，SEC称其为多余监管且抑制创新。SEC同时要求交易所降低最高收费上限，主席Paul Atkins今年早些时候已表示考虑此举，美国股票市场结构与交易所收费模式面临重塑。",
-      "summary_en": "",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-      "tickers": [],
-      "entities": [
-        "SEC",
-        "Paul Atkins"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7d290c4d4668",
-      "published_at_utc": "2026-12-18T23:00:00Z",
-      "published_at_bjt": "2026-12-19 07:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "US Department of State",
-      "tier": 40,
-      "title_zh": "美国国务院依据第13846号行政令制裁伊朗石油与石化贸易网络",
-      "title_en": "Sanctioning Iran's Trade in Petroleum Products and Petrochemical Products",
-      "translated": true,
-      "summary_zh": "美国国务院周五依据第13846号行政令发布声明，作为“经济放逐行动”（Operation Economic Outcast）的一部分，对涉及伊朗石油及石化产品贸易的多方主体实施制裁，包括1家报关行、1家船运代理、2家船舶管理公司、3名个人，并将1艘船只列为冻结资产。此外，美方还就伊朗原产石油与石化产品贸易制裁了8家实体和1名个人，旨在切断伊朗政权的能源资金来源。",
-      "summary_en": "",
-      "url": "https://ir.usembassy.gov/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-      "tickers": [],
-      "entities": [
-        "US Department of State",
-        "Operation Economic Outcast",
-        "Executive Order 13846",
-        "Iran"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c00125bf4084",
-      "published_at_utc": "2026-12-18T16:00:00Z",
-      "published_at_bjt": "2026-12-19 00:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "SEC EDGAR",
-      "tier": 100,
-      "title_zh": "[SEC 10-Q] MU（美光科技）提交季度财报",
-      "title_en": "MU (Micron Technology) files SEC Form 10-Q",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Official SEC EDGAR 10-Q filing dated 2026-12-18 for Micron Technology (MU).",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
