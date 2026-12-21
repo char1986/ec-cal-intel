@@ -1,14 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T21:05:06Z",
-  "updated_at_bjt": "2026-12-22 05:05",
-  "total_items": 39,
+  "updated_at_utc": "2026-12-21T22:35:07Z",
+  "updated_at_bjt": "2026-12-22 06:35",
+  "total_items": 42,
   "buckets": {
+    "wire_muse_1": "ok:10/10",
     "wire_muse_2": "ok:12/12",
-    "wire_gemini_2": "ok:20/20",
-    "wire_muse_1": "ok:7/7"
+    "wire_gemini_2": "ok:20/20"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-21T21:51:02Z",
+      "published_at_bjt": "2026-12-22 05:51",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "参议员Warren敦促司法部严审Nvidia以129.3亿美元收购Hugging Face",
+      "title_en": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+      "summary_zh": "民主党参议员Elizabeth Warren周一呼吁美国司法部“密切审查”Nvidia以129.3亿美元收购Hugging Face的交易，警告此举可能进一步巩固其AI芯片主导地位。Hugging Face首席执行官回应称Nvidia已在SEC文件中承诺保持平台中立开放且交易已受近四个月审查，Nvidia预计2027年上半年完成收购，NVDA的并购与反垄断风险因此再升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/litigation/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-2026-12-21/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "Hugging Face",
+        "Elizabeth Warren",
+        "US Department of Justice"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-21T21:36:00Z",
+      "published_at_bjt": "2026-12-22 05:36",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美国众议院331比0通过AI芯片出口管制法案，送交特朗普签署",
+      "title_en": "US House of Representatives approves chips export-control legislation",
+      "summary_zh": "美国众议院周一以331比0通过半导体出口管制法案，此前参议院已于周日一致通过，法案现送交总统特朗普批准，内容包括禁止向中国出售Nvidia更先进的Blackwell芯片、某些芯片对华销售须通知国会。法案还要求出口芯片具备位置验证等防转运机制、提高违规处罚并延长追诉期，并要求美国盟友进一步限制对华芯片制造设备销售，直接冲击NVDA、AMD及ASML等设备商的对华业务。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "entities": [
+        "US House of Representatives",
+        "Donald Trump",
+        "Nvidia",
+        "ASML"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-21T21:29:20Z",
+      "published_at_bjt": "2026-12-22 05:29",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "White House",
+      "title_zh": "特朗普签署公告对无烟煤进口加征100%关税，2027年1月11日生效",
+      "title_en": "Adjusting Imports of Anthracite Coal into the United States",
+      "summary_zh": "特朗普周一签署总统公告，依据《贸易扩张法》第232条对无烟煤进口加征100%从价关税，自2027年1月11日美东时间凌晨12:01起生效且叠加现有税费。日本、韩国、台湾、瑞士、列支敦士登及欧盟成员国产品合计税率上限为15%，英国为10%，此举以国家安全为由保护美国电弧炉炼钢所用无烟煤供应链。",
+      "summary_en": "",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "White House",
+        "anthracite coal"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-21T19:46:00Z",
       "published_at_bjt": "2026-12-22 03:46",
@@ -525,6 +595,33 @@
       "track": "ai_compute",
       "track_label": "AI与算力",
       "importance": 4,
+      "source": "PRNewswire",
+      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
+      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "tickers": [
+        "AMZN",
+        "VST",
+        "XE"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Beaver Valley Nuclear Power Plant",
+        "PJM"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
       "source": "Reuters",
       "title_zh": "AMZN签20年近1900MW核电购电协议，并出资推进Vistra与X-energy的960MW小型堆项目",
       "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
@@ -546,33 +643,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T10:00:00Z",
-      "published_at_bjt": "2026-12-21 18:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "PRNewswire",
-      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
-      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
-      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
-      "summary_en": "",
-      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
-      "tickers": [
-        "AMZN",
-        "VST",
-        "XE"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy",
-        "Beaver Valley Nuclear Power Plant",
-        "PJM"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T08:41:00Z",
@@ -679,6 +749,29 @@
       "track_label": "AI与算力",
       "importance": 4,
       "source": "Reuters",
+      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
+      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nscale",
+        "Anthropic",
+        "Financial Times"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-21T05:52:57Z",
+      "published_at_bjt": "2026-12-21 13:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
       "title_zh": "FT：Nscale为Anthropic在建的西弗吉尼亚数据中心12月初局部坍塌，450亿美元算力协议融资承压",
       "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
       "summary_zh": "据FT援引知情人士报道，NVDA支持的AI基础设施公司Nscale为Anthropic在西弗吉尼亚州在建的数据中心12月初发生局部结构坍塌，一处建筑钢框架在大风中倒塌，损坏一台移动起重机和至少两台叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方450亿美元AI算力协议的核心项目，但Nscale融资受阻、已暂停施工并预计2027年一季度复工，Anthropic此前要求其在2月前落实融资，否则可终止合同，坍塌事件进一步加大交付与融资风险。",
@@ -698,29 +791,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T05:52:57Z",
-      "published_at_bjt": "2026-12-21 13:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
-      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nscale",
-        "Anthropic",
-        "Financial Times"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T05:41:32Z",
