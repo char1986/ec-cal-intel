@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T01:20:06Z",
-  "updated_at_bjt": "2026-12-21 09:20",
-  "total_items": 28,
+  "updated_at_utc": "2026-12-21T02:05:06Z",
+  "updated_at_bjt": "2026-12-21 10:05",
+  "total_items": 29,
   "buckets": {
+    "wire_muse_1": "ok:4/4",
     "wire_gemini_2": "ok:17/17",
-    "wire_muse_1": "ok:3/3",
     "wire_muse_2": "ok:8/8"
   },
   "items": [
@@ -35,6 +35,26 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T00:43:43Z",
+      "published_at_bjt": "2026-12-21 08:43",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "UKMTO",
+      "title_zh": "霍尔木兹海峡再有一艘油轮船艏遭不明投射物击中起火，为一夜内第二艘遇袭船只，UKMTO发布257-26号警告",
+      "title_en": "UKMTO WARNING 257-26 - ATTACK",
+      "summary_zh": "英国海事贸易行动办公室（UKMTO）北京时间08:43发布257-26号警告称，一艘油轮船长报告船艏遭不明投射物击中并引发火灾，火势已被扑灭，无人员伤亡或环境影响报告，事件发生于北京时间07:15。这是继此前一艘散货船在霍尔木兹海峡遇袭起火后一夜内第二艘被击中的船只，显示海湾航运袭击仍在加密，周一亚洲时段布伦特原油已升至90美元上方，海峡通航与战争险成本面临进一步上行压力。",
+      "summary_en": "",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261220-ukmto_warning_257_26.pdf?rev=f9bd697800f349a78efbe7553f440ad7",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T00:18:00Z",
