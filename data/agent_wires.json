@@ -1,14 +1,60 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T16:50:06Z",
-  "updated_at_bjt": "2026-12-22 00:50",
-  "total_items": 37,
+  "updated_at_utc": "2026-12-21T18:20:06Z",
+  "updated_at_bjt": "2026-12-22 02:20",
+  "total_items": 38,
   "buckets": {
+    "wire_muse_1": "ok:7/7",
     "wire_gemini_2": "ok:19/19",
-    "wire_muse_2": "ok:12/12",
-    "wire_muse_1": "ok:6/6"
+    "wire_muse_2": "ok:12/12"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-21T17:21:22Z",
+      "published_at_bjt": "2026-12-22 01:21",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "意大利竞争监管机构对Google与Microsoft展开调查，涉及订阅服务单方面变更及AI用量信息",
+      "title_en": "Italy competition authority opens probes into Google and Microsoft",
+      "summary_zh": "意大利竞争监管机构周一表示，已对Google和Microsoft展开调查，焦点是两家公司单方面变更订阅型数字服务，Google还涉及向消费者提供AI服务使用上限信息是否充分。调查目前未公布罚款金额或认定违法，但把欧洲对GOOGL、MSFT订阅涨价与AI捆绑的审查再推进一步。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
+      "tickers": [
+        "GOOGL",
+        "MSFT"
+      ],
+      "entities": [
+        "Google",
+        "Microsoft",
+        "Italy competition authority"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-21T16:12:31Z",
+      "published_at_bjt": "2026-12-22 00:12",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "俄罗斯北极Kharasavey气田投产，原拟供华天然气改供国内，Power of Siberia 2仍未达成协议",
+      "title_en": "Putin praise for giant Arctic gasfield once slated for exports to China",
+      "summary_zh": "普京周一为亚马尔半岛Kharasavey气田投产背书，Gazprom称该田储量约2万亿立方米，产量预计2027年达170亿立方米、2029年升至320亿立方米，天然气将主要供俄罗斯国内供暖季需求。原拟经2,600公里Power of Siberia 2管道对华出口的谈判仍未就价格等达成正式协议，俄副总理Novak称2026年俄天然气出口预计增长2%至1,550亿立方米。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/putin-praise-giant-arctic-gasfield-once-slated-exports-china-2026-12-21/",
+      "tickers": [],
+      "entities": [
+        "Gazprom",
+        "Kharasavey",
+        "Power of Siberia 2",
+        "Vladimir Putin"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-21T15:38:00Z",
       "published_at_bjt": "2026-12-21 23:38",
@@ -404,6 +450,33 @@
       "track": "ai_compute",
       "track_label": "AI与算力",
       "importance": 4,
+      "source": "PRNewswire",
+      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
+      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "tickers": [
+        "AMZN",
+        "VST",
+        "XE"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Beaver Valley Nuclear Power Plant",
+        "PJM"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
       "source": "Reuters",
       "title_zh": "AMZN签20年近1900MW核电购电协议，并出资推进Vistra与X-energy的960MW小型堆项目",
       "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
@@ -425,33 +498,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T10:00:00Z",
-      "published_at_bjt": "2026-12-21 18:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "PRNewswire",
-      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
-      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
-      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
-      "summary_en": "",
-      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
-      "tickers": [
-        "AMZN",
-        "VST",
-        "XE"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy",
-        "Beaver Valley Nuclear Power Plant",
-        "PJM"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T08:41:00Z",
@@ -558,6 +604,29 @@
       "track_label": "AI与算力",
       "importance": 4,
       "source": "Reuters",
+      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
+      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nscale",
+        "Anthropic",
+        "Financial Times"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-21T05:52:57Z",
+      "published_at_bjt": "2026-12-21 13:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
       "title_zh": "FT：Nscale为Anthropic在建的西弗吉尼亚数据中心12月初局部坍塌，450亿美元算力协议融资承压",
       "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
       "summary_zh": "据FT援引知情人士报道，NVDA支持的AI基础设施公司Nscale为Anthropic在西弗吉尼亚州在建的数据中心12月初发生局部结构坍塌，一处建筑钢框架在大风中倒塌，损坏一台移动起重机和至少两台叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方450亿美元AI算力协议的核心项目，但Nscale融资受阻、已暂停施工并预计2027年一季度复工，Anthropic此前要求其在2月前落实融资，否则可终止合同，坍塌事件进一步加大交付与融资风险。",
@@ -577,29 +646,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T05:52:57Z",
-      "published_at_bjt": "2026-12-21 13:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
-      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nscale",
-        "Anthropic",
-        "Financial Times"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T05:41:32Z",
@@ -913,33 +959,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T17:26:05Z",
-      "published_at_bjt": "2026-12-21 01:26",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Bloomberg Government",
-      "title_zh": "美国参议院一致通过AI芯片出口管制一揽子法案，众议院周一表决，NVDA与ASML首当其冲",
-      "title_en": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
-      "summary_zh": "美国参议院周日凌晨以一致同意方式通过新的出口管制立法，将AI Overwatch Act、Chip Security Act与Match Act版本打包，旨在限制中国获取先进AI芯片与芯片制造设备，协商文本尚未公布、众议院定于周一审议。该法案源于NVDA先进芯片被指流入中国的争议，若众议院通过并成法，国会将直接介入先进芯片出口许可、企业须强化芯片追踪防走私，盟友也被要求收紧包括ASML浸没式DUV光刻机在内的设备对华销售，NVDA与ASML的对华业务面临实质收紧。",
-      "summary_en": "",
-      "url": "https://news.bgov.com/bloomberg-government-news/chips-export-controls-pass-senate-head-to-house-for-votes-2",
-      "tickers": [
-        "NVDA",
-        "ASML"
-      ],
-      "entities": [
-        "US Senate",
-        "US House of Representatives",
-        "AI Overwatch Act",
-        "Chip Security Act",
-        "Match Act",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
