@@ -1,14 +1,40 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T14:50:13Z",
-  "updated_at_bjt": "2026-12-21 22:50",
-  "total_items": 37,
+  "updated_at_utc": "2026-12-21T15:05:10Z",
+  "updated_at_bjt": "2026-12-21 23:05",
+  "total_items": 36,
   "buckets": {
+    "wire_muse_2": "ok:10/10",
     "wire_gemini_2": "ok:20/20",
-    "wire_muse_1": "ok:6/6",
-    "wire_muse_2": "ok:11/11"
+    "wire_muse_1": "ok:6/6"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-21T13:54:51Z",
+      "published_at_bjt": "2026-12-21 21:54",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "OpenAI推出Voyager向少数企业开放内部前沿模型GPT-Ada，Axios称与Anthropic均洽谈九位数付费访问",
+      "title_en": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+      "summary_zh": "OpenAI周一宣布推出Voyager计划，向少数企业与研究人员开放其内部用于芯片开发、软件工程等任务的先进模型，首个模型为GPT-Ada；公司称GPT-Ada在旧款AI芯片上运行其编写的软件时每美元产出高于新硬件配最佳公开软件，并已通过完整安全测试，但网络安全风险评级为“关键”、协助生化武器与加速AI开发的潜力评级为“高”。Axios另报道OpenAI与Anthropic均已向潜在伙伴推介未发布模型的付费访问，部分谈判涉及九位数美元交易，显示前沿模型正从广泛发布转向高价定向授权，可能重塑AI实验室的商业化与竞争格局。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Voyager",
+        "GPT-Ada",
+        "Axios",
+        "Sam Altman"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-21T13:51:00Z",
       "published_at_bjt": "2026-12-21 21:51",
@@ -276,33 +302,6 @@
       "track": "ai_compute",
       "track_label": "AI与算力",
       "importance": 4,
-      "source": "PRNewswire",
-      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
-      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
-      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
-      "summary_en": "",
-      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
-      "tickers": [
-        "AMZN",
-        "VST",
-        "XE"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy",
-        "Beaver Valley Nuclear Power Plant",
-        "PJM"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-21T10:00:00Z",
-      "published_at_bjt": "2026-12-21 18:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
       "source": "Reuters",
       "title_zh": "AMZN签20年近1900MW核电购电协议，并出资推进Vistra与X-energy的960MW小型堆项目",
       "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
@@ -324,6 +323,33 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "PRNewswire",
+      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
+      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "tickers": [
+        "AMZN",
+        "VST",
+        "XE"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Beaver Valley Nuclear Power Plant",
+        "PJM"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T08:41:00Z",
@@ -430,29 +456,6 @@
       "track_label": "AI与算力",
       "importance": 4,
       "source": "Reuters",
-      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
-      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nscale",
-        "Anthropic",
-        "Financial Times"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-21T05:52:57Z",
-      "published_at_bjt": "2026-12-21 13:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
       "title_zh": "FT：Nscale为Anthropic在建的西弗吉尼亚数据中心12月初局部坍塌，450亿美元算力协议融资承压",
       "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
       "summary_zh": "据FT援引知情人士报道，NVDA支持的AI基础设施公司Nscale为Anthropic在西弗吉尼亚州在建的数据中心12月初发生局部结构坍塌，一处建筑钢框架在大风中倒塌，损坏一台移动起重机和至少两台叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方450亿美元AI算力协议的核心项目，但Nscale融资受阻、已暂停施工并预计2027年一季度复工，Anthropic此前要求其在2月前落实融资，否则可终止合同，坍塌事件进一步加大交付与融资风险。",
@@ -472,6 +475,29 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T05:52:57Z",
+      "published_at_bjt": "2026-12-21 13:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
+      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nscale",
+        "Anthropic",
+        "Financial Times"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T05:41:32Z",
@@ -890,53 +916,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-20T14:27:37Z",
-      "published_at_bjt": "2026-12-20 22:27",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "乌克兰称新一轮打击令克里米亚大桥运输完全中断，铁路部分遭逾20次打击",
-      "title_en": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-      "summary_zh": "乌克兰总参谋部称，乌军多阶段行动对连接俄罗斯与克里米亚的克里米亚大桥铁路部分实施逾20次打击，损坏桥拱、支撑柱、结构接头和轨道，目前通往克里米亚的全部运输联系已完全中断。此前乌军上月袭击已摧毁该桥公路部分，铁路再遭重创将进一步挤压俄军后勤补给，俄罗斯尚未就周日袭击公开置评。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
-      "tickers": [],
-      "entities": [
-        "Ukraine",
-        "Russia",
-        "Crimean Bridge",
-        "Kerch Bridge",
-        "Yevhenii Khmara"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T14:13:00Z",
-      "published_at_bjt": "2026-12-20 22:13",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "Alphabet首次欧盟国别税务披露：爱尔兰以外欧盟所得税仅3.62亿美元，欧洲销售约1000亿美元",
-      "title_en": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "summary_zh": "Alphabet在欧盟新规要求的首次公开国别税务申报中披露，2025年在爱尔兰以外欧盟地区缴纳所得税仅3.62亿美元，同期欧洲销售约1000亿美元，且该地区利润仅12亿美元。公司经爱尔兰子公司渠道销售欧洲业务，在爱尔兰报告利润62亿美元并缴税11亿美元，披露凸显欧盟打击利润转移逾十年后大型科技公司税负分布仍高度集中。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/media-telecom/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100-billion-european-2026-12-20/",
-      "tickers": [
-        "GOOGL"
-      ],
-      "entities": [
-        "Alphabet",
-        "Google",
-        "European Union",
-        "Ireland"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
