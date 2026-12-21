@@ -1,14 +1,38 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T03:20:06Z",
-  "updated_at_bjt": "2026-12-21 11:20",
-  "total_items": 31,
+  "updated_at_utc": "2026-12-21T04:50:06Z",
+  "updated_at_bjt": "2026-12-21 12:50",
+  "total_items": 32,
   "buckets": {
-    "wire_gemini_2": "ok:19/19",
+    "wire_gemini_2": "ok:20/20",
     "wire_muse_1": "ok:4/4",
     "wire_muse_2": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-21T04:40:00Z",
+      "published_at_bjt": "2026-12-21 12:40",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters / The Business Times",
+      "title_zh": "现货黄金反弹0.5%至3673.54美元，CME显示市场押注美联储1月加息概率达84%",
+      "title_en": "Gold rises on softer greenback ahead of key US inflation data",
+      "summary_zh": "据路透社周一报道，受美元自高位小幅回落提振，现货黄金盘中上涨0.5%至每盎司3673.54美元（上周跌近2%），2月期金涨0.4%至3691.50美元；现货白银、铂金和钯金分别上涨0.9%、1.1%和1.6%。在周三美国核心PCE通胀数据公布前，CME FedWatch显示交易员定价美联储明年1月加息概率高达84%，纽约联储主席John Williams上周五亦释放偏鹰收紧信号。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
+      "tickers": [],
+      "entities": [
+        "Gold",
+        "Federal Reserve",
+        "John Williams",
+        "CME FedWatch",
+        "Core PCE",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-21T02:30:00Z",
       "published_at_bjt": "2026-12-21 10:30",
