@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T09:35:06Z",
-  "updated_at_bjt": "2026-12-21 17:35",
-  "total_items": 33,
+  "updated_at_utc": "2026-12-21T10:20:06Z",
+  "updated_at_bjt": "2026-12-21 18:20",
+  "total_items": 31,
   "buckets": {
+    "wire_gemini_2": "ok:18/18",
     "wire_muse_1": "ok:5/5",
-    "wire_gemini_2": "ok:20/20",
     "wire_muse_2": "ok:8/8"
   },
   "items": [
@@ -755,56 +755,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T09:25:00Z",
-      "published_at_bjt": "2026-12-20 17:25",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters / The Business Times",
-      "title_zh": "中国11月向美国出口505公斤镓，为2023年6月实施管制以来首次恢复对美发运",
-      "title_en": "China records first shipment of gallium to the US since 2023",
-      "summary_zh": "中国海关总署周日公布数据显示，11月中国向美国出口了505公斤未锻造及已锻造镓，为2023年6月以来首次对美发运；同期中国镓出口总量环比激增783%至7.509吨，创2025年12月以来单月新高。镓广泛用于半导体、通信及国防领域，此次放行发生在11月中美深圳元首会晤前后，被视为双方贸易休战下关键矿产摩擦阶段性缓和的实质信号。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/china-records-first-shipment-gallium-us-2023",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "AVGO",
-        "AMD"
-      ],
-      "entities": [
-        "China General Administration of Customs",
-        "Gallium",
-        "US-China Trade",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-20T09:24:00Z",
-      "published_at_bjt": "2026-12-20 17:24",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters / The Straits Times",
-      "title_zh": "沙特联军称胡塞武装无人机袭击吉达LPG天然气公司Khazeen，誓言强硬回应",
-      "title_en": "Houthi drone hits Jeddah gas company Khazeen, Saudi-led coalition says",
-      "summary_zh": "沙特主导的多国联军周日表示，也门胡塞武装发射无人机袭击了沙特红海港口城市吉达的液化石油气（LPG）企业Khazeen Gas（沙特国家天然气工业化公司GASCO全资子公司），并誓言对袭击民用基础设施的行为作出强硬回应。此次袭击发生前数小时，胡塞武装曾因联军空袭也门Ras Isa燃料港而警告将打击沙特所有红海港口，中东红海能源走廊冲突进一步外溢。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/middle-east/houthi-drone-hits-jeddah-gas-firm-saudi-led-coalition-says",
-      "tickers": [],
-      "entities": [
-        "Khazeen Gas",
-        "GASCO",
-        "Houthis",
-        "Saudi-led coalition",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
