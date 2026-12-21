@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T09:05:46Z",
-  "updated_at_bjt": "2026-12-21 17:05",
+  "updated_at_utc": "2026-12-21T09:20:40Z",
+  "updated_at_bjt": "2026-12-21 17:20",
   "window_hours": 48,
-  "total_items": 44,
+  "total_items": 46,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:33(drop:0)",
+    "agent_wires": "ok:agent:32(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:2",
     "eia_energy": "ok:0",
@@ -16,9 +16,67 @@
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:37,official_rss:7"
+    "mix": "agent:39,official_rss:7"
   },
   "items": [
+    {
+      "id": "f4169eadd99c",
+      "published_at_utc": "2026-12-21T08:41:00Z",
+      "published_at_bjt": "2026-12-21 16:41",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Bloomberg / The Business Times",
+      "tier": 80,
+      "title_zh": "香港金管局组建量子金融专家组应对AI与量子网安威胁，港交所披露有参与者因疑似骇入暂停交易",
+      "title_en": "Hong Kong forms quantum finance expert group to tackle risks",
+      "translated": true,
+      "summary_zh": "据彭博社周一报道，香港金管局（HKMA）宣布组建由汇丰、中银香港等大行、证监会/保监局等监管机构及蚂蚁、腾讯云香港、中国电信参与的量子金融专家组，重点攻关后量子密码学与加密敏捷性以应对AI赋能的网络攻击潮。与此同时，港交所披露一家交易所参与者因疑似网络安全事件及未经授权交易而自愿暂停交易，亚太金融监管机构对银行与券商网安投入的要求持续加码。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/international/hong-kong-forms-quantum-finance-expert-group-tackle-risks",
+      "tickers": [
+        "HSBC"
+      ],
+      "entities": [
+        "HKMA",
+        "HKEX",
+        "HSBC",
+        "Bank of China (Hong Kong)",
+        "Bloomberg"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "293156bcea10",
+      "published_at_utc": "2026-12-21T07:05:00Z",
+      "published_at_bjt": "2026-12-21 15:05",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "欧洲十大奢侈品股2026年市值蒸发3750亿美元，STOXX奢侈品指数创四年新低",
+      "title_en": "European luxury stocks shed $375 billion in bruising 2026",
+      "translated": true,
+      "summary_zh": "据路透社周一统计，受中国需求持续疲软及美国消费放缓迹象拖累，欧洲STOXX Luxury 10指数年内累计蒸发约3500亿欧元（3750亿美元）市值并跌至四年低点，其中LVMH股价年内跌约40%，爱马仕与开云集团亦遭重挫。伯恩斯坦分析师警告，当前美国消费者是奢侈品行业2026年的主要增长引擎，若美股科技股出现更深回调恐进一步拖累欧洲奢侈品盈利预期。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/european-luxury-stocks-shed-375-billion-in-bruising-2026-5097496",
+      "tickers": [],
+      "entities": [
+        "STOXX Luxury 10",
+        "LVMH",
+        "Hermes",
+        "Kering",
+        "Richemont",
+        "Bernstein",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "655c268f8e20",
       "published_at_utc": "2026-12-21T06:38:00Z",
@@ -936,7 +994,7 @@
       "also_reported_by": []
     },
     {
-      "id": "4217dac50159",
+      "id": "f876f6ceefb5",
       "published_at_utc": "2026-12-20T08:46:00Z",
       "published_at_bjt": "2026-12-20 16:46",
       "track": "policy_regulation",
