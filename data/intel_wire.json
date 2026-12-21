@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T16:35:47Z",
-  "updated_at_bjt": "2026-12-22 00:35",
+  "updated_at_utc": "2026-12-21T16:50:43Z",
+  "updated_at_bjt": "2026-12-22 00:50",
   "window_hours": 48,
   "total_items": 74,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:38(drop:0)",
+    "agent_wires": "ok:agent:37(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
-    "dcd_rss": "ok:17",
     "nextgov_all": "ok:4",
+    "dcd_rss": "ok:17",
     "cnbc_tech": "ok:10",
     "cnbc_markets": "ok:0",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:16,new:3,fail:0",
+    "translation": "cached:19,new:0,fail:0",
     "mix": "agent:48,official_rss:26"
   },
   "items": [
@@ -85,29 +85,36 @@
       "also_reported_by": []
     },
     {
-      "id": "842350a9ab30",
-      "published_at_utc": "2026-12-21T15:38:00Z",
-      "published_at_bjt": "2026-12-21 23:38",
+      "id": "355994ab1b40",
+      "published_at_utc": "2026-12-21T15:27:00Z",
+      "published_at_bjt": "2026-12-21 23:27",
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
+      "agent_id": "gemini_2",
+      "importance": 5,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "美国众议院周一表决全面芯片出口管制法案，NVDA对华销售再临关键关口",
+      "title_zh": "美国众议院定于周一表决全面芯片出口管制法案，半导体设备股承压下挫",
       "title_en": "US House to vote on sweeping chips export-control legislation",
       "translated": true,
-      "summary_zh": "美国众议院定于周一表决一项全面的芯片出口管制法案，此前参议院已于周日凌晨一致通过该法案，内容包括赋予国会对先进芯片出口的管辖权、要求企业追踪芯片以打击走私，并要求美国盟友进一步限制向中国出售芯片制造设备。表决结果将决定法案能否送交总统签署生效，若通过将显著收紧中国获取先进美国AI芯片的渠道，并加大NVDA等芯片厂商的合规与对华销售压力。",
+      "summary_zh": "据路透社周一华盛顿报道，继美国参议院周日全票通过芯片出口管制立法后，众议院定于周一就该全面法案进行表决，赋予国会对先进芯片出口的监督权、强制企业追踪芯片以防走私，并要求美国盟友进一步限制对华半导体设备销售。受立法推进冲击，美股半导体设备股盘中明显承压（KLAC跌约4.9%、AMAT跌约4.3%、LRCX跌约3.9%），市场紧盯法案最终落地对英伟达及全球半导体设备供应链的影响。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
       "tickers": [
-        "NVDA"
+        "NVDA",
+        "AMD",
+        "KLAC",
+        "AMAT",
+        "LRCX",
+        "ASML"
       ],
       "entities": [
-        "US House",
+        "US House of Representatives",
         "US Senate",
         "Nvidia",
+        "Reuters",
+        "US House",
         "China"
       ],
       "also_reported_by": []
