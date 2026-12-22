@@ -1,14 +1,66 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T07:20:06Z",
-  "updated_at_bjt": "2026-12-22 15:20",
-  "total_items": 44,
+  "updated_at_utc": "2026-12-22T07:35:06Z",
+  "updated_at_bjt": "2026-12-22 15:35",
+  "total_items": 47,
   "buckets": {
+    "wire_muse_2": "ok:19/19",
     "wire_gemini_2": "ok:21/21",
-    "wire_muse_1": "ok:7/7",
-    "wire_muse_2": "ok:16/16"
+    "wire_muse_1": "ok:7/7"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T07:00:00Z",
+      "published_at_bjt": "2026-12-22 15:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "ASML称仍计划2027年将DUV浸没式光刻机产能提高30%，警告Match Act或削弱其在华维保能力",
+      "title_en": "ASML to continue expansion plans despite US 'Match Act'",
+      "summary_zh": "ASML周二表示，尽管美国国会通过可能减少其在华设备销售的Match Act，公司仍计划在2027年将DUV浸没式光刻工具产能提高30%，并继续研究2028年进一步扩产；公司称投票本身不会立即改变其运营，正评估法案对客户的影响。ASML同时警告，该法案可能削弱其履行在华维保义务的能力、危及知识产权与专业技术，并加速替代方案开发、进一步扰动全球半导体供应链。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "US Congress",
+        "Match Act",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T06:58:00Z",
+      "published_at_bjt": "2026-12-22 14:58",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "Intel获字节跳动、阿里、腾讯逾200万颗Crescent Island AI芯片采购承诺，价值160亿至220亿美元",
+      "title_en": "Intel wins major China AI chip commitments as Nvidia falters",
+      "summary_zh": "据三名知情人士透露，字节跳动、阿里巴巴和腾讯等中国客户已承诺采购逾200万颗Intel Crescent Island AI芯片，按每颗8,000至11,000美元定价价值约160亿至220亿美元，但尚未下达正式订单；Intel正将其定位为NVDA RTX Pro 5500的替代品，后者对华发货已因出口管制审查暂停。Intel称可年供逾50万颗、目标年产100万颗，量产预计2027年二季度启动，这一突破有望重塑约500亿美元规模的中国AI芯片市场格局，但同样面临美国收紧管制的风险。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+      "tickers": [
+        "INTC",
+        "NVDA",
+        "BABA"
+      ],
+      "entities": [
+        "Intel",
+        "Nvidia",
+        "ByteDance",
+        "Alibaba",
+        "Tencent",
+        "Crescent Island"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-22T06:32:00Z",
       "published_at_bjt": "2026-12-22 14:32",
@@ -64,6 +116,31 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T05:37:00Z",
+      "published_at_bjt": "2026-12-22 13:37",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "FT：中国发改委上周约谈长鑫存储与长江存储，评估美国芯片设备出口管制威胁并考虑反制",
+      "title_en": "China summons chipmakers over threat from new US export controls, FT reports",
+      "summary_zh": "据FT援引两名知情人士报道，中国国家发改委上周约谈国内最大的存储芯片厂商长鑫存储与长江存储，要求其报告深紫外光刻设备及关键备件库存，以评估美国针对芯片制造设备的新出口管制威胁，当局同时在考虑反制措施。Reuters称尚无法立即核实该报道；若属实，显示北京正摸底国产存储厂商的设备储备，为Match Act可能切断盟友设备供应做准备。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/china-summons-chipmakers-over-threat-new-us-export-controls-ft-reports-2026-12-22/",
+      "tickers": [
+        "688825.SS"
+      ],
+      "entities": [
+        "National Development and Reform Commission",
+        "ChangXin Memory Technologies",
+        "Yangtze Memory Technologies",
+        "Financial Times",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-22T05:28:00Z",
@@ -1069,33 +1146,6 @@
       "track": "ai_compute",
       "track_label": "AI与算力",
       "importance": 4,
-      "source": "PRNewswire",
-      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
-      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
-      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
-      "summary_en": "",
-      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
-      "tickers": [
-        "AMZN",
-        "VST",
-        "XE"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy",
-        "Beaver Valley Nuclear Power Plant",
-        "PJM"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-21T10:00:00Z",
-      "published_at_bjt": "2026-12-21 18:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
       "source": "Reuters",
       "title_zh": "AMZN签20年近1900MW核电购电协议，并出资推进Vistra与X-energy的960MW小型堆项目",
       "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
@@ -1117,6 +1167,33 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "PRNewswire",
+      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
+      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "tickers": [
+        "AMZN",
+        "VST",
+        "XE"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Beaver Valley Nuclear Power Plant",
+        "PJM"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T08:41:00Z",
