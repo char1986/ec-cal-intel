@@ -1,24 +1,52 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T07:20:40Z",
-  "updated_at_bjt": "2026-12-22 15:20",
+  "updated_at_utc": "2026-12-22T07:35:50Z",
+  "updated_at_bjt": "2026-12-22 15:35",
   "window_hours": 48,
   "total_items": 100,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:44(drop:0)",
+    "agent_wires": "ok:agent:47(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
-    "nextgov_all": "ok:5",
     "dcd_rss": "ok:19",
+    "eia_energy": "ok:1",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:16",
+    "nextgov_all": "ok:5",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
     "mix": "agent:67,official_rss:33"
   },
   "items": [
+    {
+      "id": "b4b7e397f366",
+      "published_at_utc": "2026-12-22T07:00:00Z",
+      "published_at_bjt": "2026-12-22 15:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "ASML称仍计划2027年将DUV浸没式光刻机产能提高30%，警告Match Act或削弱其在华维保能力",
+      "title_en": "ASML to continue expansion plans despite US 'Match Act'",
+      "translated": true,
+      "summary_zh": "ASML周二表示，尽管美国国会通过可能减少其在华设备销售的Match Act，公司仍计划在2027年将DUV浸没式光刻工具产能提高30%，并继续研究2028年进一步扩产；公司称投票本身不会立即改变其运营，正评估法案对客户的影响。ASML同时警告，该法案可能削弱其履行在华维保义务的能力、危及知识产权与专业技术，并加速替代方案开发、进一步扰动全球半导体供应链。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "US Congress",
+        "Match Act",
+        "China"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "7c9932c37312",
       "published_at_utc": "2026-12-22T06:32:00Z",
@@ -35,7 +63,7 @@
       "translated": true,
       "summary_zh": "据路透社周二独家报道，受英伟达暂停对华发运RTX Pro 5500影响，字节跳动、阿里巴巴和腾讯已承诺合计采购逾200万颗英特尔新型Crescent Island（GPU D系列）AI芯片，单价8000至11000美元（低于英伟达约11400美元定价），潜在总价值高达160亿至220亿美元。英特尔称该芯片预计2027年二季度量产、年产能目标50万至100万颗，但此举亦可能令其CEO陈立武（Lip-Bu Tan）及美国政府持股9.9%的英特尔面临新一轮华盛顿出口管制审查风险。",
       "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+      "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "tickers": [
         "INTC",
         "NVDA",
@@ -99,22 +127,29 @@
       "translated": true,
       "summary_zh": "据路透社援引《金融时报》周二报道，中国国家发改委上周约谈本土最大存储芯片厂商长鑫存储（CXMT）与长江存储（YMTC），要求其上报深紫外（DUV）光刻设备及关键备件库存情况，以评估美国最新芯片设备出口管制带来的潜在冲击。报道正值美国众议院周一以331-0全票通过强化芯片及制造设备出口管制的法案之际，凸显中方正加紧摸底半导体制造供应链韧性与替代应对。",
       "summary_en": "",
-      "url": "https://www.investing.com/news/economic-indicators/china-summons-chipmakers-over-threat-from-new-us-export-controls-ft-reports-5099513",
+      "url": "https://www.reuters.com/world/china/china-summons-chipmakers-over-threat-new-us-export-controls-ft-reports-2026-12-22/",
       "tickers": [
         "ASML",
         "KLAC",
         "AMAT",
         "LRCX",
-        "MU"
+        "MU",
+        "688825.SS"
       ],
       "entities": [
         "NDRC",
         "CXMT",
         "YMTC",
         "Financial Times",
-        "Reuters"
+        "Reuters",
+        "National Development and Reform Commission",
+        "ChangXin Memory Technologies",
+        "Yangtze Memory Technologies",
+        "China"
       ],
-      "also_reported_by": []
+      "also_reported_by": [
+        "Reuters"
+      ]
     },
     {
       "id": "f964a3a0dbe8",
@@ -2712,40 +2747,6 @@
         "FISA",
         "Reuters",
         "National Defense Authorization Act"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "41cf47f0b8c0",
-      "published_at_utc": "2026-12-20T07:25:00Z",
-      "published_at_bjt": "2026-12-20 15:25",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国参议院确认第一资本高管出任CFPB局长，同步通过SEC与CFTC新委员任命",
-      "title_en": "Senate confirms Trump's CFPB choice Johnson and other nominees",
-      "translated": true,
-      "summary_zh": "在明年1月民主党重新掌控参议院前，美国参议院连夜以50比47票打包确认了103项特朗普提名，包括第一资本（COF）高管Brian Johnson出任消费者金融保护局（CFPB）局长，以及SEC和CFTC各两名新委员。另在单独表决中，参议院以51比47票否决了FTC委员提名人Christopher Mufarrige；Johnson上任后将有60天时间决定是否执行裁撤约三分之二CFPB岗位的计划。",
-      "summary_en": "",
-      "url": "https://www.tbsnews.net/worldbiz/usa/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-1638071",
-      "tickers": [
-        "COF",
-        "JPM",
-        "BAC",
-        "C",
-        "WFC"
-      ],
-      "entities": [
-        "CFPB",
-        "SEC",
-        "CFTC",
-        "FTC",
-        "Brian Johnson",
-        "US Senate"
       ],
       "also_reported_by": []
     }
