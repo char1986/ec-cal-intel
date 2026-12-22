@@ -1,14 +1,72 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T08:05:06Z",
-  "updated_at_bjt": "2026-12-22 16:05",
-  "total_items": 48,
+  "updated_at_utc": "2026-12-22T09:05:06Z",
+  "updated_at_bjt": "2026-12-22 17:05",
+  "total_items": 50,
   "buckets": {
+    "wire_muse_2": "ok:21/21",
     "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:19/19",
     "wire_gemini_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T08:46:00Z",
+      "published_at_bjt": "2026-12-22 16:46",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "AP News",
+      "title_zh": "欧盟与荷兰反对美国Match Act，称域外出口管制侵犯成员国自主决策权，ASML对华销售与维保承压",
+      "title_en": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+      "summary_zh": "欧盟周二对美国国会通过的Match Act表示遗憾，欧洲理事会主席António Costa称域外出口管制违背亲密伙伴间应遵循的原则、侵犯成员国就出口管制与国家安全作出自主决策的权利；荷兰首相Rob Jetten称该法“不必要且不明智”，表示将继续反对任何损害荷兰与欧盟主权的实施措施。该法将进一步限制ASML向中国企业销售光刻机，并把管制延伸至较旧设备的销售与维保，ASML警告这可能削弱其在华维保能力、危及知识产权并加剧全球半导体供应链短缺，法案现待特朗普签署。",
+      "summary_en": "",
+      "url": "https://www.wmconnect.com/pf/story/0001/20261222/ba1fe950c5155986810fb0067e1c94e3",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "European Union",
+        "Netherlands",
+        "Match Act",
+        "ASML",
+        "António Costa",
+        "Rob Jetten",
+        "Donald Trump",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T08:21:00Z",
+      "published_at_bjt": "2026-12-22 16:21",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Bloomberg",
+      "title_zh": "中国商务部警告将对美国芯片出口管制法案采取坚决反制，称其以长臂管辖胁迫他国对齐管制",
+      "title_en": "China slams US 'frenzy' of chip curbs, vows countermeasures",
+      "summary_zh": "中国商务部周二发表声明，抨击美国国会通过的芯片管制法案以“长臂管辖”和胁迫迫使其他国家对齐美国出口管制，并指责华盛顿在AI等科技合作领域掀起“限制与障碍的狂潮”；声明警告，若美国一意孤行，中国将采取坚决反制措施，维护国家主权、安全与发展利益及全球产业链供应链安全。法案周一在众议院以331-0通过、此前参议院一致通过，含Match Act与AI Overwatch Act等条款，将进一步限制荷兰、日本供应商向中国出售半导体设备，并阻止NVDA等厂商向中国出售最先进AI芯片，现待特朗普签署成法，中美贸易休战面临新的破裂风险。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures",
+      "tickers": [
+        "NVDA",
+        "ASML"
+      ],
+      "entities": [
+        "China Ministry of Commerce",
+        "US Congress",
+        "Match Act",
+        "AI Overwatch Act",
+        "Nvidia",
+        "ASML",
+        "Donald Trump",
+        "European Union",
+        "Japan"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-22T07:00:00Z",
       "published_at_bjt": "2026-12-22 15:00",
@@ -1173,33 +1231,6 @@
       "track": "ai_compute",
       "track_label": "AI与算力",
       "importance": 4,
-      "source": "PRNewswire",
-      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
-      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
-      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
-      "summary_en": "",
-      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
-      "tickers": [
-        "AMZN",
-        "VST",
-        "XE"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy",
-        "Beaver Valley Nuclear Power Plant",
-        "PJM"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-21T10:00:00Z",
-      "published_at_bjt": "2026-12-21 18:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
       "source": "Reuters",
       "title_zh": "AMZN签20年近1900MW核电购电协议，并出资推进Vistra与X-energy的960MW小型堆项目",
       "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
@@ -1221,6 +1252,33 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "PRNewswire",
+      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
+      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "tickers": [
+        "AMZN",
+        "VST",
+        "XE"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Beaver Valley Nuclear Power Plant",
+        "PJM"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T08:41:00Z",
