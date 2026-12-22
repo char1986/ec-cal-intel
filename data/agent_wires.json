@@ -1,14 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T15:35:07Z",
-  "updated_at_bjt": "2026-12-22 23:35",
-  "total_items": 51,
+  "updated_at_utc": "2026-12-22T16:35:06Z",
+  "updated_at_bjt": "2026-12-23 00:35",
+  "total_items": 52,
   "buckets": {
+    "wire_muse_2": "ok:22/22",
     "wire_muse_1": "ok:9/9",
-    "wire_muse_2": "ok:21/21",
     "wire_gemini_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T15:32:00Z",
+      "published_at_bjt": "2026-12-22 23:32",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "也门萨那郊外营地遇袭致17死30伤，胡塞武装与沙特支持的政府互指对方，沙特—胡塞冲突再升级",
+      "title_en": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+      "summary_zh": "胡塞武装控制的卫生部门周二称，也门首都萨那郊外Bani al-Harith地区一处贫困家庭营地遇袭，造成至少17人死亡、30人受伤，死伤者包括妇女儿童，死亡人数预计还会上升；胡塞方面指责沙特实施袭击，沙特支持的也门政府则称监测到一枚胡塞弹道导弹自Dhamar省发射后落在该地区，Reuters无法独立核实袭击来源。胡塞军事发言人称，作为对包括此次营地袭击在内的“沙特屠杀”的回应，该组织已对沙特东部Uthmaniyah天然气厂、沙特阿美在利雅得的设施及Jazan港实施三项军事行动，沙特—胡塞战事升级令红海与曼德海峡航运及沙特能源设施的风险溢价进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/",
+      "tickers": [],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Sanaa",
+        "Yemen",
+        "Bab el-Mandeb",
+        "Saudi Aramco",
+        "Jazan",
+        "Uthmaniyah"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T15:15:00Z",
+      "published_at_bjt": "2026-12-22 23:15",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "黄仁勋详解NVDA合规整顿：供应链存疑时保留芯片所有权以全程追踪，引入美国情报老兵与华盛顿共享终端用途数据",
+      "title_en": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+      "summary_zh": "NVDA CEO黄仁勋在周二发布的No Priors播客中表示，公司正推进董事会支持的合规与安全整顿，包括设立向董事会汇报的首席合规官、首次引入美国情报界老兵并与华盛顿共享终端用途数据，以重建信任并遏制出口管制在供应链下游的“泄漏”；这是其11月短暂辞职后首次接受媒体采访为NVDA的管制措施辩护。黄仁勋称，在供应链存在疑问的场合NVDA将保留系统所有权、以租赁而非出售方式供货，从而可对芯片进行物理与数字追踪直至处置，该模式还将带来经常性收入，显示芯片出口管制法案通过后NVDA正以所有权与追踪机制回应国会收紧监管的压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Megaspeed",
+        "US Congress",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-22T15:00:00Z",
       "published_at_bjt": "2026-12-22 23:00",
@@ -28,6 +79,27 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-22T15:00:00Z",
+      "published_at_bjt": "2026-12-22 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国12月消费者信心指数骤降至92.2，远低于预期的102.0，股市抛售与就业担忧拖累",
+      "title_en": "US consumer confidence falls in December amid stock market selloff",
+      "summary_zh": "美国谘商会周二公布，12月消费者信心指数降至92.2，远低于Reuters调查预期的102.0，也较11月下修后的102.4大幅回落，几乎逆转了11月的跳升，尽管汽油价格回落为受通胀挤压的消费者带来一定缓解。谘商会高级经济学家Fergus McCormick称，信心下滑可能反映了股市亏损、美联储释放的更高利率信号、持续通胀以及对就业增长减弱的感知，周三PCE通胀数据公布前这一意外走弱为美联储2027年利率路径增添了增长放缓的信号。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
+      "tickers": [],
+      "entities": [
+        "Conference Board",
+        "Federal Reserve",
+        "United States"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-22T14:43:00Z",
@@ -440,28 +512,6 @@
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "importance": 3,
-      "source": "ASML",
-      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
-      "title_en": "ASML Statement on MATCH Act",
-      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
-      "summary_en": "",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "ASML",
-        "MATCH Act"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-22T07:00:00Z",
-      "published_at_bjt": "2026-12-22 15:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
       "source": "Reuters",
       "title_zh": "ASML称仍计划2027年将DUV浸没式光刻机产能提高30%，警告Match Act或削弱其在华维保能力",
       "title_en": "ASML to continue expansion plans despite US 'Match Act'",
@@ -479,6 +529,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T07:00:00Z",
+      "published_at_bjt": "2026-12-22 15:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "ASML",
+      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
+      "title_en": "ASML Statement on MATCH Act",
+      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
+      "summary_en": "",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "MATCH Act"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-22T06:58:00Z",
@@ -1260,30 +1332,6 @@
       "agent_id": "muse_1"
     },
     {
-      "published_at_utc": "2026-12-21T15:38:00Z",
-      "published_at_bjt": "2026-12-21 23:38",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国众议院周一表决全面芯片出口管制法案，NVDA对华销售再临关键关口",
-      "title_en": "US House to vote on sweeping chips export-control legislation",
-      "summary_zh": "美国众议院定于周一表决一项全面的芯片出口管制法案，此前参议院已于周日凌晨一致通过该法案，内容包括赋予国会对先进芯片出口的管辖权、要求企业追踪芯片以打击走私，并要求美国盟友进一步限制向中国出售芯片制造设备。表决结果将决定法案能否送交总统签署生效，若通过将显著收紧中国获取先进美国AI芯片的渠道，并加大NVDA等芯片厂商的合规与对华销售压力。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "US House",
-        "US Senate",
-        "Nvidia",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-21T15:27:00Z",
       "published_at_bjt": "2026-12-21 23:27",
       "track": "policy_regulation",
@@ -1311,30 +1359,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T15:23:00Z",
-      "published_at_bjt": "2026-12-21 23:23",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "沙特10月原油出口增16.5%至627万桶/日创八个月新高，产量大增26.2%",
-      "title_en": "Saudi crude oil exports hit eight-month high in October, data shows",
-      "summary_zh": "JODI周一公布的数据显示，沙特阿拉伯10月原油出口环比增长近16.5%至627万桶/日，为今年2月以来最高，产量更环比大增约26.2%至1,056万桶/日，炼厂加工量升至243.6万桶/日。StoneX称东西管道重启与中国买盘激增推动了霍尔木兹海峡装载量回升，供应恢复将部分对冲胡塞武装袭击沙特油气设施带来的风险溢价，但沙特能源大臣此前表示OPEC+在出口安全问题解决前不会设定产量配额。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/saudi-crude-oil-exports-hit-eight-month-high-october-data-shows-2026-12-21/",
-      "tickers": [],
-      "entities": [
-        "Saudi Arabia",
-        "JODI",
-        "OPEC+",
-        "StoneX",
-        "Houthis",
-        "Strait of Hormuz"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
