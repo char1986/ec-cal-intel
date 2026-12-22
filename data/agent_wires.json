@@ -1,14 +1,41 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T14:05:06Z",
-  "updated_at_bjt": "2026-12-22 22:05",
-  "total_items": 51,
+  "updated_at_utc": "2026-12-22T15:05:08Z",
+  "updated_at_bjt": "2026-12-22 23:05",
+  "total_items": 50,
   "buckets": {
-    "wire_muse_1": "ok:8/8",
     "wire_muse_2": "ok:21/21",
-    "wire_gemini_2": "ok:22/22"
+    "wire_gemini_2": "ok:21/21",
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T14:43:00Z",
+      "published_at_bjt": "2026-12-22 22:43",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "胡塞武装称袭击沙特能源设施、伊朗革命卫队称霍尔木兹海峡4艘油轮起火，布伦特原油涨约3%至93.22美元",
+      "title_en": "Oil prices jump more than 3% on escalating Middle East attacks",
+      "summary_zh": "也门胡塞武装周二称已袭击沙特西南部Jazan港、东部Uthmaniyah天然气厂及沙特阿美在利雅得的设施，伊朗伊斯兰革命卫队同时称4艘油轮在霍尔木兹海峡被爆炸物击中起火，沙特政府未立即回应置评请求；布伦特原油期货截至14:29 GMT涨2.61美元、约2.9%至每桶93.22美元，WTI涨2.60美元、3.2%至84.27美元，双双触及近三周高位。袭击发生在伊拉克Basra港一艘巴拿马籍油轮同日早些时候被不明投射物击中之后，沙特能源设施与霍尔木兹航运同时受袭，令中东原油供应中断风险溢价急剧上升，并加剧市场对通胀与美联储进一步加息的担忧。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-jump-more-3-escalating-middle-east-attacks-6730986",
+      "tickers": [],
+      "entities": [
+        "Houthis",
+        "Islamic Revolutionary Guard Corps",
+        "Saudi Aramco",
+        "Strait of Hormuz",
+        "Jazan",
+        "Uthmaniyah",
+        "Brent crude",
+        "Saudi Arabia",
+        "Iran"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-22T12:00:00Z",
       "published_at_bjt": "2026-12-22 20:00",
@@ -393,28 +420,6 @@
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "importance": 3,
-      "source": "ASML",
-      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
-      "title_en": "ASML Statement on MATCH Act",
-      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
-      "summary_en": "",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "ASML",
-        "MATCH Act"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-22T07:00:00Z",
-      "published_at_bjt": "2026-12-22 15:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
       "source": "Reuters",
       "title_zh": "ASML称仍计划2027年将DUV浸没式光刻机产能提高30%，警告Match Act或削弱其在华维保能力",
       "title_en": "ASML to continue expansion plans despite US 'Match Act'",
@@ -432,6 +437,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T07:00:00Z",
+      "published_at_bjt": "2026-12-22 15:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "ASML",
+      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
+      "title_en": "ASML Statement on MATCH Act",
+      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
+      "summary_en": "",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "MATCH Act"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-22T06:58:00Z",
@@ -795,6 +822,40 @@
         "Zhao Changpeng",
         "MGX",
         "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T01:42:00Z",
+      "published_at_bjt": "2026-12-22 09:42",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Bloomberg / The Business Times",
+      "title_zh": "美国商务部拟出台新规封堵本土云漏洞，禁止中国企业远程接入200颗Blackwell级别算力",
+      "title_en": "US readies rule to bar Chinese companies from American cloud access",
+      "summary_zh": "据彭博社周二报道，美国商务部长Howard Lutnick及白宫OMB网站文件证实，美商务部正敲定题为《限制受关注外国实体接入美国数据中心》的新规（12月16日已提交白宫审查），拟禁止中国企业远程使用美国境内等效约200颗英伟达Blackwell芯片（或更少Vera Rubin芯片）规模的算力集群。研究机构估算远程租用美国数据中心占中国海外算力约13%，Capstone DC警告此举将加剧甲骨文（ORCL）等向中资出租算力的美国云巨头政策风险。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/international/us-readies-rule-bar-chinese-companies-american-cloud-access",
+      "tickers": [
+        "NVDA",
+        "ORCL",
+        "AMZN",
+        "MSFT",
+        "GOOGL",
+        "BABA",
+        "0700.HK"
+      ],
+      "entities": [
+        "US Department of Commerce",
+        "BIS",
+        "Howard Lutnick",
+        "Oracle",
+        "Nvidia",
+        "Alibaba",
+        "Tencent",
+        "Bloomberg"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
@@ -1254,86 +1315,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T13:54:51Z",
-      "published_at_bjt": "2026-12-21 21:54",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "OpenAI推出Voyager向少数企业开放内部前沿模型GPT-Ada，Axios称与Anthropic均洽谈九位数付费访问",
-      "title_en": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-      "summary_zh": "OpenAI周一宣布推出Voyager计划，向少数企业与研究人员开放其内部用于芯片开发、软件工程等任务的先进模型，首个模型为GPT-Ada；公司称GPT-Ada在旧款AI芯片上运行其编写的软件时每美元产出高于新硬件配最佳公开软件，并已通过完整安全测试，但网络安全风险评级为“关键”、协助生化武器与加速AI开发的潜力评级为“高”。Axios另报道OpenAI与Anthropic均已向潜在伙伴推介未发布模型的付费访问，部分谈判涉及九位数美元交易，显示前沿模型正从广泛发布转向高价定向授权，可能重塑AI实验室的商业化与竞争格局。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "OpenAI",
-        "Anthropic",
-        "Voyager",
-        "GPT-Ada",
-        "Axios",
-        "Sam Altman"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T13:51:00Z",
-      "published_at_bjt": "2026-12-21 21:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters / Axios",
-      "title_zh": "OpenAI与Anthropic据报探讨以数百万美元交易出售未发布前沿模型访问权限",
-      "title_en": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
-      "summary_zh": "据路透社援引Axios周一报道，知情人士称OpenAI与Anthropic均已向部分客户抛出以数百万美元交易出售未公开发布模型访问权限的方案。这一商业化尝试反映出头部AI实验室正加速将前沿研发能力直接变现以覆盖高昂的算力资本开支，同时也引发外界对未发布模型安全边界与监管审查的关注。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-float-selling-access-to-unreleased-models-in-multimillion-dollar-deals-axios-reports-5098340",
-      "tickers": [
-        "MSFT",
-        "AMZN",
-        "GOOGL",
-        "NVDA"
-      ],
-      "entities": [
-        "OpenAI",
-        "Anthropic",
-        "Axios",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T13:48:00Z",
-      "published_at_bjt": "2026-12-21 21:48",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国消费金融巨头Capital One拟以9.93亿美元溢价32.5%收购Cars.com加码汽车金融",
-      "title_en": "US lender Capital One to buy Cars.com in $993 million auto-finance push",
-      "summary_zh": "据路透社周一报道，美国消费信贷巨头Capital One同意以约9.93亿美元全现金收购在线汽车交易平台Cars.com，每股作价17美元较上周五收盘价12.83美元溢价32.5%，推动Cars.com盘前股价飙升逾30%。交易预计于2027年第一季度完成，将把Cars.com经销商网络与Capital One的Auto Navigator融资平台深度整合，凸显美国银行业正加速通过线上交易场景抢占汽车信贷份额。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/us-lender-capital-one-to-buy-carscom-in-993-million-autofinance-push-5098341",
-      "tickers": [
-        "COF",
-        "CARS"
-      ],
-      "entities": [
-        "Capital One Financial",
-        "Cars.com",
-        "Richard D. Fairbank",
-        "Morgan Stanley",
-        "Evercore",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
