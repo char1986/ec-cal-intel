@@ -1,24 +1,85 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T02:50:40Z",
-  "updated_at_bjt": "2026-12-22 10:50",
+  "updated_at_utc": "2026-12-22T03:05:42Z",
+  "updated_at_bjt": "2026-12-22 11:05",
   "window_hours": 48,
-  "total_items": 91,
+  "total_items": 93,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:41(drop:0)",
+    "agent_wires": "ok:agent:43(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:19",
-    "eia_energy": "ok:1",
     "nextgov_all": "ok:5",
-    "cnbc_tech": "ok:16",
-    "cnbc_markets": "ok:0",
+    "dcd_rss": "ok:19",
     "ecb_press": "ok:3",
+    "eia_energy": "ok:1",
+    "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:16",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:58,official_rss:33"
+    "mix": "agent:60,official_rss:33"
   },
   "items": [
+    {
+      "id": "3c6ce2cefabc",
+      "published_at_utc": "2026-12-22T02:34:00Z",
+      "published_at_bjt": "2026-12-22 10:34",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Nikkei Asia",
+      "tier": 60,
+      "title_zh": "美国通过AI芯片出口管制法案冲击亚洲科技股，SK海力士盘中跌4%、三星跌3%，KOSPI跌近2%",
+      "title_en": "Asian tech stocks slump as US passes AI chip export control bill",
+      "translated": true,
+      "summary_zh": "美国国会通过全面收紧先进芯片与AI技术出口管制的法案后，亚洲科技股周二早盘走低，SK海力士盘中一度跌4%、三星电子跌3%，韩国KOSPI跌近2%，日经指数一度跌0.5%；日本芯片设备股跌幅更深，Screen Holdings跌逾4%、东京电子跌3%、Advantest跌2%。法案整合Chip Security Act、AI Overwatch Act与Match Act并已送交特朗普签署，其中Match Act条款下日本若在150天宽限期内外交谈判失败，可能面临对华芯片相关产品出口限制，亚洲半导体供应链的对华敞口成为市场定价焦点。",
+      "summary_en": "",
+      "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+      "tickers": [
+        "SKHY"
+      ],
+      "entities": [
+        "SK Hynix",
+        "Samsung Electronics",
+        "Tokyo Electron",
+        "Advantest",
+        "Screen Holdings",
+        "Kokusai Electric",
+        "US Congress",
+        "Donald Trump",
+        "China",
+        "Japan"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c4d0b852d5a4",
+      "published_at_utc": "2026-12-22T02:20:00Z",
+      "published_at_bjt": "2026-12-22 10:20",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国证监会拟处罚Tansun Technology：2万颗NVDA芯片采购披露误导投资者，公司拟罚200万元",
+      "title_en": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+      "translated": true,
+      "summary_zh": "中国证监会拟对金融科技公司Tansun Technology（300872.SZ）作出处罚，原因是其10月9日在微信发文披露签署采购20,000颗NVDA RTX PRO 5500 Blackwell芯片的GPU协议时，未披露相关风险、用途及对经营的影响，蹭NVDA与大模型热点误导投资者；公司拟被罚款200万元人民币（约29.8万美元），两名高管各罚100万元，股价周二早盘跌约2%。证监会11月20日的通知确认采购合同本身真实，此次处罚正值美国收紧中国获取先进芯片渠道之际，显示中国监管层同步打击借AI芯片概念炒作股价的披露行为。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/chinese-regulator-penalise-fintech-company-over-how-it-disclosed-nvidia-chip-2026-12-22/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Tansun Technology",
+        "China Securities Regulatory Commission",
+        "Nvidia"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "7a1ec5fba4fe",
       "published_at_utc": "2026-12-22T02:19:00Z",
