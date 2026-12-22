@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-21T23:50:45Z",
-  "updated_at_bjt": "2026-12-22 07:50",
+  "updated_at_utc": "2026-12-22T00:05:37Z",
+  "updated_at_bjt": "2026-12-22 08:05",
   "window_hours": 48,
-  "total_items": 88,
+  "total_items": 90,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:44(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:46(drop:0)",
+    "fed_press": "err:HTTPError",
     "dcd_rss": "ok:19",
-    "eia_energy": "ok:1",
     "nextgov_all": "ok:5",
-    "cnbc_tech": "ok:15",
     "cnbc_markets": "ok:0",
+    "cnbc_tech": "ok:15",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:21,new:1,fail:0",
-    "mix": "agent:55,official_rss:33"
+    "translation": "cached:22,new:0,fail:0",
+    "mix": "agent:57,official_rss:33"
   },
   "items": [
     {
@@ -38,6 +38,33 @@
       "url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "af0ebcd7b030",
+      "published_at_utc": "2026-12-21T22:37:07Z",
+      "published_at_bjt": "2026-12-22 06:37",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Apollo旗舰私募信贷基金四季度赎回申请降至13.3%，约2万亿美元私募信贷行业压力缓和",
+      "title_en": "Apollo private credit fund redemption requests ease in fourth quarter",
+      "translated": true,
+      "summary_zh": "监管文件显示，Apollo旗下Apollo Debt Solutions BDC四季度投资者申请赎回约13.3%的股份，低于上一季度的14.7%，基金将按惯例回购约7亿美元、相当于流通股份5%的份额。赎回压力缓和为约2万亿美元的私募信贷行业带来喘息，但评级机构预计2027年违约将上升，高杠杆借款人面临再融资压力与AI相关业务冲击，浮动利率贷款占比约96%的组合则有望受益于美联储12月加息后的收益率重置。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/transactional/apollo-private-credit-fund-redemption-requests-ease-fourth-quarter-2026-12-21/",
+      "tickers": [
+        "APO"
+      ],
+      "entities": [
+        "Apollo",
+        "Apollo Debt Solutions BDC",
+        "Federal Reserve"
+      ],
       "also_reported_by": []
     },
     {
@@ -103,6 +130,71 @@
         "Hugging Face",
         "Elizabeth Warren",
         "US Department of Justice"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b76a16ee6391",
+      "published_at_utc": "2026-12-21T21:41:00Z",
+      "published_at_bjt": "2026-12-22 05:41",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国众议院331-0通过全面芯片出口管制法案，送交特朗普签署，NVDA对华销售面临法定收紧",
+      "title_en": "US House of Representatives approves chips export-control legislation",
+      "translated": true,
+      "summary_zh": "美国众议院周一以331-0通过半导体芯片出口管制法案，此前参议院已于周日凌晨一致通过，法案现送交总统特朗普签署；法案将赋予国会对先进芯片出口的管辖权、要求企业追踪芯片以打击走私，并要求美国盟友进一步限制向中国出售芯片制造设备。法案在NVDA及其CEO黄仁勋面临芯片经第三国流入中国的质疑之际通过，若签署生效将把对华先进AI芯片限制写入法律，显著收紧中国获取美国算力的渠道并加大NVDA等厂商的合规压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "ASML",
+        "KLAC",
+        "AMAT",
+        "LRCX"
+      ],
+      "entities": [
+        "US House",
+        "US Senate",
+        "Donald Trump",
+        "Nvidia",
+        "China",
+        "US House of Representatives",
+        "ASML",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f3d226d5b78a",
+      "published_at_utc": "2026-12-21T21:41:00Z",
+      "published_at_bjt": "2026-12-22 05:41",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普签署公告对无烟煤进口征收100%关税，2027年1月11日生效，盟友享15%上限",
+      "title_en": "Trump imposes 100% tariff on US anthracite coal imports",
+      "translated": true,
+      "summary_zh": "白宫周一表示，总统特朗普已签署公告，依据《贸易扩张法》第232条对无烟煤进口征收100%关税，理由是其用于美国钢铁生产、事关国家安全，关税在现有税率之外叠加并于2027年1月11日美东时间凌晨12:01生效。日本、韩国、台湾、瑞士、列支敦士登及欧盟成员国的综合税率上限为15%，英国为10%，其余贸易伙伴面临全额100%税率，美国国内无烟煤生产商与钢铁企业将直接受益、海外供应商成本大幅上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "White House",
+        "European Union",
+        "Japan",
+        "South Korea",
+        "Taiwan"
       ],
       "also_reported_by": []
     },
@@ -504,43 +596,6 @@
       "url": "https://www.datacenterdynamics.com/en/whitepapers/getting-started-with-influxdb-3-and-telegraf-for-data-center-monitoring/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "355994ab1b40",
-      "published_at_utc": "2026-12-21T15:27:00Z",
-      "published_at_bjt": "2026-12-21 23:27",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国众议院定于周一表决全面芯片出口管制法案，半导体设备股承压下挫",
-      "title_en": "US House to vote on sweeping chips export-control legislation",
-      "translated": true,
-      "summary_zh": "据路透社周一华盛顿报道，继美国参议院周日全票通过芯片出口管制立法后，众议院定于周一就该全面法案进行表决，赋予国会对先进芯片出口的监督权、强制企业追踪芯片以防走私，并要求美国盟友进一步限制对华半导体设备销售。受立法推进冲击，美股半导体设备股盘中明显承压（KLAC跌约4.9%、AMAT跌约4.3%、LRCX跌约3.9%），市场紧盯法案最终落地对英伟达及全球半导体设备供应链的影响。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "KLAC",
-        "AMAT",
-        "LRCX",
-        "ASML"
-      ],
-      "entities": [
-        "US House of Representatives",
-        "US Senate",
-        "Nvidia",
-        "Reuters",
-        "US House",
-        "China",
-        "Donald Trump",
-        "ASML"
-      ],
       "also_reported_by": []
     },
     {
