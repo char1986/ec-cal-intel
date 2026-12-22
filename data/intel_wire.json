@@ -1,24 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T02:20:45Z",
-  "updated_at_bjt": "2026-12-22 10:20",
+  "updated_at_utc": "2026-12-22T02:50:40Z",
+  "updated_at_bjt": "2026-12-22 10:50",
   "window_hours": 48,
-  "total_items": 89,
+  "total_items": 91,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:43(drop:0)",
+    "agent_wires": "ok:agent:41(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:5",
     "dcd_rss": "ok:19",
+    "eia_energy": "ok:1",
+    "nextgov_all": "ok:5",
     "cnbc_tech": "ok:16",
     "cnbc_markets": "ok:0",
-    "eia_energy": "ok:1",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:56,official_rss:33"
+    "mix": "agent:58,official_rss:33"
   },
   "items": [
+    {
+      "id": "7a1ec5fba4fe",
+      "published_at_utc": "2026-12-22T02:19:00Z",
+      "published_at_bjt": "2026-12-22 10:19",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters / The Business Times",
+      "tier": 80,
+      "title_zh": "欧盟税务文件披露币安2025年税前利润达30亿美元，为Coinbase同期两倍",
+      "title_en": "Crypto exchange Binance reports US$3 billion profit in 2025",
+      "translated": true,
+      "summary_zh": "据路透社周二援引欧盟新披露的税务报告报道，全球最大加密货币交易所币安（Binance）旗下爱尔兰控股主体Binance (Services) Holdings在2025年实现税前利润28亿欧元（约30亿美元），全球员工3712人，盈利规模达美国上市交易所Coinbase的两倍。文件同时显示该集团全球纳税3.01亿欧元（实际税率约10%），且爱尔兰境外盈利达29亿欧元，外界得以罕见一窥这家长期极少披露财务数据的加密巨头真实盈利能力。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/companies-markets/crypto-exchange-binance-reports-us3-billion-profit-2025",
+      "tickers": [
+        "COIN"
+      ],
+      "entities": [
+        "Binance",
+        "Coinbase Global",
+        "Zhao Changpeng",
+        "MGX",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "3a532e742c79",
+      "published_at_utc": "2026-12-22T01:27:00Z",
+      "published_at_bjt": "2026-12-22 09:27",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "沙特10月原油出口飙升16.5%至627万桶/日，对冲霍尔木兹海峡遇袭风险令油价企稳",
+      "title_en": "Oil holds steady as Middle East risks offset rising supply",
+      "translated": true,
+      "summary_zh": "据路透社周二报道，布伦特原油期货早盘微涨0.13%至90.73美元/桶、WTI原油涨0.02%至81.69美元/桶；JODI数据显示沙特10月原油出口环比大增16.5%至627万桶/日创2月以来新高，中国11月自沙特进口原油亦同比激增60%至293万桶/日，有效对冲了霍尔木兹海峡船只遇袭及沙特吉赞港遭击中引发的供应恐慌。与此同时，美国能源部数据显示战略石油储备（SPR）上周再降370万桶至2.594亿桶创1982年以来最低，巴克莱称明年布伦特88美元/桶预期面临上行风险。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
+      "tickers": [
+        "BZ=F",
+        "CL=F"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "JODI",
+        "Strait of Hormuz",
+        "Barclays",
+        "US Department of Energy",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "fec72e380c96",
       "published_at_utc": "2026-12-21T23:33:00Z",
