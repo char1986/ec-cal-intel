@@ -1,24 +1,87 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T04:35:41Z",
-  "updated_at_bjt": "2026-12-22 12:35",
+  "updated_at_utc": "2026-12-22T06:05:49Z",
+  "updated_at_bjt": "2026-12-22 14:05",
   "window_hours": 48,
-  "total_items": 96,
+  "total_items": 98,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:19",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:16",
+    "cnbc_markets": "ok:1",
     "nextgov_all": "ok:5",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:63,official_rss:33"
+    "mix": "agent:65,official_rss:33"
   },
   "items": [
+    {
+      "id": "f964a3a0dbe8",
+      "published_at_utc": "2026-12-22T05:10:37Z",
+      "published_at_bjt": "2026-12-22 13:10",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "FT：Anthropic预计最快明年夏天实现AI系统无需人工干预的显著自我改进",
+      "title_en": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+      "translated": true,
+      "summary_zh": "据FT援引Anthropic内部估计报道，该公司预计最快明年夏天就能看到AI系统在无需人工干预下显著改进自身，递归自我改进技术有望在明年年中创造出能完成最具经济价值工作的AI模型，Reuters称尚无法立即核实该报道。这一时间表若兑现将大幅加速前沿模型迭代，并同步放大算力需求与AI安全监管压力，但目前仍属公司内部预测而非已实现的能力突破。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/anthropic-expects-self-improving-ai-arrive-by-next-summer-ft-reports-2026-12-22/",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Financial Times",
+        "Claude"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "355c1fb9611b",
+      "published_at_utc": "2026-12-22T05:04:42Z",
+      "published_at_bjt": "2026-12-22 13:04",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "全球M&A交易额增长16%至5.1万亿美元，AI驱动高科技并购增31%至1.09万亿美元",
+      "title_en": "Megadeals to drive global M&A surge into 2027, bankers say",
+      "translated": true,
+      "summary_zh": "LSEG数据显示，截至12月21日全球M&A交易额同比增长16%至5.1万亿美元，50亿美元以上交易额创纪录且超大交易贡献约四分之三的增量，跨境交易增长27%至1.7万亿美元。高科技交易增长31%至1.09万亿美元成为最活跃板块，SpaceX以2500亿美元收购xAI、600亿美元收购Cursor是AI驱动并购的代表，银行家预计势头延续至2027年，但NVDA自10月6日高点以来市值蒸发2.9万亿美元，显示AI交易的估值与融资风险仍在上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/megadeals-drive-global-ma-surge-into-2027-bankers-say-2026-12-22/",
+      "tickers": [
+        "NVDA",
+        "MRVL",
+        "LITE",
+        "SPCX"
+      ],
+      "entities": [
+        "LSEG",
+        "SpaceX",
+        "xAI",
+        "Cursor",
+        "Nvidia",
+        "Marvell Technology",
+        "Lumentum",
+        "JPMorgan",
+        "Goldman Sachs"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "e00cfdc02939",
       "published_at_utc": "2026-12-22T03:56:00Z",
