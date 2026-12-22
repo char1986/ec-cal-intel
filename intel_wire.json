@@ -1,24 +1,93 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T09:35:45Z",
-  "updated_at_bjt": "2026-12-22 17:35",
+  "updated_at_utc": "2026-12-22T10:35:40Z",
+  "updated_at_bjt": "2026-12-22 18:35",
   "window_hours": 48,
-  "total_items": 103,
+  "total_items": 106,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:52(drop:0)",
+    "agent_wires": "ok:agent:55(drop:0)",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
     "nextgov_all": "ok:5",
-    "dcd_rss": "ok:20",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:18",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:1,fail:0",
-    "mix": "agent:67,official_rss:36"
+    "translation": "cached:23,new:0,fail:0",
+    "mix": "agent:70,official_rss:36"
   },
   "items": [
+    {
+      "id": "f0e9988fcd60",
+      "published_at_utc": "2026-12-22T10:12:00Z",
+      "published_at_bjt": "2026-12-22 18:12",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "以军电台：内塔尼亚胡卸任前下令准备袭击伊朗，因未获美国与以军支持而未执行",
+      "title_en": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports",
+      "translated": true,
+      "summary_zh": "以色列军方电台周二援引多名安全官员报道，内塔尼亚胡在本月被迫卸任前曾于12月9日下令军方在数日内准备袭击伊朗，但该计划未获美国支持、以军参谋长Eyal Zamir也反对单独行动，且天气条件不允许，最终未下达攻击命令。新总理Gadi Eisenkot于12月10日就职并否认曾获悉新的攻击命令，防长Avigdor Lieberman称当局将审查此事；这一披露发生在Eisenkot赴佛罗里达与特朗普首次会面之际，显示以色列对伊军事行动的决策权与美以协调仍是中东油价风险溢价的关键变量。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/aerospace-defense/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports-2026-12-22/",
+      "tickers": [],
+      "entities": [
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Avigdor Lieberman",
+        "Eyal Zamir",
+        "Iran",
+        "Israel",
+        "Donald Trump"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "cc18ea29c7e2",
+      "published_at_utc": "2026-12-22T10:12:00Z",
+      "published_at_bjt": "2026-12-22 18:12",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "芯片出口管制法案重燃AI焦虑，纳指期货盘前跌1%、英伟达AMD重挫逾4%",
+      "title_en": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
+      "translated": true,
+      "summary_zh": "据路透社周二美股盘前报道，受众议院全票通过出口管制法案冲击，纳斯达克100期货跌1%（-280.25点）、标普500期货跌0.28%（-20.75点），道指期货逆势涨0.17%；半导体股全线跳水，AMD盘前跌4.7%、英伟达跌4.3%、SOXX跌3.9%、博通与美光均跌3.5%、英特尔跌3.2%。与此同时，美国参议院银行委员会拟要求更多英伟达高管作证并听取财长Scott Bessent意见，而微软、苹果盘前均涨0.7%、Meta涨0.4%，市场静待本周PCE通胀数据。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "MU",
+        "INTC",
+        "SOXX",
+        "MSFT",
+        "AAPL",
+        "META"
+      ],
+      "entities": [
+        "US Senate Banking Committee",
+        "Scott Bessent",
+        "Nvidia",
+        "AMD",
+        "Broadcom",
+        "Micron",
+        "Intel",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "dd081ba17cf6",
       "published_at_utc": "2026-12-22T09:30:00Z",
@@ -38,6 +107,37 @@
       "url": "https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "43e33c4cd25e",
+      "published_at_utc": "2026-12-22T09:13:00Z",
+      "published_at_bjt": "2026-12-22 17:13",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Focus Taiwan",
+      "tier": 60,
+      "title_zh": "台湾经济部门称台企将配合美国新芯片出口管制，强调代工角色不直接销售成品芯片",
+      "title_en": "Taiwan firms to comply with new U.S. chip export rules: Ministry",
+      "translated": true,
+      "summary_zh": "台湾经济部门周二表示，台湾企业将与客户合作，遵守美国国会通过的半导体出口管制新要求，包括针对先进AI芯片的更严限制、芯片追踪防转移要求，以及推动美国盟友对半导体制造设备实施类似限制；该法案整合AI Overwatch Act、Chip Security Act与Match Act，现待特朗普签署。经济部门强调台湾在全球先进AI芯片供应链中主要承担按客户设计代工制造、不直接参与成品芯片销售，设备供应商则主要按国际设备商规格生产零部件与模块，显示TSM等台厂将以配合客户合规为主、而非正面抵制新规。",
+      "summary_en": "",
+      "url": "https://focustaiwan.tw/business/202612220017",
+      "tickers": [
+        "TSM"
+      ],
+      "entities": [
+        "Taiwan Ministry of Economic Affairs",
+        "US Congress",
+        "Export Controls Modernization Act",
+        "Match Act",
+        "Nvidia",
+        "Donald Trump",
+        "China"
+      ],
       "also_reported_by": []
     },
     {
@@ -117,7 +217,7 @@
       "translated": true,
       "summary_zh": "据路透社周二新德里独家报道，印度竞争委员会（CCI）正审查针对Meta滥用市场支配地位的指控，投诉称Meta于12月14日在WhatsApp封禁Instinct等竞争对手通用AI智能体，两天后便在拥有超5亿用户的印度市场推出自有AI智能体Muse。此前欧盟、巴西及英国已就同一政策对Meta发起反垄断审查（英国上周已下令Meta在调查期间放行对手智能体），凸显全球监管机构正围绕AI智能体入口展开密集反垄断执法。",
       "summary_en": "",
-      "url": "https://ca.investing.com/news/stock-market-news/exclusivewhatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-5025275",
+      "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
       "tickers": [
         "META"
       ],
@@ -127,7 +227,11 @@
         "Competition Commission of India",
         "Muse",
         "Instinct",
-        "Reuters"
+        "Reuters",
+        "Meta",
+        "Together We Fight Society",
+        "Anthropic",
+        "OpenAI"
       ],
       "also_reported_by": []
     },
