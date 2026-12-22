@@ -1,14 +1,68 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T06:05:07Z",
-  "updated_at_bjt": "2026-12-22 14:05",
-  "total_items": 46,
+  "updated_at_utc": "2026-12-22T06:35:06Z",
+  "updated_at_bjt": "2026-12-22 14:35",
+  "total_items": 45,
   "buckets": {
-    "wire_muse_2": "ok:16/16",
-    "wire_muse_1": "ok:8/8",
-    "wire_gemini_2": "ok:22/22"
+    "wire_muse_1": "ok:7/7",
+    "wire_gemini_2": "ok:22/22",
+    "wire_muse_2": "ok:16/16"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T05:42:00Z",
+      "published_at_bjt": "2026-12-22 13:42",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "AP / The Business Times",
+      "title_zh": "南加州2亿美元英伟达芯片劫案曝光：60%至70%失窃AI硬件流向海外黑市",
+      "title_en": "US$200 million Nvidia chip heist exposes growing weak link in AI supply chain",
+      "summary_zh": "据美联社周二洛杉矶报道，本月南加州发生两卡车价值2亿美元英伟达超算芯片被劫案，供应链风险机构Overhaul数据显示自2024年以来数据中心设备货运盗窃激增34%、其中加州占比约37%。专家估计60%至70%的失窃AI硬件已流向海外并在黑市以合法价格2至3倍转售（部分流入受出口管制地区），FBI正紧急启动覆盖私营安保与地方警方的实时货运盗窃情报共享网络。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/startups-tech/technology/us200-million-nvidia-chip-heist-exposes-growing-weak-link-ai-supply-chain",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "FBI",
+        "Overhaul",
+        "CargoNet",
+        "AP News"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T05:28:00Z",
+      "published_at_bjt": "2026-12-22 13:28",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters / Financial Times",
+      "title_zh": "FT：中国发改委约谈长鑫存储与长江存储，摸底DUV光刻设备及备件库存应对美国新禁令",
+      "title_en": "China summons chipmakers over threat from new US export controls, FT reports",
+      "summary_zh": "据路透社援引《金融时报》周二报道，中国国家发改委上周约谈本土最大存储芯片厂商长鑫存储（CXMT）与长江存储（YMTC），要求其上报深紫外（DUV）光刻设备及关键备件库存情况，以评估美国最新芯片设备出口管制带来的潜在冲击。报道正值美国众议院周一以331-0全票通过强化芯片及制造设备出口管制的法案之际，凸显中方正加紧摸底半导体制造供应链韧性与替代应对。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/china-summons-chipmakers-over-threat-from-new-us-export-controls-ft-reports-5099513",
+      "tickers": [
+        "ASML",
+        "KLAC",
+        "AMAT",
+        "LRCX",
+        "MU"
+      ],
+      "entities": [
+        "NDRC",
+        "CXMT",
+        "YMTC",
+        "Financial Times",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-22T05:10:37Z",
       "published_at_bjt": "2026-12-22 13:10",
@@ -984,6 +1038,33 @@
       "track": "ai_compute",
       "track_label": "AI与算力",
       "importance": 4,
+      "source": "PRNewswire",
+      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
+      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "tickers": [
+        "AMZN",
+        "VST",
+        "XE"
+      ],
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Beaver Valley Nuclear Power Plant",
+        "PJM"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
       "source": "Reuters",
       "title_zh": "AMZN签20年近1900MW核电购电协议，并出资推进Vistra与X-energy的960MW小型堆项目",
       "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
@@ -1005,33 +1086,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T10:00:00Z",
-      "published_at_bjt": "2026-12-21 18:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "PRNewswire",
-      "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
-      "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
-      "summary_zh": "Vistra、Amazon与X-energy周一宣布，Amazon已签署为期20年的购电协议，购买宾夕法尼亚州Beaver Valley核电站现有近1,900MW容量（该站装机1,872MW），同时通过融资协议支持在同一站址评估建设12台Xe-100小型模块化反应堆、新增960MW无碳容量，可行性确认后Amazon将长期购电。这是Amazon与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，消息公布后Vistra盘前一度涨4.3%，显示数据中心用电需求正把现有核电资产与新建SMR一并锁定为长期合同收入。",
-      "summary_en": "",
-      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
-      "tickers": [
-        "AMZN",
-        "VST",
-        "XE"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy",
-        "Beaver Valley Nuclear Power Plant",
-        "PJM"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-21T08:41:00Z",
@@ -1100,79 +1154,6 @@
         "Credit Mutuel Arkea",
         "Paris Public Prosecutor",
         "Les Echos",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T05:53:00Z",
-      "published_at_bjt": "2026-12-21 13:53",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters / FT",
-      "title_zh": "英伟达参投Nscale为Anthropic建数据中心发生局部坍塌，450亿美元算力协议承压",
-      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-      "summary_zh": "据路透社援引《金融时报》周一报道，英伟达支持的英国AI基础设施公司Nscale在西弗吉尼亚州为Anthropic建设的数据中心（Monarch Compute Campus）12月初因大风发生部分钢结构坍塌，损毁移动起重机及至少两台叉车，现场当时无人。该园区是Nscale与Anthropic价值450亿美元AI算力协议的核心载体，Anthropic已给予明年2月的融资期限（逾期可终止合同），此次事故叠加此前洪水和停工令令项目交付与融资风险进一步升温。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/21/nscales-data-centre-for-anthropic-suffered-partial-collapse-days-before-work-halt-ft-reports/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nscale",
-        "Anthropic",
-        "Nvidia",
-        "Monarch Compute Campus",
-        "Financial Times",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T05:52:57Z",
-      "published_at_bjt": "2026-12-21 13:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
-      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nscale",
-        "Anthropic",
-        "Financial Times"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-21T04:40:00Z",
-      "published_at_bjt": "2026-12-21 12:40",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters / The Business Times",
-      "title_zh": "现货黄金反弹0.5%至3673.54美元，CME显示市场押注美联储1月加息概率达84%",
-      "title_en": "Gold rises on softer greenback ahead of key US inflation data",
-      "summary_zh": "据路透社周一报道，受美元自高位小幅回落提振，现货黄金盘中上涨0.5%至每盎司3673.54美元（上周跌近2%），2月期金涨0.4%至3691.50美元；现货白银、铂金和钯金分别上涨0.9%、1.1%和1.6%。在周三美国核心PCE通胀数据公布前，CME FedWatch显示交易员定价美联储明年1月加息概率高达84%，纽约联储主席John Williams上周五亦释放偏鹰收紧信号。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
-      "tickers": [],
-      "entities": [
-        "Gold",
-        "Federal Reserve",
-        "John Williams",
-        "CME FedWatch",
-        "Core PCE",
         "Reuters"
       ],
       "origin": "agent",
