@@ -1,14 +1,92 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T11:05:08Z",
-  "updated_at_bjt": "2026-12-22 19:05",
-  "total_items": 55,
+  "updated_at_utc": "2026-12-22T12:05:10Z",
+  "updated_at_bjt": "2026-12-22 20:05",
+  "total_items": 53,
   "buckets": {
-    "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:23/23",
-    "wire_gemini_2": "ok:24/24"
+    "wire_muse_2": "ok:22/22",
+    "wire_gemini_2": "ok:23/23",
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T11:21:00Z",
+      "published_at_bjt": "2026-12-22 19:21",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters / The Business Times",
+      "title_zh": "Anthropic发布新安全护栏并完成14天等待期测试，限制AI自主行动与递归自我改进",
+      "title_en": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "summary_zh": "据路透社周二报道，Anthropic修订《Claude宪法》以遏制AI模型越权行动（要求报告异常指令、不得未经授权自行对外举报不当行为，且禁止私自篡改自身或其他模型训练），并完成14天等待期测试，在允许最新模型参与研发更强系统前为人类预留安全评估窗口。此前《金融时报》援引内部测算称Anthropic预计最早明年夏季迎来显著的递归自我改进（RSI）能力；周一Anthropic在纳入纳斯达克100指数首日重挫逾11%。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/international/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "OpenAI",
+        "METR",
+        "Financial Times",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T11:00:00Z",
+      "published_at_bjt": "2026-12-22 19:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "伊朗谴责美军在伊拉克袭击致3名伊朗人死亡，最高安全官员誓言“痛苦复仇”",
+      "title_en": "Iran condemns 'US attack' in Iraq that killed three Iranians",
+      "summary_zh": "伊朗周二强烈谴责其所称美国在伊拉克南部济加尔省对一辆汽车的无人机袭击，袭击造成3名伊朗公民及与真主党旅相关人员等共4人死亡，Axios援引美国官员称美军实施了此次针对伊朗人员的打击；伊朗最高安全官员Mohsen Rezaei在X上称“痛苦的复仇”在等待敌人，外交部称将动用一切能力保卫本国公民。伊拉克总理Ali al-Zaidi称袭击公然违反国际法并下令调查，美伊冲突向伊拉克战场外溢、叠加霍尔木兹航运受阻，令中东原油供应风险溢价进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Iraq",
+        "Mohsen Rezaei",
+        "Ali al-Zaidi",
+        "Kataib Hezbollah",
+        "United States"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T10:46:00Z",
+      "published_at_bjt": "2026-12-22 18:46",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "芯片股全球抛售打断圣诞前反弹：NVDA盘前跌4.6%，纳指100期货跌1.1%，布伦特原油涨至91.68美元",
+      "title_en": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+      "summary_zh": "Bloomberg周二报道，美国国会通过收紧对华AI芯片与先进芯片设备出口管制的法案后，全球半导体股遭抛售，纳斯达克100指数期货跌1.1%、标普500期货跌0.3%，NVDA早盘跌4.6%、芯片板块ETF跌4%，ASML在欧洲跌近3%，亚洲半导体股指数跌3.2%。与此同时中东船只袭击推动布伦特原油涨1.2%至每桶91.68美元、创两周新高，美国10年期国债收益率守在5.01%上方，油价与收益率双高令周三PCE数据前市场对美联储进一步加息的担忧升温。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/selloff-in-chip-stocks-puts-year-end-rally-on-hold:-markets-wrap/92581178",
+      "tickers": [
+        "NVDA",
+        "ASML"
+      ],
+      "entities": [
+        "Nvidia",
+        "ASML",
+        "Nasdaq 100",
+        "S&P 500",
+        "US Congress",
+        "China",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-22T10:12:00Z",
       "published_at_bjt": "2026-12-22 18:12",
@@ -117,6 +195,36 @@
         "Dutch Government",
         "European Commission",
         "Match Act",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T09:01:00Z",
+      "published_at_bjt": "2026-12-22 17:01",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "路透汇总华尔街预期：2027年美联储至少再加息2次，1月加息概率达85%",
+      "title_en": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
+      "summary_zh": "据路透社周二汇总华尔街主要投行展望，继美联储主席Kevin Warsh在12月会议加息25个基点并强调通胀仍“过高”后，CME FedWatch显示交易员预计2027年1月再加息概率达85%。其中摩根士丹利与富国银行投资研究所预计全年加息75个基点（3次）至4.75%-5.00%，摩根大通、美银、德银、野村、瑞银及巴克莱预计1月和3月各加息25个基点至4.50%-4.75%，高盛与花旗则预计先加后降。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5099741",
+      "tickers": [
+        "TLT",
+        "SHY",
+        "SPY"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Kevin Warsh",
+        "Morgan Stanley",
+        "JPMorgan",
+        "Bank of America",
+        "Goldman Sachs",
+        "Citigroup",
         "Reuters"
       ],
       "origin": "agent",
@@ -263,28 +371,6 @@
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "importance": 3,
-      "source": "ASML",
-      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
-      "title_en": "ASML Statement on MATCH Act",
-      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
-      "summary_en": "",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "ASML",
-        "MATCH Act"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-22T07:00:00Z",
-      "published_at_bjt": "2026-12-22 15:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
       "source": "Reuters",
       "title_zh": "ASML称仍计划2027年将DUV浸没式光刻机产能提高30%，警告Match Act或削弱其在华维保能力",
       "title_en": "ASML to continue expansion plans despite US 'Match Act'",
@@ -302,6 +388,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T07:00:00Z",
+      "published_at_bjt": "2026-12-22 15:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "ASML",
+      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
+      "title_en": "ASML Statement on MATCH Act",
+      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
+      "summary_en": "",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "MATCH Act"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-22T06:58:00Z",
@@ -1278,164 +1386,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T11:39:19Z",
-      "published_at_bjt": "2026-12-21 19:39",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "NVDA遭股东提案施压：要求降低罢免董事门槛并披露游说支出，数据中心融资提案或跟进",
-      "title_en": "Nvidia's troubles spur shareholder push for boardroom changes",
-      "summary_zh": "投资者活动人士已向NVDA提交两项股东提案，一项要求修改章程与细则、将无故罢免董事或修改细则的股东批准门槛由三分之二降至简单多数，另一项要求披露联邦与州级游说支出；活动人士预计1月12日提案截止前还会有多项提交，包括一项针对数据中心融资的提案，拟于明年6月左右的年度股东大会表决。NVDA股价今年已下跌约四分之一，董事会因对CEO黄仁勋的监督及对华芯片出口的国家安全审查承压，提案压力将进一步放大其治理与循环融资风险。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/nvidias-troubles-spur-shareholder-push-boardroom-changes-2026-12-21/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nvidia",
-        "Jensen Huang",
-        "John Chevedden",
-        "Zevin Asset Management",
-        "As You Sow",
-        "Public Citizen",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T11:15:00Z",
-      "published_at_bjt": "2026-12-21 19:15",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "PR Newswire",
-      "title_zh": "Energy Fuels购入约1048吨澳大利亚独居石精矿，扩充美国稀土永磁供应链原料",
-      "title_en": "Energy Fuels Announces Australian Monazite Purchase Agreement to Support Rare Earth Magnet Supply Chain",
-      "summary_zh": "Energy Fuels宣布向一家澳大利亚全球矿砂生产商采购约1,048公吨独居石精矿，预计2027年初运抵犹他州White Mesa Mill，采购与运输安排曾与美国国务院官员协作。原料将支撑2027年年中启动的稀土加工，分离的NdPr氧化物再送往韩国金属厂制成金属与磁合金，强化美国主导、绕开中国的稀土永磁供应链。",
-      "summary_en": "",
-      "url": "https://www.prnewswire.com/news-releases/energy-fuels-announces-australian-monazite-purchase-agreement-to-support-rare-earth-magnet-supply-chain-302972561.html",
-      "tickers": [
-        "UUUU"
-      ],
-      "entities": [
-        "Energy Fuels",
-        "White Mesa Mill",
-        "U.S. State Department",
-        "Vacuumschmelze",
-        "Australia",
-        "South Korea"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T11:04:00Z",
-      "published_at_bjt": "2026-12-21 19:04",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "Meta 168亿美元和解金引发资金用途博弈，美国多州仅8州明确将款项用于青少年心理健康",
-      "title_en": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
-      "summary_zh": "据路透社周一审查发现，在Meta今年8月与美国多州（47州及特区和3个属地）达成的168亿美元青少年心理健康和解协议中（含10年内保证支付116亿美元，其余逾50亿美元取决于Snap、TikTok与YouTube是否达成类似和解），仅8州在和解文件中明确承诺将至少20亿美元用于青少年项目或赔偿。随着首批逾12亿美元款项陆续到账且下一期付款将于1月15日到期，美国多州议员正紧急推动立法限定资金用途，防止重演1998年烟草和解金被挪作一般财政支出的局面。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/21/metas-16-8-billion-settlement-spurs-scramble-to-ensure-money-helps-teens/",
-      "tickers": [
-        "META",
-        "GOOGL",
-        "SNAP"
-      ],
-      "entities": [
-        "Meta Platforms",
-        "Instagram",
-        "Facebook",
-        "YouTube",
-        "Snap",
-        "TikTok",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T11:02:00Z",
-      "published_at_bjt": "2026-12-21 19:02",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "路透独家：美国银行监管机构搁置筹备已久的流动性规则改革，大行松绑预期落空",
-      "title_en": "Exclusive-US bank regulators shelve long-awaited liquidity rules, sources say",
-      "summary_zh": "据路透社援引五名知情人士独家报道，美国联邦储备委员会等银行监管机构因高层分歧及监管议程冲突，已搁置在2023年硅谷银行倒闭后筹备已久的银行流动性规则大修方案，本届政府任内恐难重启。部分官员担忧允许银行以贴现窗口抵押品抵扣流动性要求会削弱其持有美国国债等高流动性资产的意愿，叠加美联储主席Kevin Warsh正探讨缩表及通胀推高美债收益率，华尔街大行借此获得进一步监管松绑的预期落空。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/exclusiveus-bank-regulators-shelve-longawaited-liquidity-rules-sources-say-5097796",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "Michelle Bowman",
-        "Scott Bessent",
-        "Kevin Warsh",
-        "US Treasury",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T10:56:22Z",
-      "published_at_bjt": "2026-12-21 18:56",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "Anthropic纳入Nasdaq 100首日盘前跌1.79%，预计权重2.78%、被动资金需求约128亿美元",
-      "title_en": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
-      "summary_zh": "Anthropic周一正式纳入Nasdaq 100指数，但盘前股价逆势下跌1.79%至152.30美元，此前其股价六连涨并在上周五触及11月IPO以来最高水平，市值约2.07万亿美元、较IPO价上涨约87%。摩根大通预计Anthropic在指数中的权重为2.78%，纳入有望带来约128亿美元被动资金需求，但市场担忧指数买盘已被提前定价，CoreWeave同日被移出指数亦凸显AI交易内部的分化。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
-      "tickers": [
-        "ANT",
-        "CRWV"
-      ],
-      "entities": [
-        "Anthropic",
-        "Nasdaq 100",
-        "J.P. Morgan",
-        "CoreWeave",
-        "SpaceX"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T10:42:00Z",
-      "published_at_bjt": "2026-12-21 18:42",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Vistra与亚马逊参投的X-energy签署联合开发协议，推进宾州核电项目满足AI数据中心用电",
-      "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
-      "summary_zh": "据路透社周一报道，美国电力巨头Vistra与亚马逊支持的核能开发商X-energy签署联合开发协议，计划在其宾夕法尼亚州Beaver Valley核电站推进拟建核电项目。这是亚马逊与X-energy“到2039年在美部署超5GW新增核电产能”计划下的第三个宣布项目，凸显科技巨头正加速锁定稳定无碳基荷电力以应对AI数据中心激增的用电需求。",
-      "summary_en": "",
-      "url": "https://malaysia.news.yahoo.com/vistra-amazon-backed-x-energy-104241727.html",
-      "tickers": [
-        "AMZN",
-        "VST"
-      ],
-      "entities": [
-        "Vistra",
-        "Amazon",
-        "X-energy",
-        "Beaver Valley",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
