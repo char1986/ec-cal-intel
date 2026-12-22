@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T13:35:43Z",
-  "updated_at_bjt": "2026-12-22 21:35",
+  "updated_at_utc": "2026-12-22T14:05:48Z",
+  "updated_at_bjt": "2026-12-22 22:05",
   "window_hours": 48,
-  "total_items": 111,
+  "total_items": 112,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:51(drop:0)",
-    "dcd_rss": "ok:20",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:5",
+    "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:19",
+    "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:5",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:20,new:0,fail:0",
-    "mix": "agent:72,official_rss:39"
+    "mix": "agent:73,official_rss:39"
   },
   "items": [
     {
@@ -42,6 +42,32 @@
       "entities": [
         "OpenAI",
         "Anthropic"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "4e7c78a8d868",
+      "published_at_utc": "2026-12-22T12:00:00Z",
+      "published_at_bjt": "2026-12-22 20:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "Visa",
+      "tier": 40,
+      "title_zh": "Visa：美国节日零售支出同比增5.0%，线上增9.8%为实体店三倍多",
+      "title_en": "What's in the World's Shopping Cart? Visa Finds U.S. Holiday Spending Grew 5.0%",
+      "translated": true,
+      "summary_zh": "Visa周二发布Retail Spend Monitor称，11月1日起七周美国节日零售支出同比增长5.0%，较2025年同期的2.5%明显加速，且高于Visa此前对11—12月增长4.5%的预测，数据为名义值、未经通胀调整。其中线上支出同比增9.8%、实体店增3.2%，实体店仍占总支出71.1%，电子及家电支出增5.5%，显示高通胀与高利率下美国消费仍具韧性。",
+      "summary_en": "",
+      "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.23231.html",
+      "tickers": [
+        "V"
+      ],
+      "entities": [
+        "Visa",
+        "Visa Consulting & Analytics"
       ],
       "also_reported_by": []
     },
