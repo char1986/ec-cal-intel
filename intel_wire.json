@@ -1,24 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T07:35:50Z",
-  "updated_at_bjt": "2026-12-22 15:35",
+  "updated_at_utc": "2026-12-22T07:51:07Z",
+  "updated_at_bjt": "2026-12-22 15:51",
   "window_hours": 48,
-  "total_items": 100,
+  "total_items": 101,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:47(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:19",
-    "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:16",
     "nextgov_all": "ok:5",
+    "cnbc_tech": "ok:17",
+    "cnbc_markets": "ok:1",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:67,official_rss:33"
+    "translation": "cached:22,new:1,fail:0",
+    "mix": "agent:67,official_rss:34"
   },
   "items": [
+    {
+      "id": "45cb311263c1",
+      "published_at_utc": "2026-12-22T07:34:33Z",
+      "published_at_bjt": "2026-12-22 15:34",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "SAP 希望通过购买 Pigment 在 AI 中迎头赶上",
+      "title_en": "SAP looks to play catchup in AI with Pigment purchase",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "b4b7e397f366",
       "published_at_utc": "2026-12-22T07:00:00Z",
@@ -147,9 +168,7 @@
         "Yangtze Memory Technologies",
         "China"
       ],
-      "also_reported_by": [
-        "Reuters"
-      ]
+      "also_reported_by": []
     },
     {
       "id": "f964a3a0dbe8",
