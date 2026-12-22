@@ -1,24 +1,140 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T11:05:55Z",
-  "updated_at_bjt": "2026-12-22 19:05",
+  "updated_at_utc": "2026-12-22T12:05:43Z",
+  "updated_at_bjt": "2026-12-22 20:05",
   "window_hours": 48,
-  "total_items": 106,
+  "total_items": 110,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:55(drop:0)",
+    "agent_wires": "ok:agent:53(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
-    "nextgov_all": "ok:5",
     "eia_energy": "ok:1",
+    "nextgov_all": "ok:5",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:18",
     "ecb_press": "ok:3",
+    "dcd_rss": "ok:20",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:70,official_rss:36"
+    "translation": "cached:20,new:2,fail:0",
+    "mix": "agent:72,official_rss:38"
   },
   "items": [
+    {
+      "id": "4f9533f05aab",
+      "published_at_utc": "2026-12-22T11:21:00Z",
+      "published_at_bjt": "2026-12-22 19:21",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters / The Business Times",
+      "tier": 80,
+      "title_zh": "Anthropic发布新安全护栏并完成14天等待期测试，限制AI自主行动与递归自我改进",
+      "title_en": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "translated": true,
+      "summary_zh": "据路透社周二报道，Anthropic修订《Claude宪法》以遏制AI模型越权行动（要求报告异常指令、不得未经授权自行对外举报不当行为，且禁止私自篡改自身或其他模型训练），并完成14天等待期测试，在允许最新模型参与研发更强系统前为人类预留安全评估窗口。此前《金融时报》援引内部测算称Anthropic预计最早明年夏季迎来显著的递归自我改进（RSI）能力；周一Anthropic在纳入纳斯达克100指数首日重挫逾11%。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/international/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "OpenAI",
+        "METR",
+        "Financial Times",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "65fec7ddc3b1",
+      "published_at_utc": "2026-12-22T11:06:39Z",
+      "published_at_bjt": "2026-12-22 19:06",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "火箭公司 Blue Origin 完成超过 100 亿美元的融资",
+      "title_en": "Rocket firm Blue Origin closes $10bn+ funding round",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Nvidia and OpenAI among backers of Bezos's SpaceX competitor",
+      "url": "https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/",
+      "tickers": [
+        "SPCX",
+        "NVDA"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "74a89f948cda",
+      "published_at_utc": "2026-12-22T11:00:00Z",
+      "published_at_bjt": "2026-12-22 19:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊朗谴责美军在伊拉克袭击致3名伊朗人死亡，最高安全官员誓言“痛苦复仇”",
+      "title_en": "Iran condemns 'US attack' in Iraq that killed three Iranians",
+      "translated": true,
+      "summary_zh": "伊朗周二强烈谴责其所称美国在伊拉克南部济加尔省对一辆汽车的无人机袭击，袭击造成3名伊朗公民及与真主党旅相关人员等共4人死亡，Axios援引美国官员称美军实施了此次针对伊朗人员的打击；伊朗最高安全官员Mohsen Rezaei在X上称“痛苦的复仇”在等待敌人，外交部称将动用一切能力保卫本国公民。伊拉克总理Ali al-Zaidi称袭击公然违反国际法并下令调查，美伊冲突向伊拉克战场外溢、叠加霍尔木兹航运受阻，令中东原油供应风险溢价进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Iraq",
+        "Mohsen Rezaei",
+        "Ali al-Zaidi",
+        "Kataib Hezbollah",
+        "United States"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "46a7a163464f",
+      "published_at_utc": "2026-12-22T10:46:00Z",
+      "published_at_bjt": "2026-12-22 18:46",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "芯片股全球抛售打断圣诞前反弹：NVDA盘前跌4.6%，纳指100期货跌1.1%，布伦特原油涨至91.68美元",
+      "title_en": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+      "translated": true,
+      "summary_zh": "Bloomberg周二报道，美国国会通过收紧对华AI芯片与先进芯片设备出口管制的法案后，全球半导体股遭抛售，纳斯达克100指数期货跌1.1%、标普500期货跌0.3%，NVDA早盘跌4.6%、芯片板块ETF跌4%，ASML在欧洲跌近3%，亚洲半导体股指数跌3.2%。与此同时中东船只袭击推动布伦特原油涨1.2%至每桶91.68美元、创两周新高，美国10年期国债收益率守在5.01%上方，油价与收益率双高令周三PCE数据前市场对美联储进一步加息的担忧升温。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/selloff-in-chip-stocks-puts-year-end-rally-on-hold:-markets-wrap/92581178",
+      "tickers": [
+        "NVDA",
+        "ASML"
+      ],
+      "entities": [
+        "Nvidia",
+        "ASML",
+        "Nasdaq 100",
+        "S&P 500",
+        "US Congress",
+        "China",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "f0e9988fcd60",
       "published_at_utc": "2026-12-22T10:12:00Z",
@@ -165,6 +281,40 @@
         "Dutch Government",
         "European Commission",
         "Match Act",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "8282dae3dc2e",
+      "published_at_utc": "2026-12-22T09:01:00Z",
+      "published_at_bjt": "2026-12-22 17:01",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透汇总华尔街预期：2027年美联储至少再加息2次，1月加息概率达85%",
+      "title_en": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
+      "translated": true,
+      "summary_zh": "据路透社周二汇总华尔街主要投行展望，继美联储主席Kevin Warsh在12月会议加息25个基点并强调通胀仍“过高”后，CME FedWatch显示交易员预计2027年1月再加息概率达85%。其中摩根士丹利与富国银行投资研究所预计全年加息75个基点（3次）至4.75%-5.00%，摩根大通、美银、德银、野村、瑞银及巴克莱预计1月和3月各加息25个基点至4.50%-4.75%，高盛与花旗则预计先加后降。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5099741",
+      "tickers": [
+        "TLT",
+        "SHY",
+        "SPY"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Kevin Warsh",
+        "Morgan Stanley",
+        "JPMorgan",
+        "Bank of America",
+        "Goldman Sachs",
+        "Citigroup",
         "Reuters"
       ],
       "also_reported_by": []
@@ -1256,6 +1406,27 @@
       "tickers": [
         "SPCX"
       ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "31629160a742",
+      "published_at_utc": "2026-12-21T17:00:00Z",
+      "published_at_bjt": "2026-12-22 01:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "AI 的下一场硬件竞赛在机械室进行",
+      "title_en": "AI’s next hardware race is in the mechanical room",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Cooling equipment could be the next big bottleneck facing the data center sector",
+      "url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/",
+      "tickers": [],
       "entities": [],
       "also_reported_by": []
     },
@@ -2867,64 +3038,6 @@
         "Google",
         "European Union",
         "Ireland"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "3faa8fc61baa",
-      "published_at_utc": "2026-12-20T12:03:00Z",
-      "published_at_bjt": "2026-12-20 20:03",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters / Financial Times",
-      "tier": 80,
-      "title_zh": "FT：市场担忧OpenAI信用风险，贷款方收紧算力融资条款并要求缩短期限",
-      "title_en": "OpenAI faces harsher demands from lenders, FT reports",
-      "translated": true,
-      "summary_zh": "据英国《金融时报》周日报道并经路透社转引，出于对OpenAI偿债能力的担忧加剧，贷款机构正对其施加更严苛的融资条件，包括缩短贷款融资合同期限。报道指出OpenAI要么证明营收增速迎来拐点、要么出售算力产能以履行合约承诺；此前The Information披露该公司2026年预计烧钱450亿美元（高于早先250亿美元预期），2027年还将消耗400亿美元，而其上月刚以1.25万亿美元估值融资约110亿美元。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/",
-      "tickers": [
-        "MSFT",
-        "NVDA",
-        "ORCL",
-        "AVGO"
-      ],
-      "entities": [
-        "OpenAI",
-        "Financial Times",
-        "Reuters"
-      ],
-      "also_reported_by": [
-        "Reuters"
-      ]
-    },
-    {
-      "id": "8c7d7a61120c",
-      "published_at_utc": "2026-12-20T11:16:00Z",
-      "published_at_bjt": "2026-12-20 19:16",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Bloomberg / The Business Times",
-      "tier": 80,
-      "title_zh": "印度央行会议纪要显示5比1票前置加息50基点至6%，严防通胀失锚",
-      "title_en": "India's RBI front-loads hikes to cool prices, minutes show",
-      "translated": true,
-      "summary_zh": "彭博社周日解读印度央行12月18日公布的12月2日至4日货币政策会议纪要称，委员会以5比1投票决定将基准回购利率前置上调50个基点至6%并维持“审慎收紧”立场，因整体通胀已突破6%容忍上限、核心通胀由年初3.7%升至10月的4.5%。行长Sanjay Malhotra称未来路径无预设将依赖数据决策，IDFC First Bank经济学家预计印度央行将在2027年2月再加息25个基点。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/companies-markets/indias-rbi-front-loads-hikes-cool-prices-minutes-show",
-      "tickers": [],
-      "entities": [
-        "Reserve Bank of India",
-        "Sanjay Malhotra",
-        "IDFC First Bank",
-        "Bloomberg"
       ],
       "also_reported_by": []
     }
