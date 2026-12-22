@@ -1,24 +1,140 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T16:50:45Z",
-  "updated_at_bjt": "2026-12-23 00:50",
+  "updated_at_utc": "2026-12-22T18:05:44Z",
+  "updated_at_bjt": "2026-12-23 02:05",
   "window_hours": 48,
-  "total_items": 118,
+  "total_items": 122,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:53(drop:0)",
+    "agent_wires": "ok:agent:52(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:5",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:1",
-    "cnbc_tech": "ok:19",
     "cnbc_markets": "ok:1",
+    "eia_energy": "ok:1",
+    "nextgov_all": "ok:5",
+    "cnbc_tech": "ok:19",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:20,new:0,fail:0",
-    "mix": "agent:76,official_rss:42"
+    "translation": "cached:16,new:4,fail:0",
+    "mix": "agent:76,official_rss:46"
   },
   "items": [
+    {
+      "id": "a121ddc0a2b1",
+      "published_at_utc": "2026-12-22T17:38:45Z",
+      "published_at_bjt": "2026-12-23 01:38",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "Nebius 与以色列国签署价值 7.78 亿美元的 GPU 协议",
+      "title_en": "Nebius signs $778m GPU deal with State of Israel",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Part of broader move to boost Israeli AI capabilities",
+      "url": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/",
+      "tickers": [
+        "NBIS"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "be7fb6a305a5",
+      "published_at_utc": "2026-12-22T17:28:00Z",
+      "published_at_bjt": "2026-12-23 01:28",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "一些美国参议员声称该计划有利于其星链服务，SpaceX 呼吁取消 BEAD",
+      "title_en": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The company has hit back at senator's claims that BEAD has favored SpaceX",
+      "url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
+      "tickers": [
+        "SPCX"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "c30f598ea17a",
+      "published_at_utc": "2026-12-22T17:13:58Z",
+      "published_at_bjt": "2026-12-23 01:13",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "XGS 开始为新墨西哥州 Meta-linked 强化地热项目进行试钻",
+      "title_en": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The power plant is expected to total 150MW at full capacity",
+      "url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
+      "tickers": [
+        "META"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "251be1fcecc1",
+      "published_at_utc": "2026-12-22T17:12:41Z",
+      "published_at_bjt": "2026-12-23 01:12",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "S&P将Nvidia评级下调至AA-，展望负面",
+      "title_en": "S&P downgrades Nvidia rating to 'AA-'",
+      "translated": true,
+      "summary_zh": "S&P Global Ratings将Nvidia长期评级由AA下调一档至AA-并给予负面展望，理由是内部控制重大缺陷、高管监督不足及出口管制相关调查仍在进行。消息公布后NVDA股价当日跌幅扩大至约5%，评级虽仍属高等级投资级，但进一步下调风险已成为AI龙头新的信用与治理折价因素。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "S&P Global Ratings"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "2699bc2b1431",
+      "published_at_utc": "2026-12-22T17:10:32Z",
+      "published_at_bjt": "2026-12-23 01:10",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "report",
+      "tier": 40,
+      "title_zh": "英国政府可能暂停 2030 年后的电网连接服务，威胁数据中心的发展",
+      "title_en": "UK government could pause post-2030 grid connection offers, threatening data center development",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Could be announced as early as Thursday",
+      "url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "9c73ce1ad4d6",
       "published_at_utc": "2026-12-22T16:28:24Z",
@@ -3215,37 +3331,6 @@
         "Iran",
         "Iran Cabinet",
         "AFP"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "0cb5cd12c5a0",
-      "published_at_utc": "2026-12-20T17:26:05Z",
-      "published_at_bjt": "2026-12-21 01:26",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 5,
-      "source": "Bloomberg Government",
-      "tier": 80,
-      "title_zh": "美国参议院一致通过AI芯片出口管制一揽子法案，众议院周一表决，NVDA与ASML首当其冲",
-      "title_en": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
-      "translated": true,
-      "summary_zh": "美国参议院周日凌晨以一致同意方式通过新的出口管制立法，将AI Overwatch Act、Chip Security Act与Match Act版本打包，旨在限制中国获取先进AI芯片与芯片制造设备，协商文本尚未公布、众议院定于周一审议。该法案源于NVDA先进芯片被指流入中国的争议，若众议院通过并成法，国会将直接介入先进芯片出口许可、企业须强化芯片追踪防走私，盟友也被要求收紧包括ASML浸没式DUV光刻机在内的设备对华销售，NVDA与ASML的对华业务面临实质收紧。",
-      "summary_en": "",
-      "url": "https://news.bgov.com/bloomberg-government-news/chips-export-controls-pass-senate-head-to-house-for-votes-2",
-      "tickers": [
-        "NVDA",
-        "ASML"
-      ],
-      "entities": [
-        "US Senate",
-        "US House of Representatives",
-        "AI Overwatch Act",
-        "Chip Security Act",
-        "Match Act",
-        "China"
       ],
       "also_reported_by": []
     }
