@@ -1,24 +1,86 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T06:05:49Z",
-  "updated_at_bjt": "2026-12-22 14:05",
+  "updated_at_utc": "2026-12-22T06:36:00Z",
+  "updated_at_bjt": "2026-12-22 14:36",
   "window_hours": 48,
-  "total_items": 98,
+  "total_items": 99,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:46(drop:0)",
+    "agent_wires": "ok:agent:45(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:19",
     "eia_energy": "ok:1",
-    "cnbc_tech": "ok:16",
-    "cnbc_markets": "ok:1",
-    "nextgov_all": "ok:5",
     "ecb_press": "ok:3",
+    "nextgov_all": "ok:5",
+    "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:16",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:65,official_rss:33"
+    "mix": "agent:66,official_rss:33"
   },
   "items": [
+    {
+      "id": "18ccbea6dae9",
+      "published_at_utc": "2026-12-22T05:42:00Z",
+      "published_at_bjt": "2026-12-22 13:42",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "AP / The Business Times",
+      "tier": 40,
+      "title_zh": "南加州2亿美元英伟达芯片劫案曝光：60%至70%失窃AI硬件流向海外黑市",
+      "title_en": "US$200 million Nvidia chip heist exposes growing weak link in AI supply chain",
+      "translated": true,
+      "summary_zh": "据美联社周二洛杉矶报道，本月南加州发生两卡车价值2亿美元英伟达超算芯片被劫案，供应链风险机构Overhaul数据显示自2024年以来数据中心设备货运盗窃激增34%、其中加州占比约37%。专家估计60%至70%的失窃AI硬件已流向海外并在黑市以合法价格2至3倍转售（部分流入受出口管制地区），FBI正紧急启动覆盖私营安保与地方警方的实时货运盗窃情报共享网络。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/startups-tech/technology/us200-million-nvidia-chip-heist-exposes-growing-weak-link-ai-supply-chain",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "FBI",
+        "Overhaul",
+        "CargoNet",
+        "AP News"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "12a1ce6b54c2",
+      "published_at_utc": "2026-12-22T05:28:00Z",
+      "published_at_bjt": "2026-12-22 13:28",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters / Financial Times",
+      "tier": 80,
+      "title_zh": "FT：中国发改委约谈长鑫存储与长江存储，摸底DUV光刻设备及备件库存应对美国新禁令",
+      "title_en": "China summons chipmakers over threat from new US export controls, FT reports",
+      "translated": true,
+      "summary_zh": "据路透社援引《金融时报》周二报道，中国国家发改委上周约谈本土最大存储芯片厂商长鑫存储（CXMT）与长江存储（YMTC），要求其上报深紫外（DUV）光刻设备及关键备件库存情况，以评估美国最新芯片设备出口管制带来的潜在冲击。报道正值美国众议院周一以331-0全票通过强化芯片及制造设备出口管制的法案之际，凸显中方正加紧摸底半导体制造供应链韧性与替代应对。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/china-summons-chipmakers-over-threat-from-new-us-export-controls-ft-reports-5099513",
+      "tickers": [
+        "ASML",
+        "KLAC",
+        "AMAT",
+        "LRCX",
+        "MU"
+      ],
+      "entities": [
+        "NDRC",
+        "CXMT",
+        "YMTC",
+        "Financial Times",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "f964a3a0dbe8",
       "published_at_utc": "2026-12-22T05:10:37Z",
@@ -2649,32 +2711,6 @@
         "FTC",
         "Brian Johnson",
         "US Senate"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "e6a9e208bf07",
-      "published_at_utc": "2026-12-20T06:18:00Z",
-      "published_at_bjt": "2026-12-20 14:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Bloomberg / The Business Times",
-      "tier": 80,
-      "title_zh": "中国11月广义财政支出同比收缩4.2%，年度预算执行进度不足79%创疫情以来最慢",
-      "title_en": "China returns to fiscal austerity with growth goal in reach",
-      "translated": true,
-      "summary_zh": "据彭博社基于中国财政部数据测算，中国11月广义财政支出继10月增长4.7%后再度同比下降4.2%，前11个月累计广义支出同比收缩超3%，年度预算执行进度不足79%（创疫情以来最慢），土地出让收入同比跌22.5%至近2.3万亿元。高盛经济学家指出，因2026年4.5%—5%的增长目标基本稳操胜券，部分四季度筹集资金可能留待2027年一季度释放，而中央财办副主任韩文秀重申2027年将实施更积极财政政策并严控地方隐性债务。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/china-returns-fiscal-austerity-growth-goal-reach",
-      "tickers": [],
-      "entities": [
-        "China Ministry of Finance",
-        "Han Wenxiu",
-        "Goldman Sachs",
-        "Bloomberg"
       ],
       "also_reported_by": []
     }
