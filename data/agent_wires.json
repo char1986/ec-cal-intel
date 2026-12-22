@@ -1,14 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T06:35:06Z",
-  "updated_at_bjt": "2026-12-22 14:35",
-  "total_items": 45,
+  "updated_at_utc": "2026-12-22T07:20:06Z",
+  "updated_at_bjt": "2026-12-22 15:20",
+  "total_items": 44,
   "buckets": {
+    "wire_gemini_2": "ok:21/21",
     "wire_muse_1": "ok:7/7",
-    "wire_gemini_2": "ok:22/22",
     "wire_muse_2": "ok:16/16"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T06:32:00Z",
+      "published_at_bjt": "2026-12-22 14:32",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "路透独家：趁英伟达受困，英特尔斩获字节、阿里、腾讯超200万颗AI芯片采购承诺，金额达160至220亿美元",
+      "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+      "summary_zh": "据路透社周二独家报道，受英伟达暂停对华发运RTX Pro 5500影响，字节跳动、阿里巴巴和腾讯已承诺合计采购逾200万颗英特尔新型Crescent Island（GPU D系列）AI芯片，单价8000至11000美元（低于英伟达约11400美元定价），潜在总价值高达160亿至220亿美元。英特尔称该芯片预计2027年二季度量产、年产能目标50万至100万颗，但此举亦可能令其CEO陈立武（Lip-Bu Tan）及美国政府持股9.9%的英特尔面临新一轮华盛顿出口管制审查风险。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+      "tickers": [
+        "INTC",
+        "NVDA",
+        "BABA",
+        "0700.HK"
+      ],
+      "entities": [
+        "Intel",
+        "Lip-Bu Tan",
+        "Nvidia",
+        "ByteDance",
+        "Alibaba",
+        "Tencent",
+        "Crescent Island",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-22T05:42:00Z",
       "published_at_bjt": "2026-12-22 13:42",
@@ -1108,53 +1139,6 @@
         "HSBC",
         "Bank of China (Hong Kong)",
         "Bloomberg"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T07:05:00Z",
-      "published_at_bjt": "2026-12-21 15:05",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "欧洲十大奢侈品股2026年市值蒸发3750亿美元，STOXX奢侈品指数创四年新低",
-      "title_en": "European luxury stocks shed $375 billion in bruising 2026",
-      "summary_zh": "据路透社周一统计，受中国需求持续疲软及美国消费放缓迹象拖累，欧洲STOXX Luxury 10指数年内累计蒸发约3500亿欧元（3750亿美元）市值并跌至四年低点，其中LVMH股价年内跌约40%，爱马仕与开云集团亦遭重挫。伯恩斯坦分析师警告，当前美国消费者是奢侈品行业2026年的主要增长引擎，若美股科技股出现更深回调恐进一步拖累欧洲奢侈品盈利预期。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/european-luxury-stocks-shed-375-billion-in-bruising-2026-5097496",
-      "tickers": [],
-      "entities": [
-        "STOXX Luxury 10",
-        "LVMH",
-        "Hermes",
-        "Kering",
-        "Richemont",
-        "Bernstein",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T06:38:00Z",
-      "published_at_bjt": "2026-12-21 14:38",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters / The Straits Times",
-      "title_zh": "法国检方称法国互助信贷Arkea银行遭黑客窃资初步估损2.2亿欧元，较此前翻倍",
-      "title_en": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
-      "summary_zh": "据路透社援引巴黎检方消息，法国互助信贷Arkea银行（Credit Mutuel Arkea）此前遭遇的黑客攻击初步估损达2.2亿欧元，较该行11月公布的1亿欧元翻倍有余，且检方强调该数字并非最终损失。黑客涉嫌利用IT服务商漏洞于11月1日至3日转移资金并兑换为加密货币；目前已有9人接受正式调查（其中5人被审前羁押），事件凸显欧洲银行业供应链网络安全风险。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/europe/french-prosecutors-say-eu220-million-estimate-for-credit-mutuel-arkea-cyber-heist-not-final",
-      "tickers": [],
-      "entities": [
-        "Credit Mutuel Arkea",
-        "Paris Public Prosecutor",
-        "Les Echos",
-        "Reuters"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
