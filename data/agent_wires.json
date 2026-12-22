@@ -1,14 +1,39 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T09:05:06Z",
-  "updated_at_bjt": "2026-12-22 17:05",
-  "total_items": 50,
+  "updated_at_utc": "2026-12-22T09:35:07Z",
+  "updated_at_bjt": "2026-12-22 17:35",
+  "total_items": 52,
   "buckets": {
-    "wire_muse_2": "ok:21/21",
     "wire_muse_1": "ok:8/8",
-    "wire_gemini_2": "ok:21/21"
+    "wire_gemini_2": "ok:23/23",
+    "wire_muse_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T09:07:00Z",
+      "published_at_bjt": "2026-12-22 17:07",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters / The Business Times",
+      "title_zh": "ASML回应美国新芯片法案：2027年DUV浸没式光刻机扩产30%计划不变，荷兰与欧盟表示反对",
+      "title_en": "ASML to continue expansion plans despite new US Bill on China sales",
+      "summary_zh": "据路透社周二阿姆斯特丹报道，光刻机巨头ASML表示尽管美国国会通过Match Act可能限制其对华销售及维保设备，公司仍坚持2027年将核心DUV浸没式光刻机产能提升30%的计划（目前评估2028年继续扩产）。ASML约20%营收来自中国（分析师估计其中约半数或受影响），荷兰政府及欧盟委员会周二双双批评美方立法损害主权且考虑不周，ASML警告此举或加剧全球供应链短缺并加速中国本土替代。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/international/asml-continue-expansion-plans-despite-new-us-bill-china-sales",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "Dutch Government",
+        "European Commission",
+        "Match Act",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-22T08:46:00Z",
       "published_at_bjt": "2026-12-22 16:46",
@@ -36,6 +61,32 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T08:40:00Z",
+      "published_at_bjt": "2026-12-22 16:40",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "路透独家：WhatsApp因封禁竞争对手AI智能体遭印度反垄断机构审查",
+      "title_en": "Exclusive-WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+      "summary_zh": "据路透社周二新德里独家报道，印度竞争委员会（CCI）正审查针对Meta滥用市场支配地位的指控，投诉称Meta于12月14日在WhatsApp封禁Instinct等竞争对手通用AI智能体，两天后便在拥有超5亿用户的印度市场推出自有AI智能体Muse。此前欧盟、巴西及英国已就同一政策对Meta发起反垄断审查（英国上周已下令Meta在调查期间放行对手智能体），凸显全球监管机构正围绕AI智能体入口展开密集反垄断执法。",
+      "summary_en": "",
+      "url": "https://ca.investing.com/news/stock-market-news/exclusivewhatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-5025275",
+      "tickers": [
+        "META"
+      ],
+      "entities": [
+        "Meta Platforms",
+        "WhatsApp",
+        "Competition Commission of India",
+        "Muse",
+        "Instinct",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-22T08:21:00Z",
@@ -66,6 +117,29 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T08:10:00Z",
+      "published_at_bjt": "2026-12-22 16:10",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "官方数据显示英国第三季度GDP增速下修至0.6%",
+      "title_en": "UK economic growth in Q3 revised down to 0.6%, official data shows",
+      "summary_zh": "据路透社周二伦敦报道，英国国家统计局公布的数据显示，英国今年第三季度（7月至9月）经济增速下修至0.6%。增速小幅下修凸显高利率及外部不确定性对英国经济复苏形成制约，市场继续评估英国央行后续政策路径。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/22/uk-economic-growth-in-q3-revised-down-to-0-6-official-data-shows/",
+      "tickers": [
+        "EWU"
+      ],
+      "entities": [
+        "UK ONS",
+        "Bank of England",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-22T07:00:00Z",
@@ -1231,34 +1305,6 @@
       "track": "ai_compute",
       "track_label": "AI与算力",
       "importance": 4,
-      "source": "Reuters",
-      "title_zh": "AMZN签20年近1900MW核电购电协议，并出资推进Vistra与X-energy的960MW小型堆项目",
-      "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
-      "summary_zh": "Vistra、AMZN与X-energy宣布在宾夕法尼亚州Beaver Valley核电站推进12台Xe-100小型模块化反应堆项目，目标新增960MW无碳容量，AMZN出资支持可行性、设计与许可工作并将在项目落地后长期购电；同时AMZN另签20年协议，购买该站现有近1,900MW容量。该项目是AMZN与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，凸显AI数据中心对全天候电力的争夺，Vistra盘前一度上涨约4.3%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/",
-      "tickers": [
-        "AMZN",
-        "VST",
-        "XE"
-      ],
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy",
-        "Beaver Valley Nuclear Power Plant",
-        "PJM",
-        "Pennsylvania"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T10:00:00Z",
-      "published_at_bjt": "2026-12-21 18:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
       "source": "PRNewswire",
       "title_zh": "Amazon与Vistra签20年近1,900MW核电购电协议，并出资推进960MW小型模块化反应堆项目",
       "title_en": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
@@ -1281,29 +1327,32 @@
       "agent_id": "muse_1"
     },
     {
-      "published_at_utc": "2026-12-21T08:41:00Z",
-      "published_at_bjt": "2026-12-21 16:41",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Bloomberg / The Business Times",
-      "title_zh": "香港金管局组建量子金融专家组应对AI与量子网安威胁，港交所披露有参与者因疑似骇入暂停交易",
-      "title_en": "Hong Kong forms quantum finance expert group to tackle risks",
-      "summary_zh": "据彭博社周一报道，香港金管局（HKMA）宣布组建由汇丰、中银香港等大行、证监会/保监局等监管机构及蚂蚁、腾讯云香港、中国电信参与的量子金融专家组，重点攻关后量子密码学与加密敏捷性以应对AI赋能的网络攻击潮。与此同时，港交所披露一家交易所参与者因疑似网络安全事件及未经授权交易而自愿暂停交易，亚太金融监管机构对银行与券商网安投入的要求持续加码。",
+      "published_at_utc": "2026-12-21T10:00:00Z",
+      "published_at_bjt": "2026-12-21 18:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "AMZN签20年近1900MW核电购电协议，并出资推进Vistra与X-energy的960MW小型堆项目",
+      "title_en": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
+      "summary_zh": "Vistra、AMZN与X-energy宣布在宾夕法尼亚州Beaver Valley核电站推进12台Xe-100小型模块化反应堆项目，目标新增960MW无碳容量，AMZN出资支持可行性、设计与许可工作并将在项目落地后长期购电；同时AMZN另签20年协议，购买该站现有近1,900MW容量。该项目是AMZN与X-energy到2039年部署逾5GW美国新核电计划的第三个项目，凸显AI数据中心对全天候电力的争夺，Vistra盘前一度上涨约4.3%。",
       "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/international/hong-kong-forms-quantum-finance-expert-group-tackle-risks",
+      "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/",
       "tickers": [
-        "HSBC"
+        "AMZN",
+        "VST",
+        "XE"
       ],
       "entities": [
-        "HKMA",
-        "HKEX",
-        "HSBC",
-        "Bank of China (Hong Kong)",
-        "Bloomberg"
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "Beaver Valley Nuclear Power Plant",
+        "PJM",
+        "Pennsylvania"
       ],
       "origin": "agent",
-      "agent_id": "gemini_2"
+      "agent_id": "muse_2"
     }
   ]
 }
