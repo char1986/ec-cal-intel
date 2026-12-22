@@ -1,24 +1,59 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T06:36:00Z",
-  "updated_at_bjt": "2026-12-22 14:36",
+  "updated_at_utc": "2026-12-22T07:20:40Z",
+  "updated_at_bjt": "2026-12-22 15:20",
   "window_hours": 48,
-  "total_items": 99,
+  "total_items": 100,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:45(drop:0)",
+    "agent_wires": "ok:agent:44(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:19",
     "eia_energy": "ok:1",
-    "ecb_press": "ok:3",
     "nextgov_all": "ok:5",
+    "dcd_rss": "ok:19",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:16",
+    "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:66,official_rss:33"
+    "mix": "agent:67,official_rss:33"
   },
   "items": [
+    {
+      "id": "7c9932c37312",
+      "published_at_utc": "2026-12-22T06:32:00Z",
+      "published_at_bjt": "2026-12-22 14:32",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透独家：趁英伟达受困，英特尔斩获字节、阿里、腾讯超200万颗AI芯片采购承诺，金额达160至220亿美元",
+      "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+      "translated": true,
+      "summary_zh": "据路透社周二独家报道，受英伟达暂停对华发运RTX Pro 5500影响，字节跳动、阿里巴巴和腾讯已承诺合计采购逾200万颗英特尔新型Crescent Island（GPU D系列）AI芯片，单价8000至11000美元（低于英伟达约11400美元定价），潜在总价值高达160亿至220亿美元。英特尔称该芯片预计2027年二季度量产、年产能目标50万至100万颗，但此举亦可能令其CEO陈立武（Lip-Bu Tan）及美国政府持股9.9%的英特尔面临新一轮华盛顿出口管制审查风险。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+      "tickers": [
+        "INTC",
+        "NVDA",
+        "BABA",
+        "0700.HK"
+      ],
+      "entities": [
+        "Intel",
+        "Lip-Bu Tan",
+        "Nvidia",
+        "ByteDance",
+        "Alibaba",
+        "Tencent",
+        "Crescent Island",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "18ccbea6dae9",
       "published_at_utc": "2026-12-22T05:42:00Z",
