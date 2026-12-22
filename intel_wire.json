@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T01:14:56Z",
-  "updated_at_bjt": "2026-12-22 09:14",
+  "updated_at_utc": "2026-12-22T02:20:45Z",
+  "updated_at_bjt": "2026-12-22 10:20",
   "window_hours": 48,
-  "total_items": 90,
+  "total_items": 89,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:44(drop:0)",
+    "agent_wires": "ok:agent:43(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:19",
-    "eia_energy": "ok:1",
     "nextgov_all": "ok:5",
-    "cnbc_markets": "ok:0",
+    "dcd_rss": "ok:19",
     "cnbc_tech": "ok:16",
+    "cnbc_markets": "ok:0",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:57,official_rss:33"
+    "mix": "agent:56,official_rss:33"
   },
   "items": [
     {
@@ -2409,36 +2409,6 @@
         "Han Wenxiu",
         "Goldman Sachs",
         "Bloomberg"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "58ca531195a3",
-      "published_at_utc": "2026-12-20T02:00:00Z",
-      "published_at_bjt": "2026-12-20 10:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Jiji / The Japan Times",
-      "tier": 40,
-      "title_zh": "美国将3家日本AI企业及Megaspeed印尼子公司列入出口管制清单，含英伟达投资的Ubitus",
-      "title_en": "U.S. adds three Japanese companies to export control list",
-      "translated": true,
-      "summary_zh": "美国商务部新列入出口管制实体清单的47个实体和个人中，首次明确包含3家总部位于东京的日本企业——Ubitus（2024年获英伟达投资，去年入选日本经产省Blackwell云服务补贴）、Visual Technology和NHP Solution，以及新加坡数据中心运营商Megaspeed International的印尼子公司。美方指控上述企业涉嫌将先进半导体及服务器转移给未授权终端用户用于前沿超级智能研发，实际上禁止了未经许可的美国商品与技术出口。",
-      "summary_en": "",
-      "url": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Ubitus",
-        "Visual Technology",
-        "NHP Solution",
-        "Megaspeed International",
-        "Nvidia",
-        "US Commerce Department"
       ],
       "also_reported_by": []
     }
