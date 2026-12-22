@@ -1,24 +1,48 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T15:05:48Z",
-  "updated_at_bjt": "2026-12-22 23:05",
+  "updated_at_utc": "2026-12-22T15:35:48Z",
+  "updated_at_bjt": "2026-12-22 23:35",
   "window_hours": 48,
-  "total_items": 112,
+  "total_items": 113,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:50(drop:0)",
+    "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "nextgov_all": "ok:5",
     "eia_energy": "ok:1",
-    "cnbc_tech": "ok:19",
+    "dcd_rss": "ok:20",
     "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:19",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:19,new:1,fail:0",
-    "mix": "agent:72,official_rss:40"
+    "translation": "cached:20,new:0,fail:0",
+    "mix": "agent:73,official_rss:40"
   },
   "items": [
+    {
+      "id": "31c7f70cc029",
+      "published_at_utc": "2026-12-22T15:00:00Z",
+      "published_at_bjt": "2026-12-22 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "PR Newswire",
+      "tier": 40,
+      "title_zh": "美国12月消费者信心指数骤降10.2点至92.2，远低于预期",
+      "title_en": "US Consumer Confidence Retreated in December",
+      "translated": true,
+      "summary_zh": "谘商会12月消费者信心指数下降10.2点至92.2，远低于市场约101.5的预期，11月值由103.3下修至102.4，现况指数降11.4点至119.9、预期指数降9.2点至73.8并跌回80的衰退警戒线下方。谘商会称股市下跌、美联储释放更高利率信号、通胀持续与就业增长放缓感知共同拖累信心，12个月通胀预期仍高达5.4%，大幅不及预期的数据为消费与美联储后续加息路径增添不确定性。",
+      "summary_en": "",
+      "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+      "tickers": [],
+      "entities": [
+        "The Conference Board",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "0f01bcfae582",
       "published_at_utc": "2026-12-22T14:44:01Z",
