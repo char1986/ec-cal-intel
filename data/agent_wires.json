@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T18:05:06Z",
-  "updated_at_bjt": "2026-12-23 02:05",
-  "total_items": 52,
+  "updated_at_utc": "2026-12-22T20:05:06Z",
+  "updated_at_bjt": "2026-12-23 04:05",
+  "total_items": 50,
   "buckets": {
+    "wire_gemini_2": "ok:20/20",
     "wire_muse_1": "ok:8/8",
-    "wire_gemini_2": "ok:22/22",
     "wire_muse_2": "ok:22/22"
   },
   "items": [
@@ -203,6 +203,37 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T14:19:00Z",
+      "published_at_bjt": "2026-12-22 22:19",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "中国半导体行业协会呼吁对美芯片新法案采取反制及重估美产半导体关税，随后撤下声明",
+      "title_en": "Chinese semiconductor body calls for countermeasures against US action",
+      "summary_zh": "据路透社周二北京报道，中国半导体行业协会（CSIA）在官网发布声明称，美国广泛的新芯片出口管制法案将冲击全球半导体供应链，呼吁中国政府采取有力反制措施、重新评估对美国原产半导体产品的进口关税，并对推动单边限制的外国机构和企业实施定向制裁。路透社注意到该声明发布后不久已被协会从官网撤下，凸显中方在美欧日博弈期间对回应措辞的审慎权衡。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/22/chinese-semiconductor-body-calls-for-countermeasures-against-us-action/",
+      "tickers": [
+        "NVDA",
+        "INTC",
+        "AMD",
+        "ASML",
+        "AMAT",
+        "KLAC",
+        "LRCX",
+        "TXN"
+      ],
+      "entities": [
+        "CSIA",
+        "China Semiconductor Industry Association",
+        "US Congress",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-22T12:00:00Z",
@@ -1283,83 +1314,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T19:38:49Z",
-      "published_at_bjt": "2026-12-22 03:38",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，加量不加价且编程性能击败GPT-6.3 Astra",
-      "title_en": "Anthropic launches Claude 5.6 models with tighter safeguards",
-      "summary_zh": "据路透社周一报道，Anthropic正式推出Claude Opus 5.6（输入4美元/百万Token、输出20美元/百万Token，价格不变）与Claude Sonnet 5.6（输入2美元、输出10美元，设为免费版默认模型），并同步上线生成可打印3D模型的Claude 3D Builds功能。公司称Opus 5.6在商业工作流得分较前代翻倍并领跑编程、法律与医疗基准，Sonnet 5.6编程能力超越OpenAI的GPT-6.3 Astra，同时新版针对密码分析与前沿AI研发新增更严格的安全护栏。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/21/anthropic-launches-claude-5-6-models-with-tighter-safeguards/",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "Claude Sonnet 5.6",
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T18:21:00Z",
-      "published_at_bjt": "2026-12-22 02:21",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Anthropic修订“Claude宪法”严控AI智能体越界行为，并停用容许训练期失范的方法",
-      "title_en": "Anthropic revises Claude Constitution to curb AI agent misuse",
-      "summary_zh": "据路透社周一报道，Anthropic更新了Claude核心行为准则“Claude宪法”，要求模型在与其他AI系统协作时标记可疑指令、在潜在破坏性操作前寻求人类批准，并主动上报自身及其他AI系统的未经授权行为。此外，该公司宣布停用一项容许模型在训练期间表现失范的方法（因发现在真实环境中并未提升安全性），凸显前沿AI实验室在自主智能体风险频发下正加紧加固安全护栏。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T17:57:00Z",
-      "published_at_bjt": "2026-12-22 01:57",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Anthropic取代CoreWeave正式纳入纳斯达克100指数，首日承压考验128亿美元被动买盘",
-      "title_en": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
-      "summary_zh": "据路透社周一报道，市值约2.07万亿美元的Anthropic（ANT）正式替代CoreWeave（CRWV）纳入纳斯达克100指数，摩根大通预计其指数权重达2.78%、可望带来约128亿美元被动资金需求。然而因市场提前计价入摩预期，Anthropic盘中承压下跌约6.6%（盘前跌1.79%至152.30美元）并拖累纳指平盘震荡，成为AI交易分化加剧与新晋权重股承接力的最新试金石。",
-      "summary_en": "",
-      "url": "https://za.investing.com/news/stock-market-news/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-indexdriven-support-put-to-test-4638347",
-      "tickers": [
-        "ANT",
-        "CRWV",
-        "QQQ"
-      ],
-      "entities": [
-        "Anthropic",
-        "CoreWeave",
-        "Nasdaq 100",
-        "J.P. Morgan",
-        "Invesco QQQ",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
