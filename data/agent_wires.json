@@ -1,14 +1,66 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T02:20:06Z",
-  "updated_at_bjt": "2026-12-22 10:20",
-  "total_items": 43,
+  "updated_at_utc": "2026-12-22T02:50:06Z",
+  "updated_at_bjt": "2026-12-22 10:50",
+  "total_items": 41,
   "buckets": {
+    "wire_gemini_2": "ok:19/19",
     "wire_muse_1": "ok:8/8",
-    "wire_gemini_2": "ok:21/21",
     "wire_muse_2": "ok:14/14"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T02:19:00Z",
+      "published_at_bjt": "2026-12-22 10:19",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters / The Business Times",
+      "title_zh": "欧盟税务文件披露币安2025年税前利润达30亿美元，为Coinbase同期两倍",
+      "title_en": "Crypto exchange Binance reports US$3 billion profit in 2025",
+      "summary_zh": "据路透社周二援引欧盟新披露的税务报告报道，全球最大加密货币交易所币安（Binance）旗下爱尔兰控股主体Binance (Services) Holdings在2025年实现税前利润28亿欧元（约30亿美元），全球员工3712人，盈利规模达美国上市交易所Coinbase的两倍。文件同时显示该集团全球纳税3.01亿欧元（实际税率约10%），且爱尔兰境外盈利达29亿欧元，外界得以罕见一窥这家长期极少披露财务数据的加密巨头真实盈利能力。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/companies-markets/crypto-exchange-binance-reports-us3-billion-profit-2025",
+      "tickers": [
+        "COIN"
+      ],
+      "entities": [
+        "Binance",
+        "Coinbase Global",
+        "Zhao Changpeng",
+        "MGX",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T01:27:00Z",
+      "published_at_bjt": "2026-12-22 09:27",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "沙特10月原油出口飙升16.5%至627万桶/日，对冲霍尔木兹海峡遇袭风险令油价企稳",
+      "title_en": "Oil holds steady as Middle East risks offset rising supply",
+      "summary_zh": "据路透社周二报道，布伦特原油期货早盘微涨0.13%至90.73美元/桶、WTI原油涨0.02%至81.69美元/桶；JODI数据显示沙特10月原油出口环比大增16.5%至627万桶/日创2月以来新高，中国11月自沙特进口原油亦同比激增60%至293万桶/日，有效对冲了霍尔木兹海峡船只遇袭及沙特吉赞港遭击中引发的供应恐慌。与此同时，美国能源部数据显示战略石油储备（SPR）上周再降370万桶至2.594亿桶创1982年以来最低，巴克莱称明年布伦特88美元/桶预期面临上行风险。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
+      "tickers": [
+        "BZ=F",
+        "CL=F"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "JODI",
+        "Strait of Hormuz",
+        "Barclays",
+        "US Department of Energy",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-21T22:37:07Z",
       "published_at_bjt": "2026-12-22 06:37",
@@ -1003,101 +1055,6 @@
         "CME FedWatch",
         "Core PCE",
         "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T02:30:00Z",
-      "published_at_bjt": "2026-12-21 10:30",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "The Business Times",
-      "title_zh": "新加坡依《公司法》委任资深清盘人Nicky Tan彻查Megaspeed及另外三家涉芯企业",
-      "title_en": "Veteran liquidator Nicky Tan appointed inspector to lead investigation into Megaspeed, three other companies",
-      "summary_zh": "据新加坡《商业时报》周一报道，新加坡当局已根据《公司法》正式委任资深清盘人Nicky Tan担任审查员，就涉嫌参与非法转移先进半导体一事对Megaspeed及另外三家相关公司展开全面调查。此举标志着英伟达AI芯片流向争议的跨国执法调查实质升级，后续或进一步影响东南亚数据中心采购与美国出口许可审批节奏。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/singapore/veteran-liquidator-nicky-tan-appointed-inspector-lead-investigation-megaspeed-three-other-companies",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "AVGO"
-      ],
-      "entities": [
-        "Nicky Tan",
-        "Megaspeed International",
-        "Singapore",
-        "Nvidia"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T01:15:00Z",
-      "published_at_bjt": "2026-12-21 09:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "中国12月LPR连续第19个月按兵不动，1年期维持3.00%、5年期维持3.50%",
-      "title_en": "China holds lending benchmarks in December for 19th successive month",
-      "summary_zh": "据路透社周一报道，中国央行公布12月贷款市场报价利率（LPR），1年期维持在3.00%、5年期以上维持在3.50%，为连续第19个月保持不变，完全符合路透社调查的26名市场受访者一致预期。尽管地产与内需仍待提振，但中美汇率利差及银行净息差约束令央行继续保持定力，市场关注重点转向2027年初财政发力与结构性货币工具。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391",
-      "tickers": [],
-      "entities": [
-        "PBOC",
-        "China LPR",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T01:03:00Z",
-      "published_at_bjt": "2026-12-21 09:03",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters / The Straits Times",
-      "title_zh": "UKMTO称霍尔木兹海峡一艘散货船和一艘油轮分别遭抛射物击中起火",
-      "title_en": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-      "summary_zh": "据路透社援引英国海上贸易行动办公室（UKMTO）周一通报，霍尔木兹海峡发生两起独立遇袭事件，一艘散货船右舷后部及一艘油轮船首分别遭不明抛射物击中并引发火灾，其中油轮火势已被扑灭，目前均无人员伤亡或环境污染报告。霍尔木兹海峡战前承载全球约五分之一的原油和液化天然气海运量，连续袭击事件进一步支撑布伦特原油维持90美元上方高位。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/middle-east/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says",
-      "tickers": [],
-      "entities": [
-        "UKMTO",
-        "Strait of Hormuz",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T01:01:00Z",
-      "published_at_bjt": "2026-12-21 09:01",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "The Straits Times",
-      "title_zh": "新加坡国务资政尚穆根驳斥芯片走私指控，称英伟达98%记账芯片未入境并预告对Megaspeed采取新行动",
-      "title_en": "Nvidia AI chips booked in Singapore shipped from US to other countries: Shanmugam",
-      "summary_zh": "新加坡国务资政兼国家安全统筹部长尚穆根在公开的专访实录中驳斥外界将新加坡与英伟达AI芯片走私挂钩的说法，指出2025财年相关季度新加坡占英伟达全球营收22%（近102亿美元）主要系集中开票记账，98%的记账芯片从未实际进入新加坡。他同时披露新加坡总检察署（AGC）近期已发现对Megaspeed采取进一步法律行动的依据并将在数日内公布，且在11月新规前中国约13%算力需求系通过远程访问美国及全球云厂商数据中心合法满足。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/singapore/nvidia-ai-chips-booked-in-spore-shipped-from-us-to-other-countries-shanmugam",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "AVGO"
-      ],
-      "entities": [
-        "K. Shanmugam",
-        "Singapore",
-        "Nvidia",
-        "Megaspeed International",
-        "US BIS"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
