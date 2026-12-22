@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T22:35:42Z",
-  "updated_at_bjt": "2026-12-23 06:35",
+  "updated_at_utc": "2026-12-22T23:20:41Z",
+  "updated_at_bjt": "2026-12-23 07:20",
   "window_hours": 48,
   "total_items": 125,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:49(drop:0)",
-    "fed_press": "ok:0",
     "dcd_rss": "ok:20",
+    "fed_press": "ok:0",
+    "cnbc_tech": "ok:19",
     "eia_energy": "ok:1",
-    "nextgov_all": "ok:6",
-    "cnbc_tech": "ok:20",
     "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:6",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:1,fail:0",
-    "mix": "agent:78,official_rss:47"
+    "translation": "cached:21,new:0,fail:0",
+    "mix": "agent:79,official_rss:46"
   },
   "items": [
     {
@@ -38,6 +38,42 @@
       "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "43d02d9cfa48",
+      "published_at_utc": "2026-12-22T22:04:00Z",
+      "published_at_bjt": "2026-12-23 06:04",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters / The Business Times",
+      "tier": 80,
+      "title_zh": "芯片出口管制叠加标普下调英伟达评级，美股终结四连涨、芯片股重挫4.6%",
+      "title_en": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+      "translated": true,
+      "summary_zh": "据路透社周二纽约收盘报道，受众议院通过芯片出口管制法案及标普全球下调英伟达信用评级双重打击，标普500收跌0.42%报7318.09点、纳指跌1.08%报24745.98点、道指微跌0.04%报49781.58点，终结四连涨（若标普本月收跌将创1941年以来首次年尾连跌4个月）。费城半导体指数重挫4.6%，AMD跌5.8%、英伟达跌4.6%、英特尔跌近4%、博通跌2.7%，而Meta与亚马逊逆势分别收涨1.3%与1.2%。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "INTC",
+        "META",
+        "AMZN",
+        "SPY",
+        "QQQ"
+      ],
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Nvidia",
+        "S&P Global Ratings",
+        "Reuters"
+      ],
       "also_reported_by": []
     },
     {
@@ -212,6 +248,34 @@
         "NBIS"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "1268c2d800db",
+      "published_at_utc": "2026-12-22T17:31:00Z",
+      "published_at_bjt": "2026-12-23 01:31",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "S&P Global Ratings",
+      "tier": 40,
+      "title_zh": "标普将英伟达长期信用评级由AA下调至AA-、展望负面，直指内控缺陷与出口合规风险",
+      "title_en": "NVIDIA Corp. Rating Lowered To 'AA-' On Elevated M&G Risk; Outlook Negative",
+      "translated": true,
+      "summary_zh": "标普全球评级周二正式公告，因内控存在重大缺陷、高管监督不足及联邦/州层面对出口合规与高管行为的持续调查，将英伟达长期发行人信用评级从AA下调一档至AA-（展望负面，短期A-1+维持），并将管理与治理（M&G）评价由中性下调至“中等负面”。标普指出英伟达财务实力与现金流依然强劲（截至10月25日现金及有价证券超债务211亿美元），但警告若调查坐实重大出口违规、且考虑其高达1180亿美元的合作伙伴最大担保敞口，不排除进一步下调评级。",
+      "summary_en": "",
+      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "S&P Global Ratings",
+        "Jensen Huang",
+        "National Security and Export Control Oversight Committee"
+      ],
       "also_reported_by": []
     },
     {
@@ -1656,7 +1720,7 @@
       "also_reported_by": []
     },
     {
-      "id": "86841735440b",
+      "id": "f3d226d5b78a",
       "published_at_utc": "2026-12-21T22:11:00Z",
       "published_at_bjt": "2026-12-22 06:11",
       "track": "policy_regulation",
@@ -3359,58 +3423,6 @@
         "UKMTO",
         "Strait of Hormuz"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "11d8b539f6e6",
-      "published_at_utc": "2026-12-20T23:01:10Z",
-      "published_at_bjt": "2026-12-21 07:01",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "沙特领导联盟称胡塞武装袭击南部Jazan工业港码头，红海港口风险再升温",
-      "title_en": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
-      "translated": true,
-      "summary_zh": "沙特领导的联盟周一称，也门胡塞武装袭击了沙特南部Jazan基础与下游工业城港口的一处码头，路透报道未披露伤亡或损坏程度。此前周日一架胡塞无人机已击中吉达Khazeen Gas Co设施，胡塞武装此前一天还威胁打击吉达港及沙特所有红海港口，袭击范围扩大将进一步推高红海航运与沙特能源设施的风险溢价。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthis-attack-pier-jazan-city-industrial-port-2026-12-20/",
-      "tickers": [],
-      "entities": [
-        "Houthis",
-        "Saudi-led coalition",
-        "Jazan City for Primary and Downstream Industries",
-        "Saudi Arabia",
-        "Red Sea",
-        "Khazeen Gas Co",
-        "Jeddah"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "23b1e063234f",
-      "published_at_utc": "2026-12-20T22:39:30Z",
-      "published_at_bjt": "2026-12-21 06:39",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "SpaceX 中止了有史以来最大的火箭 Starship 的试飞",
-      "title_en": "SpaceX aborts Starship test flight due to fuel leak",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "tickers": [
-        "SPCX"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
