@@ -1,24 +1,68 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T18:05:44Z",
-  "updated_at_bjt": "2026-12-23 02:05",
+  "updated_at_utc": "2026-12-22T20:05:39Z",
+  "updated_at_bjt": "2026-12-23 04:05",
   "window_hours": 48,
-  "total_items": 122,
+  "total_items": 121,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:52(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:50(drop:0)",
     "dcd_rss": "ok:20",
-    "cnbc_markets": "ok:1",
+    "fed_press": "ok:0",
     "eia_energy": "ok:1",
-    "nextgov_all": "ok:5",
-    "cnbc_tech": "ok:19",
+    "cnbc_tech": "ok:20",
+    "nextgov_all": "ok:4",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:16,new:4,fail:0",
-    "mix": "agent:76,official_rss:46"
+    "translation": "cached:20,new:2,fail:0",
+    "mix": "agent:75,official_rss:46"
   },
   "items": [
+    {
+      "id": "54945466323c",
+      "published_at_utc": "2026-12-22T19:57:50Z",
+      "published_at_bjt": "2026-12-23 03:57",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "SpaceX 在试飞中首次回收 Starship 的助推器和火箭",
+      "title_en": "SpaceX recovers Starship’s booster and rocket for the first time in test flight",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "tickers": [
+        "SPCX"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "54f3ecf7c7a8",
+      "published_at_utc": "2026-12-22T18:50:00Z",
+      "published_at_bjt": "2026-12-23 02:50",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Nextgov",
+      "tier": 60,
+      "title_zh": "DLA 不断壮大的数字化员工和精通技术的人员",
+      "title_en": "Growing digital employees and tech-savvy humans at DLA",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The next generation of artificial intelligence agents will require new approaches to workforce management, oversight and training, according to CIO Adarryl Roberts.",
+      "url": "https://www.nextgov.com/people/2026/12/growing-digital-employees-and-tech-savvy-humans-dla/417829/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "a121ddc0a2b1",
       "published_at_utc": "2026-12-22T17:38:45Z",
@@ -376,6 +420,41 @@
         "Brent crude",
         "Saudi Arabia",
         "Iran"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "bca3f7cca5af",
+      "published_at_utc": "2026-12-22T14:19:00Z",
+      "published_at_bjt": "2026-12-22 22:19",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国半导体行业协会呼吁对美芯片新法案采取反制及重估美产半导体关税，随后撤下声明",
+      "title_en": "Chinese semiconductor body calls for countermeasures against US action",
+      "translated": true,
+      "summary_zh": "据路透社周二北京报道，中国半导体行业协会（CSIA）在官网发布声明称，美国广泛的新芯片出口管制法案将冲击全球半导体供应链，呼吁中国政府采取有力反制措施、重新评估对美国原产半导体产品的进口关税，并对推动单边限制的外国机构和企业实施定向制裁。路透社注意到该声明发布后不久已被协会从官网撤下，凸显中方在美欧日博弈期间对回应措辞的审慎权衡。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/22/chinese-semiconductor-body-calls-for-countermeasures-against-us-action/",
+      "tickers": [
+        "NVDA",
+        "INTC",
+        "AMD",
+        "ASML",
+        "AMAT",
+        "KLAC",
+        "LRCX",
+        "TXN"
+      ],
+      "entities": [
+        "CSIA",
+        "China Semiconductor Industry Association",
+        "US Congress",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -1733,7 +1812,7 @@
       "also_reported_by": []
     },
     {
-      "id": "342a692b1917",
+      "id": "e2515001f47a",
       "published_at_utc": "2026-12-21T17:57:00Z",
       "published_at_bjt": "2026-12-22 01:57",
       "track": "ai_compute",
@@ -3207,43 +3286,9 @@
       "also_reported_by": []
     },
     {
-      "id": "6736090a2b9a",
-      "published_at_utc": "2026-12-20T19:58:00Z",
-      "published_at_bjt": "2026-12-21 03:58",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国参议院一致通过芯片出口管制法案，周一送众议院审议，NVDA与ASML首当其冲",
-      "title_en": "US Senate passes export-control legislation amid Nvidia concerns",
-      "translated": true,
-      "summary_zh": "美国参议院周日一致通过出口管制法案包，合并AI Overwatch Act、Chip Security Act与MATCH Act，赋予国会对先进芯片出口的管辖权、要求企业追踪芯片以打击走私，并要求美国盟友进一步限制向中国出售包括ASML DUV浸没式光刻机在内的芯片制造设备。法案将于周一送交众议院审议，参议院民主党领袖Schumer明言法案直指NVDA，若众议院通过将显著收紧中国获取先进AI算力的渠道并加大NVDA、ASML的合规与销售压力。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
-      "tickers": [
-        "NVDA",
-        "ASML"
-      ],
-      "entities": [
-        "US Senate",
-        "Nvidia",
-        "ASML",
-        "Jensen Huang",
-        "Chuck Schumer",
-        "AI Overwatch Act",
-        "Chip Security Act",
-        "MATCH Act",
-        "China"
-      ],
-      "also_reported_by": []
-    },
-    {
       "id": "a3a2df56c5fa",
-      "published_at_utc": "2026-12-20T19:06:43Z",
-      "published_at_bjt": "2026-12-21 03:06",
+      "published_at_utc": "2026-12-20T20:06:14Z",
+      "published_at_bjt": "2026-12-21 04:06",
       "track": "ai_compute",
       "track_label": "AI与算力",
       "origin": "official_rss",
@@ -3261,77 +3306,6 @@
         "NVDA"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "fa264e0dd0b9",
-      "published_at_utc": "2026-12-20T18:35:08Z",
-      "published_at_bjt": "2026-12-21 02:35",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Nextgov",
-      "tier": 60,
-      "title_zh": "参议院尚未确认特朗普对国家网络总监的人选",
-      "title_en": "Senate leaves Trump’s pick for national cyber director unconfirmed",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Senators adjourned early Sunday without confirming Kirsten Davies to the National Cyber Director role. Confirmation next year may be trickier. The critical cyber office will not have Senate-confirmed leadership even as AI-driven attacks occur with alarming frequency.",
-      "url": "https://www.nextgov.com/cybersecurity/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417913/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "583964678885",
-      "published_at_utc": "2026-12-20T18:19:02Z",
-      "published_at_bjt": "2026-12-21 02:19",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Anthropic 阻止 Claude 用于预训练新的 AI 模型",
-      "title_en": "Anthropic to block Claude from being used to pretrain new AI models",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "52b21b734c32",
-      "published_at_utc": "2026-12-20T18:13:00Z",
-      "published_at_bjt": "2026-12-21 02:13",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "AFP / The Straits Times",
-      "tier": 40,
-      "title_zh": "伊朗因天然气短缺宣布12月22日关闭全国政府办公及学校以节约燃料",
-      "title_en": "Iran to shut government on Dec 22 over gas shortages",
-      "translated": true,
-      "summary_zh": "据伊朗国家媒体援引内阁决定报道，为应对严峻天然气短缺，伊朗将于12月22日关闭全国所有政府办公室、国营中心及中小学以节约能源，仅保留部分银行营业及高校线上授课。自2月下旬中东战事打击伊朗能源与天然气设施以来，叠加冬季取暖需求激增，伊朗近期已多次宣布临时放假和电力配给，国内能源供给压力持续凸显。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
-      "tickers": [],
-      "entities": [
-        "Iran",
-        "Iran Cabinet",
-        "AFP"
-      ],
       "also_reported_by": []
     }
   ]
