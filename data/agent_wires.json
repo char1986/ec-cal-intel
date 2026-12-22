@@ -1,14 +1,36 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T16:50:07Z",
-  "updated_at_bjt": "2026-12-23 00:50",
-  "total_items": 53,
+  "updated_at_utc": "2026-12-22T18:05:06Z",
+  "updated_at_bjt": "2026-12-23 02:05",
+  "total_items": 52,
   "buckets": {
+    "wire_muse_1": "ok:8/8",
     "wire_gemini_2": "ok:22/22",
-    "wire_muse_2": "ok:22/22",
-    "wire_muse_1": "ok:9/9"
+    "wire_muse_2": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T17:12:41Z",
+      "published_at_bjt": "2026-12-23 01:12",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "S&P将Nvidia评级下调至AA-，展望负面",
+      "title_en": "S&P downgrades Nvidia rating to 'AA-'",
+      "summary_zh": "S&P Global Ratings将Nvidia长期评级由AA下调一档至AA-并给予负面展望，理由是内部控制重大缺陷、高管监督不足及出口管制相关调查仍在进行。消息公布后NVDA股价当日跌幅扩大至约5%，评级虽仍属高等级投资级，但进一步下调风险已成为AI龙头新的信用与治理折价因素。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Nvidia",
+        "S&P Global Ratings"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-22T15:32:00Z",
       "published_at_bjt": "2026-12-22 23:32",
@@ -566,6 +588,28 @@
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "importance": 3,
+      "source": "ASML",
+      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
+      "title_en": "ASML Statement on MATCH Act",
+      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
+      "summary_en": "",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "MATCH Act"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-22T07:00:00Z",
+      "published_at_bjt": "2026-12-22 15:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
       "source": "Reuters",
       "title_zh": "ASML称仍计划2027年将DUV浸没式光刻机产能提高30%，警告Match Act或削弱其在华维保能力",
       "title_en": "ASML to continue expansion plans despite US 'Match Act'",
@@ -583,28 +627,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T07:00:00Z",
-      "published_at_bjt": "2026-12-22 15:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "ASML",
-      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
-      "title_en": "ASML Statement on MATCH Act",
-      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
-      "summary_en": "",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "ASML",
-        "MATCH Act"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-22T06:58:00Z",
@@ -1338,52 +1360,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-21T17:21:22Z",
-      "published_at_bjt": "2026-12-22 01:21",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "意大利竞争监管机构对Google与Microsoft展开调查，涉及订阅服务单方面变更及AI用量信息",
-      "title_en": "Italy competition authority opens probes into Google and Microsoft",
-      "summary_zh": "意大利竞争监管机构周一表示，已对Google和Microsoft展开调查，焦点是两家公司单方面变更订阅型数字服务，Google还涉及向消费者提供AI服务使用上限信息是否充分。调查目前未公布罚款金额或认定违法，但把欧洲对GOOGL、MSFT订阅涨价与AI捆绑的审查再推进一步。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
-      "tickers": [
-        "GOOGL",
-        "MSFT"
-      ],
-      "entities": [
-        "Google",
-        "Microsoft",
-        "Italy competition authority"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-21T16:12:31Z",
-      "published_at_bjt": "2026-12-22 00:12",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "俄罗斯北极Kharasavey气田投产，原拟供华天然气改供国内，Power of Siberia 2仍未达成协议",
-      "title_en": "Putin praise for giant Arctic gasfield once slated for exports to China",
-      "summary_zh": "普京周一为亚马尔半岛Kharasavey气田投产背书，Gazprom称该田储量约2万亿立方米，产量预计2027年达170亿立方米、2029年升至320亿立方米，天然气将主要供俄罗斯国内供暖季需求。原拟经2,600公里Power of Siberia 2管道对华出口的谈判仍未就价格等达成正式协议，俄副总理Novak称2026年俄天然气出口预计增长2%至1,550亿立方米。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/putin-praise-giant-arctic-gasfield-once-slated-exports-china-2026-12-21/",
-      "tickers": [],
-      "entities": [
-        "Gazprom",
-        "Kharasavey",
-        "Power of Siberia 2",
-        "Vladimir Putin"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
