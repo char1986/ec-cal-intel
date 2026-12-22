@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T16:35:43Z",
-  "updated_at_bjt": "2026-12-23 00:35",
+  "updated_at_utc": "2026-12-22T16:50:45Z",
+  "updated_at_bjt": "2026-12-23 00:50",
   "window_hours": 48,
-  "total_items": 117,
+  "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:52(drop:0)",
+    "agent_wires": "ok:agent:53(drop:0)",
     "fed_press": "ok:0",
     "nextgov_all": "ok:5",
     "dcd_rss": "ok:20",
@@ -15,8 +15,8 @@
     "cnbc_markets": "ok:1",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:18,new:2,fail:0",
-    "mix": "agent:75,official_rss:42"
+    "translation": "cached:20,new:0,fail:0",
+    "mix": "agent:76,official_rss:42"
   },
   "items": [
     {
@@ -96,6 +96,69 @@
       "also_reported_by": []
     },
     {
+      "id": "36189412ae85",
+      "published_at_utc": "2026-12-22T15:17:00Z",
+      "published_at_bjt": "2026-12-22 23:17",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "沙特吉赞港油轮遇袭引发航运担忧，布油飙升逾3%突破91美元、WTI涨至84.45美元",
+      "title_en": "Oil prices rise as Middle East shipping risks dent supply optimism",
+      "translated": true,
+      "summary_zh": "据路透社周二报道，英国海上贸易行动办公室（UKMTO）援引船只延迟报告确认，另一枚弹丸周日在沙特吉赞（Jazan）石油码头击中一艘油轮，中东航运风险重挫市场对供应恢复的乐观预期。布伦特原油期货大涨3.15%报91.38美元/桶，WTI原油期货上涨3.40%报84.45美元/桶，能源板块（COP、EOG）盘中逆势走强，加剧通胀再起担忧。",
+      "summary_en": "",
+      "url": "https://au.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-4848218",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "COP",
+        "EOG"
+      ],
+      "entities": [
+        "UKMTO",
+        "Saudi Arabia Jazan Terminal",
+        "OPEC",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "2166049c217f",
+      "published_at_utc": "2026-12-22T15:15:00Z",
+      "published_at_bjt": "2026-12-22 23:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国12月谘商会消费者信心指数骤降至92.2，远逊预期102.0并抹平上月涨幅",
+      "title_en": "US consumer confidence falls in December amid stock market selloff",
+      "translated": true,
+      "summary_zh": "据路透社周二华盛顿报道，世界大型企业联合会（Conference Board）公布美国12月消费者信心指数由11月下修后的102.4（初值103.3）大幅跌落10.2点至92.2，远低于路透调查预期的102.0。高级经济学家Fergus McCormick指出，尽管汽油价格有所回落，但科技股回调、美联储释放加息信号、持续通胀及就业增长放缓担忧共同拖累家庭信心几乎回吐上月全部涨幅。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
+      "tickers": [
+        "SPY",
+        "XLY",
+        "TLT"
+      ],
+      "entities": [
+        "Conference Board",
+        "Fergus McCormick",
+        "Federal Reserve",
+        "Reuters",
+        "United States"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "d7dbef1f63a2",
       "published_at_utc": "2026-12-22T15:15:00Z",
       "published_at_bjt": "2026-12-22 23:15",
@@ -145,31 +208,6 @@
       "entities": [
         "The Conference Board",
         "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "4ded5a08c4d8",
-      "published_at_utc": "2026-12-22T15:00:00Z",
-      "published_at_bjt": "2026-12-22 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国12月消费者信心指数骤降至92.2，远低于预期的102.0，股市抛售与就业担忧拖累",
-      "title_en": "US consumer confidence falls in December amid stock market selloff",
-      "translated": true,
-      "summary_zh": "美国谘商会周二公布，12月消费者信心指数降至92.2，远低于Reuters调查预期的102.0，也较11月下修后的102.4大幅回落，几乎逆转了11月的跳升，尽管汽油价格回落为受通胀挤压的消费者带来一定缓解。谘商会高级经济学家Fergus McCormick称，信心下滑可能反映了股市亏损、美联储释放的更高利率信号、持续通胀以及对就业增长减弱的感知，周三PCE通胀数据公布前这一意外走弱为美联储2027年利率路径增添了增长放缓的信号。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
-      "tickers": [],
-      "entities": [
-        "Conference Board",
-        "Federal Reserve",
-        "United States"
       ],
       "also_reported_by": []
     },
