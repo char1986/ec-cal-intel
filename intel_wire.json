@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T10:35:40Z",
-  "updated_at_bjt": "2026-12-22 18:35",
+  "updated_at_utc": "2026-12-22T11:05:55Z",
+  "updated_at_bjt": "2026-12-22 19:05",
   "window_hours": 48,
   "total_items": 106,
   "source_health": {
@@ -9,13 +9,13 @@
     "agent_wires": "ok:agent:55(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:1",
     "nextgov_all": "ok:5",
+    "eia_energy": "ok:1",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:18",
     "ecb_press": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:23,new:0,fail:0",
+    "translation": "cached:22,new:0,fail:0",
     "mix": "agent:70,official_rss:36"
   },
   "items": [
@@ -365,6 +365,32 @@
         "US Congress",
         "Match Act",
         "China"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b1f42930bc8a",
+      "published_at_utc": "2026-12-22T07:00:00Z",
+      "published_at_bjt": "2026-12-22 15:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 3,
+      "source": "ASML",
+      "tier": 40,
+      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
+      "title_en": "ASML Statement on MATCH Act",
+      "translated": true,
+      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
+      "summary_en": "",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "MATCH Act"
       ],
       "also_reported_by": []
     },
@@ -2899,31 +2925,6 @@
         "Sanjay Malhotra",
         "IDFC First Bank",
         "Bloomberg"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "aa21b16f034b",
-      "published_at_utc": "2026-12-20T10:36:00Z",
-      "published_at_bjt": "2026-12-20 18:36",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国今年自俄罗斯进口铜精矿同比激增75.6%，11月精炼铜总进口量创14个月新高",
-      "title_en": "China taps more copper concentrate from Russia even as total imports fall",
-      "translated": true,
-      "summary_zh": "路透社援引数据报道，尽管中国铜精矿总进口量下滑，但今年以来中国自俄罗斯进口铜精矿同比飙升75.6%，1—11月自俄精炼铜进口也同比增长4%，因俄货较同类品级每吨便宜逾十美元。受国内逼空与套利窗口推动，中国11月精炼铜总进口量攀升至322,090吨的14个月高点，环比增长26.2%、同比增长19.7%。",
-      "summary_en": "",
-      "url": "https://english.aawsat.com/business/5354799-china-taps-more-copper-concentrate-russia-even-total-imports-fall",
-      "tickers": [],
-      "entities": [
-        "China Customs",
-        "Russia Copper",
-        "Reuters"
       ],
       "also_reported_by": []
     }
