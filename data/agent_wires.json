@@ -1,14 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-22T03:35:07Z",
-  "updated_at_bjt": "2026-12-22 11:35",
-  "total_items": 43,
+  "updated_at_utc": "2026-12-22T04:35:06Z",
+  "updated_at_bjt": "2026-12-22 12:35",
+  "total_items": 46,
   "buckets": {
+    "wire_gemini_2": "ok:22/22",
     "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:16/16",
-    "wire_gemini_2": "ok:19/19"
+    "wire_muse_2": "ok:16/16"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T03:56:00Z",
+      "published_at_bjt": "2026-12-22 11:56",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Bloomberg / The Business Times",
+      "title_zh": "疑似黑客引发460万美元未授权交易，香港证监会限令券商周四前修补安全漏洞",
+      "title_en": "Hong Kong orders brokers to patch defences after suspected hacks",
+      "summary_zh": "据彭博社周二报道，香港证监会（SFC）紧急下发通函，要求金融机构在周四（12月24日）前修补微软IIS服务器等潜在网络安全漏洞，此前13家券商在12月17日遭遇疑似入侵并发生约3580万港元（约460万美元）Global Strategic Group股票未授权抛售（其中两家取消约770万港元交易、其余11家冻结近2820万港元资金）。香港证监会同时警告虚拟资产券商须立即上报网络攻击事件，强调若因未及时打补丁导致客户受损将追究公司及高管责任。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/hong-kong-orders-brokers-patch-defences-after-suspected-hacks",
+      "tickers": [
+        "MSFT"
+      ],
+      "entities": [
+        "Hong Kong SFC",
+        "HKEX",
+        "Global Strategic Group",
+        "Microsoft",
+        "Bloomberg"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T03:48:20Z",
+      "published_at_bjt": "2026-12-22 11:48",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "中国证监会表态将加大力度防范AI对资本市场公平性与系统安全的风险",
+      "title_en": "China's securities regulator vows to step up efforts against AI risks, state media says",
+      "summary_zh": "据路透社周二援引《中国证券报》报道，中国证监会科技监管部门副司长刘铁斌表示，随着全球AI驱动的网络攻击激增，证监会将进一步加强防范人工智能技术对资本市场公平性与系统安全带来的风险。这一表态与香港、澳大利亚及日本金融监管机构近期密集升级网络防御的动向相呼应，反映出亚太监管层正同步收紧AI时代金融基础设施安全要求。",
+      "summary_en": "",
+      "url": "https://whtc.com/2026/12/21/chinas-securities-regulator-vows-to-step-up-efforts-against-ai-risks-state-media-says/",
+      "tickers": [],
+      "entities": [
+        "China Securities Regulatory Commission",
+        "Liu Tiebin",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T03:26:00Z",
+      "published_at_bjt": "2026-12-22 11:26",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters / The Business Times",
+      "title_zh": "全球最大MLCC厂商村田制作所CEO称AI数据中心需求远超产能，拟砸1万亿日元扩产",
+      "title_en": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says",
+      "summary_zh": "据路透社周二东京报道，全球最大多层陶瓷电容器（MLCC）制造商村田制作所（占全球约40%份额、年产约1.5万亿颗）CEO中岛规巨表示，AI数据中心电子元件订单已大幅超出公司产能，公司计划投资约1万亿日元（约62亿美元）以推动2030财年MLCC营收较2025财年翻倍以上。他还称目前已储备充足的稀土元素镝库存以应对中国对日出口限制，但若限制长期持续恐令村田相较韩国竞争对手三星电机面临成本劣势。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/startups-tech/technology/worlds-top-capacitor-maker-murata-races-meet-ai-data-centre-demand-ceo-says",
+      "tickers": [
+        "6981.T"
+      ],
+      "entities": [
+        "Murata Manufacturing",
+        "Norio Nakajima",
+        "Samsung Electro-Mechanics",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-22T02:34:00Z",
       "published_at_bjt": "2026-12-22 10:34",
