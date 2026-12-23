@@ -1,14 +1,34 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T15:05:06Z",
-  "updated_at_bjt": "2026-12-23 23:05",
+  "updated_at_utc": "2026-12-23T15:35:13Z",
+  "updated_at_bjt": "2026-12-23 23:35",
   "total_items": 51,
   "buckets": {
+    "wire_muse_1": "ok:9/9",
     "wire_muse_2": "ok:22/22",
-    "wire_gemini_2": "ok:20/20",
-    "wire_muse_1": "ok:9/9"
+    "wire_gemini_2": "ok:20/20"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-23T15:00:00Z",
+      "published_at_bjt": "2026-12-23 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "U.S. Census Bureau",
+      "title_zh": "美国11月新屋销售年化仅56.2万套，远低于预期、同比大跌25.8%",
+      "title_en": "New Residential Sales Press Release",
+      "summary_zh": "美国11月新屋销售年化率降至56.2万套，远低于市场约65.5万套的预期，环比下降11.1%（10月值下修至63.2万套）、同比大跌25.8%，为年内最慢销售步伐。月末待售新屋47.1万套相当于10.1个月供应量、远高于一年前的7.7个月，中位售价41.18万美元，高利率下住房需求与建筑商去库存压力同步加剧。",
+      "summary_en": "",
+      "url": "https://www.census.gov/construction/nrs/current/",
+      "tickers": [],
+      "entities": [
+        "U.S. Census Bureau",
+        "U.S. Department of Housing and Urban Development"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-23T14:35:00Z",
       "published_at_bjt": "2026-12-23 22:35",
@@ -117,6 +137,26 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 4,
+      "source": "U.S. Bureau of Economic Analysis",
+      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
+      "title_en": "Personal Income and Outlays, November 2026",
+      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
+      "summary_en": "",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "U.S. Bureau of Economic Analysis"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-23T13:30:00Z",
+      "published_at_bjt": "2026-12-23 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
       "source": "Reuters",
       "title_zh": "美国11月核心PCE同比升3.4%、环比升0.2%符合预期，交易员加码押注美联储1月与3月加息",
       "title_en": "Monthly US inflation slows as expected in November",
@@ -131,26 +171,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T13:30:00Z",
-      "published_at_bjt": "2026-12-23 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "U.S. Bureau of Economic Analysis",
-      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
-      "title_en": "Personal Income and Outlays, November 2026",
-      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
-      "summary_en": "",
-      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "U.S. Bureau of Economic Analysis"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-23T13:30:00Z",
@@ -1300,26 +1320,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T15:00:00Z",
-      "published_at_bjt": "2026-12-22 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "PR Newswire",
-      "title_zh": "美国12月消费者信心指数骤降10.2点至92.2，远低于预期",
-      "title_en": "US Consumer Confidence Retreated in December",
-      "summary_zh": "谘商会12月消费者信心指数下降10.2点至92.2，远低于市场约101.5的预期，11月值由103.3下修至102.4，现况指数降11.4点至119.9、预期指数降9.2点至73.8并跌回80的衰退警戒线下方。谘商会称股市下跌、美联储释放更高利率信号、通胀持续与就业增长放缓感知共同拖累信心，12个月通胀预期仍高达5.4%，大幅不及预期的数据为消费与美联储后续加息路径增添不确定性。",
-      "summary_en": "",
-      "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-      "tickers": [],
-      "entities": [
-        "The Conference Board",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-22T15:00:00Z",
