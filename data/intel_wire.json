@@ -1,24 +1,76 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T06:05:41Z",
-  "updated_at_bjt": "2026-12-23 14:05",
+  "updated_at_utc": "2026-12-23T06:35:42Z",
+  "updated_at_bjt": "2026-12-23 14:35",
   "window_hours": 48,
-  "total_items": 124,
+  "total_items": 126,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
+    "nextgov_all": "ok:6",
     "eia_energy": "ok:1",
     "cnbc_markets": "ok:2",
-    "cnbc_tech": "ok:21",
-    "nextgov_all": "ok:6",
+    "dcd_rss": "ok:20",
+    "cnbc_tech": "ok:22",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:21,new:0,fail:0",
-    "mix": "agent:78,official_rss:46"
+    "translation": "cached:21,new:1,fail:0",
+    "mix": "agent:79,official_rss:47"
   },
   "items": [
+    {
+      "id": "110c01353d56",
+      "published_at_utc": "2026-12-23T06:04:00Z",
+      "published_at_bjt": "2026-12-23 14:04",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Teneo全球42万亿美元资本调查：59%受访者看好中国长期市场，58%CEO首忧AI与科技颠覆",
+      "title_en": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
+      "translated": true,
+      "summary_zh": "据路透社周三上海报道，CEO顾问机构Teneo对代表约42万亿美元市值与资产规模的逾400名上市公司CEO及340名机构投资者调查显示，59%受访者预计中国未来十年将是极其重要的投资市场（较上年41%大幅提升），但美国仍是CEO眼中首选目的地。展望2027年，58%的CEO将AI及数据/网络威胁列为首要颠覆风险，43%为关税与贸易政策变化做准备，48%预计面临宏观动荡（上年仅28%）。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
+      "tickers": [
+        "FXI",
+        "KWEB",
+        "SPY"
+      ],
+      "entities": [
+        "Teneo",
+        "Antony Blinken",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "da622f7c73c8",
+      "published_at_utc": "2026-12-23T06:00:01Z",
+      "published_at_bjt": "2026-12-23 14:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Nvidia 2026 年 700 亿美元的投资狂潮加深了 AI 公司对芯片制造商的依赖",
+      "title_en": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The chip giant has been given the nickname the \"central bank of AI.\"",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "dda73edf4f44",
       "published_at_utc": "2026-12-23T05:58:00Z",
@@ -81,6 +133,48 @@
       "also_reported_by": []
     },
     {
+      "id": "6b2b2d96fe15",
+      "published_at_utc": "2026-12-23T04:20:00Z",
+      "published_at_bjt": "2026-12-23 12:20",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普警示芯片法案恐伤美企但亚太股市冲高回落，纳指期货跌0.65%、恒指逆势涨逾2%",
+      "title_en": "Stocks stumble as sweeping US chip curbs rattle sentiment",
+      "translated": true,
+      "summary_zh": "据路透社周三新加坡最新报道，尽管特朗普周二向《华尔街日报》称国会芯片出口管制法案若成法恐损害美国芯片产业，但早盘市场缓解情绪昙花一现，MSCI亚太指数转跌0.5%（本月累跌约3.6%、迈向连续第四个月下跌）。纳指期货回落0.65%，而港股恒生指数逆势飙升逾2%，市场在假日清淡交投中静待周三晚间公布的美国11月PCE通胀数据。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+      "tickers": [
+        "NVDA",
+        "QQQ",
+        "EWH",
+        "HSI"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Wall Street Journal",
+        "MSCI Asia-Pacific",
+        "Reuters",
+        "US Congress",
+        "MSCI Asia Pacific",
+        "Taiwan",
+        "Nikkei",
+        "KOSPI",
+        "Nasdaq",
+        "Hang Seng",
+        "Nvidia",
+        "S&P Global Ratings",
+        "China Ministry of Commerce",
+        "Brent crude"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "455078f49226",
       "published_at_utc": "2026-12-23T04:18:36Z",
       "published_at_bjt": "2026-12-23 12:18",
@@ -100,42 +194,6 @@
       "tickers": [],
       "entities": [
         "OpenAI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "67da333099b3",
-      "published_at_utc": "2026-12-23T04:02:50Z",
-      "published_at_bjt": "2026-12-23 12:02",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "亚洲股市由涨转跌：台湾科技股指数跌3.4%，MSCI亚太跌0.5%，纳指期货跌0.65%",
-      "title_en": "Stocks stumble as sweeping US chip curbs rattle sentiment",
-      "translated": true,
-      "summary_zh": "Reuters周三午间更新报道，特朗普拒绝承诺签署收紧AI芯片出口管制法案带来的短暂提振消退，台湾科技股权重较高的股指跌3.4%、日本日经指数跌逾1%、韩国KOSPI回吐早盘涨幅转为持平，MSCI亚太指数跌0.5%并料录得月内3.6%跌幅、连续第四个月下跌，纳斯达克期货跌0.65%而恒生指数涨逾2%。美元指数守在106.16附近、接近2025年3月以来高位，市场等待周三公布的11月PCE数据，Reuters调查预计整体PCE同比升3.7%、核心PCE同比升3.4%，布伦特原油小幅回落至每桶93.36美元但2026年以来仍涨54%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Donald Trump",
-        "US Congress",
-        "MSCI Asia Pacific",
-        "Taiwan",
-        "Nikkei",
-        "KOSPI",
-        "Nasdaq",
-        "Hang Seng",
-        "Nvidia",
-        "S&P Global Ratings",
-        "China Ministry of Commerce",
-        "Brent crude"
       ],
       "also_reported_by": []
     },
@@ -1675,7 +1733,7 @@
       "also_reported_by": []
     },
     {
-      "id": "12a1ce6b54c2",
+      "id": "7b5f2d648203",
       "published_at_utc": "2026-12-22T05:28:00Z",
       "published_at_bjt": "2026-12-22 13:28",
       "track": "ai_compute",
