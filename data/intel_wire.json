@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T16:05:58Z",
-  "updated_at_bjt": "2026-12-24 00:05",
+  "updated_at_utc": "2026-12-23T16:23:57Z",
+  "updated_at_bjt": "2026-12-24 00:23",
   "window_hours": 48,
-  "total_items": 122,
+  "total_items": 121,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:50(drop:0)",
-    "fed_press": "ok:0",
-    "eia_energy": "ok:0",
+    "fed_press": "err:HTTPError",
+    "nextgov_all": "ok:4",
     "dcd_rss": "ok:20",
-    "cnbc_tech": "ok:22",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:22",
     "ecb_press": "ok:0",
-    "nextgov_all": "ok:5",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:21,new:1,fail:0",
-    "mix": "agent:81,official_rss:41"
+    "translation": "cached:22,new:0,fail:0",
+    "mix": "agent:80,official_rss:41"
   },
   "items": [
     {
@@ -3442,32 +3442,6 @@
       "url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "7e365e8e7eac",
-      "published_at_utc": "2026-12-21T16:12:31Z",
-      "published_at_bjt": "2026-12-22 00:12",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "俄罗斯北极Kharasavey气田投产，原拟供华天然气改供国内，Power of Siberia 2仍未达成协议",
-      "title_en": "Putin praise for giant Arctic gasfield once slated for exports to China",
-      "translated": true,
-      "summary_zh": "普京周一为亚马尔半岛Kharasavey气田投产背书，Gazprom称该田储量约2万亿立方米，产量预计2027年达170亿立方米、2029年升至320亿立方米，天然气将主要供俄罗斯国内供暖季需求。原拟经2,600公里Power of Siberia 2管道对华出口的谈判仍未就价格等达成正式协议，俄副总理Novak称2026年俄天然气出口预计增长2%至1,550亿立方米。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/putin-praise-giant-arctic-gasfield-once-slated-exports-china-2026-12-21/",
-      "tickers": [],
-      "entities": [
-        "Gazprom",
-        "Kharasavey",
-        "Power of Siberia 2",
-        "Vladimir Putin"
-      ],
       "also_reported_by": []
     }
   ]
