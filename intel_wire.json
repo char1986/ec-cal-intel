@@ -1,24 +1,153 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T18:05:43Z",
-  "updated_at_bjt": "2026-12-24 02:05",
+  "updated_at_utc": "2026-12-23T19:50:44Z",
+  "updated_at_bjt": "2026-12-24 03:50",
   "window_hours": 48,
-  "total_items": 121,
+  "total_items": 124,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:49(drop:0)",
-    "nextgov_all": "ok:4",
+    "agent_wires": "ok:agent:50(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
+    "nextgov_all": "ok:5",
     "eia_energy": "ok:0",
+    "cnbc_tech": "ok:26",
     "cnbc_markets": "ok:3",
-    "cnbc_tech": "ok:23",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:1,fail:0",
-    "mix": "agent:81,official_rss:40"
+    "translation": "cached:24,new:3,fail:0",
+    "mix": "agent:81,official_rss:43"
   },
   "items": [
+    {
+      "id": "ef42926bbe9e",
+      "published_at_utc": "2026-12-23T19:49:30Z",
+      "published_at_bjt": "2026-12-24 03:49",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "SpaceX表示，在星链速度限制后，它发现乌克兰“广泛”未经授权使用无人机",
+      "title_en": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "tickers": [
+        "SPCX"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "f3da657f4068",
+      "published_at_utc": "2026-12-23T18:50:01Z",
+      "published_at_bjt": "2026-12-24 02:50",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Altimeter 的郭士纳在股价“太便宜而不容忽视”后重新买入 Nvidia 和 CoreWeave",
+      "title_en": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "tickers": [
+        "NVDA",
+        "CRWV"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "9923ab4d3af4",
+      "published_at_utc": "2026-12-23T18:10:00Z",
+      "published_at_bjt": "2026-12-24 02:10",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特斯拉向私人客户交付首辆无方向盘Cybercab，售价29,990美元且面临美监管调查",
+      "title_en": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+      "translated": true,
+      "summary_zh": "据路透社周三报道，马斯克在X平台宣布特斯拉已完成首辆无方向盘及踏板Cybercab向外部私人客户的交付（售价29,990美元，另收每月299美元自动驾驶订阅费，仅限已批准的Robotaxi运营区域使用），标志着其自动驾驶商业化从自营车队迈向零售。美国国家公路交通安全管理局（NHTSA）自9月起就该车型（涉约1,000辆）无方向盘、刹车踏板及后视镜的联邦安全标准合规认证展开调查，目前尚未认定违规。",
+      "summary_en": "",
+      "url": "https://ca.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5028010",
+      "tickers": [
+        "TSLA"
+      ],
+      "entities": [
+        "Tesla",
+        "Elon Musk",
+        "NHTSA",
+        "Cybercab",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "33fbe647fac8",
+      "published_at_utc": "2026-12-23T18:00:00Z",
+      "published_at_bjt": "2026-12-24 02:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透解析：美芯片出口法案生死线定格1月3日，特朗普若否决或令法案在新国会重启",
+      "title_en": "Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "translated": true,
+      "summary_zh": "据路透社周三解析，尽管美国国会参众两院本月全票通过了针对先进AI芯片出口管制法案，但本届国会已结束年度议程；若特朗普动用否决权且议员未能在2027年1月3日新国会就职前返京推翻否决，法案将自动失效。新一届国会由民主党掌控两院，虽可重新推进立法，但其他优先议程恐分流注意力，为英伟达及全球芯片股保留短期政策缓冲窗口。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "ASML",
+        "INTC",
+        "SOXX"
+      ],
+      "entities": [
+        "Donald Trump",
+        "US Congress",
+        "Nvidia",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "01736c445389",
+      "published_at_utc": "2026-12-23T17:48:13Z",
+      "published_at_bjt": "2026-12-24 01:48",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "由于加息、量子担忧挑战机构需求，比特币的四年周期将在 2027 年面临重大考验",
+      "title_en": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "1d06245531b8",
       "published_at_utc": "2026-12-23T17:10:38Z",
@@ -41,6 +170,38 @@
         "ASML"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "4635972e6d66",
+      "published_at_utc": "2026-12-23T17:00:00Z",
+      "published_at_bjt": "2026-12-24 01:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "FT / Reuters",
+      "tier": 80,
+      "title_zh": "IEA署长比罗尔警示美伊冲突开启“新能源世界”，影响将延续未来25年",
+      "title_en": "US-Iran War Triggers Profound Shift in Energy Markets, IEA Chief Tells FT",
+      "translated": true,
+      "summary_zh": "据路透社援引《金融时报》周三专访，国际能源署（IEA）署长法提赫·比罗尔警告称，美伊冲突导致的霍尔木兹海峡油气海运受限已引发能源市场深远变革，各国正不惜以更高成本优先保障能源安全，其影响将延续未来四分之一个世纪（25年）。比罗尔指出地缘政治阴影前所未有地主导能源行业，相关结构性后果将在2027年日益显现。",
+      "summary_en": "",
+      "url": "https://energynow.com/2026/12/us-iran-war-triggers-profound-shift-in-energy-markets-iea-chief-tells-ft/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "UNG"
+      ],
+      "entities": [
+        "Fatih Birol",
+        "IEA",
+        "Financial Times",
+        "Strait of Hormuz",
+        "Reuters"
+      ],
       "also_reported_by": []
     },
     {
@@ -1742,6 +1903,29 @@
       "also_reported_by": []
     },
     {
+      "id": "7d5cba4d09c1",
+      "published_at_utc": "2026-12-22T17:04:39Z",
+      "published_at_bjt": "2026-12-23 01:04",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "英伟达丑闻曝光后，AI 芯片出口管制法案要求众议院投票",
+      "title_en": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "9c73ce1ad4d6",
       "published_at_utc": "2026-12-22T16:28:24Z",
       "published_at_bjt": "2026-12-23 00:28",
@@ -3330,114 +3514,6 @@
         "NVDA"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "b90abb12d2e0",
-      "published_at_utc": "2026-12-21T19:46:00Z",
-      "published_at_bjt": "2026-12-22 03:46",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国众议院通过法案，禁止预测市场就战争、恐怖主义与暗杀开设投注",
-      "title_en": "US House adopts ban on prediction markets for war and terrorism",
-      "translated": true,
-      "summary_zh": "美国众议院周一通过法案，禁止包括热门预测市场在内的衍生品交易场所就恐怖主义、暗杀、战争、美国军事行动或类似活动开设投注，该法案此前已于11月在参议院通过，下一步将送交总统签署。法案未触及作为行业支柱的体育预测市场，但将把CFTC现有的酌情封禁权升级为一揽子法定禁令，Polymarket、Kalshi等平台的冲突类合约面临全面下架压力。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/us-house-adopts-ban-prediction-markets-war-terrorism-2026-12-21/",
-      "tickers": [],
-      "entities": [
-        "US House",
-        "US Senate",
-        "Polymarket",
-        "Kalshi",
-        "CFTC",
-        "Adam Schiff"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "2e7386a38c40",
-      "published_at_utc": "2026-12-21T19:38:49Z",
-      "published_at_bjt": "2026-12-22 03:38",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，加量不加价且编程性能击败GPT-6.3 Astra",
-      "title_en": "Anthropic launches Claude 5.6 models with tighter safeguards",
-      "translated": true,
-      "summary_zh": "据路透社周一报道，Anthropic正式推出Claude Opus 5.6（输入4美元/百万Token、输出20美元/百万Token，价格不变）与Claude Sonnet 5.6（输入2美元、输出10美元，设为免费版默认模型），并同步上线生成可打印3D模型的Claude 3D Builds功能。公司称Opus 5.6在商业工作流得分较前代翻倍并领跑编程、法律与医疗基准，Sonnet 5.6编程能力超越OpenAI的GPT-6.3 Astra，同时新版针对密码分析与前沿AI研发新增更严格的安全护栏。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/21/anthropic-launches-claude-5-6-models-with-tighter-safeguards/",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "Claude Sonnet 5.6",
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7d5cba4d09c1",
-      "published_at_utc": "2026-12-21T19:15:23Z",
-      "published_at_bjt": "2026-12-22 03:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "英伟达丑闻曝光后，AI 芯片出口管制法案要求众议院投票",
-      "title_en": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "0a094d6bde5d",
-      "published_at_utc": "2026-12-21T18:21:00Z",
-      "published_at_bjt": "2026-12-22 02:21",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Anthropic修订“Claude宪法”严控AI智能体越界行为，并停用容许训练期失范的方法",
-      "title_en": "Anthropic revises Claude Constitution to curb AI agent misuse",
-      "translated": true,
-      "summary_zh": "据路透社周一报道，Anthropic更新了Claude核心行为准则“Claude宪法”，要求模型在与其他AI系统协作时标记可疑指令、在潜在破坏性操作前寻求人类批准，并主动上报自身及其他AI系统的未经授权行为。此外，该公司宣布停用一项容许模型在训练期间表现失范的方法（因发现在真实环境中并未提升安全性），凸显前沿AI实验室在自主智能体风险频发下正加紧加固安全护栏。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude",
-        "Reuters"
-      ],
       "also_reported_by": []
     }
   ]
