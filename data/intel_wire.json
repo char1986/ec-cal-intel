@@ -1,24 +1,79 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T12:35:45Z",
-  "updated_at_bjt": "2026-12-23 20:35",
+  "updated_at_utc": "2026-12-23T13:20:42Z",
+  "updated_at_bjt": "2026-12-23 21:20",
   "window_hours": 48,
-  "total_items": 120,
+  "total_items": 121,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:44(drop:0)",
+    "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
+    "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:22",
     "eia_energy": "ok:1",
     "nextgov_all": "ok:6",
-    "cnbc_markets": "ok:2",
-    "cnbc_tech": "ok:23",
     "ecb_press": "ok:0",
+    "dcd_rss": "ok:20",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:17,new:5,fail:0",
-    "mix": "agent:75,official_rss:45"
+    "translation": "cached:20,new:1,fail:0",
+    "mix": "agent:77,official_rss:44"
   },
   "items": [
+    {
+      "id": "6b840e5e7b88",
+      "published_at_utc": "2026-12-23T13:14:29Z",
+      "published_at_bjt": "2026-12-23 21:14",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "CoreWeave 计划在密西西比州埃利斯维尔建设 140MW 数据中心",
+      "title_en": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Will spend up to $6.1bn on the project",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+      "tickers": [
+        "CRWV"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "8b11b9abb684",
+      "published_at_utc": "2026-12-23T12:32:00Z",
+      "published_at_bjt": "2026-12-23 20:32",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters / The Business Times",
+      "tier": 80,
+      "title_zh": "美国PCE公布前美元持稳21个月高位，市场计入美联储1月加息25bp概率达82.7%",
+      "title_en": "Greenback holds near 21-month high ahead of final US inflation reading of the year",
+      "translated": true,
+      "summary_zh": "据路透社周三报道，在年内最后一份重要通胀报告——美国11月PCE公布前（路透预期总体年率3.7%、核心3.4%），美元指数涨0.2%报106.3（逼近12月16日高点106.65，年内累涨逾8%、创2022年以来最佳表现），CME FedWatch显示美联储1月26—27日加息25个基点的概率达82.7%。欧元兑美元跌0.13%报1.0682（恐创2015年以来最差年度表现），美元兑日元报161.77、离岸人民币报6.71。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/international/greenback-holds-near-21-month-high-ahead-final-us-inflation-reading-year",
+      "tickers": [
+        "DXY",
+        "EURUSD=X",
+        "USDJPY=X",
+        "USDCNH=X",
+        "UUP"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "CME FedWatch",
+        "Marex",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "848172e91541",
       "published_at_utc": "2026-12-23T12:22:49Z",
@@ -38,6 +93,39 @@
       "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "678d812ea2a8",
+      "published_at_utc": "2026-12-23T12:20:00Z",
+      "published_at_bjt": "2026-12-23 20:20",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Goldman Sachs / Investing.com",
+      "tier": 40,
+      "title_zh": "高盛测算AI需求推高美国核心PCE约0.5个百分点，存储芯片今年飙涨300%为主因",
+      "title_en": "How much is AI adding to U.S. inflation? Goldman Sachs weighs in",
+      "translated": true,
+      "summary_zh": "据Investing.com周三援引高盛经济学家David Mericle团队研报，AI数据中心对内存等投入品的需求外溢正推高美国核心PCE同比约0.5个百分点，其中0.3个百分点为真实通胀、0.2个百分点源于统计误差（主要夸大了存储涨价对软件及配件分类的影响）。高盛指出今年大涨约300%的存储价格2027年增速料放缓至10%—15%、2028年跌约15%，届时AI对核心PCE的拉动将于2027年底降至约0.15个百分点并在2028年转为约-0.05个百分点。",
+      "summary_en": "",
+      "url": "https://ca.investing.com/news/economy-news/how-much-is-ai-adding-to-us-inflation-goldman-sachs-weighs-in-5027600",
+      "tickers": [
+        "MU",
+        "SNDK",
+        "WDC",
+        "STX",
+        "TLT",
+        "DXY"
+      ],
+      "entities": [
+        "Goldman Sachs",
+        "David Mericle",
+        "Federal Reserve",
+        "BLS"
+      ],
       "also_reported_by": []
     },
     {
@@ -3346,52 +3434,6 @@
         "Evercore",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a592de5e3a06",
-      "published_at_utc": "2026-12-21T13:15:01Z",
-      "published_at_bjt": "2026-12-21 21:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Anthropic 即将加入纳斯达克 100 指数。这对指数基金投资者意味着什么",
-      "title_en": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9d86a7dcbb66",
-      "published_at_utc": "2026-12-21T13:11:25Z",
-      "published_at_bjt": "2026-12-21 21:11",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "意大利电信从欧洲投资银行获得 5 亿欧元融资，以促进意大利的 5G、云和数据中心基础设施建设",
-      "title_en": "Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "TIM will use the financing to reach its 95 percent 5G population coverage target",
-      "url": "https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy/",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
