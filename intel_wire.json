@@ -1,24 +1,85 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T05:05:45Z",
-  "updated_at_bjt": "2026-12-23 13:05",
+  "updated_at_utc": "2026-12-23T06:05:41Z",
+  "updated_at_bjt": "2026-12-23 14:05",
   "window_hours": 48,
   "total_items": 124,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:52(drop:0)",
+    "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
-    "nextgov_all": "ok:6",
+    "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:21",
-    "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:6",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:21,new:0,fail:0",
     "mix": "agent:78,official_rss:46"
   },
   "items": [
+    {
+      "id": "dda73edf4f44",
+      "published_at_utc": "2026-12-23T05:58:00Z",
+      "published_at_bjt": "2026-12-23 13:58",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "亚洲稀土股大涨押注中国反制芯片管制：LS Eco Energy一度涨27%，MSCI亚太跌0.3%、纳指100期货跌0.3%",
+      "title_en": "Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap",
+      "translated": true,
+      "summary_zh": "Bloomberg周三午后报道，MSCI亚太指数跌0.3%、TSM为最大拖累，纳斯达克100指数期货跌0.3%、标普500期货跌0.2%，恒生指数涨2.1%（盘中一度涨2.8%），资金轮动至腾讯、阿里等大型科技股；市场押注中国可能以收紧关键矿产供应反制美国芯片出口管制，韩国LS Eco Energy一度大涨27%、日本Toyo Engineering涨12%。布伦特原油跌0.8%至每桶93.12美元、终结五连涨，此前特朗普称对伊朗无“立即”攻击计划，美国10年期国债收益率升1个基点至5.03%，市场等待周三公布的11月PCE数据，Bloomberg调查预计核心PCE环比升0.2%、整体PCE同比升3.7%。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/stocks-drop-on-concern-over-chip-curbs,-oil-falls:-markets-wrap/92586361",
+      "tickers": [
+        "TSM"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Taiwan Semiconductor Manufacturing Co.",
+        "MSCI Asia Pacific",
+        "Nasdaq 100",
+        "Hang Seng",
+        "Tencent",
+        "Alibaba",
+        "LS Eco Energy",
+        "Toyo Engineering",
+        "Brent crude",
+        "China"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "fe94e847cf18",
+      "published_at_utc": "2026-12-23T05:01:00Z",
+      "published_at_bjt": "2026-12-23 13:01",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本下一财年新发国债39.5万亿日元，预算支出创纪录达151.7万亿日元",
+      "title_en": "Japan's new government debt for next fiscal year will total $244 billion",
+      "translated": true,
+      "summary_zh": "日本首相高市早苗周三表示，下一财年新发国债将达39.5万亿日元（约2443.4亿美元），符合其将新增借款控制在40万亿日元左右的承诺；4月开始的财年预算支出将达创纪录的151.7万亿日元，远高于本财年的122.3万亿日元，增长来自债务偿付与防务成本上升及补充预算支出转入初始预算。税收预计接近100万亿日元、企业盈利强劲有助于限制新增借款，财务大臣片山皋月称政府还将从未使用资金中回收约3.5万亿日元，2027财年预算拟于周五经内阁会议批准，在日本央行已加息至1.5%的背景下，创纪录支出与国债供给仍是日债收益率与日元的关键变量。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/japans-new-government-debt-next-fiscal-year-will-total-244-billion-2026-12-23/",
+      "tickers": [],
+      "entities": [
+        "Sanae Takaichi",
+        "Satsuki Katayama",
+        "Japan",
+        "Bank of Japan"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "455078f49226",
       "published_at_utc": "2026-12-23T04:18:36Z",
@@ -3389,74 +3450,6 @@
         "Paris Public Prosecutor",
         "Les Echos",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "adc1d21a0c79",
-      "published_at_utc": "2026-12-21T05:52:57Z",
-      "published_at_bjt": "2026-12-21 13:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "FT：Nscale为Anthropic建的西弗吉尼亚数据中心12月初局部坍塌，$450亿算力协议融资与交付再承压",
-      "title_en": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-      "translated": true,
-      "summary_zh": "FT周一报道，NVDA支持的Nscale为Anthropic在西弗吉尼亚州建设的数据中心12月初发生局部结构坍塌，一栋建筑的钢结构框架在大风中倒塌，损毁一台移动起重机和至少两辆叉车，现场当时无人，Nscale已展开调查。该Monarch Compute Campus是双方$450亿AI算力协议的核心项目，Nscale此前已因全额项目融资未落实暂停施工、预计2027年一季度复工，Anthropic要求其在2月前落实融资，否则可终止合同，坍塌使Anthropic算力交付与Nscale融资前景进一步承压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
-      "tickers": [
-        "NVDA",
-        "ANT"
-      ],
-      "entities": [
-        "Nscale",
-        "Anthropic",
-        "Financial Times",
-        "Nvidia",
-        "Monarch Compute Campus",
-        "West Virginia",
-        "Reuters"
-      ],
-      "also_reported_by": [
-        "Reuters / FT"
-      ]
-    },
-    {
-      "id": "a245a7eee9fa",
-      "published_at_utc": "2026-12-21T05:41:32Z",
-      "published_at_bjt": "2026-12-21 13:41",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "新加坡称已找到对Megaspeed进一步行动的法律依据，财政部任命法定调查员彻查四家公司",
-      "title_en": "Singapore has legal basis for action against Megaspeed, minister says",
-      "translated": true,
-      "summary_zh": "新加坡高级部长K. Shanmugam周一表示，总检察署过去两周经法律分析已找到对Megaspeed采取进一步行动的依据，相关公告可能在数日内发布；财政部同时任命Nicky Tan Ng Kuang为具法定权力的调查员，调查Megaspeed及Monster Investment、Aurica、Luxuriate Your Life三家公司。Megaspeed此前已被美国列入黑名单，路透此前披露其录得133亿美元受美国对华出口管制的NVDA AI芯片合同，新加坡执法升级将进一步收紧经第三国转运先进AI芯片的渠道。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/litigation/singapore-has-legal-basis-action-against-megaspeed-minister-says-2026-12-21/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Megaspeed",
-        "Nvidia",
-        "K. Shanmugam",
-        "Singapore Attorney-General's Chambers",
-        "Singapore Ministry of Finance",
-        "Nicky Tan Ng Kuang",
-        "Monster Investment",
-        "Aurica",
-        "Luxuriate Your Life",
-        "China"
       ],
       "also_reported_by": []
     }
