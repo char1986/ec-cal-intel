@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T06:35:06Z",
-  "updated_at_bjt": "2026-12-23 14:35",
-  "total_items": 51,
+  "updated_at_utc": "2026-12-23T07:35:06Z",
+  "updated_at_bjt": "2026-12-23 15:35",
+  "total_items": 48,
   "buckets": {
-    "wire_muse_1": "ok:9/9",
-    "wire_gemini_2": "ok:19/19",
-    "wire_muse_2": "ok:23/23"
+    "wire_gemini_2": "ok:18/18",
+    "wire_muse_2": "ok:21/21",
+    "wire_muse_1": "ok:9/9"
   },
   "items": [
     {
@@ -1244,58 +1244,6 @@
       "agent_id": "muse_1"
     },
     {
-      "published_at_utc": "2026-12-22T07:00:00Z",
-      "published_at_bjt": "2026-12-22 15:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "ASML称仍计划2027年将DUV浸没式光刻机产能提高30%，警告Match Act或削弱其在华维保能力",
-      "title_en": "ASML to continue expansion plans despite US 'Match Act'",
-      "summary_zh": "ASML周二表示，尽管美国国会通过可能减少其在华设备销售的Match Act，公司仍计划在2027年将DUV浸没式光刻工具产能提高30%，并继续研究2028年进一步扩产；公司称投票本身不会立即改变其运营，正评估法案对客户的影响。ASML同时警告，该法案可能削弱其履行在华维保义务的能力、危及知识产权与专业技术，并加速替代方案开发、进一步扰动全球半导体供应链。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "ASML",
-        "US Congress",
-        "Match Act",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T06:58:00Z",
-      "published_at_bjt": "2026-12-22 14:58",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Intel获字节跳动、阿里、腾讯逾200万颗Crescent Island AI芯片采购承诺，价值160亿至220亿美元",
-      "title_en": "Intel wins major China AI chip commitments as Nvidia falters",
-      "summary_zh": "据三名知情人士透露，字节跳动、阿里巴巴和腾讯等中国客户已承诺采购逾200万颗Intel Crescent Island AI芯片，按每颗8,000至11,000美元定价价值约160亿至220亿美元，但尚未下达正式订单；Intel正将其定位为NVDA RTX Pro 5500的替代品，后者对华发货已因出口管制审查暂停。Intel称可年供逾50万颗、目标年产100万颗，量产预计2027年二季度启动，这一突破有望重塑约500亿美元规模的中国AI芯片市场格局，但同样面临美国收紧管制的风险。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-      "tickers": [
-        "INTC",
-        "NVDA",
-        "BABA"
-      ],
-      "entities": [
-        "Intel",
-        "Nvidia",
-        "ByteDance",
-        "Alibaba",
-        "Tencent",
-        "Crescent Island"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-22T06:32:51Z",
       "published_at_bjt": "2026-12-22 14:32",
       "track": "ai_compute",
@@ -1321,37 +1269,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-22T06:32:00Z",
-      "published_at_bjt": "2026-12-22 14:32",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "路透独家：趁英伟达受困，英特尔斩获字节、阿里、腾讯超200万颗AI芯片采购承诺，金额达160至220亿美元",
-      "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-      "summary_zh": "据路透社周二独家报道，受英伟达暂停对华发运RTX Pro 5500影响，字节跳动、阿里巴巴和腾讯已承诺合计采购逾200万颗英特尔新型Crescent Island（GPU D系列）AI芯片，单价8000至11000美元（低于英伟达约11400美元定价），潜在总价值高达160亿至220亿美元。英特尔称该芯片预计2027年二季度量产、年产能目标50万至100万颗，但此举亦可能令其CEO陈立武（Lip-Bu Tan）及美国政府持股9.9%的英特尔面临新一轮华盛顿出口管制审查风险。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-      "tickers": [
-        "INTC",
-        "NVDA",
-        "BABA",
-        "0700.HK"
-      ],
-      "entities": [
-        "Intel",
-        "Lip-Bu Tan",
-        "Nvidia",
-        "ByteDance",
-        "Alibaba",
-        "Tencent",
-        "Crescent Island",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
