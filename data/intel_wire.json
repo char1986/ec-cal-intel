@@ -1,24 +1,77 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T14:05:40Z",
-  "updated_at_bjt": "2026-12-23 22:05",
+  "updated_at_utc": "2026-12-23T15:05:40Z",
+  "updated_at_bjt": "2026-12-23 23:05",
   "window_hours": 48,
-  "total_items": 119,
+  "total_items": 123,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:48(drop:0)",
+    "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
+    "dcd_rss": "ok:20",
     "cnbc_markets": "ok:3",
-    "ecb_press": "ok:0",
+    "cnbc_tech": "ok:21",
     "nextgov_all": "ok:6",
-    "cnbc_tech": "ok:22",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:20,new:1,fail:0",
-    "mix": "agent:76,official_rss:43"
+    "mix": "agent:80,official_rss:43"
   },
   "items": [
+    {
+      "id": "7bb94c4c8cc8",
+      "published_at_utc": "2026-12-23T14:49:44Z",
+      "published_at_bjt": "2026-12-23 22:49",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "沃达丰利用物理 AI 在希腊雅典进行 4G 和 5G 天线试验",
+      "title_en": "Vodafone leverages physical AI for 4G and 5G antenna trials in Athens, Greece",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Network seeks to automate its antennas",
+      "url": "https://www.datacenterdynamics.com/en/news/vodafone-leverages-physical-ai-for-4g-and-5g-antenna-trials-in-athens-greece/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "30fdccd68383",
+      "published_at_utc": "2026-12-23T14:35:00Z",
+      "published_at_bjt": "2026-12-23 22:35",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股周三平开消化PCE数据：道指微涨0.12%、标普与纳指小幅低开，AI担忧延续",
+      "title_en": "Wall St opens subdued after inflation data; AI worries linger",
+      "translated": true,
+      "summary_zh": "据路透社报道，美国11月PCE通胀公布后美股周三开盘波澜不惊，道琼斯工业平均指数微涨58.9点（+0.12%）报49,840.13点，标普500指数微跌1.1点（-0.02%）报7,316.93点，纳斯达克综合指数跌24.2点（-0.10%）报24,721.83点。由于核心通胀仍显黏性，交易员略微加码押注美联储2027年1月与3月继续加息，AI板块芯片出口管制阴霾亦持续压制年底反弹情绪。",
+      "summary_en": "",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/wall-st-opens-subdued-after-inflation-data-ai-worries-linger",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA"
+      ],
+      "entities": [
+        "Dow Jones",
+        "S&P 500",
+        "Nasdaq",
+        "Federal Reserve",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "b3712c49cbcb",
       "published_at_utc": "2026-12-23T14:01:37Z",
@@ -38,6 +91,94 @@
       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "c8b96dff5f16",
+      "published_at_utc": "2026-12-23T14:00:00Z",
+      "published_at_bjt": "2026-12-23 22:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "俄罗斯2026年油气收入料降6%至2020年以来最低，产量降3%至17年低点",
+      "title_en": "Russia's oil and gas revenue seen at six-year low despite price surge",
+      "translated": true,
+      "summary_zh": "Reuters周三测算，俄罗斯2026年油气收入料降6%至7.94万亿卢布（约960亿美元），为2020年以来最低且较财政部最初预算8.918万亿卢布低11%，尽管伊朗战争推高全球油价，燃料生产商税收返还大增与炼厂遇袭后产量下滑抵消了涨价收益；其中燃料阻尼机制补贴料翻倍至创纪录的2.24万亿卢布（约272.2亿美元），原油产量料降3%至4.94亿吨的17年低点。油气约占俄罗斯国家收入五分之一、军费开支达GDP的8%，12月油气收入虽料同比大涨63%至7300亿卢布，全年收入仍显示莫斯科难以把高油价转化为战争融资。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/russias-oil-gas-revenue-seen-six-year-low-despite-price-surge-2026-12-23/",
+      "tickers": [],
+      "entities": [
+        "Russia",
+        "Russian Finance Ministry",
+        "Ukraine",
+        "Iran"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "5b8e7b08705f",
+      "published_at_utc": "2026-12-23T13:45:00Z",
+      "published_at_bjt": "2026-12-23 21:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters / BEA",
+      "tier": 100,
+      "title_zh": "美国11月核心PCE同比升至3.4%、总体放缓至3.8%符合预期，巩固美联储1月加息押注",
+      "title_en": "Monthly US inflation slows as expected in November",
+      "translated": true,
+      "summary_zh": "美国商务部经济分析局（BEA）周三公布，受能源价格6月以来首次月度回落带动，美国11月PCE物价指数环比仅涨0.1%（前值0.3%）、同比升3.8%（前值3.9%）；但核心PCE环比涨0.2%、同比加速至3.4%（前值3.3%），个人消费支出环比超预期增0.4%（前值下修至0.2%）。核心通胀黏性令市场巩固美联储从当前4.00%—4.25%区间继续加息的预期，报告公布前1月26—27日加息25bp概率已达82.7%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+      "tickers": [
+        "DXY",
+        "TLT",
+        "SPY",
+        "QQQ",
+        "GLD"
+      ],
+      "entities": [
+        "Bureau of Economic Analysis",
+        "Federal Reserve",
+        "CME FedWatch",
+        "FHN Financial",
+        "Reuters"
+      ],
+      "also_reported_by": [
+        "Reuters"
+      ]
+    },
+    {
+      "id": "be6dc24a445b",
+      "published_at_utc": "2026-12-23T13:35:00Z",
+      "published_at_bjt": "2026-12-23 21:35",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国11月核心资本品订单意外降1.5%，远逊预期增长0.7%，AI驱动的设备投资动能或放缓",
+      "title_en": "US core capital goods unexpectedly fall in November",
+      "translated": true,
+      "summary_zh": "美国商务部周三公布，11月不含飞机的非国防资本品订单意外降1.5%，远逊Reuters调查预期的增长0.7%，10月增幅下修至1.1%，核心资本品出货量持平（10月升0.5%），计算机及相关产品订单降2.7%、机械订单降2.0%、电气设备订单降0.3%，耐用品订单整体降1.6%。企业设备支出此前在AI激进投资推动下连续三个季度录得两位数增长，但AI投资融资疑问与社区反对数据中心建设上升，11月订单骤降显示四季度设备支出动能可能放缓。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-core-capital-goods-unexpectedly-fall-november-2026-12-23/",
+      "tickers": [
+        "BA"
+      ],
+      "entities": [
+        "US Census Bureau",
+        "Boeing",
+        "AI data centers"
+      ],
       "also_reported_by": []
     },
     {
@@ -2614,6 +2755,29 @@
       "also_reported_by": []
     },
     {
+      "id": "d53df483b6ff",
+      "published_at_utc": "2026-12-22T00:32:05Z",
+      "published_at_bjt": "2026-12-22 08:32",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "亚马逊与 Instinct 达成 AI 购物协议，结束对外部代理商的禁令",
+      "title_en": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "tickers": [
+        "AMZN"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "fec72e380c96",
       "published_at_utc": "2026-12-21T23:33:00Z",
       "published_at_bjt": "2026-12-22 07:33",
@@ -3317,52 +3481,6 @@
         "SPCX"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "d53df483b6ff",
-      "published_at_utc": "2026-12-21T14:49:34Z",
-      "published_at_bjt": "2026-12-21 22:49",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "亚马逊与 Instinct 达成 AI 购物协议，结束对外部代理商的禁令",
-      "title_en": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "tickers": [
-        "AMZN"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "5cc12daa97a5",
-      "published_at_utc": "2026-12-21T14:37:49Z",
-      "published_at_bjt": "2026-12-21 22:37",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "OpenAI 推出 Voyager，为精选公司带来先进的模型和功能",
-      "title_en": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
-      "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-      "tickers": [],
-      "entities": [
-        "OpenAI"
-      ],
       "also_reported_by": []
     }
   ]
