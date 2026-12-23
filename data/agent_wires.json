@@ -1,14 +1,40 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T00:05:06Z",
-  "updated_at_bjt": "2026-12-23 08:05",
-  "total_items": 48,
+  "updated_at_utc": "2026-12-23T00:35:06Z",
+  "updated_at_bjt": "2026-12-23 08:35",
+  "total_items": 49,
   "buckets": {
+    "wire_muse_1": "ok:7/7",
     "wire_muse_2": "ok:22/22",
-    "wire_gemini_2": "ok:20/20",
-    "wire_muse_1": "ok:6/6"
+    "wire_gemini_2": "ok:20/20"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-22T23:36:44Z",
+      "published_at_bjt": "2026-12-23 07:36",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "特朗普未承诺签署AI芯片出口管制法案，称法案或重创美国芯片股",
+      "title_en": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+      "summary_zh": "特朗普周二被问及是否签署已获众议院331比0通过、参议院一致批准的AI芯片出口管制法案时仅称“再看看”，并表示自己刚收到法案、正在审阅；他同日对《华尔街日报》称法案若成法可能使美国芯片股“大幅下跌”、损害本国芯片业。法案将禁止向中国出售最先进AI芯片、要求企业追踪芯片防走私，并迫使荷兰、日本等盟友收紧对华芯片设备销售，否则面临美国单边限制，当日NVDA跌4.6%、AMD跌5.8%、AVGO跌2.7%、SOX跌4.6%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Export Controls Modernization Act",
+        "ASML"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-22T23:04:00Z",
       "published_at_bjt": "2026-12-23 07:04",
@@ -818,6 +844,28 @@
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "importance": 3,
+      "source": "ASML",
+      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
+      "title_en": "ASML Statement on MATCH Act",
+      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
+      "summary_en": "",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "MATCH Act"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-22T07:00:00Z",
+      "published_at_bjt": "2026-12-22 15:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
       "source": "Reuters",
       "title_zh": "ASML称仍计划2027年将DUV浸没式光刻机产能提高30%，警告Match Act或削弱其在华维保能力",
       "title_en": "ASML to continue expansion plans despite US 'Match Act'",
@@ -835,28 +883,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T07:00:00Z",
-      "published_at_bjt": "2026-12-22 15:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "ASML",
-      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
-      "title_en": "ASML Statement on MATCH Act",
-      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
-      "summary_en": "",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "ASML",
-        "MATCH Act"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-22T06:58:00Z",
