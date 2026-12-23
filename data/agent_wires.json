@@ -1,14 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T08:05:07Z",
-  "updated_at_bjt": "2026-12-23 16:05",
-  "total_items": 46,
+  "updated_at_utc": "2026-12-23T08:50:08Z",
+  "updated_at_bjt": "2026-12-23 16:50",
+  "total_items": 45,
   "buckets": {
+    "wire_gemini_2": "ok:17/17",
     "wire_muse_1": "ok:7/7",
-    "wire_gemini_2": "ok:18/18",
     "wire_muse_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-23T08:23:00Z",
+      "published_at_bjt": "2026-12-23 16:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧股周三开盘走高：STOXX 600涨0.57%，银行与国防股领涨、科技股反弹0.5%",
+      "title_en": "European shares rise on strength in banks, defence stocks",
+      "summary_zh": "据路透社周三报道，欧洲泛欧STOXX 600指数截至08:12 GMT上涨0.57%报654.22点，欧洲银行板块涨1.2%（法巴、法兴、德银及德国商业银行均涨逾1%），国防航空板块涨0.7%（赛峰涨1.2%）。受特朗普称暂无对伊军事计划及美国原油库存增加打压，油价有望终结五连涨，带动汉莎航空与法航各涨1%、旅游休闲板块涨0.9%，此前因美芯片出口法案重挫的欧洲科技板块亦反弹0.5%。",
+      "summary_en": "",
+      "url": "https://whtc.com/2026/12/23/european-shares-rise-on-strength-in-banks-defence-stocks/",
+      "tickers": [
+        "VGK",
+        "DB",
+        "BNP.PA",
+        "SAF.PA",
+        "LHA.DE"
+      ],
+      "entities": [
+        "STOXX 600",
+        "BNP Paribas",
+        "Deutsche Bank",
+        "Safran",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-23T06:04:00Z",
       "published_at_bjt": "2026-12-23 14:04",
@@ -1143,32 +1172,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-22T08:40:00Z",
-      "published_at_bjt": "2026-12-22 16:40",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "路透独家：WhatsApp因封禁竞争对手AI智能体遭印度反垄断机构审查",
-      "title_en": "Exclusive-WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "summary_zh": "据路透社周二新德里独家报道，印度竞争委员会（CCI）正审查针对Meta滥用市场支配地位的指控，投诉称Meta于12月14日在WhatsApp封禁Instinct等竞争对手通用AI智能体，两天后便在拥有超5亿用户的印度市场推出自有AI智能体Muse。此前欧盟、巴西及英国已就同一政策对Meta发起反垄断审查（英国上周已下令Meta在调查期间放行对手智能体），凸显全球监管机构正围绕AI智能体入口展开密集反垄断执法。",
-      "summary_en": "",
-      "url": "https://ca.investing.com/news/stock-market-news/exclusivewhatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-5025275",
-      "tickers": [
-        "META"
-      ],
-      "entities": [
-        "Meta Platforms",
-        "WhatsApp",
-        "Competition Commission of India",
-        "Muse",
-        "Instinct",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-22T08:21:00Z",
       "published_at_bjt": "2026-12-22 16:21",
       "track": "policy_regulation",
@@ -1197,29 +1200,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T08:10:00Z",
-      "published_at_bjt": "2026-12-22 16:10",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "官方数据显示英国第三季度GDP增速下修至0.6%",
-      "title_en": "UK economic growth in Q3 revised down to 0.6%, official data shows",
-      "summary_zh": "据路透社周二伦敦报道，英国国家统计局公布的数据显示，英国今年第三季度（7月至9月）经济增速下修至0.6%。增速小幅下修凸显高利率及外部不确定性对英国经济复苏形成制约，市场继续评估英国央行后续政策路径。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/22/uk-economic-growth-in-q3-revised-down-to-0-6-official-data-shows/",
-      "tickers": [
-        "EWU"
-      ],
-      "entities": [
-        "UK ONS",
-        "Bank of England",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
