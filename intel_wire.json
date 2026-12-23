@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T22:35:43Z",
-  "updated_at_bjt": "2026-12-24 06:35",
+  "updated_at_utc": "2026-12-23T23:50:40Z",
+  "updated_at_bjt": "2026-12-24 07:50",
   "window_hours": 48,
-  "total_items": 122,
+  "total_items": 119,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:51(drop:0)",
-    "nextgov_all": "ok:6",
+    "agent_wires": "ok:agent:31(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
+    "nextgov_all": "ok:5",
     "dcd_rss": "ok:20",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:3",
-    "cnbc_tech": "ok:26",
+    "cnbc_tech": "ok:24",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:24,new:0,fail:0",
-    "mix": "agent:79,official_rss:43"
+    "translation": "cached:22,new:0,fail:0",
+    "mix": "agent:78,official_rss:41"
   },
   "items": [
     {
@@ -641,7 +641,7 @@
       "also_reported_by": []
     },
     {
-      "id": "5b8e7b08705f",
+      "id": "a5a243ffa5fb",
       "published_at_utc": "2026-12-23T13:45:00Z",
       "published_at_bjt": "2026-12-23 21:45",
       "track": "macro_cb",
@@ -671,7 +671,9 @@
         "FHN Financial",
         "Reuters"
       ],
-      "also_reported_by": []
+      "also_reported_by": [
+        "Reuters"
+      ]
     },
     {
       "id": "be6dc24a445b",
@@ -1428,7 +1430,7 @@
       "also_reported_by": []
     },
     {
-      "id": "a0804f929ad2",
+      "id": "ab7f40883fd4",
       "published_at_utc": "2026-12-23T01:57:00Z",
       "published_at_bjt": "2026-12-23 09:57",
       "track": "energy_geo",
@@ -1498,7 +1500,7 @@
       "also_reported_by": []
     },
     {
-      "id": "ca3734ddc456",
+      "id": "cc33a775c380",
       "published_at_utc": "2026-12-23T00:05:00Z",
       "published_at_bjt": "2026-12-23 08:05",
       "track": "macro_cb",
@@ -3361,80 +3363,6 @@
         "AMZN"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "fec72e380c96",
-      "published_at_utc": "2026-12-21T23:33:00Z",
-      "published_at_bjt": "2026-12-22 07:33",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Nextgov",
-      "tier": 60,
-      "title_zh": "国会通过 AI 芯片出口管制计划",
-      "title_en": "Congress passes AI chip export controls package",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The legislation gained momentum following allegations of chip smuggling to China and scrutiny of the Commerce Department’s export control oversight.",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "076ada66d2b8",
-      "published_at_utc": "2026-12-21T22:51:35Z",
-      "published_at_bjt": "2026-12-22 06:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "随着安全争论的加剧，Anthropic 和 OpenAI 宣布推出新型号",
-      "title_en": "Anthropic and OpenAI announce new models as safety debate intensifies",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "af0ebcd7b030",
-      "published_at_utc": "2026-12-21T22:37:07Z",
-      "published_at_bjt": "2026-12-22 06:37",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Apollo旗舰私募信贷基金四季度赎回申请降至13.3%，约2万亿美元私募信贷行业压力缓和",
-      "title_en": "Apollo private credit fund redemption requests ease in fourth quarter",
-      "translated": true,
-      "summary_zh": "监管文件显示，Apollo旗下Apollo Debt Solutions BDC四季度投资者申请赎回约13.3%的股份，低于上一季度的14.7%，基金将按惯例回购约7亿美元、相当于流通股份5%的份额。赎回压力缓和为约2万亿美元的私募信贷行业带来喘息，但评级机构预计2027年违约将上升，高杠杆借款人面临再融资压力与AI相关业务冲击，浮动利率贷款占比约96%的组合则有望受益于美联储12月加息后的收益率重置。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/transactional/apollo-private-credit-fund-redemption-requests-ease-fourth-quarter-2026-12-21/",
-      "tickers": [
-        "APO"
-      ],
-      "entities": [
-        "Apollo",
-        "Apollo Debt Solutions BDC",
-        "Federal Reserve"
-      ],
       "also_reported_by": []
     }
   ]
