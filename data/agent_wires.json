@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T16:35:07Z",
-  "updated_at_bjt": "2026-12-24 00:35",
+  "updated_at_utc": "2026-12-23T18:05:06Z",
+  "updated_at_bjt": "2026-12-24 02:05",
   "total_items": 49,
   "buckets": {
+    "wire_muse_1": "ok:9/9",
     "wire_muse_2": "ok:21/21",
-    "wire_gemini_2": "ok:19/19",
-    "wire_muse_1": "ok:9/9"
+    "wire_gemini_2": "ok:19/19"
   },
   "items": [
     {
@@ -48,6 +48,27 @@
       "track": "energy_geo",
       "track_label": "能源地缘",
       "importance": 3,
+      "source": "U.S. Energy Information Administration",
+      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
+      "title_en": "Weekly Petroleum Status Report",
+      "summary_zh": "美国能源信息署数据显示，截至12月18日当周美国商业原油库存增加82.8万桶至4.233亿桶，逆转Reuters调查预期的减少76.4万桶，俄克拉何马州库欣交割枢纽库存更增加120万桶。汽油库存增加90万桶至2.272亿桶、馏分油库存增加170万桶至1.15亿桶，数据公布后Brent原油期货跌3.24美元至每桶90.66美元、WTI跌3.22美元至81.12美元，库存意外累积叠加特朗普称暂无对伊朗军事行动计划，油价当日跌幅扩大。",
+      "summary_en": "",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "tickers": [],
+      "entities": [
+        "U.S. Energy Information Administration",
+        "Donald Trump",
+        "Iran"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-23T15:30:00Z",
+      "published_at_bjt": "2026-12-23 23:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
       "source": "Reuters",
       "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
       "title_en": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
@@ -59,28 +80,6 @@
         "Energy Information Administration",
         "Cushing",
         "Reuters poll"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T15:00:00Z",
-      "published_at_bjt": "2026-12-23 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国11月新屋销售骤降11.1%至56.2万套，创逾四年来最低",
-      "title_en": "US new home sales drop to more than four-year low in November",
-      "summary_zh": "美国商务部人口普查局周三公布，11月新单户住宅销售下降11.1%至经季节调整年率56.2万套，为2022年9月以来最低且远低于Reuters调查预期的65万套，同比降幅达25.8%，10月数据亦由70.1万套下修至63.2万套。11月新屋库存升至47.1万套、按当月销售速度需10.1个月才能消化（10月为8.9个月），新屋价格中位数同比升2.3%至41.18万美元，在美联储料于2027年初再次加息的背景下，经济学家预计美国房地产市场要到2028年才会复苏。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us/us-new-home-sales-drop-more-than-four-year-low-november-2026-12-23/",
-      "tickers": [],
-      "entities": [
-        "US Census Bureau",
-        "Federal Reserve",
-        "Freddie Mac",
-        "National Association of Home Builders"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
@@ -104,6 +103,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-23T15:00:00Z",
+      "published_at_bjt": "2026-12-23 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国11月新屋销售骤降11.1%至56.2万套，创逾四年来最低",
+      "title_en": "US new home sales drop to more than four-year low in November",
+      "summary_zh": "美国商务部人口普查局周三公布，11月新单户住宅销售下降11.1%至经季节调整年率56.2万套，为2022年9月以来最低且远低于Reuters调查预期的65万套，同比降幅达25.8%，10月数据亦由70.1万套下修至63.2万套。11月新屋库存升至47.1万套、按当月销售速度需10.1个月才能消化（10月为8.9个月），新屋价格中位数同比升2.3%至41.18万美元，在美联储料于2027年初再次加息的背景下，经济学家预计美国房地产市场要到2028年才会复苏。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/us-new-home-sales-drop-more-than-four-year-low-november-2026-12-23/",
+      "tickers": [],
+      "entities": [
+        "US Census Bureau",
+        "Federal Reserve",
+        "Freddie Mac",
+        "National Association of Home Builders"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-23T14:35:00Z",
@@ -213,6 +234,26 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 4,
+      "source": "U.S. Bureau of Economic Analysis",
+      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
+      "title_en": "Personal Income and Outlays, November 2026",
+      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
+      "summary_en": "",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "U.S. Bureau of Economic Analysis"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-23T13:30:00Z",
+      "published_at_bjt": "2026-12-23 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
       "source": "Reuters",
       "title_zh": "美国11月核心PCE同比升3.4%、环比升0.2%符合预期，交易员加码押注美联储1月与3月加息",
       "title_en": "Monthly US inflation slows as expected in November",
@@ -227,26 +268,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T13:30:00Z",
-      "published_at_bjt": "2026-12-23 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "U.S. Bureau of Economic Analysis",
-      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
-      "title_en": "Personal Income and Outlays, November 2026",
-      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
-      "summary_en": "",
-      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "U.S. Bureau of Economic Analysis"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-23T13:30:00Z",
@@ -1269,28 +1290,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T17:12:41Z",
-      "published_at_bjt": "2026-12-23 01:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "S&P将Nvidia评级下调至AA-，展望负面",
-      "title_en": "S&P downgrades Nvidia rating to 'AA-'",
-      "summary_zh": "S&P Global Ratings将Nvidia长期评级由AA下调一档至AA-并给予负面展望，理由是内部控制重大缺陷、高管监督不足及出口管制相关调查仍在进行。消息公布后NVDA股价当日跌幅扩大至约5%，评级虽仍属高等级投资级，但进一步下调风险已成为AI龙头新的信用与治理折价因素。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nvidia",
-        "S&P Global Ratings"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
