@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T06:35:42Z",
-  "updated_at_bjt": "2026-12-23 14:35",
+  "updated_at_utc": "2026-12-23T07:35:55Z",
+  "updated_at_bjt": "2026-12-23 15:35",
   "window_hours": 48,
-  "total_items": 126,
+  "total_items": 124,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:51(drop:0)",
-    "fed_press": "ok:0",
-    "nextgov_all": "ok:6",
-    "eia_energy": "ok:1",
-    "cnbc_markets": "ok:2",
+    "agent_wires": "ok:agent:48(drop:0)",
     "dcd_rss": "ok:20",
-    "cnbc_tech": "ok:22",
+    "fed_press": "ok:0",
+    "eia_energy": "ok:1",
+    "nextgov_all": "ok:6",
+    "cnbc_markets": "ok:2",
     "ecb_press": "ok:2",
+    "cnbc_tech": "ok:22",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:21,new:1,fail:0",
-    "mix": "agent:79,official_rss:47"
+    "translation": "cached:22,new:0,fail:0",
+    "mix": "agent:77,official_rss:47"
   },
   "items": [
     {
@@ -133,7 +133,7 @@
       "also_reported_by": []
     },
     {
-      "id": "6b2b2d96fe15",
+      "id": "67da333099b3",
       "published_at_utc": "2026-12-23T04:20:00Z",
       "published_at_bjt": "2026-12-23 12:20",
       "track": "macro_cb",
@@ -1669,7 +1669,7 @@
       "also_reported_by": []
     },
     {
-      "id": "7c9932c37312",
+      "id": "f5ee1914b00c",
       "published_at_utc": "2026-12-22T06:32:00Z",
       "published_at_bjt": "2026-12-22 14:32",
       "track": "ai_compute",
@@ -3453,61 +3453,6 @@
         "HSBC",
         "Bank of China (Hong Kong)",
         "Bloomberg"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "293156bcea10",
-      "published_at_utc": "2026-12-21T07:05:00Z",
-      "published_at_bjt": "2026-12-21 15:05",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "欧洲十大奢侈品股2026年市值蒸发3750亿美元，STOXX奢侈品指数创四年新低",
-      "title_en": "European luxury stocks shed $375 billion in bruising 2026",
-      "translated": true,
-      "summary_zh": "据路透社周一统计，受中国需求持续疲软及美国消费放缓迹象拖累，欧洲STOXX Luxury 10指数年内累计蒸发约3500亿欧元（3750亿美元）市值并跌至四年低点，其中LVMH股价年内跌约40%，爱马仕与开云集团亦遭重挫。伯恩斯坦分析师警告，当前美国消费者是奢侈品行业2026年的主要增长引擎，若美股科技股出现更深回调恐进一步拖累欧洲奢侈品盈利预期。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/european-luxury-stocks-shed-375-billion-in-bruising-2026-5097496",
-      "tickers": [],
-      "entities": [
-        "STOXX Luxury 10",
-        "LVMH",
-        "Hermes",
-        "Kering",
-        "Richemont",
-        "Bernstein",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "655c268f8e20",
-      "published_at_utc": "2026-12-21T06:38:00Z",
-      "published_at_bjt": "2026-12-21 14:38",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters / The Straits Times",
-      "tier": 80,
-      "title_zh": "法国检方称法国互助信贷Arkea银行遭黑客窃资初步估损2.2亿欧元，较此前翻倍",
-      "title_en": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
-      "translated": true,
-      "summary_zh": "据路透社援引巴黎检方消息，法国互助信贷Arkea银行（Credit Mutuel Arkea）此前遭遇的黑客攻击初步估损达2.2亿欧元，较该行11月公布的1亿欧元翻倍有余，且检方强调该数字并非最终损失。黑客涉嫌利用IT服务商漏洞于11月1日至3日转移资金并兑换为加密货币；目前已有9人接受正式调查（其中5人被审前羁押），事件凸显欧洲银行业供应链网络安全风险。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/europe/french-prosecutors-say-eu220-million-estimate-for-credit-mutuel-arkea-cyber-heist-not-final",
-      "tickers": [],
-      "entities": [
-        "Credit Mutuel Arkea",
-        "Paris Public Prosecutor",
-        "Les Echos",
-        "Reuters"
       ],
       "also_reported_by": []
     }
