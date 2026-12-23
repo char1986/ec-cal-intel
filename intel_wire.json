@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T03:35:45Z",
-  "updated_at_bjt": "2026-12-23 11:35",
+  "updated_at_utc": "2026-12-23T04:20:34Z",
+  "updated_at_bjt": "2026-12-23 12:20",
   "window_hours": 48,
-  "total_items": 124,
+  "total_items": 123,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:53(drop:0)",
+    "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "nextgov_all": "ok:6",
     "eia_energy": "ok:1",
     "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:21",
+    "cnbc_tech": "ok:20",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:78,official_rss:46"
+    "translation": "cached:21,new:0,fail:0",
+    "mix": "agent:78,official_rss:45"
   },
   "items": [
     {
@@ -441,7 +441,7 @@
       "also_reported_by": []
     },
     {
-      "id": "622d4a3b8f0e",
+      "id": "48e8a670accb",
       "published_at_utc": "2026-12-22T19:20:00Z",
       "published_at_bjt": "2026-12-23 03:20",
       "track": "ai_compute",
@@ -3427,29 +3427,6 @@
         "Core PCE",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9cd172363247",
-      "published_at_utc": "2026-12-21T03:38:01Z",
-      "published_at_bjt": "2026-12-21 11:38",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Nvidia的客户Megaspeed可能在新加坡面临进一步的法律行动",
-      "title_en": "Nvidia customer Megaspeed could face further action in Singapore",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "",
-      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
