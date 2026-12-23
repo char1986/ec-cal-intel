@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T21:05:43Z",
-  "updated_at_bjt": "2026-12-24 05:05",
+  "updated_at_utc": "2026-12-23T21:27:57Z",
+  "updated_at_bjt": "2026-12-24 05:27",
   "window_hours": 48,
-  "total_items": 125,
+  "total_items": 126,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:50(drop:0)",
@@ -12,13 +12,34 @@
     "eia_energy": "ok:0",
     "cnbc_markets": "ok:3",
     "nextgov_all": "ok:6",
-    "cnbc_tech": "ok:25",
+    "cnbc_tech": "ok:26",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:25,new:0,fail:0",
-    "mix": "agent:83,official_rss:42"
+    "translation": "cached:24,new:1,fail:0",
+    "mix": "agent:83,official_rss:43"
   },
   "items": [
+    {
+      "id": "39f4582f28e1",
+      "published_at_utc": "2026-12-23T21:27:38Z",
+      "published_at_bjt": "2026-12-24 05:27",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "特朗普考虑 AI 芯片出口法案，中美将贸易休战期延长六个月",
+      "title_en": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "af9367e8f03c",
       "published_at_utc": "2026-12-23T20:19:58Z",
