@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T07:35:06Z",
-  "updated_at_bjt": "2026-12-23 15:35",
-  "total_items": 48,
+  "updated_at_utc": "2026-12-23T08:05:07Z",
+  "updated_at_bjt": "2026-12-23 16:05",
+  "total_items": 46,
   "buckets": {
+    "wire_muse_1": "ok:7/7",
     "wire_gemini_2": "ok:18/18",
-    "wire_muse_2": "ok:21/21",
-    "wire_muse_1": "ok:9/9"
+    "wire_muse_2": "ok:21/21"
   },
   "items": [
     {
@@ -1220,55 +1220,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T07:00:00Z",
-      "published_at_bjt": "2026-12-22 15:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "ASML",
-      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
-      "title_en": "ASML Statement on MATCH Act",
-      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
-      "summary_en": "",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "ASML",
-        "MATCH Act"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-22T06:32:51Z",
-      "published_at_bjt": "2026-12-22 14:32",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "Intel 获中国客户逾200万颗 AI 芯片采购承诺，潜在价值逾200亿美元",
-      "title_en": "Intel wins major China AI chip commitments as Nvidia falters",
-      "summary_zh": "字节跳动、阿里巴巴和腾讯等中国客户已承诺采购逾200万颗 Intel Crescent Island AI 芯片，按每颗8000至11000美元报价计算潜在价值160亿至220亿美元，但尚未下达正式订单。Intel 称年供应能力逾50万颗、目标年产100万颗，量产预计2027年二季度开始，此举在 NVDA 对华 RTX Pro 5500 发货暂停之际直接冲击中国 AI 芯片竞争格局。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-      "tickers": [
-        "INTC",
-        "NVDA"
-      ],
-      "entities": [
-        "Intel",
-        "Nvidia",
-        "ByteDance",
-        "Alibaba",
-        "Tencent",
-        "Crescent Island"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
