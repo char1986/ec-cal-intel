@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T01:35:40Z",
-  "updated_at_bjt": "2026-12-23 09:35",
+  "updated_at_utc": "2026-12-23T01:37:18Z",
+  "updated_at_bjt": "2026-12-23 09:37",
   "window_hours": 48,
   "total_items": 122,
   "source_health": {
@@ -10,12 +10,12 @@
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:21",
+    "cnbc_markets": "ok:1",
     "nextgov_all": "ok:6",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:20,new:0,fail:0",
+    "translation": "cached:21,new:0,fail:0",
     "mix": "agent:76,official_rss:46"
   },
   "items": [
@@ -2735,6 +2735,29 @@
       "also_reported_by": []
     },
     {
+      "id": "46f876ec38f0",
+      "published_at_utc": "2026-12-21T12:26:24Z",
+      "published_at_bjt": "2026-12-21 20:26",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "在特工创建 AI“女儿”并组织婚礼后，OpenAI 关闭了实验模型",
+      "title_en": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "tickers": [],
+      "entities": [
+        "OpenAI"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "8389e0722cdf",
       "published_at_utc": "2026-12-21T12:21:00Z",
       "published_at_bjt": "2026-12-21 20:21",
@@ -3360,29 +3383,6 @@
         "NVDA"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "46f876ec38f0",
-      "published_at_utc": "2026-12-21T01:35:58Z",
-      "published_at_bjt": "2026-12-21 09:35",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "在特工创建 AI“女儿”并组织婚礼后，OpenAI 关闭了实验模型",
-      "title_en": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "tickers": [],
-      "entities": [
-        "OpenAI"
-      ],
       "also_reported_by": []
     }
   ]
