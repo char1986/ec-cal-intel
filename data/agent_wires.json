@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T09:35:06Z",
-  "updated_at_bjt": "2026-12-23 17:35",
-  "total_items": 45,
+  "updated_at_utc": "2026-12-23T10:20:06Z",
+  "updated_at_bjt": "2026-12-23 18:20",
+  "total_items": 44,
   "buckets": {
+    "wire_gemini_2": "ok:16/16",
     "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:20/20",
-    "wire_gemini_2": "ok:17/17"
+    "wire_muse_2": "ok:20/20"
   },
   "items": [
     {
@@ -35,6 +35,65 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T08:41:00Z",
+      "published_at_bjt": "2026-12-23 16:41",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Bloomberg / The Business Times",
+      "title_zh": "日本首相高市早苗公布创纪录151.7万亿日元2027财年预算，新发国债控制在39.5万亿日元",
+      "title_en": "Takaichi unveils record Japan Budget, keeps borrowing in check",
+      "summary_zh": "据彭博社周三东京报道，日本首相高市早苗宣布明年4月开始的2027财年初始预算将达创纪录的151.7万亿日元（约合9280亿美元，较本财年122.3万亿日元大幅攀升），但通过整合补充预算、削减补贴及引入逾12万亿日元非税收入，新发国债规模将控制在39.5万亿日元、预计税收达创纪录的近100万亿日元。内阁预计于周五正式批准该预算及五年增长投资计划，消息后日本国债期货小幅走低、短端收益率上行。",
+      "summary_en": "",
+      "url": "https://www.businesstimes.com.sg/international/takaichi-unveils-record-japan-budget-keeps-borrowing-check",
+      "tickers": [
+        "USDJPY=X",
+        "EWJ",
+        "JGB"
+      ],
+      "entities": [
+        "Sanae Takaichi",
+        "Satsuki Katayama",
+        "Bank of Japan",
+        "Bloomberg"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T08:40:00Z",
+      "published_at_bjt": "2026-12-23 16:40",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "路透独家：中国权衡扩大稀土出口管制甚至全面禁止，反制美国国会芯片法案",
+      "title_en": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "summary_zh": "据路透社周三独家报道，知情人士称北京正考虑就美国国会通过的全面芯片出口管制法案（MATCH法案）采取报复，包括扩大稀土出口限制乃至实施全面禁令，并评估将管制延伸至含中国稀土的外国制造半导体设备（2025年10月曾宣布含值低至0.1%即须审批，现暂缓至1月10日到期）。IEA数据显示2024年中国占全球磁材精炼稀土产量91%、高性能烧结永磁体94%，一旦实施将直接冲击ASML及全球芯片供应链。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+      "tickers": [
+        "ASML",
+        "MP",
+        "LYC.AX",
+        "NVDA",
+        "AMD",
+        "INTC",
+        "AMAT",
+        "LRCX",
+        "KLAC"
+      ],
+      "entities": [
+        "ASML",
+        "IEA",
+        "Rob Jetten",
+        "DGA Group",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-23T08:39:43Z",
@@ -1076,42 +1135,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-22T10:12:00Z",
-      "published_at_bjt": "2026-12-22 18:12",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "芯片出口管制法案重燃AI焦虑，纳指期货盘前跌1%、英伟达AMD重挫逾4%",
-      "title_en": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
-      "summary_zh": "据路透社周二美股盘前报道，受众议院全票通过出口管制法案冲击，纳斯达克100期货跌1%（-280.25点）、标普500期货跌0.28%（-20.75点），道指期货逆势涨0.17%；半导体股全线跳水，AMD盘前跌4.7%、英伟达跌4.3%、SOXX跌3.9%、博通与美光均跌3.5%、英特尔跌3.2%。与此同时，美国参议院银行委员会拟要求更多英伟达高管作证并听取财长Scott Bessent意见，而微软、苹果盘前均涨0.7%、Meta涨0.4%，市场静待本周PCE通胀数据。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MU",
-        "INTC",
-        "SOXX",
-        "MSFT",
-        "AAPL",
-        "META"
-      ],
-      "entities": [
-        "US Senate Banking Committee",
-        "Scott Bessent",
-        "Nvidia",
-        "AMD",
-        "Broadcom",
-        "Micron",
-        "Intel",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-22T09:13:00Z",
       "published_at_bjt": "2026-12-22 17:13",
       "track": "policy_regulation",
@@ -1137,61 +1160,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T09:07:00Z",
-      "published_at_bjt": "2026-12-22 17:07",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters / The Business Times",
-      "title_zh": "ASML回应美国新芯片法案：2027年DUV浸没式光刻机扩产30%计划不变，荷兰与欧盟表示反对",
-      "title_en": "ASML to continue expansion plans despite new US Bill on China sales",
-      "summary_zh": "据路透社周二阿姆斯特丹报道，光刻机巨头ASML表示尽管美国国会通过Match Act可能限制其对华销售及维保设备，公司仍坚持2027年将核心DUV浸没式光刻机产能提升30%的计划（目前评估2028年继续扩产）。ASML约20%营收来自中国（分析师估计其中约半数或受影响），荷兰政府及欧盟委员会周二双双批评美方立法损害主权且考虑不周，ASML警告此举或加剧全球供应链短缺并加速中国本土替代。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/international/asml-continue-expansion-plans-despite-new-us-bill-china-sales",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "ASML",
-        "Dutch Government",
-        "European Commission",
-        "Match Act",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T09:01:00Z",
-      "published_at_bjt": "2026-12-22 17:01",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "路透汇总华尔街预期：2027年美联储至少再加息2次，1月加息概率达85%",
-      "title_en": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-      "summary_zh": "据路透社周二汇总华尔街主要投行展望，继美联储主席Kevin Warsh在12月会议加息25个基点并强调通胀仍“过高”后，CME FedWatch显示交易员预计2027年1月再加息概率达85%。其中摩根士丹利与富国银行投资研究所预计全年加息75个基点（3次）至4.75%-5.00%，摩根大通、美银、德银、野村、瑞银及巴克莱预计1月和3月各加息25个基点至4.50%-4.75%，高盛与花旗则预计先加后降。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5099741",
-      "tickers": [
-        "TLT",
-        "SHY",
-        "SPY"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "Kevin Warsh",
-        "Morgan Stanley",
-        "JPMorgan",
-        "Bank of America",
-        "Goldman Sachs",
-        "Citigroup",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
