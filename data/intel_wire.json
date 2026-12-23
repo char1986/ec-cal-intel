@@ -1,24 +1,55 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T02:05:41Z",
-  "updated_at_bjt": "2026-12-23 10:05",
+  "updated_at_utc": "2026-12-23T03:05:41Z",
+  "updated_at_bjt": "2026-12-23 11:05",
   "window_hours": 48,
   "total_items": 122,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:53(drop:0)",
+    "agent_wires": "ok:agent:52(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:6",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:1",
-    "cnbc_tech": "ok:21",
-    "ecb_press": "ok:2",
     "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:6",
+    "cnbc_tech": "ok:21",
+    "eia_energy": "ok:1",
+    "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
     "mix": "agent:76,official_rss:46"
   },
   "items": [
+    {
+      "id": "ab7f40883fd4",
+      "published_at_utc": "2026-12-23T01:55:00Z",
+      "published_at_bjt": "2026-12-23 09:55",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普称无攻击伊朗计划，布伦特原油回落0.5%至93.42美元，WTI跌0.2%至84.17美元",
+      "title_en": "Oil prices fall slightly after Trump says no Iran attack plan",
+      "translated": true,
+      "summary_zh": "Reuters周三报道，特朗普周二与以色列总理Gadi Eisenkot会面时表示没有对伊朗采取新行动的计划，称美国在冲突初期摧毁伊朗防御后处于强势地位；截至01:50 GMT，布伦特原油期货跌48美分、跌0.5%至每桶93.42美元，WTI原油期货跌17美分、跌0.2%至84.17美元。此前一天胡塞武装称袭击沙特能源设施、伊朗革命卫队称霍尔木兹海峡4艘油轮被爆炸物击中，推动油价大涨逾3%至近三周高位，特朗普的表态令供应中断风险溢价小幅回吐，但Reuters调查预计美国原油库存上周减少约80万桶，EIA将于周三15:30 GMT公布周度库存报告。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Gadi Eisenkot",
+        "Iran",
+        "Houthis",
+        "Saudi Aramco",
+        "Strait of Hormuz",
+        "Brent crude",
+        "WTI crude",
+        "EIA"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "b5f7aa698c16",
       "published_at_utc": "2026-12-23T00:34:00Z",
@@ -3353,36 +3384,6 @@
         "NVDA"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "37ee997fd01b",
-      "published_at_utc": "2026-12-21T02:30:00Z",
-      "published_at_bjt": "2026-12-21 10:30",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "The Business Times",
-      "tier": 40,
-      "title_zh": "新加坡依《公司法》委任资深清盘人Nicky Tan彻查Megaspeed及另外三家涉芯企业",
-      "title_en": "Veteran liquidator Nicky Tan appointed inspector to lead investigation into Megaspeed, three other companies",
-      "translated": true,
-      "summary_zh": "据新加坡《商业时报》周一报道，新加坡当局已根据《公司法》正式委任资深清盘人Nicky Tan担任审查员，就涉嫌参与非法转移先进半导体一事对Megaspeed及另外三家相关公司展开全面调查。此举标志着英伟达AI芯片流向争议的跨国执法调查实质升级，后续或进一步影响东南亚数据中心采购与美国出口许可审批节奏。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/singapore/veteran-liquidator-nicky-tan-appointed-inspector-lead-investigation-megaspeed-three-other-companies",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "AVGO"
-      ],
-      "entities": [
-        "Nicky Tan",
-        "Megaspeed International",
-        "Singapore",
-        "Nvidia"
-      ],
       "also_reported_by": []
     }
   ]
