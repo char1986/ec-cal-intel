@@ -1,14 +1,67 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T05:05:07Z",
-  "updated_at_bjt": "2026-12-23 13:05",
-  "total_items": 52,
+  "updated_at_utc": "2026-12-23T06:05:10Z",
+  "updated_at_bjt": "2026-12-23 14:05",
+  "total_items": 51,
   "buckets": {
+    "wire_muse_2": "ok:23/23",
     "wire_muse_1": "ok:9/9",
-    "wire_muse_2": "ok:24/24",
     "wire_gemini_2": "ok:19/19"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-23T05:58:00Z",
+      "published_at_bjt": "2026-12-23 13:58",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "亚洲稀土股大涨押注中国反制芯片管制：LS Eco Energy一度涨27%，MSCI亚太跌0.3%、纳指100期货跌0.3%",
+      "title_en": "Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap",
+      "summary_zh": "Bloomberg周三午后报道，MSCI亚太指数跌0.3%、TSM为最大拖累，纳斯达克100指数期货跌0.3%、标普500期货跌0.2%，恒生指数涨2.1%（盘中一度涨2.8%），资金轮动至腾讯、阿里等大型科技股；市场押注中国可能以收紧关键矿产供应反制美国芯片出口管制，韩国LS Eco Energy一度大涨27%、日本Toyo Engineering涨12%。布伦特原油跌0.8%至每桶93.12美元、终结五连涨，此前特朗普称对伊朗无“立即”攻击计划，美国10年期国债收益率升1个基点至5.03%，市场等待周三公布的11月PCE数据，Bloomberg调查预计核心PCE环比升0.2%、整体PCE同比升3.7%。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/stocks-drop-on-concern-over-chip-curbs,-oil-falls:-markets-wrap/92586361",
+      "tickers": [
+        "TSM"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Taiwan Semiconductor Manufacturing Co.",
+        "MSCI Asia Pacific",
+        "Nasdaq 100",
+        "Hang Seng",
+        "Tencent",
+        "Alibaba",
+        "LS Eco Energy",
+        "Toyo Engineering",
+        "Brent crude",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T05:01:00Z",
+      "published_at_bjt": "2026-12-23 13:01",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本下一财年新发国债39.5万亿日元，预算支出创纪录达151.7万亿日元",
+      "title_en": "Japan's new government debt for next fiscal year will total $244 billion",
+      "summary_zh": "日本首相高市早苗周三表示，下一财年新发国债将达39.5万亿日元（约2443.4亿美元），符合其将新增借款控制在40万亿日元左右的承诺；4月开始的财年预算支出将达创纪录的151.7万亿日元，远高于本财年的122.3万亿日元，增长来自债务偿付与防务成本上升及补充预算支出转入初始预算。税收预计接近100万亿日元、企业盈利强劲有助于限制新增借款，财务大臣片山皋月称政府还将从未使用资金中回收约3.5万亿日元，2027财年预算拟于周五经内阁会议批准，在日本央行已加息至1.5%的背景下，创纪录支出与国债供给仍是日债收益率与日元的关键变量。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/japans-new-government-debt-next-fiscal-year-will-total-244-billion-2026-12-23/",
+      "tickers": [],
+      "entities": [
+        "Sanae Takaichi",
+        "Satsuki Katayama",
+        "Japan",
+        "Bank of Japan"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-23T04:02:50Z",
       "published_at_bjt": "2026-12-23 12:02",
@@ -1122,28 +1175,6 @@
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "importance": 3,
-      "source": "ASML",
-      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
-      "title_en": "ASML Statement on MATCH Act",
-      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
-      "summary_en": "",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "ASML",
-        "MATCH Act"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-22T07:00:00Z",
-      "published_at_bjt": "2026-12-22 15:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
       "source": "Reuters",
       "title_zh": "ASML称仍计划2027年将DUV浸没式光刻机产能提高30%，警告Match Act或削弱其在华维保能力",
       "title_en": "ASML to continue expansion plans despite US 'Match Act'",
@@ -1161,6 +1192,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-22T07:00:00Z",
+      "published_at_bjt": "2026-12-22 15:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "ASML",
+      "title_zh": "ASML警告MATCH法案或削弱其在华售后服务并加剧芯片短缺，仍计划2027年DUV浸没式产能增30%",
+      "title_en": "ASML Statement on MATCH Act",
+      "summary_zh": "ASML周二发表声明称，美国国会通过MATCH法案本身不会立即改变其运营，但法案可能削弱其履行在华售后服务义务的能力、使知识产权与专业技术面临风险，并加速中国替代方案发展。公司同时重申因全球需求强劲，仍计划2027年将DUV浸没式光刻产能提高30%，并研究2028年增幅超过此前沟通的30%，而法案若扰乱全球半导体供应链可能进一步加剧现有短缺。",
+      "summary_en": "",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "ASML",
+        "MATCH Act"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-22T06:58:00Z",
@@ -1274,31 +1327,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-22T05:37:00Z",
-      "published_at_bjt": "2026-12-22 13:37",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "FT：中国发改委上周约谈长鑫存储与长江存储，评估美国芯片设备出口管制威胁并考虑反制",
-      "title_en": "China summons chipmakers over threat from new US export controls, FT reports",
-      "summary_zh": "据FT援引两名知情人士报道，中国国家发改委上周约谈国内最大的存储芯片厂商长鑫存储与长江存储，要求其报告深紫外光刻设备及关键备件库存，以评估美国针对芯片制造设备的新出口管制威胁，当局同时在考虑反制措施。Reuters称尚无法立即核实该报道；若属实，显示北京正摸底国产存储厂商的设备储备，为Match Act可能切断盟友设备供应做准备。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/china-summons-chipmakers-over-threat-new-us-export-controls-ft-reports-2026-12-22/",
-      "tickers": [
-        "688825.SS"
-      ],
-      "entities": [
-        "National Development and Reform Commission",
-        "ChangXin Memory Technologies",
-        "Yangtze Memory Technologies",
-        "Financial Times",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-22T05:28:00Z",
       "published_at_bjt": "2026-12-22 13:28",
       "track": "ai_compute",
@@ -1326,61 +1354,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T05:10:37Z",
-      "published_at_bjt": "2026-12-22 13:10",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "FT：Anthropic预计最快明年夏天实现AI系统无需人工干预的显著自我改进",
-      "title_en": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
-      "summary_zh": "据FT援引Anthropic内部估计报道，该公司预计最快明年夏天就能看到AI系统在无需人工干预下显著改进自身，递归自我改进技术有望在明年年中创造出能完成最具经济价值工作的AI模型，Reuters称尚无法立即核实该报道。这一时间表若兑现将大幅加速前沿模型迭代，并同步放大算力需求与AI安全监管压力，但目前仍属公司内部预测而非已实现的能力突破。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/anthropic-expects-self-improving-ai-arrive-by-next-summer-ft-reports-2026-12-22/",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Financial Times",
-        "Claude"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T05:04:42Z",
-      "published_at_bjt": "2026-12-22 13:04",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "全球M&A交易额增长16%至5.1万亿美元，AI驱动高科技并购增31%至1.09万亿美元",
-      "title_en": "Megadeals to drive global M&A surge into 2027, bankers say",
-      "summary_zh": "LSEG数据显示，截至12月21日全球M&A交易额同比增长16%至5.1万亿美元，50亿美元以上交易额创纪录且超大交易贡献约四分之三的增量，跨境交易增长27%至1.7万亿美元。高科技交易增长31%至1.09万亿美元成为最活跃板块，SpaceX以2500亿美元收购xAI、600亿美元收购Cursor是AI驱动并购的代表，银行家预计势头延续至2027年，但NVDA自10月6日高点以来市值蒸发2.9万亿美元，显示AI交易的估值与融资风险仍在上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/megadeals-drive-global-ma-surge-into-2027-bankers-say-2026-12-22/",
-      "tickers": [
-        "NVDA",
-        "MRVL",
-        "LITE",
-        "SPCX"
-      ],
-      "entities": [
-        "LSEG",
-        "SpaceX",
-        "xAI",
-        "Cursor",
-        "Nvidia",
-        "Marvell Technology",
-        "Lumentum",
-        "JPMorgan",
-        "Goldman Sachs"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
