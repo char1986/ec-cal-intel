@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T16:23:57Z",
-  "updated_at_bjt": "2026-12-24 00:23",
+  "updated_at_utc": "2026-12-23T16:35:41Z",
+  "updated_at_bjt": "2026-12-24 00:35",
   "window_hours": 48,
-  "total_items": 121,
+  "total_items": 123,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:50(drop:0)",
-    "fed_press": "err:HTTPError",
-    "nextgov_all": "ok:4",
+    "agent_wires": "ok:agent:49(drop:0)",
+    "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:0",
     "cnbc_markets": "ok:3",
+    "eia_energy": "ok:0",
     "cnbc_tech": "ok:22",
+    "nextgov_all": "ok:4",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:80,official_rss:41"
+    "mix": "agent:82,official_rss:41"
   },
   "items": [
     {
@@ -103,6 +103,31 @@
       "also_reported_by": []
     },
     {
+      "id": "9f011a630148",
+      "published_at_utc": "2026-12-23T15:30:00Z",
+      "published_at_bjt": "2026-12-23 23:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
+      "title_en": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
+      "translated": true,
+      "summary_zh": "美国能源信息署（EIA）周三公布，截至12月18日当周美国原油库存增加82.8万桶至4.233亿桶，远逊Reuters调查预期的减少76.4万桶，库欣交割中心库存增加120万桶，炼厂原油加工量增加31.3万桶/日、开工率上升1.3个百分点。汽油库存增加90万桶至2.272亿桶（预期增加190万桶），包括柴油与取暖油的馏分油库存增加170万桶至1.15亿桶（预期增加110万桶），原油净进口增加128万桶/日，库存意外累积为油价增添下行压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/us-crude-stocks-gasoline-distillate-inventories-rise-eia-says-2026-12-23/",
+      "tickers": [],
+      "entities": [
+        "Energy Information Administration",
+        "Cushing",
+        "Reuters poll"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "370556cddb19",
       "published_at_utc": "2026-12-23T15:16:40Z",
       "published_at_bjt": "2026-12-23 23:16",
@@ -144,6 +169,32 @@
       "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "a8bfa726bfd9",
+      "published_at_utc": "2026-12-23T15:00:00Z",
+      "published_at_bjt": "2026-12-23 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国11月新屋销售骤降11.1%至56.2万套，创逾四年来最低",
+      "title_en": "US new home sales drop to more than four-year low in November",
+      "translated": true,
+      "summary_zh": "美国商务部人口普查局周三公布，11月新单户住宅销售下降11.1%至经季节调整年率56.2万套，为2022年9月以来最低且远低于Reuters调查预期的65万套，同比降幅达25.8%，10月数据亦由70.1万套下修至63.2万套。11月新屋库存升至47.1万套、按当月销售速度需10.1个月才能消化（10月为8.9个月），新屋价格中位数同比升2.3%至41.18万美元，在美联储料于2027年初再次加息的背景下，经济学家预计美国房地产市场要到2028年才会复苏。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/us-new-home-sales-drop-more-than-four-year-low-november-2026-12-23/",
+      "tickers": [],
+      "entities": [
+        "US Census Bureau",
+        "Federal Reserve",
+        "Freddie Mac",
+        "National Association of Home Builders"
+      ],
       "also_reported_by": []
     },
     {
