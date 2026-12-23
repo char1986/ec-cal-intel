@@ -1,14 +1,47 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T15:35:13Z",
-  "updated_at_bjt": "2026-12-23 23:35",
-  "total_items": 51,
+  "updated_at_utc": "2026-12-23T16:05:07Z",
+  "updated_at_bjt": "2026-12-24 00:05",
+  "total_items": 50,
   "buckets": {
+    "wire_gemini_2": "ok:19/19",
     "wire_muse_1": "ok:9/9",
-    "wire_muse_2": "ok:22/22",
-    "wire_gemini_2": "ok:20/20"
+    "wire_muse_2": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-23T15:52:00Z",
+      "published_at_bjt": "2026-12-23 23:52",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美股盘中震荡消化Q3 GDP增4.3%与加息预期，稀土股狂飙最高涨21.2%、防御板块领跑",
+      "title_en": "Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact",
+      "summary_zh": "据路透社报道，截至美东周三10:30，道指涨0.18%报49,870.65点、标普500涨0.10%报7,325.22点、纳指涨0.24%报24,804.06点，微软跌0.7%、美光跌1.2%、芯片指数跌0.5%，医疗（+0.6%）与必选消费（+0.5%）等防御板块支撑大盘，英伟达微涨0.4%。另据公布美国三季度GDP增速达4.3%符合预期，叠加11月核心PCE黏性巩固了美联储1月加息押注；同时在中国权衡扩大稀土出口管制消息刺激下，Critical Metals大涨21.2%、USA Rare Earth涨10.6%、MP Materials涨5.1%。",
+      "summary_en": "",
+      "url": "https://ca.investing.com/news/economy-news/wall-st-seesaws-as-megacaps-decline-but-defensive-stocks-gain-ratehike-bets-intact-5027910",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "MP",
+        "USAR",
+        "CRML",
+        "MSFT",
+        "MU",
+        "NVDA"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "MP Materials",
+        "Critical Metals",
+        "USA Rare Earth",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-23T15:00:00Z",
       "published_at_bjt": "2026-12-23 23:00",
@@ -1241,60 +1274,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T15:17:00Z",
-      "published_at_bjt": "2026-12-22 23:17",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "沙特吉赞港油轮遇袭引发航运担忧，布油飙升逾3%突破91美元、WTI涨至84.45美元",
-      "title_en": "Oil prices rise as Middle East shipping risks dent supply optimism",
-      "summary_zh": "据路透社周二报道，英国海上贸易行动办公室（UKMTO）援引船只延迟报告确认，另一枚弹丸周日在沙特吉赞（Jazan）石油码头击中一艘油轮，中东航运风险重挫市场对供应恢复的乐观预期。布伦特原油期货大涨3.15%报91.38美元/桶，WTI原油期货上涨3.40%报84.45美元/桶，能源板块（COP、EOG）盘中逆势走强，加剧通胀再起担忧。",
-      "summary_en": "",
-      "url": "https://au.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-4848218",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "COP",
-        "EOG"
-      ],
-      "entities": [
-        "UKMTO",
-        "Saudi Arabia Jazan Terminal",
-        "OPEC",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T15:15:00Z",
-      "published_at_bjt": "2026-12-22 23:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国12月谘商会消费者信心指数骤降至92.2，远逊预期102.0并抹平上月涨幅",
-      "title_en": "US consumer confidence falls in December amid stock market selloff",
-      "summary_zh": "据路透社周二华盛顿报道，世界大型企业联合会（Conference Board）公布美国12月消费者信心指数由11月下修后的102.4（初值103.3）大幅跌落10.2点至92.2，远低于路透调查预期的102.0。高级经济学家Fergus McCormick指出，尽管汽油价格有所回落，但科技股回调、美联储释放加息信号、持续通胀及就业增长放缓担忧共同拖累家庭信心几乎回吐上月全部涨幅。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579",
-      "tickers": [
-        "SPY",
-        "XLY",
-        "TLT"
-      ],
-      "entities": [
-        "Conference Board",
-        "Fergus McCormick",
-        "Federal Reserve",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-22T15:15:00Z",
