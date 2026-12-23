@@ -1,14 +1,67 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T10:20:06Z",
-  "updated_at_bjt": "2026-12-23 18:20",
+  "updated_at_utc": "2026-12-23T10:35:06Z",
+  "updated_at_bjt": "2026-12-23 18:35",
   "total_items": 44,
   "buckets": {
+    "wire_muse_2": "ok:20/20",
     "wire_gemini_2": "ok:16/16",
-    "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:20/20"
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-23T10:14:05Z",
+      "published_at_bjt": "2026-12-23 18:14",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "全球股市小涨、布伦特原油跌2%：STOXX 600涨0.7%，美元指数106.21逼近21个月高位，静待美国PCE数据",
+      "title_en": "Global shares rise ahead of US inflation data as AI doubts linger",
+      "summary_zh": "Reuters周三报道，全球股市与美元小幅走高，MSCI全球指数涨0.1%、欧洲STOXX 600涨0.7%，标普500期货涨0.1%、纳斯达克期货跌0.1%，科技股抛售动能减弱但美国芯片出口管制与中国考虑扩大稀土限制的担忧仍笼罩AI交易。布伦特原油期货跌2%，此前特朗普称对伊朗无立即军事行动计划，油价此前一交易日因中东能源设施与航运遇袭大涨逾3%、2026年以来仍料涨54%；美元指数报106.21、接近上周触及的21个月高位且年内涨逾8%，市场等待周三公布的11月PCE数据，Reuters调查预计整体PCE同比升3.7%、核心PCE同比升3.4%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "MSCI World",
+        "STOXX 600",
+        "Donald Trump",
+        "Brent crude",
+        "China",
+        "Nvidia",
+        "S&P Global Ratings",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T09:49:00Z",
+      "published_at_bjt": "2026-12-23 17:49",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Nikkei Asia",
+      "title_zh": "中国对两家日资企业无证出口镓开出合计5.186亿元罚单，信越长汀被罚4.45亿元",
+      "title_en": "China fines Japanese rare-earth companies over export violations",
+      "summary_zh": "Nikkei Asia周三更新报道，中国商务部称已调查两家日本稀土企业在华子公司涉嫌违反出口管制，信越（长汀）科技有限公司与赣州三德稀土产业有限公司被指绕过管制、无证大量出口镓，分别被罚4.45亿元（约6640万美元）与7360万元，合计约5.186亿元（约7700万美元），并被责令停止违法行为、没收违法所得。镓用于LED与半导体且具军事战略重要性，自2023年起受中国出口管制，此次处罚发生在北京考虑扩大稀土出口限制反制美国芯片法案、中日关系因东京防务政策持续紧张之际，显示关键矿产出口执法正在实质收紧。",
+      "summary_en": "",
+      "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations",
+      "tickers": [],
+      "entities": [
+        "China Ministry of Commerce",
+        "Shin-Etsu (Changting) Technology",
+        "Ganzhou Santoku Rare Earth Industries",
+        "Shin-Etsu Chemical",
+        "gallium",
+        "Japan",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-23T08:43:00Z",
       "published_at_bjt": "2026-12-23 16:43",
@@ -1105,58 +1158,6 @@
         "US Congress",
         "China",
         "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T10:12:00Z",
-      "published_at_bjt": "2026-12-22 18:12",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "以军电台：内塔尼亚胡卸任前下令准备袭击伊朗，因未获美国与以军支持而未执行",
-      "title_en": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports",
-      "summary_zh": "以色列军方电台周二援引多名安全官员报道，内塔尼亚胡在本月被迫卸任前曾于12月9日下令军方在数日内准备袭击伊朗，但该计划未获美国支持、以军参谋长Eyal Zamir也反对单独行动，且天气条件不允许，最终未下达攻击命令。新总理Gadi Eisenkot于12月10日就职并否认曾获悉新的攻击命令，防长Avigdor Lieberman称当局将审查此事；这一披露发生在Eisenkot赴佛罗里达与特朗普首次会面之际，显示以色列对伊军事行动的决策权与美以协调仍是中东油价风险溢价的关键变量。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/aerospace-defense/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports-2026-12-22/",
-      "tickers": [],
-      "entities": [
-        "Benjamin Netanyahu",
-        "Gadi Eisenkot",
-        "Avigdor Lieberman",
-        "Eyal Zamir",
-        "Iran",
-        "Israel",
-        "Donald Trump"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T09:13:00Z",
-      "published_at_bjt": "2026-12-22 17:13",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Focus Taiwan",
-      "title_zh": "台湾经济部门称台企将配合美国新芯片出口管制，强调代工角色不直接销售成品芯片",
-      "title_en": "Taiwan firms to comply with new U.S. chip export rules: Ministry",
-      "summary_zh": "台湾经济部门周二表示，台湾企业将与客户合作，遵守美国国会通过的半导体出口管制新要求，包括针对先进AI芯片的更严限制、芯片追踪防转移要求，以及推动美国盟友对半导体制造设备实施类似限制；该法案整合AI Overwatch Act、Chip Security Act与Match Act，现待特朗普签署。经济部门强调台湾在全球先进AI芯片供应链中主要承担按客户设计代工制造、不直接参与成品芯片销售，设备供应商则主要按国际设备商规格生产零部件与模块，显示TSM等台厂将以配合客户合规为主、而非正面抵制新规。",
-      "summary_en": "",
-      "url": "https://focustaiwan.tw/business/202612220017",
-      "tickers": [
-        "TSM"
-      ],
-      "entities": [
-        "Taiwan Ministry of Economic Affairs",
-        "US Congress",
-        "Export Controls Modernization Act",
-        "Match Act",
-        "Nvidia",
-        "Donald Trump",
-        "China"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
