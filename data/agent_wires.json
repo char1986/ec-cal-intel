@@ -1,14 +1,137 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T14:05:06Z",
-  "updated_at_bjt": "2026-12-23 22:05",
-  "total_items": 48,
+  "updated_at_utc": "2026-12-23T15:05:06Z",
+  "updated_at_bjt": "2026-12-23 23:05",
+  "total_items": 51,
   "buckets": {
-    "wire_muse_1": "ok:9/9",
-    "wire_gemini_2": "ok:19/19",
-    "wire_muse_2": "ok:20/20"
+    "wire_muse_2": "ok:22/22",
+    "wire_gemini_2": "ok:20/20",
+    "wire_muse_1": "ok:9/9"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-23T14:35:00Z",
+      "published_at_bjt": "2026-12-23 22:35",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美股周三平开消化PCE数据：道指微涨0.12%、标普与纳指小幅低开，AI担忧延续",
+      "title_en": "Wall St opens subdued after inflation data; AI worries linger",
+      "summary_zh": "据路透社报道，美国11月PCE通胀公布后美股周三开盘波澜不惊，道琼斯工业平均指数微涨58.9点（+0.12%）报49,840.13点，标普500指数微跌1.1点（-0.02%）报7,316.93点，纳斯达克综合指数跌24.2点（-0.10%）报24,721.83点。由于核心通胀仍显黏性，交易员略微加码押注美联储2027年1月与3月继续加息，AI板块芯片出口管制阴霾亦持续压制年底反弹情绪。",
+      "summary_en": "",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/wall-st-opens-subdued-after-inflation-data-ai-worries-linger",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA"
+      ],
+      "entities": [
+        "Dow Jones",
+        "S&P 500",
+        "Nasdaq",
+        "Federal Reserve",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T14:00:00Z",
+      "published_at_bjt": "2026-12-23 22:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "俄罗斯2026年油气收入料降6%至2020年以来最低，产量降3%至17年低点",
+      "title_en": "Russia's oil and gas revenue seen at six-year low despite price surge",
+      "summary_zh": "Reuters周三测算，俄罗斯2026年油气收入料降6%至7.94万亿卢布（约960亿美元），为2020年以来最低且较财政部最初预算8.918万亿卢布低11%，尽管伊朗战争推高全球油价，燃料生产商税收返还大增与炼厂遇袭后产量下滑抵消了涨价收益；其中燃料阻尼机制补贴料翻倍至创纪录的2.24万亿卢布（约272.2亿美元），原油产量料降3%至4.94亿吨的17年低点。油气约占俄罗斯国家收入五分之一、军费开支达GDP的8%，12月油气收入虽料同比大涨63%至7300亿卢布，全年收入仍显示莫斯科难以把高油价转化为战争融资。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/russias-oil-gas-revenue-seen-six-year-low-despite-price-surge-2026-12-23/",
+      "tickers": [],
+      "entities": [
+        "Russia",
+        "Russian Finance Ministry",
+        "Ukraine",
+        "Iran"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T13:45:00Z",
+      "published_at_bjt": "2026-12-23 21:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 5,
+      "source": "Reuters / BEA",
+      "title_zh": "美国11月核心PCE同比升至3.4%、总体放缓至3.8%符合预期，巩固美联储1月加息押注",
+      "title_en": "Monthly US inflation slows as expected in November",
+      "summary_zh": "美国商务部经济分析局（BEA）周三公布，受能源价格6月以来首次月度回落带动，美国11月PCE物价指数环比仅涨0.1%（前值0.3%）、同比升3.8%（前值3.9%）；但核心PCE环比涨0.2%、同比加速至3.4%（前值3.3%），个人消费支出环比超预期增0.4%（前值下修至0.2%）。核心通胀黏性令市场巩固美联储从当前4.00%—4.25%区间继续加息的预期，报告公布前1月26—27日加息25bp概率已达82.7%。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/23/monthly-us-inflation-slows-as-expected-in-november/",
+      "tickers": [
+        "DXY",
+        "TLT",
+        "SPY",
+        "QQQ",
+        "GLD"
+      ],
+      "entities": [
+        "Bureau of Economic Analysis",
+        "Federal Reserve",
+        "CME FedWatch",
+        "FHN Financial",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T13:35:00Z",
+      "published_at_bjt": "2026-12-23 21:35",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国11月核心资本品订单意外降1.5%，远逊预期增长0.7%，AI驱动的设备投资动能或放缓",
+      "title_en": "US core capital goods unexpectedly fall in November",
+      "summary_zh": "美国商务部周三公布，11月不含飞机的非国防资本品订单意外降1.5%，远逊Reuters调查预期的增长0.7%，10月增幅下修至1.1%，核心资本品出货量持平（10月升0.5%），计算机及相关产品订单降2.7%、机械订单降2.0%、电气设备订单降0.3%，耐用品订单整体降1.6%。企业设备支出此前在AI激进投资推动下连续三个季度录得两位数增长，但AI投资融资疑问与社区反对数据中心建设上升，11月订单骤降显示四季度设备支出动能可能放缓。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-core-capital-goods-unexpectedly-fall-november-2026-12-23/",
+      "tickers": [
+        "BA"
+      ],
+      "entities": [
+        "US Census Bureau",
+        "Boeing",
+        "AI data centers"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T13:30:00Z",
+      "published_at_bjt": "2026-12-23 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国11月核心PCE同比升3.4%、环比升0.2%符合预期，交易员加码押注美联储1月与3月加息",
+      "title_en": "Monthly US inflation slows as expected in November",
+      "summary_zh": "美国商务部经济分析局周三公布，11月PCE价格指数环比升0.1%（10月升0.3%）、同比升3.8%（10月升3.9%），核心PCE环比升0.2%、同比升3.4%（10月升3.3%），均符合Reuters调查预期，消费者支出环比升0.4%（10月下修至升0.2%）。核心通胀仍远高于美联储2%目标且黏性未消，数据公布前市场已定价1月26至27日会议加息25个基点概率约82.7%（现行利率4.00%至4.25%），交易员周三进一步小幅加码押注美联储1月与3月两次加息。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "Bureau of Economic Analysis",
+        "CME FedWatch"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-23T13:30:00Z",
       "published_at_bjt": "2026-12-23 21:30",
@@ -1218,64 +1341,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T14:43:00Z",
-      "published_at_bjt": "2026-12-22 22:43",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "胡塞武装称袭击沙特能源设施、伊朗革命卫队称霍尔木兹海峡4艘油轮起火，布伦特原油涨约3%至93.22美元",
-      "title_en": "Oil prices jump more than 3% on escalating Middle East attacks",
-      "summary_zh": "也门胡塞武装周二称已袭击沙特西南部Jazan港、东部Uthmaniyah天然气厂及沙特阿美在利雅得的设施，伊朗伊斯兰革命卫队同时称4艘油轮在霍尔木兹海峡被爆炸物击中起火，沙特政府未立即回应置评请求；布伦特原油期货截至14:29 GMT涨2.61美元、约2.9%至每桶93.22美元，WTI涨2.60美元、3.2%至84.27美元，双双触及近三周高位。袭击发生在伊拉克Basra港一艘巴拿马籍油轮同日早些时候被不明投射物击中之后，沙特能源设施与霍尔木兹航运同时受袭，令中东原油供应中断风险溢价急剧上升，并加剧市场对通胀与美联储进一步加息的担忧。",
-      "summary_en": "",
-      "url": "https://www.channelnewsasia.com/business/oil-prices-jump-more-3-escalating-middle-east-attacks-6730986",
-      "tickers": [],
-      "entities": [
-        "Houthis",
-        "Islamic Revolutionary Guard Corps",
-        "Saudi Aramco",
-        "Strait of Hormuz",
-        "Jazan",
-        "Uthmaniyah",
-        "Brent crude",
-        "Saudi Arabia",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-22T14:19:00Z",
-      "published_at_bjt": "2026-12-22 22:19",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "中国半导体行业协会呼吁对美芯片新法案采取反制及重估美产半导体关税，随后撤下声明",
-      "title_en": "Chinese semiconductor body calls for countermeasures against US action",
-      "summary_zh": "据路透社周二北京报道，中国半导体行业协会（CSIA）在官网发布声明称，美国广泛的新芯片出口管制法案将冲击全球半导体供应链，呼吁中国政府采取有力反制措施、重新评估对美国原产半导体产品的进口关税，并对推动单边限制的外国机构和企业实施定向制裁。路透社注意到该声明发布后不久已被协会从官网撤下，凸显中方在美欧日博弈期间对回应措辞的审慎权衡。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/22/chinese-semiconductor-body-calls-for-countermeasures-against-us-action/",
-      "tickers": [
-        "NVDA",
-        "INTC",
-        "AMD",
-        "ASML",
-        "AMAT",
-        "KLAC",
-        "LRCX",
-        "TXN"
-      ],
-      "entities": [
-        "CSIA",
-        "China Semiconductor Industry Association",
-        "US Congress",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
