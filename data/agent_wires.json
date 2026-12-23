@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T09:05:09Z",
-  "updated_at_bjt": "2026-12-23 17:05",
-  "total_items": 44,
+  "updated_at_utc": "2026-12-23T09:35:06Z",
+  "updated_at_bjt": "2026-12-23 17:35",
+  "total_items": 45,
   "buckets": {
+    "wire_muse_1": "ok:8/8",
     "wire_muse_2": "ok:20/20",
-    "wire_gemini_2": "ok:17/17",
-    "wire_muse_1": "ok:7/7"
+    "wire_gemini_2": "ok:17/17"
   },
   "items": [
     {
@@ -35,6 +35,30 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T08:39:43Z",
+      "published_at_bjt": "2026-12-23 16:39",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "独家：中国考虑扩大稀土出口限制甚至全面禁运，反制美国芯片法案",
+      "title_en": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "summary_zh": "据两位知情人士，中国正考虑出台广泛的新稀土出口限制、包括可能全面禁运，以反制美国限制其获取先进AI芯片与芯片制造设备的法案，并评估将管制延伸至含有中国稀土的境外制造芯片设备；目前尚不清楚北京是否已决定实施或针对哪些市场。中国占2024年全球磁体用稀土精炼产量的91%和高性能烧结永磁体产量的94%，而贸易休战下暂停的广泛管制将于1月10日到期，若落地将直接冲击ASML等设备商以及美国与盟友的半导体供应链。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "China",
+        "MATCH Act",
+        "ASML",
+        "International Energy Agency"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-23T08:23:00Z",
