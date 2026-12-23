@@ -1,14 +1,53 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T13:20:07Z",
-  "updated_at_bjt": "2026-12-23 21:20",
-  "total_items": 46,
+  "updated_at_utc": "2026-12-23T14:05:06Z",
+  "updated_at_bjt": "2026-12-23 22:05",
+  "total_items": 48,
   "buckets": {
+    "wire_muse_1": "ok:9/9",
     "wire_gemini_2": "ok:19/19",
-    "wire_muse_1": "ok:7/7",
     "wire_muse_2": "ok:20/20"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-23T13:30:00Z",
+      "published_at_bjt": "2026-12-23 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "U.S. Bureau of Economic Analysis",
+      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
+      "title_en": "Personal Income and Outlays, November 2026",
+      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
+      "summary_en": "",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "U.S. Bureau of Economic Analysis"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-23T13:30:00Z",
+      "published_at_bjt": "2026-12-23 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "U.S. Census Bureau",
+      "title_zh": "美国11月耐用品订单环比大跌1.6%，核心资本品订单意外下降1.5%",
+      "title_en": "Monthly Advance Report on Durable Goods Manufacturers' Shipments, Inventories and Orders, November 2026",
+      "summary_zh": "美国11月耐用品新订单环比下降1.6%至3406亿美元，降幅远超市场预期的0.5%，结束此前连续五个月增长；剔除运输设备后订单下降0.2%，被视为企业设备投资先行指标的非国防资本品（剔除飞机）订单更意外下降1.5%至880亿美元。此前10月该核心指标增长1.1%，11月骤然转弱显示高利率环境下企业资本开支动能在年末明显降温。",
+      "summary_en": "",
+      "url": "http://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf",
+      "tickers": [],
+      "entities": [
+        "U.S. Census Bureau"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-23T12:32:00Z",
       "published_at_bjt": "2026-12-23 20:32",
