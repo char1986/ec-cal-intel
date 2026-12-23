@@ -1,24 +1,53 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T19:50:44Z",
-  "updated_at_bjt": "2026-12-24 03:50",
+  "updated_at_utc": "2026-12-23T21:05:43Z",
+  "updated_at_bjt": "2026-12-24 05:05",
   "window_hours": 48,
-  "total_items": 124,
+  "total_items": 125,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:50(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:5",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:26",
     "cnbc_markets": "ok:3",
+    "nextgov_all": "ok:6",
+    "cnbc_tech": "ok:25",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:24,new:3,fail:0",
-    "mix": "agent:81,official_rss:43"
+    "translation": "cached:25,new:0,fail:0",
+    "mix": "agent:83,official_rss:42"
   },
   "items": [
+    {
+      "id": "af9367e8f03c",
+      "published_at_utc": "2026-12-23T20:19:58Z",
+      "published_at_bjt": "2026-12-24 04:19",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "油价结算跌逾3%：布伦特跌3.46%至90.65美元，WTI跌3.62%至81.29美元，特朗普排除对伊朗立即军事行动",
+      "title_en": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+      "translated": true,
+      "summary_zh": "Reuters周三报道，布伦特原油期货结算跌3.25美元、跌3.46%至每桶90.65美元，WTI原油期货结算跌3.05美元、跌3.62%至每桶81.29美元，两大基准均抹去周二涨幅但仍料创2021年以来最大年度百分比涨幅，特朗普称目前无对伊朗军事行动计划、美元守在21个月高位附近及美国原油库存意外增加82.8万桶共同施压。Baker Hughes称美国油气钻机总数本周增加2座至614座、为2024年4月以来最高且连续第三周增加，与此同时周三伊拉克巴士拉港附近领海又有3艘油轮遭无人机袭击、本周阿联酋与伊拉克沿海另有至少4艘油轮遇袭，霍尔木兹海峡附近袭击已令全球原油出口低于10月高位，供应风险仍为油价提供支撑。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Energy Information Administration",
+        "Baker Hughes",
+        "Gadi Eisenkot",
+        "Basra",
+        "Strait of Hormuz",
+        "Vortexa"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "ef42926bbe9e",
       "published_at_utc": "2026-12-23T19:49:30Z",
@@ -64,6 +93,39 @@
         "CRWV"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "b196be077870",
+      "published_at_utc": "2026-12-23T18:48:00Z",
+      "published_at_bjt": "2026-12-24 02:48",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国稀土矿商周三收盘大涨：Critical Metals涨35.7%、USA Rare Earth涨23%、MP Materials涨10.4%",
+      "title_en": "US rare earth miners rally after Reuters report on China export curbs",
+      "translated": true,
+      "summary_zh": "Reuters周三报道，美国稀土股在Reuters披露中国考虑扩大关键矿产出口限制以回应美国收紧芯片管制后大幅上涨，MP Materials涨10.4%、USA Rare Earth涨23%、Critical Metals涨35.7%、NioCorp涨4.9%，涨幅远超盘前水平。中国收紧供应可能加速美国本土稀土开采与加工能力建设，但北京尚未决定是否实施新措施且任何限制取决于美国芯片法案成为法律，2025年更广泛稀土管制的暂停将于1月10日到期，尽管周三大涨，MP Materials年内仍跌11%、USA Rare Earth跌逾40%、Critical Metals与NioCorp各跌约50%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/",
+      "tickers": [
+        "MP",
+        "USAR",
+        "CRML",
+        "NB"
+      ],
+      "entities": [
+        "MP Materials",
+        "USA Rare Earth",
+        "Critical Metals",
+        "NioCorp",
+        "China",
+        "Donald Trump"
+      ],
       "also_reported_by": []
     },
     {
@@ -3276,6 +3338,32 @@
       "also_reported_by": []
     },
     {
+      "id": "076ada66d2b8",
+      "published_at_utc": "2026-12-21T22:51:35Z",
+      "published_at_bjt": "2026-12-22 06:51",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "随着安全争论的加剧，Anthropic 和 OpenAI 宣布推出新型号",
+      "title_en": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "af0ebcd7b030",
       "published_at_utc": "2026-12-21T22:37:07Z",
       "published_at_bjt": "2026-12-22 06:37",
@@ -3465,55 +3553,6 @@
         "White House",
         "anthracite coal"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "076ada66d2b8",
-      "published_at_utc": "2026-12-21T20:57:21Z",
-      "published_at_bjt": "2026-12-22 04:57",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "随着安全争论的加剧，Anthropic 和 OpenAI 宣布推出新型号",
-      "title_en": "Anthropic and OpenAI announce new models as safety debate intensifies",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c49b7481a2dc",
-      "published_at_utc": "2026-12-21T20:09:14Z",
-      "published_at_bjt": "2026-12-22 04:09",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "英伟达首席执行官黄仁勋誓言将“不懈地”努力以重新获得信任。这是他写给员工的节日信",
-      "title_en": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
