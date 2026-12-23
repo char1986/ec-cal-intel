@@ -1,24 +1,57 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T08:30:57Z",
-  "updated_at_bjt": "2026-12-23 16:30",
+  "updated_at_utc": "2026-12-23T08:50:46Z",
+  "updated_at_bjt": "2026-12-23 16:50",
   "window_hours": 48,
   "total_items": 124,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:46(drop:0)",
-    "fed_press": "err:HTTPError",
-    "dcd_rss": "ok:20",
-    "cnbc_tech": "ok:22",
+    "agent_wires": "ok:agent:45(drop:0)",
+    "fed_press": "ok:0",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:2",
     "nextgov_all": "ok:6",
+    "dcd_rss": "ok:20",
+    "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:22",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:0,fail:0",
+    "translation": "cached:21,new:0,fail:0",
     "mix": "agent:77,official_rss:47"
   },
   "items": [
+    {
+      "id": "452664bbc142",
+      "published_at_utc": "2026-12-23T08:23:00Z",
+      "published_at_bjt": "2026-12-23 16:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "欧股周三开盘走高：STOXX 600涨0.57%，银行与国防股领涨、科技股反弹0.5%",
+      "title_en": "European shares rise on strength in banks, defence stocks",
+      "translated": true,
+      "summary_zh": "据路透社周三报道，欧洲泛欧STOXX 600指数截至08:12 GMT上涨0.57%报654.22点，欧洲银行板块涨1.2%（法巴、法兴、德银及德国商业银行均涨逾1%），国防航空板块涨0.7%（赛峰涨1.2%）。受特朗普称暂无对伊军事计划及美国原油库存增加打压，油价有望终结五连涨，带动汉莎航空与法航各涨1%、旅游休闲板块涨0.9%，此前因美芯片出口法案重挫的欧洲科技板块亦反弹0.5%。",
+      "summary_en": "",
+      "url": "https://whtc.com/2026/12/23/european-shares-rise-on-strength-in-banks-defence-stocks/",
+      "tickers": [
+        "VGK",
+        "DB",
+        "BNP.PA",
+        "SAF.PA",
+        "LHA.DE"
+      ],
+      "entities": [
+        "STOXX 600",
+        "BNP Paribas",
+        "Deutsche Bank",
+        "Safran",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "110c01353d56",
       "published_at_utc": "2026-12-23T06:04:00Z",
@@ -1476,7 +1509,7 @@
       "also_reported_by": []
     },
     {
-      "id": "150d3d335252",
+      "id": "a311b0471631",
       "published_at_utc": "2026-12-22T08:40:00Z",
       "published_at_bjt": "2026-12-22 16:40",
       "track": "policy_regulation",
@@ -3425,35 +3458,6 @@
       "url": "https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "f4169eadd99c",
-      "published_at_utc": "2026-12-21T08:41:00Z",
-      "published_at_bjt": "2026-12-21 16:41",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Bloomberg / The Business Times",
-      "tier": 80,
-      "title_zh": "香港金管局组建量子金融专家组应对AI与量子网安威胁，港交所披露有参与者因疑似骇入暂停交易",
-      "title_en": "Hong Kong forms quantum finance expert group to tackle risks",
-      "translated": true,
-      "summary_zh": "据彭博社周一报道，香港金管局（HKMA）宣布组建由汇丰、中银香港等大行、证监会/保监局等监管机构及蚂蚁、腾讯云香港、中国电信参与的量子金融专家组，重点攻关后量子密码学与加密敏捷性以应对AI赋能的网络攻击潮。与此同时，港交所披露一家交易所参与者因疑似网络安全事件及未经授权交易而自愿暂停交易，亚太金融监管机构对银行与券商网安投入的要求持续加码。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/international/hong-kong-forms-quantum-finance-expert-group-tackle-risks",
-      "tickers": [
-        "HSBC"
-      ],
-      "entities": [
-        "HKMA",
-        "HKEX",
-        "HSBC",
-        "Bank of China (Hong Kong)",
-        "Bloomberg"
-      ],
       "also_reported_by": []
     }
   ]
