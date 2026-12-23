@@ -1,24 +1,87 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T00:35:41Z",
-  "updated_at_bjt": "2026-12-23 08:35",
+  "updated_at_utc": "2026-12-23T01:35:40Z",
+  "updated_at_bjt": "2026-12-23 09:35",
   "window_hours": 48,
-  "total_items": 124,
+  "total_items": 122,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:49(drop:0)",
+    "agent_wires": "ok:agent:52(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
-    "nextgov_all": "ok:6",
-    "cnbc_markets": "ok:1",
     "dcd_rss": "ok:20",
+    "eia_energy": "ok:1",
+    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:21",
+    "nextgov_all": "ok:6",
     "ecb_press": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:20,new:0,fail:0",
-    "mix": "agent:78,official_rss:46"
+    "mix": "agent:76,official_rss:46"
   },
   "items": [
+    {
+      "id": "b5f7aa698c16",
+      "published_at_utc": "2026-12-23T00:34:00Z",
+      "published_at_bjt": "2026-12-23 08:34",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "特朗普对芯片出口管制法案表态谨慎，亚洲股市反弹，韩国KOSPI涨2.4%、纳指100期货涨0.2%",
+      "title_en": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
+      "translated": true,
+      "summary_zh": "Bloomberg周三报道，特朗普对WSJ表示国会收紧芯片出口管制的法案若成法可能损害美国芯片产业后，亚洲股市开盘走高，MSCI亚太指数涨0.4%、韩国科技股权重较高的KOSPI涨2.4%，纳斯达克100指数期货涨0.2%、标普500期货涨0.1%。此前纳指100周二跌1.3%、NVDA因S&P下调评级跌4.6%，油价在周二大涨逾3%后于亚洲早盘企稳，美国10年期国债收益率持于5.02%，特朗普的谨慎表态令芯片股在法案签署不确定性下出现反弹。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-as-trump-cautious-on-chip-curbs:-markets-wrap/92586361",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Wall Street Journal",
+        "MSCI Asia Pacific",
+        "Kospi",
+        "Nasdaq 100",
+        "Nvidia",
+        "S&P Global Ratings",
+        "US Congress",
+        "China"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "ca3734ddc456",
+      "published_at_utc": "2026-12-23T00:05:00Z",
+      "published_at_bjt": "2026-12-23 08:05",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本央行10月纪要：委员一致同意继续加息，有委员建议每数月加息一次逼近中性利率",
+      "title_en": "BOJ board agreed to keep hiking rates, October minutes show",
+      "translated": true,
+      "summary_zh": "据路透社周三东京报道，日本央行公布的10月29日至30日政策会议纪要显示，尽管当时维持政策利率在1.25%，但委员们一致认为需要继续加息，多位委员主张稳步升至中性利率水平（估算区间为1.1%至2.5%），其中一名委员建议每数月加息一次。日本央行在12月会议上已将政策利率进一步上调至1.5%，纪要强化了市场对其2027年继续紧缩的鹰派预期。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/us/boj-board-agreed-keep-hiking-rates-october-minutes-show-2026-12-23/",
+      "tickers": [
+        "USDJPY=X",
+        "EWJ",
+        "DXJ"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Leika Kihara",
+        "Reuters",
+        "Japan"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "0b3c94099dc5",
       "published_at_utc": "2026-12-22T23:20:25Z",
@@ -3319,111 +3382,6 @@
       "tickers": [],
       "entities": [
         "OpenAI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "eabb898d16c2",
-      "published_at_utc": "2026-12-21T01:15:00Z",
-      "published_at_bjt": "2026-12-21 09:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国12月LPR连续第19个月按兵不动，1年期维持3.00%、5年期维持3.50%",
-      "title_en": "China holds lending benchmarks in December for 19th successive month",
-      "translated": true,
-      "summary_zh": "据路透社周一报道，中国央行公布12月贷款市场报价利率（LPR），1年期维持在3.00%、5年期以上维持在3.50%，为连续第19个月保持不变，完全符合路透社调查的26名市场受访者一致预期。尽管地产与内需仍待提振，但中美汇率利差及银行净息差约束令央行继续保持定力，市场关注重点转向2027年初财政发力与结构性货币工具。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391",
-      "tickers": [],
-      "entities": [
-        "PBOC",
-        "China LPR",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "29003c250916",
-      "published_at_utc": "2026-12-21T01:03:00Z",
-      "published_at_bjt": "2026-12-21 09:03",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters / The Straits Times",
-      "tier": 80,
-      "title_zh": "UKMTO称霍尔木兹海峡一艘散货船和一艘油轮分别遭抛射物击中起火",
-      "title_en": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-      "translated": true,
-      "summary_zh": "据路透社援引英国海上贸易行动办公室（UKMTO）周一通报，霍尔木兹海峡发生两起独立遇袭事件，一艘散货船右舷后部及一艘油轮船首分别遭不明抛射物击中并引发火灾，其中油轮火势已被扑灭，目前均无人员伤亡或环境污染报告。霍尔木兹海峡战前承载全球约五分之一的原油和液化天然气海运量，连续袭击事件进一步支撑布伦特原油维持90美元上方高位。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/middle-east/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says",
-      "tickers": [],
-      "entities": [
-        "UKMTO",
-        "Strait of Hormuz",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "aafb2ffcb77a",
-      "published_at_utc": "2026-12-21T01:01:00Z",
-      "published_at_bjt": "2026-12-21 09:01",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "The Straits Times",
-      "tier": 40,
-      "title_zh": "新加坡国务资政尚穆根驳斥芯片走私指控，称英伟达98%记账芯片未入境并预告对Megaspeed采取新行动",
-      "title_en": "Nvidia AI chips booked in Singapore shipped from US to other countries: Shanmugam",
-      "translated": true,
-      "summary_zh": "新加坡国务资政兼国家安全统筹部长尚穆根在公开的专访实录中驳斥外界将新加坡与英伟达AI芯片走私挂钩的说法，指出2025财年相关季度新加坡占英伟达全球营收22%（近102亿美元）主要系集中开票记账，98%的记账芯片从未实际进入新加坡。他同时披露新加坡总检察署（AGC）近期已发现对Megaspeed采取进一步法律行动的依据并将在数日内公布，且在11月新规前中国约13%算力需求系通过远程访问美国及全球云厂商数据中心合法满足。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/singapore/nvidia-ai-chips-booked-in-spore-shipped-from-us-to-other-countries-shanmugam",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "AVGO"
-      ],
-      "entities": [
-        "K. Shanmugam",
-        "Singapore",
-        "Nvidia",
-        "Megaspeed International",
-        "US BIS"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "cd321790ca35",
-      "published_at_utc": "2026-12-21T00:43:43Z",
-      "published_at_bjt": "2026-12-21 08:43",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "UKMTO",
-      "tier": 40,
-      "title_zh": "霍尔木兹海峡再有一艘油轮船艏遭不明投射物击中起火，为一夜内第二艘遇袭船只，UKMTO发布257-26号警告",
-      "title_en": "UKMTO WARNING 257-26 - ATTACK",
-      "translated": true,
-      "summary_zh": "英国海事贸易行动办公室（UKMTO）北京时间08:43发布257-26号警告称，一艘油轮船长报告船艏遭不明投射物击中并引发火灾，火势已被扑灭，无人员伤亡或环境影响报告，事件发生于北京时间07:15。这是继此前一艘散货船在霍尔木兹海峡遇袭起火后一夜内第二艘被击中的船只，显示海湾航运袭击仍在加密，周一亚洲时段布伦特原油已升至90美元上方，海峡通航与战争险成本面临进一步上行压力。",
-      "summary_en": "",
-      "url": "https://www.ukmto.org/-/media/ukmto/products/20261220-ukmto_warning_257_26.pdf?rev=f9bd697800f349a78efbe7553f440ad7",
-      "tickers": [],
-      "entities": [
-        "UKMTO",
-        "Strait of Hormuz"
       ],
       "also_reported_by": []
     }
