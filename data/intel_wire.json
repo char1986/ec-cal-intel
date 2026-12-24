@@ -1,24 +1,54 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T08:30:03Z",
-  "updated_at_bjt": "2026-12-24 16:30",
+  "updated_at_utc": "2026-12-24T08:50:38Z",
+  "updated_at_bjt": "2026-12-24 16:50",
   "window_hours": 48,
-  "total_items": 121,
+  "total_items": 120,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:56(drop:0)",
+    "agent_wires": "ok:agent:55(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:0",
     "nextgov_all": "ok:5",
-    "cnbc_tech": "ok:26",
     "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:26",
+    "eia_energy": "ok:0",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:24,new:0,fail:0",
-    "mix": "agent:77,official_rss:44"
+    "translation": "cached:25,new:0,fail:0",
+    "mix": "agent:76,official_rss:44"
   },
   "items": [
+    {
+      "id": "d96d6ac23e46",
+      "published_at_utc": "2026-12-24T08:14:00Z",
+      "published_at_bjt": "2026-12-24 16:14",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "帝国烟草倾向推荐奥驰亚与日本烟草302亿英镑第五次现金收购要约，股价涨5%",
+      "title_en": "Imperial Brands 'minded to recommend' fifth Altria, Japan Tobacco bid; shares jump",
+      "translated": true,
+      "summary_zh": "据路透社周四报道，英国帝国烟草（Imperial Brands）在拒绝前四次提议后表示，董事会“倾向于推荐”奥驰亚与日本烟草联合提出的第五次“最终最佳”现金收购要约，每股作价40英镑、整体估值302亿英镑（此前出价分别为38.50英镑和36.40英镑），并附带截至2028年的额外股息。消息推动帝国烟草股价早盘涨5%（自11月底以来累计大涨超26%），英国监管机构已批准将正式要约截止期限延至2027年1月15日。",
+      "summary_en": "",
+      "url": "https://ca.investing.com/news/stock-market-news/imperial-brands-minded-to-recommend-fifth-altria-japan-tobacco-bid-shares-jump-5028886",
+      "tickers": [
+        "IMB.L",
+        "MO",
+        "2914.T"
+      ],
+      "entities": [
+        "Imperial Brands",
+        "Altria",
+        "Japan Tobacco",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "327ba23b8e61",
       "published_at_utc": "2026-12-24T07:00:00Z",
@@ -2250,6 +2280,29 @@
       "also_reported_by": []
     },
     {
+      "id": "c04b3b8af14a",
+      "published_at_utc": "2026-12-22T21:20:19Z",
+      "published_at_bjt": "2026-12-23 05:20",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "众议院通过收紧 AI 出口管制的法案后，ASML 股价下跌 3%",
+      "title_en": "Chip stocks fall after House passes bill tightening AI export controls",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "62991e8664a7",
       "published_at_utc": "2026-12-22T20:50:00Z",
       "published_at_bjt": "2026-12-23 04:50",
@@ -3290,95 +3343,6 @@
         "Citigroup",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b7ac8b0bad6c",
-      "published_at_utc": "2026-12-22T08:46:00Z",
-      "published_at_bjt": "2026-12-22 16:46",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "AP News",
-      "tier": 80,
-      "title_zh": "欧盟与荷兰反对美国Match Act，称域外出口管制侵犯成员国自主决策权，ASML对华销售与维保承压",
-      "title_en": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
-      "translated": true,
-      "summary_zh": "欧盟周二对美国国会通过的Match Act表示遗憾，欧洲理事会主席António Costa称域外出口管制违背亲密伙伴间应遵循的原则、侵犯成员国就出口管制与国家安全作出自主决策的权利；荷兰首相Rob Jetten称该法“不必要且不明智”，表示将继续反对任何损害荷兰与欧盟主权的实施措施。该法将进一步限制ASML向中国企业销售光刻机，并把管制延伸至较旧设备的销售与维保，ASML警告这可能削弱其在华维保能力、危及知识产权并加剧全球半导体供应链短缺，法案现待特朗普签署。",
-      "summary_en": "",
-      "url": "https://www.wmconnect.com/pf/story/0001/20261222/ba1fe950c5155986810fb0067e1c94e3",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "European Union",
-        "Netherlands",
-        "Match Act",
-        "ASML",
-        "António Costa",
-        "Rob Jetten",
-        "Donald Trump",
-        "China"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a311b0471631",
-      "published_at_utc": "2026-12-22T08:40:00Z",
-      "published_at_bjt": "2026-12-22 16:40",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透独家：WhatsApp因封禁竞争对手AI智能体遭印度反垄断机构审查",
-      "title_en": "Exclusive-WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "translated": true,
-      "summary_zh": "据路透社周二新德里独家报道，印度竞争委员会（CCI）正审查针对Meta滥用市场支配地位的指控，投诉称Meta于12月14日在WhatsApp封禁Instinct等竞争对手通用AI智能体，两天后便在拥有超5亿用户的印度市场推出自有AI智能体Muse。此前欧盟、巴西及英国已就同一政策对Meta发起反垄断审查（英国上周已下令Meta在调查期间放行对手智能体），凸显全球监管机构正围绕AI智能体入口展开密集反垄断执法。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
-      "tickers": [
-        "META"
-      ],
-      "entities": [
-        "Meta Platforms",
-        "WhatsApp",
-        "Competition Commission of India",
-        "Muse",
-        "Instinct",
-        "Reuters",
-        "Meta",
-        "Together We Fight Society",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c04b3b8af14a",
-      "published_at_utc": "2026-12-22T08:39:46Z",
-      "published_at_bjt": "2026-12-22 16:39",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "众议院通过收紧 AI 出口管制的法案后，ASML 股价下跌 3%",
-      "title_en": "ASML shares fall 3% after House passes bill tightening AI export controls",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
