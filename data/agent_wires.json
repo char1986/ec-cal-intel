@@ -1,14 +1,62 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T08:50:06Z",
-  "updated_at_bjt": "2026-12-24 16:50",
-  "total_items": 55,
+  "updated_at_utc": "2026-12-24T09:05:06Z",
+  "updated_at_bjt": "2026-12-24 17:05",
+  "total_items": 56,
   "buckets": {
+    "wire_muse_2": "ok:27/27",
     "wire_gemini_2": "ok:20/20",
-    "wire_muse_1": "ok:9/9",
-    "wire_muse_2": "ok:26/26"
+    "wire_muse_1": "ok:9/9"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-24T08:45:00Z",
+      "published_at_bjt": "2026-12-24 16:45",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "伊朗革命卫队称在霍尔木兹海峡摧毁美军无人艇，海湾股市承压、布伦特原油跌0.8%至89.89美元",
+      "title_en": "Most Gulf shares fall as investors retreat from regional risk; ENBD boosts Dubai stocks",
+      "summary_zh": "Reuters周四报道，伊朗革命卫队海军称在霍尔木兹海峡摧毁一艘美军GARC无人艇，为其宣称摧毁或扣押的第四艘美国无人艇，并指美军以无人艇引导船只经海峡南线通行；沙特主导部队同日称击落一枚瞄准沙特东部产油区的弹道导弹，胡塞武装宣称发动新袭击。海湾股市普遍走低，沙特基准指数跌0.2%、阿布扎比跌0.1%、卡塔尔跌0.2%，迪拜指数则因Emirates NBD涨3.3%而涨0.7%（其将以全股票交易收购迪拜伊斯兰银行18.9%股权、持股升至约51.4%），布伦特原油期货截至08:10 GMT跌0.8%至每桶89.89美元，显示特朗普排除对伊朗立即军事行动后供应担忧缓解仍压过航运风险。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/most-gulf-shares-fall-investors-retreat-regional-risk-enbd-boosts-dubai-stocks-2026-12-24/",
+      "tickers": [],
+      "entities": [
+        "Iran Revolutionary Guards",
+        "Strait of Hormuz",
+        "Saudi Arabia",
+        "Houthis",
+        "Emirates NBD",
+        "Dubai Islamic Bank",
+        "Brent crude"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-24T08:25:00Z",
+      "published_at_bjt": "2026-12-24 16:25",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧洲股市圣诞前夕缩短交易日走高：STOXX 600涨0.21%至658.42点，创11月17日以来最高",
+      "title_en": "European shares gain on US-China trade truce optimism, lower oil",
+      "summary_zh": "Reuters周四报道，欧洲股市在圣诞前夕缩短交易日中普遍上涨，泛欧STOXX 600指数截至08:10 GMT涨0.21%至658.42点、创11月17日以来最高且料录得四周来最大单周涨幅，法国CAC 40指数涨0.2%，德国、瑞士与意大利市场休市，英国与法国市场提前收盘。银行股涨0.5%（法国巴黎银行涨0.7%、法国兴业银行涨0.9%）、科技股涨0.4%、Imperial Brands涨5%，中美贸易休战延长6个月至7月10日与油价连续第二日下跌共同提振风险情绪。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "CAC 40",
+        "BNP Paribas",
+        "Societe Generale",
+        "Imperial Brands"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-24T08:14:00Z",
       "published_at_bjt": "2026-12-24 16:14",
@@ -34,6 +82,29 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-24T07:06:51Z",
+      "published_at_bjt": "2026-12-24 15:06",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "Imperial Brands称倾向推荐Altria与日本烟草300.6亿英镑联合收购，正式要约期限延至1月15日",
+      "title_en": "Imperial Brands to consider $38 billion takeover offer from Altria, Japan Tobacco",
+      "summary_zh": "Reuters周四报道，Imperial Brands表示董事会一致倾向推荐Altria与日本烟草每股40英镑现金、估值约300.6亿英镑（383.7亿美元）的“最佳及最终”联合收购方案，此前四次报价（每股36.40至38.50英镑）均遭拒绝，股东在交易完成前还可保留最高170.06便士的股息。英国收购委员会已将宣布正式要约或放弃的期限由周四17:00 GMT延至2027年1月15日，Imperial Brands股价周四涨5%，但公司强调仍需就监管审批与执行风险等其他条款达成一致，且不保证最终发出正式要约。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/transactional/imperial-brands-consider-38-billion-takeover-offer-altria-japan-tobacco-2026-12-24/",
+      "tickers": [
+        "MO"
+      ],
+      "entities": [
+        "Imperial Brands",
+        "Altria",
+        "Japan Tobacco"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-24T06:50:00Z",
@@ -386,26 +457,6 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "日本11月服务业生产者物价同比涨3.7%，日本央行续加息压力未消",
-      "title_en": "Japan's key services inflation stays elevated in November",
-      "summary_zh": "日本央行数据显示，11月服务业生产者物价指数同比上涨3.7%，虽低于10月36年来最快的4.2%，但海运、租赁和酒店收费仍在推高企业间服务价格。日本央行政策利率已升至31年高位1.5%，Reuters调查显示经济学家预计其到明年3月底再升至1.75%，高企的服务通胀为继续加息提供依据。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-24T00:23:56Z",
-      "published_at_bjt": "2026-12-24 08:23",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "日本11月服务业生产者价格同比升3.7%，自10月36年最快涨幅4.2%回落但仍处高位",
       "title_en": "Japan's key services inflation stays elevated in November",
       "summary_zh": "日本央行周四公布，11月服务业生产者价格指数同比升3.7%，低于10月4.2%的36年来最快涨幅，海洋货运、租赁与酒店收费上涨是主要推手，显示企业仍在把货运与人力成本转嫁至服务价格。日本央行今年已三次加息、政策利率升至31年高位1.5%，行长植田和男强调准备继续加息至中性水平，Reuters调查预计央行明年3月底前将利率升至1.75%、2028年前再升至2%，在能源价格高企与日元疲软推高进口成本之际，服务业通胀黏性令进一步紧缩压力不减。",
@@ -418,6 +469,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-24T00:23:56Z",
+      "published_at_bjt": "2026-12-24 08:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本11月服务业生产者物价同比涨3.7%，日本央行续加息压力未消",
+      "title_en": "Japan's key services inflation stays elevated in November",
+      "summary_zh": "日本央行数据显示，11月服务业生产者物价指数同比上涨3.7%，虽低于10月36年来最快的4.2%，但海运、租赁和酒店收费仍在推高企业间服务价格。日本央行政策利率已升至31年高位1.5%，Reuters调查显示经济学家预计其到明年3月底再升至1.75%，高企的服务通胀为继续加息提供依据。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-24T00:23:00Z",
@@ -813,27 +884,6 @@
       "track": "energy_geo",
       "track_label": "能源地缘",
       "importance": 3,
-      "source": "U.S. Energy Information Administration",
-      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
-      "title_en": "Weekly Petroleum Status Report",
-      "summary_zh": "美国能源信息署数据显示，截至12月18日当周美国商业原油库存增加82.8万桶至4.233亿桶，逆转Reuters调查预期的减少76.4万桶，俄克拉何马州库欣交割枢纽库存更增加120万桶。汽油库存增加90万桶至2.272亿桶、馏分油库存增加170万桶至1.15亿桶，数据公布后Brent原油期货跌3.24美元至每桶90.66美元、WTI跌3.22美元至81.12美元，库存意外累积叠加特朗普称暂无对伊朗军事行动计划，油价当日跌幅扩大。",
-      "summary_en": "",
-      "url": "https://www.eia.gov/petroleum/supply/weekly/",
-      "tickers": [],
-      "entities": [
-        "U.S. Energy Information Administration",
-        "Donald Trump",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-23T15:30:00Z",
-      "published_at_bjt": "2026-12-23 23:30",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
       "source": "Reuters",
       "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
       "title_en": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
@@ -850,21 +900,22 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-23T15:00:00Z",
-      "published_at_bjt": "2026-12-23 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
+      "published_at_utc": "2026-12-23T15:30:00Z",
+      "published_at_bjt": "2026-12-23 23:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
       "importance": 3,
-      "source": "U.S. Census Bureau",
-      "title_zh": "美国11月新屋销售年化仅56.2万套，远低于预期、同比大跌25.8%",
-      "title_en": "New Residential Sales Press Release",
-      "summary_zh": "美国11月新屋销售年化率降至56.2万套，远低于市场约65.5万套的预期，环比下降11.1%（10月值下修至63.2万套）、同比大跌25.8%，为年内最慢销售步伐。月末待售新屋47.1万套相当于10.1个月供应量、远高于一年前的7.7个月，中位售价41.18万美元，高利率下住房需求与建筑商去库存压力同步加剧。",
+      "source": "U.S. Energy Information Administration",
+      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
+      "title_en": "Weekly Petroleum Status Report",
+      "summary_zh": "美国能源信息署数据显示，截至12月18日当周美国商业原油库存增加82.8万桶至4.233亿桶，逆转Reuters调查预期的减少76.4万桶，俄克拉何马州库欣交割枢纽库存更增加120万桶。汽油库存增加90万桶至2.272亿桶、馏分油库存增加170万桶至1.15亿桶，数据公布后Brent原油期货跌3.24美元至每桶90.66美元、WTI跌3.22美元至81.12美元，库存意外累积叠加特朗普称暂无对伊朗军事行动计划，油价当日跌幅扩大。",
       "summary_en": "",
-      "url": "https://www.census.gov/construction/nrs/current/",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
       "tickers": [],
       "entities": [
-        "U.S. Census Bureau",
-        "U.S. Department of Housing and Urban Development"
+        "U.S. Energy Information Administration",
+        "Donald Trump",
+        "Iran"
       ],
       "origin": "agent",
       "agent_id": "muse_1"
@@ -890,6 +941,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T15:00:00Z",
+      "published_at_bjt": "2026-12-23 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "U.S. Census Bureau",
+      "title_zh": "美国11月新屋销售年化仅56.2万套，远低于预期、同比大跌25.8%",
+      "title_en": "New Residential Sales Press Release",
+      "summary_zh": "美国11月新屋销售年化率降至56.2万套，远低于市场约65.5万套的预期，环比下降11.1%（10月值下修至63.2万套）、同比大跌25.8%，为年内最慢销售步伐。月末待售新屋47.1万套相当于10.1个月供应量、远高于一年前的7.7个月，中位售价41.18万美元，高利率下住房需求与建筑商去库存压力同步加剧。",
+      "summary_en": "",
+      "url": "https://www.census.gov/construction/nrs/current/",
+      "tickers": [],
+      "entities": [
+        "U.S. Census Bureau",
+        "U.S. Department of Housing and Urban Development"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-23T14:35:00Z",
@@ -999,26 +1070,6 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 4,
-      "source": "U.S. Bureau of Economic Analysis",
-      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
-      "title_en": "Personal Income and Outlays, November 2026",
-      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
-      "summary_en": "",
-      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "U.S. Bureau of Economic Analysis"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-23T13:30:00Z",
-      "published_at_bjt": "2026-12-23 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
       "source": "Reuters",
       "title_zh": "美国11月核心PCE同比升3.4%、环比升0.2%符合预期，交易员加码押注美联储1月与3月加息",
       "title_en": "Monthly US inflation slows as expected in November",
@@ -1033,6 +1084,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T13:30:00Z",
+      "published_at_bjt": "2026-12-23 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "U.S. Bureau of Economic Analysis",
+      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
+      "title_en": "Personal Income and Outlays, November 2026",
+      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
+      "summary_en": "",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "U.S. Bureau of Economic Analysis"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-23T13:30:00Z",
@@ -1256,33 +1327,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-23T08:43:00Z",
-      "published_at_bjt": "2026-12-23 16:43",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "中国考虑大幅扩大稀土出口限制甚至全面禁运反制美国芯片法案，管制或延伸至含中国稀土的外国芯片设备",
-      "title_en": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "summary_zh": "两名知情人士向Reuters表示，中国正考虑出台广泛的新稀土出口限制、甚至可能全面禁运，以报复美国国会周一通过的限制中国获取先进AI芯片与芯片制造设备的法案，北京还考虑将管制延伸至含有中国稀土的外国制造芯片设备，从而对包括美国在内的全球半导体制造商形成杠杆，Reuters尚无法确定北京是否已决定实施或针对哪些市场。中国现有管制仅要求17种稀土元素中的7种及相关产品取得许可，2025年10月宣布的更广泛措施曾要求含中国受控稀土材料价值低至0.1%的外国产品也须许可，该措施作为贸易休战一部分被暂停、将于1月10日到期，而中国2024年占全球磁体用稀土精炼产量的91%和高性能烧结永磁产量的94%，多家美国企业正等待已于11月到期的中国稀土磁体一年期通用许可证续期，ASML称自2024年初起已为中国稀土限制做准备。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "China",
-        "US Congress",
-        "Donald Trump",
-        "ASML",
-        "MATCH Act",
-        "International Energy Agency",
-        "China Ministry of Commerce"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-23T08:41:00Z",
       "published_at_bjt": "2026-12-23 16:41",
       "track": "macro_cb",
@@ -1364,33 +1408,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-23T08:20:00Z",
-      "published_at_bjt": "2026-12-23 16:20",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "欧洲股市高开：STOXX 600涨0.57%，银行股涨1.2%，科技股在芯片管制抛售后反弹0.5%",
-      "title_en": "European shares rise on strength in banks, defence stocks",
-      "summary_zh": "Reuters周三报道，欧洲股市高开，泛欧STOXX 600指数截至08:12 GMT涨0.57%至654.22点，欧洲银行股涨1.2%，法国巴黎银行、法国兴业银行、德国商业银行与德意志银行均涨逾1%，航空航天与国防股涨0.7%、法国赛峰涨1.2%。油价料终结五连涨，此前特朗普称对伊朗无立即行动计划且美国原油库存上升令油价承压，汉莎航空与法航各涨1%带动旅游休闲股涨0.9%，科技股在上一交易日因美国国会批准收紧对华先进AI芯片出口管制而大跌后反弹0.5%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/european-shares-rise-strength-banks-defence-stocks-2026-12-23/",
-      "tickers": [],
-      "entities": [
-        "STOXX 600",
-        "BNP Paribas",
-        "Societe Generale",
-        "Commerzbank",
-        "Deutsche Bank",
-        "Safran",
-        "Lufthansa",
-        "Air France",
-        "Donald Trump"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
