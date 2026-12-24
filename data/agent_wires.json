@@ -1,14 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T05:05:06Z",
-  "updated_at_bjt": "2026-12-24 13:05",
+  "updated_at_utc": "2026-12-24T05:50:06Z",
+  "updated_at_bjt": "2026-12-24 13:50",
   "total_items": 54,
   "buckets": {
+    "wire_gemini_2": "ok:21/21",
     "wire_muse_1": "ok:9/9",
-    "wire_muse_2": "ok:24/24",
-    "wire_gemini_2": "ok:21/21"
+    "wire_muse_2": "ok:24/24"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-24T05:10:00Z",
+      "published_at_bjt": "2026-12-24 13:10",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "FT / Reuters / Nikkei",
+      "title_zh": "日产股价飙涨12.83%，传重启与本田合并谈判并与丰田探讨发动机及混动合作",
+      "title_en": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports",
+      "summary_zh": "据《金融时报》、路透社及日经新闻周四报道，陷入资金紧张的日产汽车已重启与本田的早期合并谈判，同时丰田正接洽日产探讨发动机采购与混动技术合作（丰田否认目前考虑资本联盟），推动日产股价盘中一度飙涨14.55%、创2024年12月以来最大单日涨幅，本田与丰田早盘分别跌1.14%与0.5%。截至9月底日产持有现金2.35万亿日元但半年烧钱4,930亿日元，明年面临近6,000亿日元偿债成本，周三收盘市值仅约9,490亿日元。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/nissan-shares-jump-13-on-revived-honda-merger-toyota-tieup-reports-5103661",
+      "tickers": [
+        "7201.T",
+        "7267.T",
+        "7203.T",
+        "EWJ"
+      ],
+      "entities": [
+        "Nissan",
+        "Honda",
+        "Toyota",
+        "Financial Times",
+        "Nikkei",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-24T03:43:00Z",
       "published_at_bjt": "2026-12-24 11:43",
@@ -1353,33 +1382,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T04:20:00Z",
-      "published_at_bjt": "2026-12-23 12:20",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "特朗普警示芯片法案恐伤美企但亚太股市冲高回落，纳指期货跌0.65%、恒指逆势涨逾2%",
-      "title_en": "Stocks stumble as sweeping US chip curbs rattle sentiment",
-      "summary_zh": "据路透社周三新加坡最新报道，尽管特朗普周二向《华尔街日报》称国会芯片出口管制法案若成法恐损害美国芯片产业，但早盘市场缓解情绪昙花一现，MSCI亚太指数转跌0.5%（本月累跌约3.6%、迈向连续第四个月下跌）。纳指期货回落0.65%，而港股恒生指数逆势飙升逾2%，市场在假日清淡交投中静待周三晚间公布的美国11月PCE通胀数据。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/asia-stocks-edge-higher-trump-casts-doubts-sweeping-chip/",
-      "tickers": [
-        "NVDA",
-        "QQQ",
-        "EWH",
-        "HSI"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Wall Street Journal",
-        "MSCI Asia-Pacific",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
