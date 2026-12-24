@@ -1,24 +1,57 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T15:05:45Z",
-  "updated_at_bjt": "2026-12-24 23:05",
+  "updated_at_utc": "2026-12-24T15:35:51Z",
+  "updated_at_bjt": "2026-12-24 23:35",
   "window_hours": 48,
-  "total_items": 115,
+  "total_items": 112,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:46(drop:0)",
+    "agent_wires": "ok:agent:44(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:23",
     "nextgov_all": "ok:5",
-    "ecb_press": "ok:1",
     "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:23",
+    "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:24,new:0,fail:0",
-    "mix": "agent:73,official_rss:42"
+    "mix": "agent:70,official_rss:42"
   },
   "items": [
+    {
+      "id": "d9d90e4b2e68",
+      "published_at_utc": "2026-12-24T14:32:00Z",
+      "published_at_bjt": "2026-12-24 22:32",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中美贸易休战延长提振平安夜情绪，美股三大指数小幅高开、道指站稳50,234点",
+      "title_en": "Wall St opens higher as US-China trade truce brings Christmas cheer",
+      "translated": true,
+      "summary_zh": "据路透社周四美股开盘快讯，中美贸易休战协议延长6个月提振市场风险偏好，美股在平安夜缩短交易时段三大指数集体高开。开盘时道指涨128.5点（+0.26%）报50,234.93点，标普500指数涨17.9点（+0.24%）报7,396.35点，纳指涨82.1点（+0.33%）报25,111.048点。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/24/wall-st-opens-higher-as-us-china-trade-truce-brings-christmas-cheer/",
+      "tickers": [
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "SPY",
+        "QQQ"
+      ],
+      "entities": [
+        "Wall Street",
+        "Dow Jones",
+        "S&P 500",
+        "Nasdaq",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "292c347e4444",
       "published_at_utc": "2026-12-24T13:24:00Z",
@@ -1615,7 +1648,7 @@
       "also_reported_by": []
     },
     {
-      "id": "5b8e7b08705f",
+      "id": "a5a243ffa5fb",
       "published_at_utc": "2026-12-23T13:45:00Z",
       "published_at_bjt": "2026-12-23 21:45",
       "track": "macro_cb",
@@ -3075,128 +3108,6 @@
         "NOK"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "878ab31ef933",
-      "published_at_utc": "2026-12-22T15:32:00Z",
-      "published_at_bjt": "2026-12-22 23:32",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "也门萨那郊外营地遇袭致17死30伤，胡塞武装与沙特支持的政府互指对方，沙特—胡塞冲突再升级",
-      "title_en": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
-      "translated": true,
-      "summary_zh": "胡塞武装控制的卫生部门周二称，也门首都萨那郊外Bani al-Harith地区一处贫困家庭营地遇袭，造成至少17人死亡、30人受伤，死伤者包括妇女儿童，死亡人数预计还会上升；胡塞方面指责沙特实施袭击，沙特支持的也门政府则称监测到一枚胡塞弹道导弹自Dhamar省发射后落在该地区，Reuters无法独立核实袭击来源。胡塞军事发言人称，作为对包括此次营地袭击在内的“沙特屠杀”的回应，该组织已对沙特东部Uthmaniyah天然气厂、沙特阿美在利雅得的设施及Jazan港实施三项军事行动，沙特—胡塞战事升级令红海与曼德海峡航运及沙特能源设施的风险溢价进一步上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/",
-      "tickers": [],
-      "entities": [
-        "Houthis",
-        "Saudi Arabia",
-        "Sanaa",
-        "Yemen",
-        "Bab el-Mandeb",
-        "Saudi Aramco",
-        "Jazan",
-        "Uthmaniyah"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "36189412ae85",
-      "published_at_utc": "2026-12-22T15:17:00Z",
-      "published_at_bjt": "2026-12-22 23:17",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "沙特吉赞港油轮遇袭引发航运担忧，布油飙升逾3%突破91美元、WTI涨至84.45美元",
-      "title_en": "Oil prices rise as Middle East shipping risks dent supply optimism",
-      "translated": true,
-      "summary_zh": "据路透社周二报道，英国海上贸易行动办公室（UKMTO）援引船只延迟报告确认，另一枚弹丸周日在沙特吉赞（Jazan）石油码头击中一艘油轮，中东航运风险重挫市场对供应恢复的乐观预期。布伦特原油期货大涨3.15%报91.38美元/桶，WTI原油期货上涨3.40%报84.45美元/桶，能源板块（COP、EOG）盘中逆势走强，加剧通胀再起担忧。",
-      "summary_en": "",
-      "url": "https://au.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-4848218",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "COP",
-        "EOG"
-      ],
-      "entities": [
-        "UKMTO",
-        "Saudi Arabia Jazan Terminal",
-        "OPEC",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "4ded5a08c4d8",
-      "published_at_utc": "2026-12-22T15:15:00Z",
-      "published_at_bjt": "2026-12-22 23:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国12月谘商会消费者信心指数骤降至92.2，远逊预期102.0并抹平上月涨幅",
-      "title_en": "US consumer confidence falls in December amid stock market selloff",
-      "translated": true,
-      "summary_zh": "据路透社周二华盛顿报道，世界大型企业联合会（Conference Board）公布美国12月消费者信心指数由11月下修后的102.4（初值103.3）大幅跌落10.2点至92.2，远低于路透调查预期的102.0。高级经济学家Fergus McCormick指出，尽管汽油价格有所回落，但科技股回调、美联储释放加息信号、持续通胀及就业增长放缓担忧共同拖累家庭信心几乎回吐上月全部涨幅。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
-      "tickers": [
-        "SPY",
-        "XLY",
-        "TLT"
-      ],
-      "entities": [
-        "Conference Board",
-        "Fergus McCormick",
-        "Federal Reserve",
-        "Reuters",
-        "United States"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d7dbef1f63a2",
-      "published_at_utc": "2026-12-22T15:15:00Z",
-      "published_at_bjt": "2026-12-22 23:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "黄仁勋详解NVDA合规整顿：供应链存疑时保留芯片所有权以全程追踪，引入美国情报老兵与华盛顿共享终端用途数据",
-      "title_en": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
-      "translated": true,
-      "summary_zh": "NVDA CEO黄仁勋在周二发布的No Priors播客中表示，公司正推进董事会支持的合规与安全整顿，包括设立向董事会汇报的首席合规官、首次引入美国情报界老兵并与华盛顿共享终端用途数据，以重建信任并遏制出口管制在供应链下游的“泄漏”；这是其11月短暂辞职后首次接受媒体采访为NVDA的管制措施辩护。黄仁勋称，在供应链存在疑问的场合NVDA将保留系统所有权、以租赁而非出售方式供货，从而可对芯片进行物理与数字追踪直至处置，该模式还将带来经常性收入，显示芯片出口管制法案通过后NVDA正以所有权与追踪机制回应国会收紧监管的压力。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nvidia",
-        "Jensen Huang",
-        "Megaspeed",
-        "US Congress",
-        "China"
-      ],
       "also_reported_by": []
     }
   ]
