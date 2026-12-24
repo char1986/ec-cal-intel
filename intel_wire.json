@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T21:09:26Z",
-  "updated_at_bjt": "2026-12-25 05:09",
+  "updated_at_utc": "2026-12-24T22:35:40Z",
+  "updated_at_bjt": "2026-12-25 06:35",
   "window_hours": 48,
-  "total_items": 108,
+  "total_items": 106,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:46(drop:0)",
+    "agent_wires": "ok:agent:45(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
+    "dcd_rss": "ok:20",
+    "nextgov_all": "ok:3",
     "cnbc_markets": "ok:3",
     "cnbc_tech": "ok:22",
-    "nextgov_all": "ok:4",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:24,new:0,fail:0",
-    "mix": "agent:72,official_rss:36"
+    "mix": "agent:71,official_rss:35"
   },
   "items": [
     {
@@ -1661,6 +1661,27 @@
       "also_reported_by": []
     },
     {
+      "id": "c3a03df9bba9",
+      "published_at_utc": "2026-12-23T16:04:16Z",
+      "published_at_bjt": "2026-12-24 00:04",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "特朗普对是否签署AI芯片出口管制法案持开放态度",
+      "title_en": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "71e8efa45903",
       "published_at_utc": "2026-12-23T15:52:00Z",
       "published_at_bjt": "2026-12-23 23:52",
@@ -2998,86 +3019,6 @@
         "China",
         "Export Controls Modernization Act"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c3a03df9bba9",
-      "published_at_utc": "2026-12-22T22:15:00Z",
-      "published_at_bjt": "2026-12-23 06:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "特朗普对是否签署AI芯片出口管制法案持开放态度",
-      "title_en": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "43d02d9cfa48",
-      "published_at_utc": "2026-12-22T22:04:00Z",
-      "published_at_bjt": "2026-12-23 06:04",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters / The Business Times",
-      "tier": 80,
-      "title_zh": "芯片出口管制叠加标普下调英伟达评级，美股终结四连涨、芯片股重挫4.6%",
-      "title_en": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-      "translated": true,
-      "summary_zh": "据路透社周二纽约收盘报道，受众议院通过芯片出口管制法案及标普全球下调英伟达信用评级双重打击，标普500收跌0.42%报7318.09点、纳指跌1.08%报24745.98点、道指微跌0.04%报49781.58点，终结四连涨（若标普本月收跌将创1941年以来首次年尾连跌4个月）。费城半导体指数重挫4.6%，AMD跌5.8%、英伟达跌4.6%、英特尔跌近4%、博通跌2.7%，而Meta与亚马逊逆势分别收涨1.3%与1.2%。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "INTC",
-        "META",
-        "AMZN",
-        "SPY",
-        "QQQ"
-      ],
-      "entities": [
-        "S&P 500",
-        "Nasdaq",
-        "Nvidia",
-        "S&P Global Ratings",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c04b3b8af14a",
-      "published_at_utc": "2026-12-22T21:20:19Z",
-      "published_at_bjt": "2026-12-23 05:20",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "众议院通过收紧 AI 出口管制的法案后，ASML 股价下跌 3%",
-      "title_en": "Chip stocks fall after House passes bill tightening AI export controls",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
