@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T01:46:42Z",
-  "updated_at_bjt": "2026-12-24 09:46",
+  "updated_at_utc": "2026-12-24T02:05:46Z",
+  "updated_at_bjt": "2026-12-24 10:05",
   "window_hours": 48,
   "total_items": 123,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:50(drop:0)",
+    "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
     "nextgov_all": "ok:5",
     "dcd_rss": "ok:20",
+    "eia_energy": "ok:0",
     "cnbc_tech": "ok:24",
     "cnbc_markets": "ok:3",
-    "eia_energy": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
@@ -102,7 +102,8 @@
       ],
       "entities": [
         "SK Hynix",
-        "Reuters"
+        "Reuters",
+        "SK hynix"
       ],
       "also_reported_by": []
     },
