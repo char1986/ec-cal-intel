@@ -1,24 +1,80 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T08:50:38Z",
-  "updated_at_bjt": "2026-12-24 16:50",
+  "updated_at_utc": "2026-12-24T09:05:40Z",
+  "updated_at_bjt": "2026-12-24 17:05",
   "window_hours": 48,
-  "total_items": 120,
+  "total_items": 122,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:55(drop:0)",
+    "agent_wires": "ok:agent:56(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "nextgov_all": "ok:5",
-    "cnbc_markets": "ok:3",
     "cnbc_tech": "ok:26",
     "eia_energy": "ok:0",
+    "cnbc_markets": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:25,new:0,fail:0",
-    "mix": "agent:76,official_rss:44"
+    "mix": "agent:78,official_rss:44"
   },
   "items": [
+    {
+      "id": "4575c9b45416",
+      "published_at_utc": "2026-12-24T08:45:00Z",
+      "published_at_bjt": "2026-12-24 16:45",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊朗革命卫队称在霍尔木兹海峡摧毁美军无人艇，海湾股市承压、布伦特原油跌0.8%至89.89美元",
+      "title_en": "Most Gulf shares fall as investors retreat from regional risk; ENBD boosts Dubai stocks",
+      "translated": true,
+      "summary_zh": "Reuters周四报道，伊朗革命卫队海军称在霍尔木兹海峡摧毁一艘美军GARC无人艇，为其宣称摧毁或扣押的第四艘美国无人艇，并指美军以无人艇引导船只经海峡南线通行；沙特主导部队同日称击落一枚瞄准沙特东部产油区的弹道导弹，胡塞武装宣称发动新袭击。海湾股市普遍走低，沙特基准指数跌0.2%、阿布扎比跌0.1%、卡塔尔跌0.2%，迪拜指数则因Emirates NBD涨3.3%而涨0.7%（其将以全股票交易收购迪拜伊斯兰银行18.9%股权、持股升至约51.4%），布伦特原油期货截至08:10 GMT跌0.8%至每桶89.89美元，显示特朗普排除对伊朗立即军事行动后供应担忧缓解仍压过航运风险。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/most-gulf-shares-fall-investors-retreat-regional-risk-enbd-boosts-dubai-stocks-2026-12-24/",
+      "tickers": [],
+      "entities": [
+        "Iran Revolutionary Guards",
+        "Strait of Hormuz",
+        "Saudi Arabia",
+        "Houthis",
+        "Emirates NBD",
+        "Dubai Islamic Bank",
+        "Brent crude"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "5606c3dacd72",
+      "published_at_utc": "2026-12-24T08:25:00Z",
+      "published_at_bjt": "2026-12-24 16:25",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "欧洲股市圣诞前夕缩短交易日走高：STOXX 600涨0.21%至658.42点，创11月17日以来最高",
+      "title_en": "European shares gain on US-China trade truce optimism, lower oil",
+      "translated": true,
+      "summary_zh": "Reuters周四报道，欧洲股市在圣诞前夕缩短交易日中普遍上涨，泛欧STOXX 600指数截至08:10 GMT涨0.21%至658.42点、创11月17日以来最高且料录得四周来最大单周涨幅，法国CAC 40指数涨0.2%，德国、瑞士与意大利市场休市，英国与法国市场提前收盘。银行股涨0.5%（法国巴黎银行涨0.7%、法国兴业银行涨0.9%）、科技股涨0.4%、Imperial Brands涨5%，中美贸易休战延长6个月至7月10日与油价连续第二日下跌共同提振风险情绪。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "CAC 40",
+        "BNP Paribas",
+        "Societe Generale",
+        "Imperial Brands"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "d96d6ac23e46",
       "published_at_utc": "2026-12-24T08:14:00Z",
@@ -46,6 +102,33 @@
         "Altria",
         "Japan Tobacco",
         "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c35896c5e896",
+      "published_at_utc": "2026-12-24T07:06:51Z",
+      "published_at_bjt": "2026-12-24 15:06",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Imperial Brands称倾向推荐Altria与日本烟草300.6亿英镑联合收购，正式要约期限延至1月15日",
+      "title_en": "Imperial Brands to consider $38 billion takeover offer from Altria, Japan Tobacco",
+      "translated": true,
+      "summary_zh": "Reuters周四报道，Imperial Brands表示董事会一致倾向推荐Altria与日本烟草每股40英镑现金、估值约300.6亿英镑（383.7亿美元）的“最佳及最终”联合收购方案，此前四次报价（每股36.40至38.50英镑）均遭拒绝，股东在交易完成前还可保留最高170.06便士的股息。英国收购委员会已将宣布正式要约或放弃的期限由周四17:00 GMT延至2027年1月15日，Imperial Brands股价周四涨5%，但公司强调仍需就监管审批与执行风险等其他条款达成一致，且不保证最终发出正式要约。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/transactional/imperial-brands-consider-38-billion-takeover-offer-altria-japan-tobacco-2026-12-24/",
+      "tickers": [
+        "MO"
+      ],
+      "entities": [
+        "Imperial Brands",
+        "Altria",
+        "Japan Tobacco"
       ],
       "also_reported_by": []
     },
@@ -3307,40 +3390,6 @@
         "Dutch Government",
         "European Commission",
         "Match Act",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "8282dae3dc2e",
-      "published_at_utc": "2026-12-22T09:01:00Z",
-      "published_at_bjt": "2026-12-22 17:01",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透汇总华尔街预期：2027年美联储至少再加息2次，1月加息概率达85%",
-      "title_en": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-      "translated": true,
-      "summary_zh": "据路透社周二汇总华尔街主要投行展望，继美联储主席Kevin Warsh在12月会议加息25个基点并强调通胀仍“过高”后，CME FedWatch显示交易员预计2027年1月再加息概率达85%。其中摩根士丹利与富国银行投资研究所预计全年加息75个基点（3次）至4.75%-5.00%，摩根大通、美银、德银、野村、瑞银及巴克莱预计1月和3月各加息25个基点至4.50%-4.75%，高盛与花旗则预计先加后降。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5099741",
-      "tickers": [
-        "TLT",
-        "SHY",
-        "SPY"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "Kevin Warsh",
-        "Morgan Stanley",
-        "JPMorgan",
-        "Bank of America",
-        "Goldman Sachs",
-        "Citigroup",
         "Reuters"
       ],
       "also_reported_by": []
