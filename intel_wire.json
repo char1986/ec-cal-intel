@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T15:35:51Z",
-  "updated_at_bjt": "2026-12-24 23:35",
+  "updated_at_utc": "2026-12-24T15:54:35Z",
+  "updated_at_bjt": "2026-12-24 23:54",
   "window_hours": 48,
-  "total_items": 112,
+  "total_items": 111,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:44(drop:0)",
-    "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:0",
-    "nextgov_all": "ok:5",
+    "fed_press": "ok:0",
     "cnbc_markets": "ok:3",
+    "eia_energy": "ok:0",
     "cnbc_tech": "ok:23",
+    "nextgov_all": "ok:5",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:24,new:0,fail:0",
-    "mix": "agent:70,official_rss:42"
+    "mix": "agent:70,official_rss:41"
   },
   "items": [
     {
@@ -3083,29 +3083,6 @@
       "url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
       "tickers": [
         "NBIS"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "e6d43ddcb394",
-      "published_at_utc": "2026-12-22T15:44:34Z",
-      "published_at_bjt": "2026-12-22 23:44",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "诺基亚和芬兰边境警卫队加强反无人机能力",
-      "title_en": "Nokia and Finnish Border Guard to boost counter-drone capabilities",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "A procurement agreement has been signed between the two",
-      "url": "https://www.datacenterdynamics.com/en/news/nokia-and-finnish-border-guard-to-boost-counter-drone-capabilities/",
-      "tickers": [
-        "NOK"
       ],
       "entities": [],
       "also_reported_by": []
