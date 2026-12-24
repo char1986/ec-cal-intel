@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T12:35:19Z",
-  "updated_at_bjt": "2026-12-24 20:35",
-  "total_items": 53,
+  "updated_at_utc": "2026-12-24T13:05:06Z",
+  "updated_at_bjt": "2026-12-24 21:05",
+  "total_items": 51,
   "buckets": {
+    "wire_gemini_2": "ok:17/17",
     "wire_muse_1": "ok:9/9",
-    "wire_muse_2": "ok:25/25",
-    "wire_gemini_2": "ok:19/19"
+    "wire_muse_2": "ok:25/25"
   },
   "items": [
     {
@@ -1260,63 +1260,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-23T12:32:00Z",
-      "published_at_bjt": "2026-12-23 20:32",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters / The Business Times",
-      "title_zh": "美国PCE公布前美元持稳21个月高位，市场计入美联储1月加息25bp概率达82.7%",
-      "title_en": "Greenback holds near 21-month high ahead of final US inflation reading of the year",
-      "summary_zh": "据路透社周三报道，在年内最后一份重要通胀报告——美国11月PCE公布前（路透预期总体年率3.7%、核心3.4%），美元指数涨0.2%报106.3（逼近12月16日高点106.65，年内累涨逾8%、创2022年以来最佳表现），CME FedWatch显示美联储1月26—27日加息25个基点的概率达82.7%。欧元兑美元跌0.13%报1.0682（恐创2015年以来最差年度表现），美元兑日元报161.77、离岸人民币报6.71。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/international/greenback-holds-near-21-month-high-ahead-final-us-inflation-reading-year",
-      "tickers": [
-        "DXY",
-        "EURUSD=X",
-        "USDJPY=X",
-        "USDCNH=X",
-        "UUP"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "CME FedWatch",
-        "Marex",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T12:20:00Z",
-      "published_at_bjt": "2026-12-23 20:20",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Goldman Sachs / Investing.com",
-      "title_zh": "高盛测算AI需求推高美国核心PCE约0.5个百分点，存储芯片今年飙涨300%为主因",
-      "title_en": "How much is AI adding to U.S. inflation? Goldman Sachs weighs in",
-      "summary_zh": "据Investing.com周三援引高盛经济学家David Mericle团队研报，AI数据中心对内存等投入品的需求外溢正推高美国核心PCE同比约0.5个百分点，其中0.3个百分点为真实通胀、0.2个百分点源于统计误差（主要夸大了存储涨价对软件及配件分类的影响）。高盛指出今年大涨约300%的存储价格2027年增速料放缓至10%—15%、2028年跌约15%，届时AI对核心PCE的拉动将于2027年底降至约0.15个百分点并在2028年转为约-0.05个百分点。",
-      "summary_en": "",
-      "url": "https://ca.investing.com/news/economy-news/how-much-is-ai-adding-to-us-inflation-goldman-sachs-weighs-in-5027600",
-      "tickers": [
-        "MU",
-        "SNDK",
-        "WDC",
-        "STX",
-        "TLT",
-        "DXY"
-      ],
-      "entities": [
-        "Goldman Sachs",
-        "David Mericle",
-        "Federal Reserve",
-        "BLS"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
