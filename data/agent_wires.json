@@ -1,14 +1,39 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T11:05:06Z",
-  "updated_at_bjt": "2026-12-24 19:05",
-  "total_items": 52,
+  "updated_at_utc": "2026-12-24T11:35:06Z",
+  "updated_at_bjt": "2026-12-24 19:35",
+  "total_items": 53,
   "buckets": {
+    "wire_gemini_2": "ok:19/19",
     "wire_muse_1": "ok:9/9",
-    "wire_muse_2": "ok:25/25",
-    "wire_gemini_2": "ok:18/18"
+    "wire_muse_2": "ok:25/25"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-24T11:16:00Z",
+      "published_at_bjt": "2026-12-24 19:16",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "荷兰法院裁定Meta立即停售智能眼镜并禁其用于AI训练，违者日罚10万欧元",
+      "title_en": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "summary_zh": "据路透社周四阿姆斯特丹报道，荷兰法院以设备易被隐蔽偷拍、构成不可接受隐私威胁为由，裁定Meta须立即在荷兰停止销售智能眼镜，并禁止其处理荷兰居民录音录像或用于训练AI模型。自2027年1月18日起若不遵从，Meta将面临每日10万欧元（约10.675万美元）、上限1,000万欧元的罚款，该裁决成为全球对带摄像头智能眼镜最严厉的司法限制之一。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+      "tickers": [
+        "META",
+        "EL.PA"
+      ],
+      "entities": [
+        "Meta",
+        "Amsterdam District Court",
+        "Consumentenbond",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-24T09:42:00Z",
       "published_at_bjt": "2026-12-24 17:42",
@@ -60,6 +85,33 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-24T09:15:00Z",
+      "published_at_bjt": "2026-12-24 17:15",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "新加坡将于下周一就涉犯罪所得起诉Megaspeed，英伟达芯片走私丑闻司法升级",
+      "title_en": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+      "summary_zh": "据路透社周四报道，新加坡法院记录显示，当局将于下周一以涉嫌处理犯罪所得的两项罪名起诉云计算公司Megaspeed，该公司正是英伟达高级AI芯片对华走私丑闻的核心主体。根据新加坡相关法例，定罪企业面临最高100万新元（约77万美元）或犯罪所得金额两倍（以较高者为准）的罚款；此前路透曾披露其内部记录涉及133亿美元先进英伟达硬件交易，并涉美方起诉的逾25亿美元走私案。",
+      "summary_en": "",
+      "url": "https://wtaq.com/2026/12/23/megaspeed-international-to-be-charged-in-singapore-court-on-monday/",
+      "tickers": [
+        "NVDA",
+        "BABA",
+        "SOXX"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Nvidia",
+        "Jensen Huang",
+        "Alibaba",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-24T08:45:00Z",
@@ -1267,33 +1319,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T10:42:00Z",
-      "published_at_bjt": "2026-12-23 18:42",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "WSJ / Reuters",
-      "title_zh": "特朗普凌晨致信WSJ警告芯片出口法案恐引发大规模贸易战，称只应封锁Blackwell级芯片",
-      "title_en": "Trump says chip export bill will likely cause trade war: WSJ",
-      "summary_zh": "据《华尔街日报》报道，美国总统特朗普在周三凌晨2点发送的短信中警告，国会通过的全面芯片出口管制法案将损害美国经济并“极可能引发大规模贸易战甚至更糟后果”，危及对华农产品出口且重创芯片股股价。他主张仅应封锁英伟达Blackwell及未来顶级芯片（“其余全部卖给他们”），同时未明确是否否决法案，并力挺商务部长卢特尼克称“我们在英特尔交易上赚了一大笔”。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/trump-says-chip-export-bill-will-likely-cause-trade-war-wsj-5102066",
-      "tickers": [
-        "NVDA",
-        "INTC",
-        "AMD",
-        "SOXX"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Howard Lutnick",
-        "Wall Street Journal",
-        "US Congress"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
