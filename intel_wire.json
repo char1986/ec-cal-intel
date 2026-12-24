@@ -1,24 +1,78 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T05:05:43Z",
-  "updated_at_bjt": "2026-12-24 13:05",
+  "updated_at_utc": "2026-12-24T05:50:45Z",
+  "updated_at_bjt": "2026-12-24 13:50",
   "window_hours": 48,
-  "total_items": 121,
+  "total_items": 120,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:54(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
+    "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:25",
     "nextgov_all": "ok:5",
-    "cnbc_markets": "ok:2",
-    "cnbc_tech": "ok:24",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:80,official_rss:41"
+    "translation": "cached:22,new:1,fail:0",
+    "mix": "agent:78,official_rss:42"
   },
   "items": [
+    {
+      "id": "fcfa1ce2b9ff",
+      "published_at_utc": "2026-12-24T05:17:54Z",
+      "published_at_bjt": "2026-12-24 13:17",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "从 KOSPI 繁荣到韩国流行音乐 AI：该技术如何在 2026 年重塑韩国",
+      "title_en": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "c7e4328c15ce",
+      "published_at_utc": "2026-12-24T05:10:00Z",
+      "published_at_bjt": "2026-12-24 13:10",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "FT / Reuters / Nikkei",
+      "tier": 80,
+      "title_zh": "日产股价飙涨12.83%，传重启与本田合并谈判并与丰田探讨发动机及混动合作",
+      "title_en": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports",
+      "translated": true,
+      "summary_zh": "据《金融时报》、路透社及日经新闻周四报道，陷入资金紧张的日产汽车已重启与本田的早期合并谈判，同时丰田正接洽日产探讨发动机采购与混动技术合作（丰田否认目前考虑资本联盟），推动日产股价盘中一度飙涨14.55%、创2024年12月以来最大单日涨幅，本田与丰田早盘分别跌1.14%与0.5%。截至9月底日产持有现金2.35万亿日元但半年烧钱4,930亿日元，明年面临近6,000亿日元偿债成本，周三收盘市值仅约9,490亿日元。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/nissan-shares-jump-13-on-revived-honda-merger-toyota-tieup-reports-5103661",
+      "tickers": [
+        "7201.T",
+        "7267.T",
+        "7203.T",
+        "EWJ"
+      ],
+      "entities": [
+        "Nissan",
+        "Honda",
+        "Toyota",
+        "Financial Times",
+        "Nikkei",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "5e167a74bcd3",
       "published_at_utc": "2026-12-24T03:00:00Z",
@@ -3321,100 +3375,6 @@
         "Tencent",
         "Crescent Island",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "18ccbea6dae9",
-      "published_at_utc": "2026-12-22T05:42:00Z",
-      "published_at_bjt": "2026-12-22 13:42",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "AP / The Business Times",
-      "tier": 40,
-      "title_zh": "南加州2亿美元英伟达芯片劫案曝光：60%至70%失窃AI硬件流向海外黑市",
-      "title_en": "US$200 million Nvidia chip heist exposes growing weak link in AI supply chain",
-      "translated": true,
-      "summary_zh": "据美联社周二洛杉矶报道，本月南加州发生两卡车价值2亿美元英伟达超算芯片被劫案，供应链风险机构Overhaul数据显示自2024年以来数据中心设备货运盗窃激增34%、其中加州占比约37%。专家估计60%至70%的失窃AI硬件已流向海外并在黑市以合法价格2至3倍转售（部分流入受出口管制地区），FBI正紧急启动覆盖私营安保与地方警方的实时货运盗窃情报共享网络。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/startups-tech/technology/us200-million-nvidia-chip-heist-exposes-growing-weak-link-ai-supply-chain",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nvidia",
-        "FBI",
-        "Overhaul",
-        "CargoNet",
-        "AP News"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7b5f2d648203",
-      "published_at_utc": "2026-12-22T05:28:00Z",
-      "published_at_bjt": "2026-12-22 13:28",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters / Financial Times",
-      "tier": 80,
-      "title_zh": "FT：中国发改委约谈长鑫存储与长江存储，摸底DUV光刻设备及备件库存应对美国新禁令",
-      "title_en": "China summons chipmakers over threat from new US export controls, FT reports",
-      "translated": true,
-      "summary_zh": "据路透社援引《金融时报》周二报道，中国国家发改委上周约谈本土最大存储芯片厂商长鑫存储（CXMT）与长江存储（YMTC），要求其上报深紫外（DUV）光刻设备及关键备件库存情况，以评估美国最新芯片设备出口管制带来的潜在冲击。报道正值美国众议院周一以331-0全票通过强化芯片及制造设备出口管制的法案之际，凸显中方正加紧摸底半导体制造供应链韧性与替代应对。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/china-summons-chipmakers-over-threat-new-us-export-controls-ft-reports-2026-12-22/",
-      "tickers": [
-        "ASML",
-        "KLAC",
-        "AMAT",
-        "LRCX",
-        "MU",
-        "688825.SS"
-      ],
-      "entities": [
-        "NDRC",
-        "CXMT",
-        "YMTC",
-        "Financial Times",
-        "Reuters",
-        "National Development and Reform Commission",
-        "ChangXin Memory Technologies",
-        "Yangtze Memory Technologies",
-        "China"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "f964a3a0dbe8",
-      "published_at_utc": "2026-12-22T05:10:37Z",
-      "published_at_bjt": "2026-12-22 13:10",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "FT：Anthropic预计最快明年夏天实现AI系统无需人工干预的显著自我改进",
-      "title_en": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
-      "translated": true,
-      "summary_zh": "据FT援引Anthropic内部估计报道，该公司预计最快明年夏天就能看到AI系统在无需人工干预下显著改进自身，递归自我改进技术有望在明年年中创造出能完成最具经济价值工作的AI模型，Reuters称尚无法立即核实该报道。这一时间表若兑现将大幅加速前沿模型迭代，并同步放大算力需求与AI安全监管压力，但目前仍属公司内部预测而非已实现的能力突破。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/anthropic-expects-self-improving-ai-arrive-by-next-summer-ft-reports-2026-12-22/",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Financial Times",
-        "Claude"
       ],
       "also_reported_by": []
     }
