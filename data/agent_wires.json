@@ -1,14 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T13:05:06Z",
-  "updated_at_bjt": "2026-12-24 21:05",
+  "updated_at_utc": "2026-12-24T13:35:06Z",
+  "updated_at_bjt": "2026-12-24 21:35",
   "total_items": 51,
   "buckets": {
+    "wire_muse_2": "ok:25/25",
     "wire_gemini_2": "ok:17/17",
-    "wire_muse_1": "ok:9/9",
-    "wire_muse_2": "ok:25/25"
+    "wire_muse_1": "ok:9/9"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-24T13:24:00Z",
+      "published_at_bjt": "2026-12-24 21:24",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "美股AI反弹在圣诞前夕延续：标普500期货涨0.3%料连涨两周，Anthropic盘前涨1.3%、比特币涨2.8%",
+      "title_en": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap",
+      "summary_zh": "Bloomberg周四报道，截至纽约时间07:21，标普500期货涨0.3%、纳斯达克100期货涨0.3%、道指期货涨0.3%，标普500料录得9月初以来首次连续两周上涨，芯片股在周三反弹后早盘基本持平，MSFT与AMZN延续涨势，Anthropic涨1.3%，STOXX Europe 600涨0.3%，美股将于纽约时间13:00提前收盘。比特币在90亿美元期权到期前涨2.8%至48261.15美元，WTI原油跌0.7%至每桶80.70美元、布伦特原油回落至每桶90美元附近，现货黄金涨0.4%至每盎司3639.47美元，美国10年期国债收益率升1个基点至5.03%，市场仍定价2027年至少两次加息且北京就芯片管制的强硬警告令中美贸易休战前景存疑。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/s&p-500-set-for-second-weekly-gain-on-ai-recovery:-markets-wrap/92591270",
+      "tickers": [
+        "MSFT",
+        "AMZN",
+        "TSM"
+      ],
+      "entities": [
+        "S&P 500",
+        "Anthropic",
+        "Microsoft",
+        "Amazon",
+        "STOXX Europe 600",
+        "Bitcoin",
+        "Brent crude",
+        "Taiwan Semiconductor Manufacturing Co.",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-24T11:16:00Z",
       "published_at_bjt": "2026-12-24 19:16",
@@ -594,26 +625,6 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "日本11月服务业生产者物价同比涨3.7%，日本央行续加息压力未消",
-      "title_en": "Japan's key services inflation stays elevated in November",
-      "summary_zh": "日本央行数据显示，11月服务业生产者物价指数同比上涨3.7%，虽低于10月36年来最快的4.2%，但海运、租赁和酒店收费仍在推高企业间服务价格。日本央行政策利率已升至31年高位1.5%，Reuters调查显示经济学家预计其到明年3月底再升至1.75%，高企的服务通胀为继续加息提供依据。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-24T00:23:56Z",
-      "published_at_bjt": "2026-12-24 08:23",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "日本11月服务业生产者价格同比升3.7%，自10月36年最快涨幅4.2%回落但仍处高位",
       "title_en": "Japan's key services inflation stays elevated in November",
       "summary_zh": "日本央行周四公布，11月服务业生产者价格指数同比升3.7%，低于10月4.2%的36年来最快涨幅，海洋货运、租赁与酒店收费上涨是主要推手，显示企业仍在把货运与人力成本转嫁至服务价格。日本央行今年已三次加息、政策利率升至31年高位1.5%，行长植田和男强调准备继续加息至中性水平，Reuters调查预计央行明年3月底前将利率升至1.75%、2028年前再升至2%，在能源价格高企与日元疲软推高进口成本之际，服务业通胀黏性令进一步紧缩压力不减。",
@@ -626,6 +637,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-24T00:23:56Z",
+      "published_at_bjt": "2026-12-24 08:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本11月服务业生产者物价同比涨3.7%，日本央行续加息压力未消",
+      "title_en": "Japan's key services inflation stays elevated in November",
+      "summary_zh": "日本央行数据显示，11月服务业生产者物价指数同比上涨3.7%，虽低于10月36年来最快的4.2%，但海运、租赁和酒店收费仍在推高企业间服务价格。日本央行政策利率已升至31年高位1.5%，Reuters调查显示经济学家预计其到明年3月底再升至1.75%，高企的服务通胀为继续加息提供依据。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-24T00:23:00Z",
@@ -1021,27 +1052,6 @@
       "track": "energy_geo",
       "track_label": "能源地缘",
       "importance": 3,
-      "source": "U.S. Energy Information Administration",
-      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
-      "title_en": "Weekly Petroleum Status Report",
-      "summary_zh": "美国能源信息署数据显示，截至12月18日当周美国商业原油库存增加82.8万桶至4.233亿桶，逆转Reuters调查预期的减少76.4万桶，俄克拉何马州库欣交割枢纽库存更增加120万桶。汽油库存增加90万桶至2.272亿桶、馏分油库存增加170万桶至1.15亿桶，数据公布后Brent原油期货跌3.24美元至每桶90.66美元、WTI跌3.22美元至81.12美元，库存意外累积叠加特朗普称暂无对伊朗军事行动计划，油价当日跌幅扩大。",
-      "summary_en": "",
-      "url": "https://www.eia.gov/petroleum/supply/weekly/",
-      "tickers": [],
-      "entities": [
-        "U.S. Energy Information Administration",
-        "Donald Trump",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-23T15:30:00Z",
-      "published_at_bjt": "2026-12-23 23:30",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
       "source": "Reuters",
       "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
       "title_en": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
@@ -1058,21 +1068,22 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-23T15:00:00Z",
-      "published_at_bjt": "2026-12-23 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
+      "published_at_utc": "2026-12-23T15:30:00Z",
+      "published_at_bjt": "2026-12-23 23:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
       "importance": 3,
-      "source": "U.S. Census Bureau",
-      "title_zh": "美国11月新屋销售年化仅56.2万套，远低于预期、同比大跌25.8%",
-      "title_en": "New Residential Sales Press Release",
-      "summary_zh": "美国11月新屋销售年化率降至56.2万套，远低于市场约65.5万套的预期，环比下降11.1%（10月值下修至63.2万套）、同比大跌25.8%，为年内最慢销售步伐。月末待售新屋47.1万套相当于10.1个月供应量、远高于一年前的7.7个月，中位售价41.18万美元，高利率下住房需求与建筑商去库存压力同步加剧。",
+      "source": "U.S. Energy Information Administration",
+      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
+      "title_en": "Weekly Petroleum Status Report",
+      "summary_zh": "美国能源信息署数据显示，截至12月18日当周美国商业原油库存增加82.8万桶至4.233亿桶，逆转Reuters调查预期的减少76.4万桶，俄克拉何马州库欣交割枢纽库存更增加120万桶。汽油库存增加90万桶至2.272亿桶、馏分油库存增加170万桶至1.15亿桶，数据公布后Brent原油期货跌3.24美元至每桶90.66美元、WTI跌3.22美元至81.12美元，库存意外累积叠加特朗普称暂无对伊朗军事行动计划，油价当日跌幅扩大。",
       "summary_en": "",
-      "url": "https://www.census.gov/construction/nrs/current/",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
       "tickers": [],
       "entities": [
-        "U.S. Census Bureau",
-        "U.S. Department of Housing and Urban Development"
+        "U.S. Energy Information Administration",
+        "Donald Trump",
+        "Iran"
       ],
       "origin": "agent",
       "agent_id": "muse_1"
@@ -1098,6 +1109,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T15:00:00Z",
+      "published_at_bjt": "2026-12-23 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "U.S. Census Bureau",
+      "title_zh": "美国11月新屋销售年化仅56.2万套，远低于预期、同比大跌25.8%",
+      "title_en": "New Residential Sales Press Release",
+      "summary_zh": "美国11月新屋销售年化率降至56.2万套，远低于市场约65.5万套的预期，环比下降11.1%（10月值下修至63.2万套）、同比大跌25.8%，为年内最慢销售步伐。月末待售新屋47.1万套相当于10.1个月供应量、远高于一年前的7.7个月，中位售价41.18万美元，高利率下住房需求与建筑商去库存压力同步加剧。",
+      "summary_en": "",
+      "url": "https://www.census.gov/construction/nrs/current/",
+      "tickers": [],
+      "entities": [
+        "U.S. Census Bureau",
+        "U.S. Department of Housing and Urban Development"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-23T14:35:00Z",
@@ -1220,27 +1251,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-23T13:30:00Z",
-      "published_at_bjt": "2026-12-23 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国11月核心PCE同比升3.4%、环比升0.2%符合预期，交易员加码押注美联储1月与3月加息",
-      "title_en": "Monthly US inflation slows as expected in November",
-      "summary_zh": "美国商务部经济分析局周三公布，11月PCE价格指数环比升0.1%（10月升0.3%）、同比升3.8%（10月升3.9%），核心PCE环比升0.2%、同比升3.4%（10月升3.3%），均符合Reuters调查预期，消费者支出环比升0.4%（10月下修至升0.2%）。核心通胀仍远高于美联储2%目标且黏性未消，数据公布前市场已定价1月26至27日会议加息25个基点概率约82.7%（现行利率4.00%至4.25%），交易员周三进一步小幅加码押注美联储1月与3月两次加息。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "Bureau of Economic Analysis",
-        "CME FedWatch"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-23T13:30:00Z",
