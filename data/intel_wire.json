@@ -1,24 +1,47 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T17:05:38Z",
-  "updated_at_bjt": "2026-12-25 01:05",
+  "updated_at_utc": "2026-12-24T18:05:41Z",
+  "updated_at_bjt": "2026-12-25 02:05",
   "window_hours": 48,
-  "total_items": 113,
+  "total_items": 110,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:47(drop:0)",
+    "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
+    "nextgov_all": "ok:6",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
     "cnbc_markets": "ok:3",
     "cnbc_tech": "ok:22",
-    "nextgov_all": "ok:5",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:1,fail:0",
-    "mix": "agent:74,official_rss:39"
+    "translation": "cached:23,new:2,fail:0",
+    "mix": "agent:72,official_rss:38"
   },
   "items": [
+    {
+      "id": "6dfc41245c1a",
+      "published_at_utc": "2026-12-24T16:44:04Z",
+      "published_at_bjt": "2026-12-25 00:44",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "平安夜的上涨提振了我们的股票——以及为什么我们不为 Meta 眼镜的挫折而担心",
+      "title_en": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "tickers": [
+        "META"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "4476f65a4b2d",
       "published_at_utc": "2026-12-24T16:34:28Z",
@@ -114,6 +137,27 @@
         "Brent crude",
         "Strait of Hormuz"
       ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b4d73771a0e1",
+      "published_at_utc": "2026-12-24T15:00:00Z",
+      "published_at_bjt": "2026-12-24 23:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Nextgov",
+      "tier": 60,
+      "title_zh": "新战略称五角大楼将聘请公司帮助执行网络行动",
+      "title_en": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/pentagon-firms-cyber-operations-strategy/417985/",
+      "tickers": [],
+      "entities": [],
       "also_reported_by": []
     },
     {
@@ -3049,129 +3093,6 @@
       "url": "https://www.nextgov.com/people/2026/12/growing-digital-employees-and-tech-savvy-humans-dla/417829/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "a121ddc0a2b1",
-      "published_at_utc": "2026-12-22T17:38:45Z",
-      "published_at_bjt": "2026-12-23 01:38",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "Nebius 与以色列国签署价值 7.78 亿美元的 GPU 协议",
-      "title_en": "Nebius signs $778m GPU deal with State of Israel",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Part of broader move to boost Israeli AI capabilities",
-      "url": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/",
-      "tickers": [
-        "NBIS"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "1268c2d800db",
-      "published_at_utc": "2026-12-22T17:31:00Z",
-      "published_at_bjt": "2026-12-23 01:31",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "S&P Global Ratings",
-      "tier": 40,
-      "title_zh": "标普将英伟达长期信用评级由AA下调至AA-、展望负面，直指内控缺陷与出口合规风险",
-      "title_en": "NVIDIA Corp. Rating Lowered To 'AA-' On Elevated M&G Risk; Outlook Negative",
-      "translated": true,
-      "summary_zh": "标普全球评级周二正式公告，因内控存在重大缺陷、高管监督不足及联邦/州层面对出口合规与高管行为的持续调查，将英伟达长期发行人信用评级从AA下调一档至AA-（展望负面，短期A-1+维持），并将管理与治理（M&G）评价由中性下调至“中等负面”。标普指出英伟达财务实力与现金流依然强劲（截至10月25日现金及有价证券超债务211亿美元），但警告若调查坐实重大出口违规、且考虑其高达1180亿美元的合作伙伴最大担保敞口，不排除进一步下调评级。",
-      "summary_en": "",
-      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nvidia",
-        "S&P Global Ratings",
-        "Jensen Huang",
-        "National Security and Export Control Oversight Committee"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "be7fb6a305a5",
-      "published_at_utc": "2026-12-22T17:28:00Z",
-      "published_at_bjt": "2026-12-23 01:28",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "一些美国参议员声称该计划有利于其星链服务，SpaceX 呼吁取消 BEAD",
-      "title_en": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The company has hit back at senator's claims that BEAD has favored SpaceX",
-      "url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
-      "tickers": [
-        "SPCX"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "c30f598ea17a",
-      "published_at_utc": "2026-12-22T17:13:58Z",
-      "published_at_bjt": "2026-12-23 01:13",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "XGS 开始为新墨西哥州 Meta-linked 强化地热项目进行试钻",
-      "title_en": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The power plant is expected to total 150MW at full capacity",
-      "url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
-      "tickers": [
-        "META"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "251be1fcecc1",
-      "published_at_utc": "2026-12-22T17:12:41Z",
-      "published_at_bjt": "2026-12-23 01:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "S&P将Nvidia评级下调至AA-，展望负面",
-      "title_en": "S&P downgrades Nvidia rating to 'AA-'",
-      "translated": true,
-      "summary_zh": "S&P Global Ratings将Nvidia长期评级由AA下调一档至AA-并给予负面展望，理由是内部控制重大缺陷、高管监督不足及出口管制相关调查仍在进行。消息公布后NVDA股价当日跌幅扩大至约5%，评级虽仍属高等级投资级，但进一步下调风险已成为AI龙头新的信用与治理折价因素。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Nvidia",
-        "S&P Global Ratings"
-      ],
       "also_reported_by": []
     }
   ]
