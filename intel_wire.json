@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T01:35:40Z",
-  "updated_at_bjt": "2026-12-24 09:35",
+  "updated_at_utc": "2026-12-24T01:46:42Z",
+  "updated_at_bjt": "2026-12-24 09:46",
   "window_hours": 48,
-  "total_items": 124,
+  "total_items": 123,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:50(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "nextgov_all": "ok:5",
-    "eia_energy": "ok:0",
+    "dcd_rss": "ok:20",
     "cnbc_tech": "ok:24",
     "cnbc_markets": "ok:3",
+    "eia_energy": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:83,official_rss:41"
+    "mix": "agent:82,official_rss:41"
   },
   "items": [
     {
@@ -3469,44 +3469,6 @@
         "Zhao Changpeng",
         "MGX",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "407d53d49c67",
-      "published_at_utc": "2026-12-22T01:42:00Z",
-      "published_at_bjt": "2026-12-22 09:42",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Bloomberg / The Business Times",
-      "tier": 80,
-      "title_zh": "美国商务部拟出台新规封堵本土云漏洞，禁止中国企业远程接入200颗Blackwell级别算力",
-      "title_en": "US readies rule to bar Chinese companies from American cloud access",
-      "translated": true,
-      "summary_zh": "据彭博社周二报道，美国商务部长Howard Lutnick及白宫OMB网站文件证实，美商务部正敲定题为《限制受关注外国实体接入美国数据中心》的新规（12月16日已提交白宫审查），拟禁止中国企业远程使用美国境内等效约200颗英伟达Blackwell芯片（或更少Vera Rubin芯片）规模的算力集群。研究机构估算远程租用美国数据中心占中国海外算力约13%，Capstone DC警告此举将加剧甲骨文（ORCL）等向中资出租算力的美国云巨头政策风险。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/international/us-readies-rule-bar-chinese-companies-american-cloud-access",
-      "tickers": [
-        "NVDA",
-        "ORCL",
-        "AMZN",
-        "MSFT",
-        "GOOGL",
-        "BABA",
-        "0700.HK"
-      ],
-      "entities": [
-        "US Department of Commerce",
-        "BIS",
-        "Howard Lutnick",
-        "Oracle",
-        "Nvidia",
-        "Alibaba",
-        "Tencent",
-        "Bloomberg"
       ],
       "also_reported_by": []
     }
