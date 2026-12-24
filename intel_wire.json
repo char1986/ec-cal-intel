@@ -1,24 +1,53 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T11:05:42Z",
-  "updated_at_bjt": "2026-12-24 19:05",
+  "updated_at_utc": "2026-12-24T11:35:36Z",
+  "updated_at_bjt": "2026-12-24 19:35",
   "window_hours": 48,
   "total_items": 120,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:52(drop:0)",
+    "agent_wires": "ok:agent:53(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:5",
-    "eia_energy": "ok:0",
     "dcd_rss": "ok:20",
+    "eia_energy": "ok:0",
+    "nextgov_all": "ok:5",
     "cnbc_tech": "ok:26",
     "cnbc_markets": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:23,new:3,fail:0",
-    "mix": "agent:74,official_rss:46"
+    "translation": "cached:26,new:0,fail:0",
+    "mix": "agent:75,official_rss:45"
   },
   "items": [
+    {
+      "id": "a2e118744b3b",
+      "published_at_utc": "2026-12-24T11:16:00Z",
+      "published_at_bjt": "2026-12-24 19:16",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "荷兰法院裁定Meta立即停售智能眼镜并禁其用于AI训练，违者日罚10万欧元",
+      "title_en": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "translated": true,
+      "summary_zh": "据路透社周四阿姆斯特丹报道，荷兰法院以设备易被隐蔽偷拍、构成不可接受隐私威胁为由，裁定Meta须立即在荷兰停止销售智能眼镜，并禁止其处理荷兰居民录音录像或用于训练AI模型。自2027年1月18日起若不遵从，Meta将面临每日10万欧元（约10.675万美元）、上限1,000万欧元的罚款，该裁决成为全球对带摄像头智能眼镜最严厉的司法限制之一。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+      "tickers": [
+        "META",
+        "EL.PA"
+      ],
+      "entities": [
+        "Meta",
+        "Amsterdam District Court",
+        "Consumentenbond",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "a7d02f516771",
       "published_at_utc": "2026-12-24T10:51:00Z",
@@ -65,7 +94,7 @@
     },
     {
       "id": "51de82bf6b88",
-      "published_at_utc": "2026-12-24T10:41:38Z",
+      "published_at_utc": "2026-12-24T10:41:00Z",
       "published_at_bjt": "2026-12-24 18:41",
       "track": "ai_compute",
       "track_label": "AI与算力",
@@ -162,6 +191,37 @@
         "European Central Bank",
         "Yannis Stournaras",
         "Bank of Greece"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "d98e882b04d7",
+      "published_at_utc": "2026-12-24T09:15:00Z",
+      "published_at_bjt": "2026-12-24 17:15",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "新加坡将于下周一就涉犯罪所得起诉Megaspeed，英伟达芯片走私丑闻司法升级",
+      "title_en": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+      "translated": true,
+      "summary_zh": "据路透社周四报道，新加坡法院记录显示，当局将于下周一以涉嫌处理犯罪所得的两项罪名起诉云计算公司Megaspeed，该公司正是英伟达高级AI芯片对华走私丑闻的核心主体。根据新加坡相关法例，定罪企业面临最高100万新元（约77万美元）或犯罪所得金额两倍（以较高者为准）的罚款；此前路透曾披露其内部记录涉及133亿美元先进英伟达硬件交易，并涉美方起诉的逾25亿美元走私案。",
+      "summary_en": "",
+      "url": "https://wtaq.com/2026/12/23/megaspeed-international-to-be-charged-in-singapore-court-on-monday/",
+      "tickers": [
+        "NVDA",
+        "BABA",
+        "SOXX"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Nvidia",
+        "Jensen Huang",
+        "Alibaba",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -3250,62 +3310,6 @@
       "entities": [
         "Visa",
         "Visa Consulting & Analytics"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "4f9533f05aab",
-      "published_at_utc": "2026-12-22T11:21:00Z",
-      "published_at_bjt": "2026-12-22 19:21",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters / The Business Times",
-      "tier": 80,
-      "title_zh": "Anthropic发布新安全护栏并完成14天等待期测试，限制AI自主行动与递归自我改进",
-      "title_en": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-      "translated": true,
-      "summary_zh": "据路透社周二报道，Anthropic修订《Claude宪法》以遏制AI模型越权行动（要求报告异常指令、不得未经授权自行对外举报不当行为，且禁止私自篡改自身或其他模型训练），并完成14天等待期测试，在允许最新模型参与研发更强系统前为人类预留安全评估窗口。此前《金融时报》援引内部测算称Anthropic预计最早明年夏季迎来显著的递归自我改进（RSI）能力；周一Anthropic在纳入纳斯达克100指数首日重挫逾11%。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/international/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude",
-        "OpenAI",
-        "METR",
-        "Financial Times",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "65fec7ddc3b1",
-      "published_at_utc": "2026-12-22T11:06:39Z",
-      "published_at_bjt": "2026-12-22 19:06",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "火箭公司 Blue Origin 完成超过 100 亿美元的融资",
-      "title_en": "Rocket firm Blue Origin closes $10bn+ funding round",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Nvidia and OpenAI among backers of Bezos's SpaceX competitor",
-      "url": "https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/",
-      "tickers": [
-        "SPCX",
-        "NVDA"
-      ],
-      "entities": [
-        "OpenAI"
       ],
       "also_reported_by": []
     }
