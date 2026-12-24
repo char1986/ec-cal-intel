@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T08:05:37Z",
-  "updated_at_bjt": "2026-12-24 16:05",
+  "updated_at_utc": "2026-12-24T08:30:03Z",
+  "updated_at_bjt": "2026-12-24 16:30",
   "window_hours": 48,
-  "total_items": 123,
+  "total_items": 121,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:56(drop:0)",
@@ -11,12 +11,12 @@
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
     "nextgov_all": "ok:5",
-    "cnbc_markets": "ok:3",
     "cnbc_tech": "ok:26",
+    "cnbc_markets": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:24,new:0,fail:0",
-    "mix": "agent:79,official_rss:44"
+    "mix": "agent:77,official_rss:44"
   },
   "items": [
     {
@@ -3379,67 +3379,6 @@
         "ASML"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "a0e89e7bb140",
-      "published_at_utc": "2026-12-22T08:21:00Z",
-      "published_at_bjt": "2026-12-22 16:21",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "中国商务部警告将对美国芯片出口管制法案采取坚决反制，称其以长臂管辖胁迫他国对齐管制",
-      "title_en": "China slams US 'frenzy' of chip curbs, vows countermeasures",
-      "translated": true,
-      "summary_zh": "中国商务部周二发表声明，抨击美国国会通过的芯片管制法案以“长臂管辖”和胁迫迫使其他国家对齐美国出口管制，并指责华盛顿在AI等科技合作领域掀起“限制与障碍的狂潮”；声明警告，若美国一意孤行，中国将采取坚决反制措施，维护国家主权、安全与发展利益及全球产业链供应链安全。法案周一在众议院以331-0通过、此前参议院一致通过，含Match Act与AI Overwatch Act等条款，将进一步限制荷兰、日本供应商向中国出售半导体设备，并阻止NVDA等厂商向中国出售最先进AI芯片，现待特朗普签署成法，中美贸易休战面临新的破裂风险。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures",
-      "tickers": [
-        "NVDA",
-        "ASML"
-      ],
-      "entities": [
-        "China Ministry of Commerce",
-        "US Congress",
-        "Match Act",
-        "AI Overwatch Act",
-        "Nvidia",
-        "ASML",
-        "Donald Trump",
-        "European Union",
-        "Japan"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "f09995d5e145",
-      "published_at_utc": "2026-12-22T08:10:00Z",
-      "published_at_bjt": "2026-12-22 16:10",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "官方数据显示英国第三季度GDP增速下修至0.6%",
-      "title_en": "UK economic growth in Q3 revised down to 0.6%, official data shows",
-      "translated": true,
-      "summary_zh": "据路透社周二伦敦报道，英国国家统计局公布的数据显示，英国今年第三季度（7月至9月）经济增速下修至0.6%。增速小幅下修凸显高利率及外部不确定性对英国经济复苏形成制约，市场继续评估英国央行后续政策路径。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/22/uk-economic-growth-in-q3-revised-down-to-0-6-official-data-shows/",
-      "tickers": [
-        "EWU"
-      ],
-      "entities": [
-        "UK ONS",
-        "Bank of England",
-        "Reuters"
-      ],
       "also_reported_by": []
     }
   ]
