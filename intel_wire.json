@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T06:05:37Z",
-  "updated_at_bjt": "2026-12-24 14:05",
+  "updated_at_utc": "2026-12-24T06:35:37Z",
+  "updated_at_bjt": "2026-12-24 14:35",
   "window_hours": 48,
   "total_items": 123,
   "source_health": {
@@ -10,15 +10,36 @@
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:25",
-    "nextgov_all": "ok:5",
     "cnbc_markets": "ok:3",
+    "nextgov_all": "ok:5",
+    "cnbc_tech": "ok:26",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:23,new:0,fail:0",
-    "mix": "agent:81,official_rss:42"
+    "translation": "cached:22,new:1,fail:0",
+    "mix": "agent:80,official_rss:43"
   },
   "items": [
+    {
+      "id": "e75ad949893c",
+      "published_at_utc": "2026-12-24T06:00:02Z",
+      "published_at_bjt": "2026-12-24 14:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "AI 正在加速网络攻击——专家警告称 2027 年将造成更多损失",
+      "title_en": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "5214648e3ccf",
       "published_at_utc": "2026-12-24T05:45:00Z",
@@ -3416,41 +3437,6 @@
       "entities": [
         "ASML",
         "MATCH Act"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "f5ee1914b00c",
-      "published_at_utc": "2026-12-22T06:32:00Z",
-      "published_at_bjt": "2026-12-22 14:32",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透独家：趁英伟达受困，英特尔斩获字节、阿里、腾讯超200万颗AI芯片采购承诺，金额达160至220亿美元",
-      "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-      "translated": true,
-      "summary_zh": "据路透社周二独家报道，受英伟达暂停对华发运RTX Pro 5500影响，字节跳动、阿里巴巴和腾讯已承诺合计采购逾200万颗英特尔新型Crescent Island（GPU D系列）AI芯片，单价8000至11000美元（低于英伟达约11400美元定价），潜在总价值高达160亿至220亿美元。英特尔称该芯片预计2027年二季度量产、年产能目标50万至100万颗，但此举亦可能令其CEO陈立武（Lip-Bu Tan）及美国政府持股9.9%的英特尔面临新一轮华盛顿出口管制审查风险。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-      "tickers": [
-        "INTC",
-        "NVDA",
-        "BABA",
-        "0700.HK"
-      ],
-      "entities": [
-        "Intel",
-        "Lip-Bu Tan",
-        "Nvidia",
-        "ByteDance",
-        "Alibaba",
-        "Tencent",
-        "Crescent Island",
-        "Reuters"
       ],
       "also_reported_by": []
     }
