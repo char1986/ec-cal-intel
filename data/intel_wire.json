@@ -1,24 +1,105 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T23:50:40Z",
-  "updated_at_bjt": "2026-12-24 07:50",
+  "updated_at_utc": "2026-12-24T00:05:39Z",
+  "updated_at_bjt": "2026-12-24 08:05",
   "window_hours": 48,
-  "total_items": 119,
+  "total_items": 122,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:31(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:5",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:3",
     "cnbc_tech": "ok:24",
+    "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
+    "cnbc_markets": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:78,official_rss:41"
+    "mix": "agent:81,official_rss:41"
   },
   "items": [
+    {
+      "id": "e3424d71f37b",
+      "published_at_utc": "2026-12-23T23:04:00Z",
+      "published_at_bjt": "2026-12-24 07:04",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "SK海力士2027年将设基金投资100亿美元于AI与半导体，按季度以现金分期投入",
+      "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "translated": true,
+      "summary_zh": "SK海力士周四在监管文件中表示，公司2027年将通过设立一只基金向人工智能与半导体投资100亿美元，投资将以现金按季度分期投入，并将遴选外部资产管理人管理该基金，投资计划已于周三经董事会批准。公司称此举旨在提升企业价值且股东回报政策保持不变，在HBM与AI存储需求强劲、芯片出口管制与稀土供应风险升温之际，这笔百亿美元级投入显示韩国存储龙头正把资本配置进一步押注AI产业链的长期增长。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+      "tickers": [
+        "SKHY"
+      ],
+      "entities": [
+        "SK Hynix"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "0c904ad2f884",
+      "published_at_utc": "2026-12-23T22:43:41Z",
+      "published_at_bjt": "2026-12-24 06:43",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 5,
+      "source": "Nikkei Asia",
+      "tier": 60,
+      "title_zh": "中美贸易休战延长6个月至2027年7月10日，贝森特称避免经济不必要扰动",
+      "title_en": "US-China trade truce extended 6 months to July 10, Bessent says",
+      "translated": true,
+      "summary_zh": "美国财政部长贝森特周三与贸易代表格里尔发表联合声明称，美国与中国已同意将2025年10月达成的釜山贸易协议延长6个月至2027年7月10日，以避免对经济造成不必要的扰动，同时美国将加大力度恢复关键产业；该协议原定1月10日到期，延长后双方将继续维持低关税并放松出口限制，包括中国稀土产品供应。消息在美股收盘前约10分钟公布并助推尾盘涨势，但与此同时特朗普尚未决定是否签署国会通过的收紧对华先进AI芯片与芯片设备出口管制法案，中国也在考虑扩大稀土出口限制反制，休战延长并未消除芯片与关键矿产领域的对抗风险。",
+      "summary_en": "",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+      "tickers": [],
+      "entities": [
+        "Scott Bessent",
+        "Jamieson Greer",
+        "Donald Trump",
+        "Xi Jinping",
+        "China",
+        "Busan Agreement"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "cabb70e4cfed",
+      "published_at_utc": "2026-12-23T21:40:00Z",
+      "published_at_bjt": "2026-12-24 05:40",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "美股科技股领涨收高：标普500涨0.8%创12月3日以来最高，纳指100涨1.2%，NVDA涨逾4%、Anthropic涨11%",
+      "title_en": "US Stocks Close Higher in Tech-Fueled Rally: Markets Wrap",
+      "translated": true,
+      "summary_zh": "Bloomberg周三报道，美股在科技股领涨下收高，标普500指数涨0.8%至12月3日以来最高、纳斯达克100指数涨1.2%、道琼斯指数涨0.7%至12月9日以来最高，NVDA涨逾4%、Anthropic涨11%，抹去本周前两个交易日的跌幅，投资者同时为中美贸易休战延长至2027年7月欢呼。美国10年期国债收益率持稳于5.02%附近，布伦特原油在特朗普称无立即攻击伊朗计划后跌向每桶91美元，欧洲STOXX 600指数涨逾1%并连涨第五个交易日，但芯片出口管制收紧与美联储进一步加息的担忧仍令AI交易前景承压。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/us-stocks-close-higher-in-tech-fueled-rally:-markets-wrap/92586361",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Anthropic",
+        "Scott Bessent",
+        "Donald Trump",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "39f4582f28e1",
       "published_at_utc": "2026-12-23T21:27:38Z",
