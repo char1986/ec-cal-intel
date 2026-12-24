@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T21:05:41Z",
-  "updated_at_bjt": "2026-12-25 05:05",
+  "updated_at_utc": "2026-12-24T21:09:26Z",
+  "updated_at_bjt": "2026-12-25 05:09",
   "window_hours": 48,
   "total_items": 108,
   "source_health": {
@@ -9,10 +9,10 @@
     "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:4",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:22",
     "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:22",
+    "nextgov_all": "ok:4",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:24,new:0,fail:0",
