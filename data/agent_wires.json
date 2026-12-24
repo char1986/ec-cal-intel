@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T09:35:06Z",
-  "updated_at_bjt": "2026-12-24 17:35",
-  "total_items": 55,
+  "updated_at_utc": "2026-12-24T10:20:06Z",
+  "updated_at_bjt": "2026-12-24 18:20",
+  "total_items": 53,
   "buckets": {
+    "wire_gemini_2": "ok:18/18",
     "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:27/27",
-    "wire_gemini_2": "ok:20/20"
+    "wire_muse_2": "ok:27/27"
   },
   "items": [
     {
@@ -1325,65 +1325,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T08:41:00Z",
-      "published_at_bjt": "2026-12-23 16:41",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Bloomberg / The Business Times",
-      "title_zh": "日本首相高市早苗公布创纪录151.7万亿日元2027财年预算，新发国债控制在39.5万亿日元",
-      "title_en": "Takaichi unveils record Japan Budget, keeps borrowing in check",
-      "summary_zh": "据彭博社周三东京报道，日本首相高市早苗宣布明年4月开始的2027财年初始预算将达创纪录的151.7万亿日元（约合9280亿美元，较本财年122.3万亿日元大幅攀升），但通过整合补充预算、削减补贴及引入逾12万亿日元非税收入，新发国债规模将控制在39.5万亿日元、预计税收达创纪录的近100万亿日元。内阁预计于周五正式批准该预算及五年增长投资计划，消息后日本国债期货小幅走低、短端收益率上行。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/international/takaichi-unveils-record-japan-budget-keeps-borrowing-check",
-      "tickers": [
-        "USDJPY=X",
-        "EWJ",
-        "JGB"
-      ],
-      "entities": [
-        "Sanae Takaichi",
-        "Satsuki Katayama",
-        "Bank of Japan",
-        "Bloomberg"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T08:40:00Z",
-      "published_at_bjt": "2026-12-23 16:40",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "路透独家：中国权衡扩大稀土出口管制甚至全面禁止，反制美国国会芯片法案",
-      "title_en": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "summary_zh": "据路透社周三独家报道，知情人士称北京正考虑就美国国会通过的全面芯片出口管制法案（MATCH法案）采取报复，包括扩大稀土出口限制乃至实施全面禁令，并评估将管制延伸至含中国稀土的外国制造半导体设备（2025年10月曾宣布含值低至0.1%即须审批，现暂缓至1月10日到期）。IEA数据显示2024年中国占全球磁材精炼稀土产量91%、高性能烧结永磁体94%，一旦实施将直接冲击ASML及全球芯片供应链。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
-      "tickers": [
-        "ASML",
-        "MP",
-        "LYC.AX",
-        "NVDA",
-        "AMD",
-        "INTC",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "entities": [
-        "ASML",
-        "IEA",
-        "Rob Jetten",
-        "DGA Group",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
