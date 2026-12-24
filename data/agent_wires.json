@@ -1,14 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T10:20:06Z",
-  "updated_at_bjt": "2026-12-24 18:20",
-  "total_items": 53,
+  "updated_at_utc": "2026-12-24T10:35:06Z",
+  "updated_at_bjt": "2026-12-24 18:35",
+  "total_items": 51,
   "buckets": {
+    "wire_muse_2": "ok:25/25",
     "wire_gemini_2": "ok:18/18",
-    "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:27/27"
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-24T09:42:00Z",
+      "published_at_bjt": "2026-12-24 17:42",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "美股AI反弹在圣诞前夕延续：标普500期货涨0.2%料连涨两周，布伦特原油跌0.8%至89.95美元",
+      "title_en": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
+      "summary_zh": "Bloomberg周四报道，标普500期货涨0.2%、纳斯达克100期货涨0.2%、道指期货涨0.3%，标普500料录得9月初以来首次连续两周上涨，Anthropic涨2.3%、MSFT与AMZN走高而芯片股在周三反弹后早盘小幅走弱，STOXX Europe 600截至伦敦时间09:36涨0.3%。布伦特原油跌0.8%至每桶89.95美元、现货黄金涨0.7%至每盎司3652.25美元、比特币涨2.7%至48170.93美元，离岸人民币涨0.4%至6.6839兑1美元，美国10年期国债收益率持稳于5.01%，霍尔木兹海峡运输保持强劲且美国柴油价格自7月以来首次跌破每加仑5美元缓解能源压力。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/us-stock-recovery-holds-up-as-oil-prices-fall:-markets-wrap/92591270",
+      "tickers": [
+        "MSFT",
+        "AMZN",
+        "TSM"
+      ],
+      "entities": [
+        "S&P 500",
+        "Anthropic",
+        "Microsoft",
+        "Amazon",
+        "STOXX Europe 600",
+        "Brent crude",
+        "Bitcoin",
+        "Taiwan Semiconductor Manufacturing Co.",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-24T08:45:00Z",
       "published_at_bjt": "2026-12-24 16:45",
@@ -457,26 +488,6 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "日本11月服务业生产者物价同比涨3.7%，日本央行续加息压力未消",
-      "title_en": "Japan's key services inflation stays elevated in November",
-      "summary_zh": "日本央行数据显示，11月服务业生产者物价指数同比上涨3.7%，虽低于10月36年来最快的4.2%，但海运、租赁和酒店收费仍在推高企业间服务价格。日本央行政策利率已升至31年高位1.5%，Reuters调查显示经济学家预计其到明年3月底再升至1.75%，高企的服务通胀为继续加息提供依据。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-24T00:23:56Z",
-      "published_at_bjt": "2026-12-24 08:23",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "日本11月服务业生产者价格同比升3.7%，自10月36年最快涨幅4.2%回落但仍处高位",
       "title_en": "Japan's key services inflation stays elevated in November",
       "summary_zh": "日本央行周四公布，11月服务业生产者价格指数同比升3.7%，低于10月4.2%的36年来最快涨幅，海洋货运、租赁与酒店收费上涨是主要推手，显示企业仍在把货运与人力成本转嫁至服务价格。日本央行今年已三次加息、政策利率升至31年高位1.5%，行长植田和男强调准备继续加息至中性水平，Reuters调查预计央行明年3月底前将利率升至1.75%、2028年前再升至2%，在能源价格高企与日元疲软推高进口成本之际，服务业通胀黏性令进一步紧缩压力不减。",
@@ -489,6 +500,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-24T00:23:56Z",
+      "published_at_bjt": "2026-12-24 08:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本11月服务业生产者物价同比涨3.7%，日本央行续加息压力未消",
+      "title_en": "Japan's key services inflation stays elevated in November",
+      "summary_zh": "日本央行数据显示，11月服务业生产者物价指数同比上涨3.7%，虽低于10月36年来最快的4.2%，但海运、租赁和酒店收费仍在推高企业间服务价格。日本央行政策利率已升至31年高位1.5%，Reuters调查显示经济学家预计其到明年3月底再升至1.75%，高企的服务通胀为继续加息提供依据。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-24T00:23:00Z",
@@ -884,27 +915,6 @@
       "track": "energy_geo",
       "track_label": "能源地缘",
       "importance": 3,
-      "source": "U.S. Energy Information Administration",
-      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
-      "title_en": "Weekly Petroleum Status Report",
-      "summary_zh": "美国能源信息署数据显示，截至12月18日当周美国商业原油库存增加82.8万桶至4.233亿桶，逆转Reuters调查预期的减少76.4万桶，俄克拉何马州库欣交割枢纽库存更增加120万桶。汽油库存增加90万桶至2.272亿桶、馏分油库存增加170万桶至1.15亿桶，数据公布后Brent原油期货跌3.24美元至每桶90.66美元、WTI跌3.22美元至81.12美元，库存意外累积叠加特朗普称暂无对伊朗军事行动计划，油价当日跌幅扩大。",
-      "summary_en": "",
-      "url": "https://www.eia.gov/petroleum/supply/weekly/",
-      "tickers": [],
-      "entities": [
-        "U.S. Energy Information Administration",
-        "Donald Trump",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-23T15:30:00Z",
-      "published_at_bjt": "2026-12-23 23:30",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
       "source": "Reuters",
       "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
       "title_en": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
@@ -921,21 +931,22 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-23T15:00:00Z",
-      "published_at_bjt": "2026-12-23 23:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
+      "published_at_utc": "2026-12-23T15:30:00Z",
+      "published_at_bjt": "2026-12-23 23:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
       "importance": 3,
-      "source": "U.S. Census Bureau",
-      "title_zh": "美国11月新屋销售年化仅56.2万套，远低于预期、同比大跌25.8%",
-      "title_en": "New Residential Sales Press Release",
-      "summary_zh": "美国11月新屋销售年化率降至56.2万套，远低于市场约65.5万套的预期，环比下降11.1%（10月值下修至63.2万套）、同比大跌25.8%，为年内最慢销售步伐。月末待售新屋47.1万套相当于10.1个月供应量、远高于一年前的7.7个月，中位售价41.18万美元，高利率下住房需求与建筑商去库存压力同步加剧。",
+      "source": "U.S. Energy Information Administration",
+      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
+      "title_en": "Weekly Petroleum Status Report",
+      "summary_zh": "美国能源信息署数据显示，截至12月18日当周美国商业原油库存增加82.8万桶至4.233亿桶，逆转Reuters调查预期的减少76.4万桶，俄克拉何马州库欣交割枢纽库存更增加120万桶。汽油库存增加90万桶至2.272亿桶、馏分油库存增加170万桶至1.15亿桶，数据公布后Brent原油期货跌3.24美元至每桶90.66美元、WTI跌3.22美元至81.12美元，库存意外累积叠加特朗普称暂无对伊朗军事行动计划，油价当日跌幅扩大。",
       "summary_en": "",
-      "url": "https://www.census.gov/construction/nrs/current/",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
       "tickers": [],
       "entities": [
-        "U.S. Census Bureau",
-        "U.S. Department of Housing and Urban Development"
+        "U.S. Energy Information Administration",
+        "Donald Trump",
+        "Iran"
       ],
       "origin": "agent",
       "agent_id": "muse_1"
@@ -961,6 +972,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T15:00:00Z",
+      "published_at_bjt": "2026-12-23 23:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "U.S. Census Bureau",
+      "title_zh": "美国11月新屋销售年化仅56.2万套，远低于预期、同比大跌25.8%",
+      "title_en": "New Residential Sales Press Release",
+      "summary_zh": "美国11月新屋销售年化率降至56.2万套，远低于市场约65.5万套的预期，环比下降11.1%（10月值下修至63.2万套）、同比大跌25.8%，为年内最慢销售步伐。月末待售新屋47.1万套相当于10.1个月供应量、远高于一年前的7.7个月，中位售价41.18万美元，高利率下住房需求与建筑商去库存压力同步加剧。",
+      "summary_en": "",
+      "url": "https://www.census.gov/construction/nrs/current/",
+      "tickers": [],
+      "entities": [
+        "U.S. Census Bureau",
+        "U.S. Department of Housing and Urban Development"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-23T14:35:00Z",
@@ -1070,26 +1101,6 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 4,
-      "source": "U.S. Bureau of Economic Analysis",
-      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
-      "title_en": "Personal Income and Outlays, November 2026",
-      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
-      "summary_en": "",
-      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "U.S. Bureau of Economic Analysis"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-23T13:30:00Z",
-      "published_at_bjt": "2026-12-23 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
       "source": "Reuters",
       "title_zh": "美国11月核心PCE同比升3.4%、环比升0.2%符合预期，交易员加码押注美联储1月与3月加息",
       "title_en": "Monthly US inflation slows as expected in November",
@@ -1104,6 +1115,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-23T13:30:00Z",
+      "published_at_bjt": "2026-12-23 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "U.S. Bureau of Economic Analysis",
+      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
+      "title_en": "Personal Income and Outlays, November 2026",
+      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
+      "summary_en": "",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "U.S. Bureau of Economic Analysis"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-23T13:30:00Z",
@@ -1242,89 +1273,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T10:15:34Z",
-      "published_at_bjt": "2026-12-23 18:15",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "特朗普称美国只应封锁Blackwell等精英AI芯片、其余芯片应卖给中国，警告芯片法案或引发大规模贸易战",
-      "title_en": "Trump says US should shield 'elite' AI chips, sell everything else to China",
-      "summary_zh": "Reuters周三更新报道，特朗普在美东时间周三凌晨2时后不久发给《华尔街日报》的短信中表示，美国只应封锁NVDA的Blackwell及未来精英芯片、其余芯片应全部卖给中国，并称“芯片市场正在崩盘”、国会通过的芯片出口管制法案“很可能引发大规模贸易战，甚至更糟”。该法案周一在众议院以331-0通过、此前参议院一致通过，将禁止向中国出售最先进芯片、要求追踪芯片防走私并迫使荷兰、日本等盟友收紧芯片设备出口管制，特朗普的最新表态令其是否签署这项原本被视为必然落地的法案再添变数。",
-      "summary_en": "",
-      "url": "https://www.channelnewsasia.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-6734021",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Wall Street Journal",
-        "Nvidia",
-        "Blackwell",
-        "US Congress",
-        "China",
-        "ASML"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T10:14:05Z",
-      "published_at_bjt": "2026-12-23 18:14",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "全球股市小涨、布伦特原油跌2%：STOXX 600涨0.7%，美元指数106.21逼近21个月高位，静待美国PCE数据",
-      "title_en": "Global shares rise ahead of US inflation data as AI doubts linger",
-      "summary_zh": "Reuters周三报道，全球股市与美元小幅走高，MSCI全球指数涨0.1%、欧洲STOXX 600涨0.7%，标普500期货涨0.1%、纳斯达克期货跌0.1%，科技股抛售动能减弱但美国芯片出口管制与中国考虑扩大稀土限制的担忧仍笼罩AI交易。布伦特原油期货跌2%，此前特朗普称对伊朗无立即军事行动计划，油价此前一交易日因中东能源设施与航运遇袭大涨逾3%、2026年以来仍料涨54%；美元指数报106.21、接近上周触及的21个月高位且年内涨逾8%，市场等待周三公布的11月PCE数据，Reuters调查预计整体PCE同比升3.7%、核心PCE同比升3.4%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "MSCI World",
-        "STOXX 600",
-        "Donald Trump",
-        "Brent crude",
-        "China",
-        "Nvidia",
-        "S&P Global Ratings",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T09:49:00Z",
-      "published_at_bjt": "2026-12-23 17:49",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Nikkei Asia",
-      "title_zh": "中国对两家日资企业无证出口镓开出合计5.186亿元罚单，信越长汀被罚4.45亿元",
-      "title_en": "China fines Japanese rare-earth companies over export violations",
-      "summary_zh": "Nikkei Asia周三更新报道，中国商务部称已调查两家日本稀土企业在华子公司涉嫌违反出口管制，信越（长汀）科技有限公司与赣州三德稀土产业有限公司被指绕过管制、无证大量出口镓，分别被罚4.45亿元（约6640万美元）与7360万元，合计约5.186亿元（约7700万美元），并被责令停止违法行为、没收违法所得。镓用于LED与半导体且具军事战略重要性，自2023年起受中国出口管制，此次处罚发生在北京考虑扩大稀土出口限制反制美国芯片法案、中日关系因东京防务政策持续紧张之际，显示关键矿产出口执法正在实质收紧。",
-      "summary_en": "",
-      "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations",
-      "tickers": [],
-      "entities": [
-        "China Ministry of Commerce",
-        "Shin-Etsu (Changting) Technology",
-        "Ganzhou Santoku Rare Earth Industries",
-        "Shin-Etsu Chemical",
-        "gallium",
-        "Japan",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
