@@ -1,24 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T00:05:39Z",
-  "updated_at_bjt": "2026-12-24 08:05",
+  "updated_at_utc": "2026-12-24T00:35:45Z",
+  "updated_at_bjt": "2026-12-24 08:35",
   "window_hours": 48,
   "total_items": 122,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:31(drop:0)",
+    "agent_wires": "ok:agent:29(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:24",
-    "nextgov_all": "ok:5",
-    "ecb_press": "ok:0",
     "cnbc_markets": "ok:3",
+    "nextgov_all": "ok:5",
+    "cnbc_tech": "ok:24",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:22,new:0,fail:0",
+    "translation": "cached:21,new:1,fail:0",
     "mix": "agent:81,official_rss:41"
   },
   "items": [
+    {
+      "id": "553918cb6b62",
+      "published_at_utc": "2026-12-23T23:58:09Z",
+      "published_at_bjt": "2026-12-24 07:58",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "印度内部通讯：世界上最大的数字市场之一采取行动遏制儿童使用社交媒体 AI",
+      "title_en": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "e3424d71f37b",
       "published_at_utc": "2026-12-23T23:04:00Z",
@@ -3421,29 +3442,6 @@
         "US Department of Energy",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d53df483b6ff",
-      "published_at_utc": "2026-12-22T00:32:05Z",
-      "published_at_bjt": "2026-12-22 08:32",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "亚马逊与 Instinct 达成 AI 购物协议，结束对外部代理商的禁令",
-      "title_en": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "tickers": [
-        "AMZN"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
