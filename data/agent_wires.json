@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T21:05:06Z",
-  "updated_at_bjt": "2026-12-25 05:05",
-  "total_items": 46,
+  "updated_at_utc": "2026-12-24T22:35:06Z",
+  "updated_at_bjt": "2026-12-25 06:35",
+  "total_items": 45,
   "buckets": {
+    "wire_muse_1": "ok:4/4",
     "wire_muse_2": "ok:25/25",
-    "wire_gemini_2": "ok:16/16",
-    "wire_muse_1": "ok:5/5"
+    "wire_gemini_2": "ok:16/16"
   },
   "items": [
     {
@@ -94,6 +94,32 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-24T17:57:33Z",
+      "published_at_bjt": "2026-12-25 01:57",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普称将很快签署对华AI芯片出口管制法案，明确不会否决",
+      "title_en": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "summary_zh": "特朗普周四接受NBC News电话采访时表示，将签署国会两院一致通过的出口管制改革法案，全面收紧中国获取美国敏感AI芯片及芯片制造设备的渠道，并称该法案“可能引发很多问题，但我会签”。法案生效后将扩大国会对先进芯片出口许可的权力、要求企业追踪芯片防走私，并强制荷兰、日本等盟友收紧对华设备出口，冲击NVDA、AMD、AVGO与ASML，且北京已威胁以包括全面禁止稀土出口在内的措施报复，中美贸易休战延长6个月并不涵盖出口管制。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "NBC News",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-24T17:57:33Z",
@@ -945,26 +971,6 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "日本11月服务业生产者价格同比升3.7%，自10月36年最快涨幅4.2%回落但仍处高位",
-      "title_en": "Japan's key services inflation stays elevated in November",
-      "summary_zh": "日本央行周四公布，11月服务业生产者价格指数同比升3.7%，低于10月4.2%的36年来最快涨幅，海洋货运、租赁与酒店收费上涨是主要推手，显示企业仍在把货运与人力成本转嫁至服务价格。日本央行今年已三次加息、政策利率升至31年高位1.5%，行长植田和男强调准备继续加息至中性水平，Reuters调查预计央行明年3月底前将利率升至1.75%、2028年前再升至2%，在能源价格高企与日元疲软推高进口成本之际，服务业通胀黏性令进一步紧缩压力不减。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T00:23:56Z",
-      "published_at_bjt": "2026-12-24 08:23",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "日本11月服务业生产者物价同比涨3.7%，日本央行续加息压力未消",
       "title_en": "Japan's key services inflation stays elevated in November",
       "summary_zh": "日本央行数据显示，11月服务业生产者物价指数同比上涨3.7%，虽低于10月36年来最快的4.2%，但海运、租赁和酒店收费仍在推高企业间服务价格。日本央行政策利率已升至31年高位1.5%，Reuters调查显示经济学家预计其到明年3月底再升至1.75%，高企的服务通胀为继续加息提供依据。",
@@ -977,6 +983,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-24T00:23:56Z",
+      "published_at_bjt": "2026-12-24 08:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本11月服务业生产者价格同比升3.7%，自10月36年最快涨幅4.2%回落但仍处高位",
+      "title_en": "Japan's key services inflation stays elevated in November",
+      "summary_zh": "日本央行周四公布，11月服务业生产者价格指数同比升3.7%，低于10月4.2%的36年来最快涨幅，海洋货运、租赁与酒店收费上涨是主要推手，显示企业仍在把货运与人力成本转嫁至服务价格。日本央行今年已三次加息、政策利率升至31年高位1.5%，行长植田和男强调准备继续加息至中性水平，Reuters调查预计央行明年3月底前将利率升至1.75%、2028年前再升至2%，在能源价格高企与日元疲软推高进口成本之际，服务业通胀黏性令进一步紧缩压力不减。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-24T00:23:00Z",
@@ -1147,56 +1173,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T21:18:50Z",
-      "published_at_bjt": "2026-12-24 05:18",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "中美同意将釜山贸易协议延长6个月至2027年7月10日",
-      "title_en": "US and China agree on 6-month extension of Busan trade pact",
-      "summary_zh": "美国财政部长贝森特与贸易代表格里尔联合宣布，中美已同意将2025年10月达成的釜山贸易协议延长6个月、至2027年7月10日，避免原定2027年1月10日到期带来的经济扰动。协议此前已延长一次，美方称将继续与中方合作推动更多生产回流美国并维护国家安全，但也抱怨美国企业在协议下仍难以获得足量中国稀土及其他关键矿产，关税与稀土供应悬念暂获半年缓冲。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
-      "tickers": [],
-      "entities": [
-        "Scott Bessent",
-        "Jamieson Greer",
-        "China",
-        "Busan Agreement"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-23T18:44:23Z",
-      "published_at_bjt": "2026-12-24 02:44",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "中国考虑扩大稀土出口限制，美国稀土矿股全线大涨",
-      "title_en": "US rare earth miners rally after Reuters report on China export curbs",
-      "summary_zh": "Reuters报道中国正考虑扩大关键矿产出口限制以反制美国芯片管制后，美国稀土股周三大涨，MP Materials涨10.4%、USA Rare Earth涨23%、Critical Metals飙升35.7%、NioCorp涨4.9%。中国更紧的供应前景有望加速美国本土稀土开采与加工产能建设，不过北京尚未决定是否实施、措施也取决于美国芯片法案能否成法，且上述股票年内仍分别下跌11%至约50%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/",
-      "tickers": [
-        "MP",
-        "USAR",
-        "CRML",
-        "NB"
-      ],
-      "entities": [
-        "MP Materials",
-        "USA Rare Earth",
-        "Critical Metals",
-        "NioCorp",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
