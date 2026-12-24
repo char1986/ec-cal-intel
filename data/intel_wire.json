@@ -1,24 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T16:35:42Z",
-  "updated_at_bjt": "2026-12-25 00:35",
+  "updated_at_utc": "2026-12-24T17:05:38Z",
+  "updated_at_bjt": "2026-12-25 01:05",
   "window_hours": 48,
-  "total_items": 111,
+  "total_items": 113,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:46(drop:0)",
+    "agent_wires": "ok:agent:47(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
-    "nextgov_all": "ok:5",
     "cnbc_markets": "ok:3",
     "cnbc_tech": "ok:22",
+    "nextgov_all": "ok:5",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:23,new:0,fail:0",
-    "mix": "agent:72,official_rss:39"
+    "translation": "cached:22,new:1,fail:0",
+    "mix": "agent:74,official_rss:39"
   },
   "items": [
+    {
+      "id": "4476f65a4b2d",
+      "published_at_utc": "2026-12-24T16:34:28Z",
+      "published_at_bjt": "2026-12-25 00:34",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Airbnb 早期投资者 Rick Heitzmann 表示，武器化的 AI 使网络安全成为我 2027 年的首要任务",
+      "title_en": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "7a3162ee0077",
       "published_at_utc": "2026-12-24T15:25:00Z",
@@ -159,6 +180,40 @@
       "also_reported_by": []
     },
     {
+      "id": "9e8065cba66c",
+      "published_at_utc": "2026-12-24T13:30:00Z",
+      "published_at_bjt": "2026-12-24 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "平安夜欧股收创五周新高，STOXX 600今年累涨11.2%跑赢标普500",
+      "title_en": "European shares scale five-week peak in Christmas Eve rally",
+      "translated": true,
+      "summary_zh": "据路透社周四报道，受中美贸易休战延长6个月及油价连跌两日提振，泛欧STOXX 600指数在平安夜缩短交易时段收涨0.19%报658.29点，创11月16日以来新高，法国CAC 40涨0.3%。STOXX 600今年累计上涨11.2%，跑赢同期标普500指数7.8%的涨幅；帝国烟草再涨4.9%，ASML涨0.8%，莱茵金属涨3.6%。",
+      "summary_en": "",
+      "url": "https://www.933thedrive.com/2026/12/24/european-shares-gain-on-us-china-trade-truce-optimism-lower-oil/",
+      "tickers": [
+        "^STOXX",
+        "^FCHI",
+        "ASML",
+        "IMB.L",
+        "RHM.DE"
+      ],
+      "entities": [
+        "STOXX 600",
+        "CAC 40",
+        "ASML",
+        "Imperial Brands",
+        "Rheinmetall",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "292c347e4444",
       "published_at_utc": "2026-12-24T13:24:00Z",
       "published_at_bjt": "2026-12-24 21:24",
@@ -190,6 +245,36 @@
         "Brent crude",
         "Taiwan Semiconductor Manufacturing Co.",
         "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "5e5929159267",
+      "published_at_utc": "2026-12-24T12:07:00Z",
+      "published_at_bjt": "2026-12-24 20:07",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "印度税务情报局传唤三星西南亚CEO，调查高端OLED电视零部件关税逃税案",
+      "title_en": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
+      "translated": true,
+      "summary_zh": "据路透社周四援引三名知情人士报道，印度税务情报局（DRI）已传唤三星电子西南亚CEO J.B. Park及其他高管，就高端电视OLED显示零部件涉嫌规避进口关税接受调查（当局怀疑三星与LG按5%缴税而非适用的15%税率）。此次传唤进一步加剧三星在印合规压力，该公司目前仍在抗辩另一起涉及电信设备进口的446亿卢比（约4.8亿美元）税务追缴令。",
+      "summary_en": "",
+      "url": "https://www.fidelity.com/news/article/company-news/202612240707RTRSNEWSCOMBINED_L4N47Z0JO_1",
+      "tickers": [
+        "005930.KS",
+        "066570.KS"
+      ],
+      "entities": [
+        "Samsung",
+        "J.B. Park",
+        "Directorate of Revenue Intelligence",
+        "LG Electronics",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -3087,29 +3172,6 @@
         "Nvidia",
         "S&P Global Ratings"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7d5cba4d09c1",
-      "published_at_utc": "2026-12-22T17:04:39Z",
-      "published_at_bjt": "2026-12-23 01:04",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "英伟达丑闻曝光后，AI 芯片出口管制法案要求众议院投票",
-      "title_en": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
