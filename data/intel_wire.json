@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T12:35:58Z",
-  "updated_at_bjt": "2026-12-24 20:35",
+  "updated_at_utc": "2026-12-24T13:05:48Z",
+  "updated_at_bjt": "2026-12-24 21:05",
   "window_hours": 48,
-  "total_items": 121,
+  "total_items": 119,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:53(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:51(drop:0)",
     "eia_energy": "ok:0",
     "dcd_rss": "ok:20",
     "nextgov_all": "ok:5",
+    "fed_press": "ok:0",
+    "cnbc_tech": "ok:24",
     "cnbc_markets": "ok:3",
-    "cnbc_tech": "ok:26",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:27,new:0,fail:0",
-    "mix": "agent:75,official_rss:46"
+    "translation": "cached:25,new:0,fail:0",
+    "mix": "agent:75,official_rss:44"
   },
   "items": [
     {
@@ -3296,53 +3296,6 @@
         "US Congress",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "dc15e0dce81f",
-      "published_at_utc": "2026-12-22T12:54:40Z",
-      "published_at_bjt": "2026-12-22 20:54",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "OpenAI 和 Anthropic 年底推出的模型数量令人眼花缭乱，为混乱的 2027 年奠定了基础",
-      "title_en": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
-      "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b930154c9996",
-      "published_at_utc": "2026-12-22T12:36:52Z",
-      "published_at_bjt": "2026-12-22 20:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Timothée Chalamet 在 SNL 呼吁 AI 护栏后受到民主党人的赞扬",
-      "title_en": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
