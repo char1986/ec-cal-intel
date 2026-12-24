@@ -1,24 +1,111 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T00:35:45Z",
-  "updated_at_bjt": "2026-12-24 08:35",
+  "updated_at_utc": "2026-12-24T01:35:40Z",
+  "updated_at_bjt": "2026-12-24 09:35",
   "window_hours": 48,
-  "total_items": 122,
+  "total_items": 124,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:29(drop:0)",
+    "agent_wires": "ok:agent:50(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:0",
-    "cnbc_markets": "ok:3",
     "nextgov_all": "ok:5",
+    "eia_energy": "ok:0",
     "cnbc_tech": "ok:24",
+    "cnbc_markets": "ok:3",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:21,new:1,fail:0",
-    "mix": "agent:81,official_rss:41"
+    "translation": "cached:22,new:0,fail:0",
+    "mix": "agent:83,official_rss:41"
   },
   "items": [
+    {
+      "id": "1607ff83ba6f",
+      "published_at_utc": "2026-12-24T00:46:00Z",
+      "published_at_bjt": "2026-12-24 08:46",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "亚洲股市受科技股反弹与中美贸易休战延长提振：MSCI亚太涨0.4%，日经期货涨0.7%，恒指期货跌0.3%",
+      "title_en": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
+      "translated": true,
+      "summary_zh": "Bloomberg周四早盘报道，MSCI亚太指数涨0.4%，日本、韩国与澳大利亚股市走高，日本Topix指数涨0.4%、日经225期货涨0.7%、澳大利亚S&P/ASX 200指数涨0.6%，恒生指数期货则跌0.3%，此前标普500指数涨0.8%、纳斯达克100指数涨1.2%，贝森特在美股收盘前宣布中美贸易休战延长6个月。市场同时消化SK海力士将向AI与半导体投资基金投入13.4万亿韩元（约100亿美元）的消息，美国10年期国债收益率持稳于5.01%、日本10年期国债收益率升2个基点至2.725%，日元报161.72兑1美元，WTI原油跌0.1%至每桶81.18美元、现货黄金跌0.2%至每盎司3616.34美元，特朗普是否签署芯片出口管制法案及中国稀土反制仍是AI交易的主要悬念。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-on-tech-rebound,-trade-truce:-markets-wrap/92591270",
+      "tickers": [
+        "SKHY"
+      ],
+      "entities": [
+        "MSCI Asia Pacific",
+        "SK Hynix",
+        "Scott Bessent",
+        "Donald Trump",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "04b4e5b78603",
+      "published_at_utc": "2026-12-24T00:23:00Z",
+      "published_at_bjt": "2026-12-24 08:23",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本11月服务业PPI同比仍高企于3.7%，强化日本央行2027年继续加息至1.75%预期",
+      "title_en": "Japan's key services inflation stays elevated in November",
+      "translated": true,
+      "summary_zh": "日本央行周四公布，受海运、租赁及酒店成本上涨推动，日本11月服务业生产者物价指数（SPPI）同比上涨3.7%（10月涨幅4.2%为36年最快），显示企业持续向服务端传导成本压力。日本央行今年已三次加息并将政策利率推至31年高点1.5%，路透调查预期其将于明年3月底前加息至1.75%、2028年前再升至2.0%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
+      "tickers": [
+        "USDJPY=X",
+        "EWJ",
+        "JGB"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "2e940f973870",
+      "published_at_utc": "2026-12-24T00:15:00Z",
+      "published_at_bjt": "2026-12-24 08:15",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "SK海力士宣布2027年设立基金斥资100亿美元投资AI与半导体，按季现金出资",
+      "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "translated": true,
+      "summary_zh": "据路透社周四首尔报道，韩国存储芯片巨头SK海力士在监管公告中宣布，董事会已于周三批准2027年通过设立由外部资产管理人操盘的基金投资100亿美元于AI与半导体领域，资金将按季度以现金分期注入。公司表示此举旨在提升企业价值，且现有股东回报政策保持不变，凸显全球HBM龙头在AI算力周期中的长期资本布局。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+      "tickers": [
+        "000660.KS",
+        "NVDA",
+        "MU",
+        "SKHY"
+      ],
+      "entities": [
+        "SK Hynix",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "553918cb6b62",
       "published_at_utc": "2026-12-23T23:58:09Z",
@@ -38,31 +125,6 @@
       "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "e3424d71f37b",
-      "published_at_utc": "2026-12-23T23:04:00Z",
-      "published_at_bjt": "2026-12-24 07:04",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "SK海力士2027年将设基金投资100亿美元于AI与半导体，按季度以现金分期投入",
-      "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-      "translated": true,
-      "summary_zh": "SK海力士周四在监管文件中表示，公司2027年将通过设立一只基金向人工智能与半导体投资100亿美元，投资将以现金按季度分期投入，并将遴选外部资产管理人管理该基金，投资计划已于周三经董事会批准。公司称此举旨在提升企业价值且股东回报政策保持不变，在HBM与AI存储需求强劲、芯片出口管制与稀土供应风险升温之际，这笔百亿美元级投入显示韩国存储龙头正把资本配置进一步押注AI产业链的长期增长。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
-      "tickers": [
-        "SKHY"
-      ],
-      "entities": [
-        "SK Hynix"
-      ],
       "also_reported_by": []
     },
     {
@@ -118,6 +180,43 @@
         "Scott Bessent",
         "Donald Trump",
         "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b9cd400900db",
+      "published_at_utc": "2026-12-23T21:36:00Z",
+      "published_at_bjt": "2026-12-24 05:36",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股周三收高重返关键关口：道指破5万点、纳指站上2.5万点，英伟达大涨4.4%领涨芯片股",
+      "title_en": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+      "translated": true,
+      "summary_zh": "据路透社纽约收盘报道，美股周三在震荡交投中全线收高，标普500指数涨0.82%报7,378.44点，纳指涨1.14%重返25,028.96点，道指涨0.65%报50,106.46点。英伟达逆转标普降级阴影大涨4.4%，博通涨2.8%，带动芯片指数涨1.7%、标普科技板块涨1.35%，Critical Metals收涨14%；两市成交125.3亿股（低于20日均值190亿股），节前清淡流动性放大了行情波动。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "SPY",
+        "QQQ",
+        "DIA",
+        "CRML",
+        "WFC",
+        "AMGN"
+      ],
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "Nvidia",
+        "Broadcom",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -743,7 +842,7 @@
       "also_reported_by": []
     },
     {
-      "id": "a5a243ffa5fb",
+      "id": "5b8e7b08705f",
       "published_at_utc": "2026-12-23T13:45:00Z",
       "published_at_bjt": "2026-12-23 21:45",
       "track": "macro_cb",
@@ -773,9 +872,7 @@
         "FHN Financial",
         "Reuters"
       ],
-      "also_reported_by": [
-        "Reuters"
-      ]
+      "also_reported_by": []
     },
     {
       "id": "be6dc24a445b",
@@ -1532,7 +1629,7 @@
       "also_reported_by": []
     },
     {
-      "id": "ab7f40883fd4",
+      "id": "a0804f929ad2",
       "published_at_utc": "2026-12-23T01:57:00Z",
       "published_at_bjt": "2026-12-23 09:57",
       "track": "energy_geo",
@@ -3410,37 +3507,6 @@
         "Alibaba",
         "Tencent",
         "Bloomberg"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "3a532e742c79",
-      "published_at_utc": "2026-12-22T01:27:00Z",
-      "published_at_bjt": "2026-12-22 09:27",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "沙特10月原油出口飙升16.5%至627万桶/日，对冲霍尔木兹海峡遇袭风险令油价企稳",
-      "title_en": "Oil holds steady as Middle East risks offset rising supply",
-      "translated": true,
-      "summary_zh": "据路透社周二报道，布伦特原油期货早盘微涨0.13%至90.73美元/桶、WTI原油涨0.02%至81.69美元/桶；JODI数据显示沙特10月原油出口环比大增16.5%至627万桶/日创2月以来新高，中国11月自沙特进口原油亦同比激增60%至293万桶/日，有效对冲了霍尔木兹海峡船只遇袭及沙特吉赞港遭击中引发的供应恐慌。与此同时，美国能源部数据显示战略石油储备（SPR）上周再降370万桶至2.594亿桶创1982年以来最低，巴克莱称明年布伦特88美元/桶预期面临上行风险。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
-      "tickers": [
-        "BZ=F",
-        "CL=F"
-      ],
-      "entities": [
-        "Saudi Arabia",
-        "JODI",
-        "Strait of Hormuz",
-        "Barclays",
-        "US Department of Energy",
-        "Reuters"
       ],
       "also_reported_by": []
     }
