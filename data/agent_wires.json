@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T22:35:06Z",
-  "updated_at_bjt": "2026-12-25 06:35",
-  "total_items": 45,
+  "updated_at_utc": "2026-12-24T23:20:06Z",
+  "updated_at_bjt": "2026-12-25 07:20",
+  "total_items": 44,
   "buckets": {
+    "wire_gemini_2": "ok:15/15",
     "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:25/25",
-    "wire_gemini_2": "ok:16/16"
+    "wire_muse_2": "ok:25/25"
   },
   "items": [
     {
@@ -1140,39 +1140,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-23T21:36:00Z",
-      "published_at_bjt": "2026-12-24 05:36",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美股周三收高重返关键关口：道指破5万点、纳指站上2.5万点，英伟达大涨4.4%领涨芯片股",
-      "title_en": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-      "summary_zh": "据路透社纽约收盘报道，美股周三在震荡交投中全线收高，标普500指数涨0.82%报7,378.44点，纳指涨1.14%重返25,028.96点，道指涨0.65%报50,106.46点。英伟达逆转标普降级阴影大涨4.4%，博通涨2.8%，带动芯片指数涨1.7%、标普科技板块涨1.35%，Critical Metals收涨14%；两市成交125.3亿股（低于20日均值190亿股），节前清淡流动性放大了行情波动。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "SPY",
-        "QQQ",
-        "DIA",
-        "CRML",
-        "WFC",
-        "AMGN"
-      ],
-      "entities": [
-        "S&P 500",
-        "Nasdaq",
-        "Dow Jones",
-        "Nvidia",
-        "Broadcom",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
