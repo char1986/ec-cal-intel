@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T11:35:36Z",
-  "updated_at_bjt": "2026-12-24 19:35",
+  "updated_at_utc": "2026-12-24T12:05:44Z",
+  "updated_at_bjt": "2026-12-24 20:05",
   "window_hours": 48,
-  "total_items": 120,
+  "total_items": 121,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:53(drop:0)",
@@ -11,12 +11,12 @@
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
     "nextgov_all": "ok:5",
-    "cnbc_tech": "ok:26",
     "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:26",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:26,new:0,fail:0",
-    "mix": "agent:75,official_rss:45"
+    "translation": "cached:26,new:1,fail:0",
+    "mix": "agent:75,official_rss:46"
   },
   "items": [
     {
@@ -46,6 +46,27 @@
         "Consumentenbond",
         "Reuters"
       ],
+      "also_reported_by": []
+    },
+    {
+      "id": "ba3505461752",
+      "published_at_utc": "2026-12-24T10:57:00Z",
+      "published_at_bjt": "2026-12-24 18:57",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "Megaport 正在洽谈通过 Latitude.sh 提供价值 1.4 亿美元的 AI 基础设施",
+      "title_en": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Company continues string of compute deals since Latitude acquisition",
+      "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+      "tickers": [],
+      "entities": [],
       "also_reported_by": []
     },
     {
@@ -90,6 +111,43 @@
       "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "7a3162ee0077",
+      "published_at_utc": "2026-12-24T10:42:41Z",
+      "published_at_bjt": "2026-12-24 18:42",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股期货圣诞前夕盘前小幅走高，稀土矿商回吐周三涨幅：USA Rare Earth跌8.4%、MP Materials跌5.2%",
+      "title_en": "US stock futures edge higher as US-China trade truce lifts sentiment",
+      "translated": true,
+      "summary_zh": "Reuters周四报道，美股期货在圣诞前夕清淡交易中小幅走高，截至美东时间05:11，道指期货涨150点、涨0.3%，标普500期货涨16.5点、涨0.22%，纳斯达克100期货涨83.75点、涨0.3%，三大指数料连续第二周上涨，七巨头多数盘前走高但NVDA逆势下跌，MU与INTC亦小幅走低，费城半导体指数（SOX）本周截至周三收盘累计跌逾3%。中美贸易休战延长6个月缓解稀土供应担忧后，稀土矿商回吐周三涨幅，MP Materials跌5.2%、USA Rare Earth跌8.4%、Critical Metals跌4.5%，与此同时交易员已基本定价美联储1月会议加息25个基点，美股周四将于美东时间13:00提前收盘、周五圣诞节休市。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "INTC",
+        "MP",
+        "USAR",
+        "CRML"
+      ],
+      "entities": [
+        "Nvidia",
+        "Micron Technology",
+        "Intel",
+        "MP Materials",
+        "USA Rare Earth",
+        "Critical Metals",
+        "Philadelphia Semiconductor Index",
+        "Federal Reserve"
+      ],
       "also_reported_by": []
     },
     {
@@ -3241,30 +3299,9 @@
       "also_reported_by": []
     },
     {
-      "id": "b930154c9996",
-      "published_at_utc": "2026-12-22T12:36:52Z",
-      "published_at_bjt": "2026-12-22 20:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Timothée Chalamet 在 SNL 呼吁 AI 护栏后受到民主党人的赞扬",
-      "title_en": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
       "id": "dc15e0dce81f",
-      "published_at_utc": "2026-12-22T12:00:01Z",
-      "published_at_bjt": "2026-12-22 20:00",
+      "published_at_utc": "2026-12-22T12:54:40Z",
+      "published_at_bjt": "2026-12-22 20:54",
       "track": "ai_compute",
       "track_label": "AI与算力",
       "origin": "official_rss",
@@ -3288,29 +3325,24 @@
       "also_reported_by": []
     },
     {
-      "id": "4e7c78a8d868",
-      "published_at_utc": "2026-12-22T12:00:00Z",
-      "published_at_bjt": "2026-12-22 20:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
+      "id": "b930154c9996",
+      "published_at_utc": "2026-12-22T12:36:52Z",
+      "published_at_bjt": "2026-12-22 20:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
       "importance": 3,
-      "source": "Visa",
-      "tier": 40,
-      "title_zh": "Visa：美国节日零售支出同比增5.0%，线上增9.8%为实体店三倍多",
-      "title_en": "What's in the World's Shopping Cart? Visa Finds U.S. Holiday Spending Grew 5.0%",
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Timothée Chalamet 在 SNL 呼吁 AI 护栏后受到民主党人的赞扬",
+      "title_en": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
       "translated": true,
-      "summary_zh": "Visa周二发布Retail Spend Monitor称，11月1日起七周美国节日零售支出同比增长5.0%，较2025年同期的2.5%明显加速，且高于Visa此前对11—12月增长4.5%的预测，数据为名义值、未经通胀调整。其中线上支出同比增9.8%、实体店增3.2%，实体店仍占总支出71.1%，电子及家电支出增5.5%，显示高通胀与高利率下美国消费仍具韧性。",
-      "summary_en": "",
-      "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.23231.html",
-      "tickers": [
-        "V"
-      ],
-      "entities": [
-        "Visa",
-        "Visa Consulting & Analytics"
-      ],
+      "summary_zh": "",
+      "summary_en": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "tickers": [],
+      "entities": [],
       "also_reported_by": []
     }
   ]
