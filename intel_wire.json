@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T04:35:53Z",
-  "updated_at_bjt": "2026-12-24 12:35",
+  "updated_at_utc": "2026-12-24T05:05:43Z",
+  "updated_at_bjt": "2026-12-24 13:05",
   "window_hours": 48,
-  "total_items": 122,
+  "total_items": 121,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:54(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:5",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:24",
+    "nextgov_all": "ok:5",
     "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:24",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:81,official_rss:41"
+    "mix": "agent:80,official_rss:41"
   },
   "items": [
     {
@@ -3415,42 +3415,6 @@
         "Anthropic",
         "Financial Times",
         "Claude"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "355c1fb9611b",
-      "published_at_utc": "2026-12-22T05:04:42Z",
-      "published_at_bjt": "2026-12-22 13:04",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "全球M&A交易额增长16%至5.1万亿美元，AI驱动高科技并购增31%至1.09万亿美元",
-      "title_en": "Megadeals to drive global M&A surge into 2027, bankers say",
-      "translated": true,
-      "summary_zh": "LSEG数据显示，截至12月21日全球M&A交易额同比增长16%至5.1万亿美元，50亿美元以上交易额创纪录且超大交易贡献约四分之三的增量，跨境交易增长27%至1.7万亿美元。高科技交易增长31%至1.09万亿美元成为最活跃板块，SpaceX以2500亿美元收购xAI、600亿美元收购Cursor是AI驱动并购的代表，银行家预计势头延续至2027年，但NVDA自10月6日高点以来市值蒸发2.9万亿美元，显示AI交易的估值与融资风险仍在上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/megadeals-drive-global-ma-surge-into-2027-bankers-say-2026-12-22/",
-      "tickers": [
-        "NVDA",
-        "MRVL",
-        "LITE",
-        "SPCX"
-      ],
-      "entities": [
-        "LSEG",
-        "SpaceX",
-        "xAI",
-        "Cursor",
-        "Nvidia",
-        "Marvell Technology",
-        "Lumentum",
-        "JPMorgan",
-        "Goldman Sachs"
       ],
       "also_reported_by": []
     }
