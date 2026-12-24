@@ -1,24 +1,59 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T13:05:48Z",
-  "updated_at_bjt": "2026-12-24 21:05",
+  "updated_at_utc": "2026-12-24T13:35:36Z",
+  "updated_at_bjt": "2026-12-24 21:35",
   "window_hours": 48,
-  "total_items": 119,
+  "total_items": 120,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:51(drop:0)",
+    "fed_press": "ok:0",
     "eia_energy": "ok:0",
     "dcd_rss": "ok:20",
     "nextgov_all": "ok:5",
-    "fed_press": "ok:0",
-    "cnbc_tech": "ok:24",
     "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:24",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:25,new:0,fail:0",
-    "mix": "agent:75,official_rss:44"
+    "mix": "agent:76,official_rss:44"
   },
   "items": [
+    {
+      "id": "292c347e4444",
+      "published_at_utc": "2026-12-24T13:24:00Z",
+      "published_at_bjt": "2026-12-24 21:24",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "美股AI反弹在圣诞前夕延续：标普500期货涨0.3%料连涨两周，Anthropic盘前涨1.3%、比特币涨2.8%",
+      "title_en": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap",
+      "translated": true,
+      "summary_zh": "Bloomberg周四报道，截至纽约时间07:21，标普500期货涨0.3%、纳斯达克100期货涨0.3%、道指期货涨0.3%，标普500料录得9月初以来首次连续两周上涨，芯片股在周三反弹后早盘基本持平，MSFT与AMZN延续涨势，Anthropic涨1.3%，STOXX Europe 600涨0.3%，美股将于纽约时间13:00提前收盘。比特币在90亿美元期权到期前涨2.8%至48261.15美元，WTI原油跌0.7%至每桶80.70美元、布伦特原油回落至每桶90美元附近，现货黄金涨0.4%至每盎司3639.47美元，美国10年期国债收益率升1个基点至5.03%，市场仍定价2027年至少两次加息且北京就芯片管制的强硬警告令中美贸易休战前景存疑。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/s&p-500-set-for-second-weekly-gain-on-ai-recovery:-markets-wrap/92591270",
+      "tickers": [
+        "MSFT",
+        "AMZN",
+        "TSM"
+      ],
+      "entities": [
+        "S&P 500",
+        "Anthropic",
+        "Microsoft",
+        "Amazon",
+        "STOXX Europe 600",
+        "Bitcoin",
+        "Brent crude",
+        "Taiwan Semiconductor Manufacturing Co.",
+        "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "a2e118744b3b",
       "published_at_utc": "2026-12-24T11:16:00Z",
