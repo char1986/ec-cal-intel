@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T04:20:42Z",
-  "updated_at_bjt": "2026-12-24 12:20",
+  "updated_at_utc": "2026-12-24T04:35:53Z",
+  "updated_at_bjt": "2026-12-24 12:35",
   "window_hours": 48,
   "total_items": 122,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:54(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
-    "cnbc_markets": "ok:2",
-    "nextgov_all": "ok:5",
-    "cnbc_tech": "ok:24",
     "dcd_rss": "ok:20",
+    "nextgov_all": "ok:5",
+    "eia_energy": "ok:0",
+    "cnbc_tech": "ok:24",
+    "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
@@ -133,7 +133,7 @@
       "also_reported_by": []
     },
     {
-      "id": "4655c3b6a60f",
+      "id": "1668297506c7",
       "published_at_utc": "2026-12-24T02:00:00Z",
       "published_at_bjt": "2026-12-24 10:00",
       "track": "policy_regulation",
@@ -195,7 +195,9 @@
         "SK Hynix",
         "Scott Bessent",
         "Donald Trump",
-        "Federal Reserve"
+        "Federal Reserve",
+        "JS Link",
+        "China Rare Earth Resources and Technology"
       ],
       "also_reported_by": []
     },
