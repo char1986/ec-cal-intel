@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T03:05:48Z",
-  "updated_at_bjt": "2026-12-24 11:05",
+  "updated_at_utc": "2026-12-24T03:35:51Z",
+  "updated_at_bjt": "2026-12-24 11:35",
   "window_hours": 48,
-  "total_items": 123,
+  "total_items": 122,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:53(drop:0)",
+    "agent_wires": "ok:agent:33(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
-    "eia_energy": "ok:0",
     "nextgov_all": "ok:5",
-    "cnbc_markets": "ok:2",
+    "dcd_rss": "ok:20",
     "cnbc_tech": "ok:24",
+    "eia_energy": "ok:0",
+    "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:22,new:0,fail:0",
-    "mix": "agent:82,official_rss:41"
+    "mix": "agent:81,official_rss:41"
   },
   "items": [
     {
@@ -129,7 +129,7 @@
       "also_reported_by": []
     },
     {
-      "id": "04b4e5b78603",
+      "id": "16e1135c1d14",
       "published_at_utc": "2026-12-24T00:23:00Z",
       "published_at_bjt": "2026-12-24 08:23",
       "track": "macro_cb",
@@ -158,7 +158,7 @@
       "also_reported_by": []
     },
     {
-      "id": "2e940f973870",
+      "id": "e3424d71f37b",
       "published_at_utc": "2026-12-24T00:15:00Z",
       "published_at_bjt": "2026-12-24 08:15",
       "track": "ai_compute",
@@ -923,7 +923,7 @@
       "also_reported_by": []
     },
     {
-      "id": "5b8e7b08705f",
+      "id": "a5a243ffa5fb",
       "published_at_utc": "2026-12-23T13:45:00Z",
       "published_at_bjt": "2026-12-23 21:45",
       "track": "macro_cb",
@@ -953,7 +953,9 @@
         "FHN Financial",
         "Reuters"
       ],
-      "also_reported_by": []
+      "also_reported_by": [
+        "Reuters"
+      ]
     },
     {
       "id": "be6dc24a445b",
@@ -1710,7 +1712,7 @@
       "also_reported_by": []
     },
     {
-      "id": "a0804f929ad2",
+      "id": "ab7f40883fd4",
       "published_at_utc": "2026-12-23T01:57:00Z",
       "published_at_bjt": "2026-12-23 09:57",
       "track": "energy_geo",
@@ -3431,34 +3433,6 @@
       "entities": [
         "China Securities Regulatory Commission",
         "Liu Tiebin",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "383a09b7aa87",
-      "published_at_utc": "2026-12-22T03:26:00Z",
-      "published_at_bjt": "2026-12-22 11:26",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters / The Business Times",
-      "tier": 80,
-      "title_zh": "全球最大MLCC厂商村田制作所CEO称AI数据中心需求远超产能，拟砸1万亿日元扩产",
-      "title_en": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says",
-      "translated": true,
-      "summary_zh": "据路透社周二东京报道，全球最大多层陶瓷电容器（MLCC）制造商村田制作所（占全球约40%份额、年产约1.5万亿颗）CEO中岛规巨表示，AI数据中心电子元件订单已大幅超出公司产能，公司计划投资约1万亿日元（约62亿美元）以推动2030财年MLCC营收较2025财年翻倍以上。他还称目前已储备充足的稀土元素镝库存以应对中国对日出口限制，但若限制长期持续恐令村田相较韩国竞争对手三星电机面临成本劣势。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/startups-tech/technology/worlds-top-capacitor-maker-murata-races-meet-ai-data-centre-demand-ceo-says",
-      "tickers": [
-        "6981.T"
-      ],
-      "entities": [
-        "Murata Manufacturing",
-        "Norio Nakajima",
-        "Samsung Electro-Mechanics",
         "Reuters"
       ],
       "also_reported_by": []
