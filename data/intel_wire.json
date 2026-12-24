@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T22:35:40Z",
-  "updated_at_bjt": "2026-12-25 06:35",
+  "updated_at_utc": "2026-12-24T23:20:40Z",
+  "updated_at_bjt": "2026-12-25 07:20",
   "window_hours": 48,
-  "total_items": 106,
+  "total_items": 104,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:45(drop:0)",
+    "agent_wires": "ok:agent:44(drop:0)",
+    "dcd_rss": "ok:20",
     "fed_press": "ok:0",
     "eia_energy": "ok:0",
-    "dcd_rss": "ok:20",
     "nextgov_all": "ok:3",
     "cnbc_markets": "ok:3",
     "cnbc_tech": "ok:22",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:24,new:0,fail:0",
-    "mix": "agent:71,official_rss:35"
+    "translation": "cached:25,new:0,fail:0",
+    "mix": "agent:69,official_rss:35"
   },
   "items": [
     {
@@ -2889,6 +2889,31 @@
       "also_reported_by": []
     },
     {
+      "id": "0b3c94099dc5",
+      "published_at_utc": "2026-12-23T00:08:53Z",
+      "published_at_bjt": "2026-12-23 08:08",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Anthropic 研究似乎缓解了量子恐慌后比特币上涨",
+      "title_en": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "cc33a775c380",
       "published_at_utc": "2026-12-23T00:05:00Z",
       "published_at_bjt": "2026-12-23 08:05",
@@ -2915,109 +2940,6 @@
         "Leika Kihara",
         "Reuters",
         "Japan"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "0b3c94099dc5",
-      "published_at_utc": "2026-12-22T23:20:25Z",
-      "published_at_bjt": "2026-12-23 07:20",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Anthropic 研究似乎缓解了量子恐慌后比特币上涨",
-      "title_en": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d48d074fed3f",
-      "published_at_utc": "2026-12-22T23:04:00Z",
-      "published_at_bjt": "2026-12-23 07:04",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Reuters分析：美国芯片法案冲击扩至设备与维保，ASML对华销售约半数或受影响，旧款芯片对华出货上限为美国销量一半",
-      "title_en": "New US chip bill threatens to widen tech war pain to suppliers, allies",
-      "translated": true,
-      "summary_zh": "Reuters周二分析称，美国芯片出口管制法案的冲击将从NVDA、AMD等设计商扩至设备供应商与盟友，管制延伸至对中国芯片厂商的维保收入；ASML中国市场占其销售额四分之一、分析师估计其中约半数可能受新规影响，Lam Research、KLA与Applied Materials各有近三分之一收入来自中国，三股周二均跌逾5%。法案禁止向中国买家出售顶级芯片并将性能门槛冻结18个月，较旧款芯片出货须提前15天通知国会且上限为美国销量的50%，MATCH Act则给荷兰、日本等盟友150天对齐管制，长鑫存储与长江存储扩产可能放缓而MU及韩国厂商的竞争压力相对减轻。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies-2026-12-22/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "ASML",
-        "LRCX",
-        "KLAC",
-        "AMAT",
-        "MU"
-      ],
-      "entities": [
-        "US Congress",
-        "Donald Trump",
-        "ASML",
-        "Lam Research",
-        "KLA",
-        "Applied Materials",
-        "CXMT",
-        "YMTC",
-        "Micron",
-        "Samsung",
-        "SK Hynix",
-        "MATCH Act"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a63e3cd181e5",
-      "published_at_utc": "2026-12-22T22:38:00Z",
-      "published_at_bjt": "2026-12-23 06:38",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普拒绝承诺签署AI芯片出口管制法案，称“走着瞧”，警告法案或令芯片股大幅下跌",
-      "title_en": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-      "translated": true,
-      "summary_zh": "美国总统特朗普周二被问及是否签署收紧先进AI芯片出口管制的法案时仅称“走着瞧”，并表示自己刚收到法案、正在研究；该法案周一在众议院以331-0通过、此前参议院一致通过，将禁止向中国出售最先进芯片并要求追踪芯片防走私。特朗普同日对WSJ表示法案若成法可能损害美国芯片产业、令芯片股“非常大幅”下跌，周二NVDA收跌4.6%、AMD跌5.8%、AVGO跌2.7%、SOX跌4.6%，总统态度令这项原本被视为必然落地的管制出现签署不确定性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "US Congress",
-        "Wall Street Journal",
-        "Nvidia",
-        "Advanced Micro Devices",
-        "Broadcom",
-        "ASML",
-        "China",
-        "Export Controls Modernization Act"
       ],
       "also_reported_by": []
     }
