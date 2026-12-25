@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T09:05:40Z",
-  "updated_at_bjt": "2026-12-25 17:05",
+  "updated_at_utc": "2026-12-25T09:35:38Z",
+  "updated_at_bjt": "2026-12-25 17:35",
   "window_hours": 48,
   "total_items": 98,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:30(drop:0)",
+    "agent_wires": "ok:agent:27(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:19",
     "eia_energy": "ok:0",
