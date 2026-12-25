@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T02:05:42Z",
-  "updated_at_bjt": "2026-12-25 10:05",
+  "updated_at_utc": "2026-12-25T02:50:41Z",
+  "updated_at_bjt": "2026-12-25 10:50",
   "window_hours": 48,
   "total_items": 104,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:40(drop:0)",
+    "agent_wires": "ok:agent:39(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
@@ -19,6 +19,36 @@
     "mix": "agent:69,official_rss:35"
   },
   "items": [
+    {
+      "id": "d3f2fdb7c25c",
+      "published_at_utc": "2026-12-25T01:55:00Z",
+      "published_at_bjt": "2026-12-25 09:55",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本同意五年驻日美军分摊费用增逾50%至创纪录1.66万亿日元（约102.5亿美元）",
+      "title_en": "Japan agrees record $10 billion in US troop hosting payment",
+      "translated": true,
+      "summary_zh": "据路透社东京周五报道，日本政府宣布将2027至2031财年五年期的驻日美军费用分摊额提高逾50%，从上一周期的约1.05万亿日元增至创纪录的1.66万亿日元（约102.5亿美元）。此前据日媒披露特朗普政府曾要求日方承担高达3万亿日元；该笔资金主要用于支付美军基地日籍雇员工资及维护等开支，在美日安保与亚太地缘博弈背景下达成折中。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/25/japan-agrees-record-10-billion-in-us-troop-hosting-payment",
+      "tickers": [
+        "USDJPY=X",
+        "^N225",
+        "7011.T"
+      ],
+      "entities": [
+        "Japan",
+        "United States",
+        "Donald Trump",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "989c38500fea",
       "published_at_utc": "2026-12-25T01:00:01Z",
@@ -2892,38 +2922,6 @@
       "tickers": [],
       "entities": [
         "OpenAI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "af40b421e042",
-      "published_at_utc": "2026-12-23T02:11:00Z",
-      "published_at_bjt": "2026-12-23 10:11",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普对国会通过的全面芯片出口管制法案态度保留，亚太股市企稳反弹",
-      "title_en": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs",
-      "translated": true,
-      "summary_zh": "据路透社周三新加坡报道，针对国会高票通过、旨在禁止向中国出口先进AI芯片并强制位置追踪的法案，美国总统特朗普周二未承诺签署，仅回应称“走着看，我刚拿到正在审阅”。此番表态缓解市场对AI贸易的担忧，带动亚太股市周三小幅走高；美元指数今年累计涨8%暂歇高位，静待周三晚间公布的美国11月PCE通胀数据（路透调查预期核心PCE年率升至3.4%）。",
-      "summary_en": "",
-      "url": "https://au.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-4851069",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "INTC",
-        "TSM",
-        "ASML",
-        "DXY"
-      ],
-      "entities": [
-        "Donald Trump",
-        "US Congress",
-        "Reuters"
       ],
       "also_reported_by": []
     }
