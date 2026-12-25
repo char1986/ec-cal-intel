@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-24T23:20:40Z",
-  "updated_at_bjt": "2026-12-25 07:20",
+  "updated_at_utc": "2026-12-25T00:20:46Z",
+  "updated_at_bjt": "2026-12-25 08:20",
   "window_hours": 48,
-  "total_items": 104,
+  "total_items": 102,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:44(drop:0)",
-    "dcd_rss": "ok:20",
+    "agent_wires": "ok:agent:41(drop:0)",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
-    "nextgov_all": "ok:3",
+    "cnbc_tech": "ok:21",
     "cnbc_markets": "ok:3",
-    "cnbc_tech": "ok:22",
+    "nextgov_all": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:25,new:0,fail:0",
-    "mix": "agent:69,official_rss:35"
+    "translation": "cached:24,new:0,fail:0",
+    "mix": "agent:68,official_rss:34"
   },
   "items": [
     {
@@ -2885,61 +2885,6 @@
         "S&P Global Ratings",
         "US Congress",
         "China"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "0b3c94099dc5",
-      "published_at_utc": "2026-12-23T00:08:53Z",
-      "published_at_bjt": "2026-12-23 08:08",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Anthropic 研究似乎缓解了量子恐慌后比特币上涨",
-      "title_en": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "cc33a775c380",
-      "published_at_utc": "2026-12-23T00:05:00Z",
-      "published_at_bjt": "2026-12-23 08:05",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本央行10月纪要：委员一致同意继续加息，有委员建议每数月加息一次逼近中性利率",
-      "title_en": "BOJ board agreed to keep hiking rates, October minutes show",
-      "translated": true,
-      "summary_zh": "据路透社周三东京报道，日本央行公布的10月29日至30日政策会议纪要显示，尽管当时维持政策利率在1.25%，但委员们一致认为需要继续加息，多位委员主张稳步升至中性利率水平（估算区间为1.1%至2.5%），其中一名委员建议每数月加息一次。日本央行在12月会议上已将政策利率进一步上调至1.5%，纪要强化了市场对其2027年继续紧缩的鹰派预期。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/us/boj-board-agreed-keep-hiking-rates-october-minutes-show-2026-12-23/",
-      "tickers": [
-        "USDJPY=X",
-        "EWJ",
-        "DXJ"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Leika Kihara",
-        "Reuters",
-        "Japan"
       ],
       "also_reported_by": []
     }
