@@ -1,24 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T04:35:46Z",
-  "updated_at_bjt": "2026-12-25 12:35",
+  "updated_at_utc": "2026-12-25T04:50:44Z",
+  "updated_at_bjt": "2026-12-25 12:50",
   "window_hours": 48,
-  "total_items": 103,
+  "total_items": 104,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:36(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:37(drop:0)",
     "dcd_rss": "ok:20",
-    "eia_energy": "ok:0",
+    "fed_press": "ok:0",
+    "cnbc_tech": "ok:21",
     "cnbc_markets": "ok:3",
     "nextgov_all": "ok:3",
-    "cnbc_tech": "ok:22",
     "ecb_press": "ok:1",
+    "eia_energy": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:26,new:0,fail:0",
-    "mix": "agent:68,official_rss:35"
+    "translation": "cached:25,new:0,fail:0",
+    "mix": "agent:70,official_rss:34"
   },
   "items": [
+    {
+      "id": "04f2d1a7a3db",
+      "published_at_utc": "2026-12-25T04:32:00Z",
+      "published_at_bjt": "2026-12-25 12:32",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国财政部工作会议定调2027年“更加积极有效”财政政策，拟扩大支出提振消费与投资",
+      "title_en": "China plans to boost spending next year to prop up economy",
+      "translated": true,
+      "summary_zh": "据路透社北京周五报道，中国财政部在为期两天的全国财政工作会议后发布声明称，2027年将实施“更加积极有效”的财政政策，扩大财政支出为经济增长提供“强有力支撑”。声明提出强化促消费与扩大民间投资举措、加强财政货币政策协同、适度下达地方政府新增债务限额并持续化解隐性债务，同时加大对地方转移支付并向就业、育儿补贴和基本养老金倾斜。",
+      "summary_en": "",
+      "url": "https://www.streetinsider.com/Reuters/China+plans+to+boost+spending+next+year+to+prop+up+economy/27514700.html",
+      "tickers": [
+        "FXI",
+        "KWEB",
+        "ASHR",
+        "USDCNY=X"
+      ],
+      "entities": [
+        "China Ministry of Finance",
+        "National Fiscal Work Conference",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "e9e40826bdf4",
+      "published_at_utc": "2026-12-25T02:55:00Z",
+      "published_at_bjt": "2026-12-25 10:55",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "台湾谴责中国大陆在台岛以东海域执法演训，敦促过往船只不予理会交通管制",
+      "title_en": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+      "translated": true,
+      "summary_zh": "据路透社报道，在中国交通运输部于台岛以东海域启动“专项执法”及搜救演训后，台湾航港局周四敦促周边海域航行船只无视中方海上交通管制指令，并称中方无权依据《联合国海洋法公约》对台周边水域实施管辖。中方表示此举是为回应日菲拟在台岛以东开展海域划界谈判；该海域紧邻亚太关键航运与芯片供应链通道，此前G7外长曾警告相关行动威胁航行自由。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders",
+      "tickers": [
+        "TSM",
+        "EWT",
+        "ZIM"
+      ],
+      "entities": [
+        "Taiwan Maritime and Port Bureau",
+        "China Ministry of Transport",
+        "G7",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "d3f2fdb7c25c",
       "published_at_utc": "2026-12-25T01:55:00Z",
@@ -2857,29 +2917,6 @@
         "Satsuki Katayama",
         "Japan",
         "Bank of Japan"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "455078f49226",
-      "published_at_utc": "2026-12-23T04:45:19Z",
-      "published_at_bjt": "2026-12-23 12:45",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "专家称，OpenAI 的“婚礼”报告显示了 AI 人性化的风险",
-      "title_en": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-      "tickers": [],
-      "entities": [
-        "OpenAI"
       ],
       "also_reported_by": []
     }
