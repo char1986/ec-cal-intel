@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T04:50:44Z",
-  "updated_at_bjt": "2026-12-25 12:50",
+  "updated_at_utc": "2026-12-25T05:05:42Z",
+  "updated_at_bjt": "2026-12-25 13:05",
   "window_hours": 48,
-  "total_items": 104,
+  "total_items": 103,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:37(drop:0)",
-    "dcd_rss": "ok:20",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:20",
+    "eia_energy": "ok:0",
     "cnbc_tech": "ok:21",
     "cnbc_markets": "ok:3",
     "nextgov_all": "ok:3",
     "ecb_press": "ok:1",
-    "eia_energy": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:25,new:0,fail:0",
-    "mix": "agent:70,official_rss:34"
+    "mix": "agent:69,official_rss:34"
   },
   "items": [
     {
@@ -2891,32 +2891,6 @@
         "Toyo Engineering",
         "Brent crude",
         "China"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "fe94e847cf18",
-      "published_at_utc": "2026-12-23T05:01:00Z",
-      "published_at_bjt": "2026-12-23 13:01",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本下一财年新发国债39.5万亿日元，预算支出创纪录达151.7万亿日元",
-      "title_en": "Japan's new government debt for next fiscal year will total $244 billion",
-      "translated": true,
-      "summary_zh": "日本首相高市早苗周三表示，下一财年新发国债将达39.5万亿日元（约2443.4亿美元），符合其将新增借款控制在40万亿日元左右的承诺；4月开始的财年预算支出将达创纪录的151.7万亿日元，远高于本财年的122.3万亿日元，增长来自债务偿付与防务成本上升及补充预算支出转入初始预算。税收预计接近100万亿日元、企业盈利强劲有助于限制新增借款，财务大臣片山皋月称政府还将从未使用资金中回收约3.5万亿日元，2027财年预算拟于周五经内阁会议批准，在日本央行已加息至1.5%的背景下，创纪录支出与国债供给仍是日债收益率与日元的关键变量。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/asia/japans-new-government-debt-next-fiscal-year-will-total-244-billion-2026-12-23/",
-      "tickers": [],
-      "entities": [
-        "Sanae Takaichi",
-        "Satsuki Katayama",
-        "Japan",
-        "Bank of Japan"
       ],
       "also_reported_by": []
     }
