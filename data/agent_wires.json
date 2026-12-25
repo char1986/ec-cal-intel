@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T20:35:06Z",
-  "updated_at_bjt": "2026-12-26 04:35",
-  "total_items": 18,
+  "updated_at_utc": "2026-12-25T21:05:07Z",
+  "updated_at_bjt": "2026-12-26 05:05",
+  "total_items": 15,
   "buckets": {
+    "wire_muse_2": "ok:3/3",
     "wire_gemini_2": "ok:9/9",
-    "wire_muse_1": "ok:3/3",
-    "wire_muse_2": "ok:6/6"
+    "wire_muse_1": "ok:3/3"
   },
   "items": [
     {
@@ -354,60 +354,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-24T20:00:58Z",
-      "published_at_bjt": "2026-12-25 04:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "油价圣诞前夕结算基本持平：布伦特涨0.17%至90.80美元，WTI跌0.44%至80.93美元",
-      "title_en": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-      "summary_zh": "Reuters周四报道，油价在圣诞前夕结算基本持平，布伦特原油期货涨15美分、涨0.17%至每桶90.80美元，WTI原油期货跌36美分、跌0.44%至每桶80.93美元，两大基准周三均跌逾3%，本周布伦特涨0.9%、WTI跌0.4%，年内料分别涨48%与40%，两大合约周五圣诞节休市。特朗普排除对伊朗立即军事行动令地缘风险溢价继续回吐，但胡塞武装宣称袭击沙特能源设施、阿曼附近两艘油轮遇袭（一宗造成多名人员伤亡），叠加美国原油库存意外增加82.8万桶至4.233亿桶，潜在供应风险与库存压力仍同时存在。",
-      "summary_en": "",
-      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236",
-      "tickers": [],
-      "entities": [
-        "Brent crude",
-        "West Texas Intermediate",
-        "Donald Trump",
-        "Iran",
-        "Houthis",
-        "Saudi Aramco",
-        "UK Maritime Trade Operations",
-        "Energy Information Administration"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T18:35:00Z",
-      "published_at_bjt": "2026-12-25 02:35",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "美股圣诞前夕收高：标普500涨0.7%创近六周最高、料连涨两周，NVDA涨0.7%、Anthropic涨2.7%，SOX收跌0.9%",
-      "title_en": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
-      "summary_zh": "Bloomberg周四报道，标普500收涨0.7%至11月13日以来最高、录得9月初以来首次连续两周上涨，纳斯达克100指数涨0.5%至11月12日以来最高，道指涨0.9%，NVDA涨0.7%、Anthropic涨2.7%，但特朗普称将签署限制中国获取AI芯片的法案后纳指100尾盘收窄涨幅、费城半导体指数（SOX）收跌0.9%。比特币涨4.8%至49190.74美元、逼近两周来首次50000美元，WTI原油跌0.9%至每桶80.54美元、布伦特原油回落至每桶90美元附近，现货黄金涨0.2%至每盎司3633.03美元，美国10年期国债收益率升1个基点至5.03%，彭博美元即期指数跌0.3%至12月11日以来最低。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/us-stocks-close-higher-as-tech-recovery-rolls-on:-markets-wrap/92591270",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "S&P 500",
-        "Nasdaq 100",
-        "Nvidia",
-        "Anthropic",
-        "Philadelphia Semiconductor Index",
-        "Bitcoin",
-        "Brent crude",
-        "Donald Trump"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-24T17:57:33Z",
       "published_at_bjt": "2026-12-25 01:57",
       "track": "policy_regulation",
@@ -432,36 +378,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-24T17:57:33Z",
-      "published_at_bjt": "2026-12-25 01:57",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普称将签署收紧对华AI芯片出口法案、不行使否决权，中国稀土反制风险升温",
-      "title_en": "Trump to sign China AI chip crackdown bill despite retaliation threat",
-      "summary_zh": "Reuters周四报道，特朗普在电话采访中对NBC News表示，尽管认为该法案“可能造成很多问题”，仍将签署国会两院一致通过的法案、全面收紧对华先进AI芯片与芯片制造设备出口管制，白宫未立即回应签署时间。该法案将赋予国会对先进芯片出口的更大权力、要求企业追踪芯片以防走私，并要求荷兰、日本等盟友对华实施更严的芯片设备出口限制，波及NVDA、AMD、AVGO与ASML，与此同时中国正考虑大幅收紧稀土出口、甚至全面禁运以作反制，且美方官员称中美贸易休战延长6个月并不涵盖出口管制。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "NBC News",
-        "Nvidia",
-        "Advanced Micro Devices",
-        "Broadcom",
-        "ASML",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
