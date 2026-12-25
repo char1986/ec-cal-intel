@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T09:05:06Z",
-  "updated_at_bjt": "2026-12-25 17:05",
-  "total_items": 30,
+  "updated_at_utc": "2026-12-25T09:35:07Z",
+  "updated_at_bjt": "2026-12-25 17:35",
+  "total_items": 27,
   "buckets": {
-    "wire_muse_2": "ok:12/12",
-    "wire_muse_1": "ok:4/4",
-    "wire_gemini_2": "ok:14/14"
+    "wire_muse_1": "ok:3/3",
+    "wire_gemini_2": "ok:12/12",
+    "wire_muse_2": "ok:12/12"
   },
   "items": [
     {
@@ -367,6 +367,32 @@
       "track_label": "华盛顿监管",
       "importance": 5,
       "source": "Reuters",
+      "title_zh": "特朗普称将很快签署对华AI芯片出口管制法案，明确不会否决",
+      "title_en": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "summary_zh": "特朗普周四接受NBC News电话采访时表示，将签署国会两院一致通过的出口管制改革法案，全面收紧中国获取美国敏感AI芯片及芯片制造设备的渠道，并称该法案“可能引发很多问题，但我会签”。法案生效后将扩大国会对先进芯片出口许可的权力、要求企业追踪芯片防走私，并强制荷兰、日本等盟友收紧对华设备出口，冲击NVDA、AMD、AVGO与ASML，且北京已威胁以包括全面禁止稀土出口在内的措施报复，中美贸易休战延长6个月并不涵盖出口管制。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "NBC News",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-24T17:57:33Z",
+      "published_at_bjt": "2026-12-25 01:57",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
       "title_zh": "特朗普称将签署收紧对华AI芯片出口法案、不行使否决权，中国稀土反制风险升温",
       "title_en": "Trump to sign China AI chip crackdown bill despite retaliation threat",
       "summary_zh": "Reuters周四报道，特朗普在电话采访中对NBC News表示，尽管认为该法案“可能造成很多问题”，仍将签署国会两院一致通过的法案、全面收紧对华先进AI芯片与芯片制造设备出口管制，白宫未立即回应签署时间。该法案将赋予国会对先进芯片出口的更大权力、要求企业追踪芯片以防走私，并要求荷兰、日本等盟友对华实施更严的芯片设备出口限制，波及NVDA、AMD、AVGO与ASML，与此同时中国正考虑大幅收紧稀土出口、甚至全面禁运以作反制，且美方官员称中美贸易休战延长6个月并不涵盖出口管制。",
@@ -389,32 +415,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T17:57:33Z",
-      "published_at_bjt": "2026-12-25 01:57",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普称将很快签署对华AI芯片出口管制法案，明确不会否决",
-      "title_en": "Trump to sign chip export controls into law 'soon,' NBC News reports",
-      "summary_zh": "特朗普周四接受NBC News电话采访时表示，将签署国会两院一致通过的出口管制改革法案，全面收紧中国获取美国敏感AI芯片及芯片制造设备的渠道，并称该法案“可能引发很多问题，但我会签”。法案生效后将扩大国会对先进芯片出口许可的权力、要求企业追踪芯片防走私，并强制荷兰、日本等盟友收紧对华设备出口，冲击NVDA、AMD、AVGO与ASML，且北京已威胁以包括全面禁止稀土出口在内的措施报复，中美贸易休战延长6个月并不涵盖出口管制。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "NBC News",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-24T17:57:00Z",
@@ -739,80 +739,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T09:16:35Z",
-      "published_at_bjt": "2026-12-24 17:16",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "ECB官员Stournaras称下次会议很可能暂停加息，无需更强力应对通胀",
-      "title_en": "ECB likely to pause rate hikes at next meeting, Stournaras says",
-      "summary_zh": "ECB管理委员会成员、希腊央行行长Stournaras表示，ECB今年已加息3次、累计75个基点，下次会议很可能暂停并观察数据，且已基本排除更强力的政策反应，除非形势急剧变化。ECB预计今明两年通胀平均均为3.1%、2028年降至2.3%，而市场目前预计其再加息一次，3月前行动概率为60%、6月前完全计入定价，该表态为欧元区利率预期降温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/ecb-likely-pause-rate-hikes-next-meeting-stournaras-says-2026-12-24/",
-      "tickers": [],
-      "entities": [
-        "European Central Bank",
-        "Yannis Stournaras",
-        "Bank of Greece"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-24T09:15:00Z",
-      "published_at_bjt": "2026-12-24 17:15",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "新加坡将于下周一就涉犯罪所得起诉Megaspeed，英伟达芯片走私丑闻司法升级",
-      "title_en": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-      "summary_zh": "据路透社周四报道，新加坡法院记录显示，当局将于下周一以涉嫌处理犯罪所得的两项罪名起诉云计算公司Megaspeed，该公司正是英伟达高级AI芯片对华走私丑闻的核心主体。根据新加坡相关法例，定罪企业面临最高100万新元（约77万美元）或犯罪所得金额两倍（以较高者为准）的罚款；此前路透曾披露其内部记录涉及133亿美元先进英伟达硬件交易，并涉美方起诉的逾25亿美元走私案。",
-      "summary_en": "",
-      "url": "https://wtaq.com/2026/12/23/megaspeed-international-to-be-charged-in-singapore-court-on-monday/",
-      "tickers": [
-        "NVDA",
-        "BABA",
-        "SOXX"
-      ],
-      "entities": [
-        "Megaspeed",
-        "Nvidia",
-        "Jensen Huang",
-        "Alibaba",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T08:14:00Z",
-      "published_at_bjt": "2026-12-24 16:14",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "帝国烟草倾向推荐奥驰亚与日本烟草302亿英镑第五次现金收购要约，股价涨5%",
-      "title_en": "Imperial Brands 'minded to recommend' fifth Altria, Japan Tobacco bid; shares jump",
-      "summary_zh": "据路透社周四报道，英国帝国烟草（Imperial Brands）在拒绝前四次提议后表示，董事会“倾向于推荐”奥驰亚与日本烟草联合提出的第五次“最终最佳”现金收购要约，每股作价40英镑、整体估值302亿英镑（此前出价分别为38.50英镑和36.40英镑），并附带截至2028年的额外股息。消息推动帝国烟草股价早盘涨5%（自11月底以来累计大涨超26%），英国监管机构已批准将正式要约截止期限延至2027年1月15日。",
-      "summary_en": "",
-      "url": "https://ca.investing.com/news/stock-market-news/imperial-brands-minded-to-recommend-fifth-altria-japan-tobacco-bid-shares-jump-5028886",
-      "tickers": [
-        "IMB.L",
-        "MO",
-        "2914.T"
-      ],
-      "entities": [
-        "Imperial Brands",
-        "Altria",
-        "Japan Tobacco",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
