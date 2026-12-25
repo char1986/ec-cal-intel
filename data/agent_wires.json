@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T12:35:06Z",
-  "updated_at_bjt": "2026-12-25 20:35",
+  "updated_at_utc": "2026-12-25T13:05:06Z",
+  "updated_at_bjt": "2026-12-25 21:05",
   "total_items": 25,
   "buckets": {
+    "wire_gemini_2": "ok:12/12",
     "wire_muse_1": "ok:3/3",
-    "wire_muse_2": "ok:10/10",
-    "wire_gemini_2": "ok:12/12"
+    "wire_muse_2": "ok:10/10"
   },
   "items": [
     {
@@ -30,6 +30,33 @@
       "entities": [
         "People's Bank of China",
         "Monetary Policy Committee",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-25T10:11:00Z",
+      "published_at_bjt": "2026-12-25 18:11",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本居民起诉Ares旗下GLP叫停东京大型数据中心项目，成日本首例直诉开发商案件",
+      "title_en": "Japan residents sue GLP to halt data centre project, first suit against developer",
+      "summary_zh": "据路透社东京周五报道，东京郊区昭岛市居民向东京地方法院起诉美国Ares Management旗下GLP日本公司，要求叫停其在58.8公顷地块上建设8座数据中心与3座物流设施，律师称这是日本首例直接起诉数据中心开发商的案件。原告引用GLP预测称该数据中心年耗电将达约363亿千瓦时（约全市总量6倍）、年碳排约178万吨（约4倍），凸显日本AI算力基建扩张面临的社区与电力阻力。",
+      "summary_en": "",
+      "url": "https://wsau.com/2026/12/25/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer/",
+      "tickers": [
+        "ARES",
+        "EQIX",
+        "DLR",
+        "9432.T"
+      ],
+      "entities": [
+        "GLP Japan",
+        "Ares Management",
+        "Tokyo District Court",
         "Reuters"
       ],
       "origin": "agent",
@@ -650,32 +677,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T12:07:00Z",
-      "published_at_bjt": "2026-12-24 20:07",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "印度税务情报局传唤三星西南亚CEO，调查高端OLED电视零部件关税逃税案",
-      "title_en": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
-      "summary_zh": "据路透社周四援引三名知情人士报道，印度税务情报局（DRI）已传唤三星电子西南亚CEO J.B. Park及其他高管，就高端电视OLED显示零部件涉嫌规避进口关税接受调查（当局怀疑三星与LG按5%缴税而非适用的15%税率）。此次传唤进一步加剧三星在印合规压力，该公司目前仍在抗辩另一起涉及电信设备进口的446亿卢比（约4.8亿美元）税务追缴令。",
-      "summary_en": "",
-      "url": "https://www.fidelity.com/news/article/company-news/202612240707RTRSNEWSCOMBINED_L4N47Z0JO_1",
-      "tickers": [
-        "005930.KS",
-        "066570.KS"
-      ],
-      "entities": [
-        "Samsung",
-        "J.B. Park",
-        "Directorate of Revenue Intelligence",
-        "LG Electronics",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
