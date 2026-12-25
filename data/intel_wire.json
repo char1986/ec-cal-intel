@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T11:50:36Z",
-  "updated_at_bjt": "2026-12-25 19:50",
+  "updated_at_utc": "2026-12-25T12:05:43Z",
+  "updated_at_bjt": "2026-12-25 20:05",
   "window_hours": 48,
-  "total_items": 94,
+  "total_items": 93,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:26(drop:0)",
+    "agent_wires": "ok:agent:25(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:19",
-    "nextgov_all": "ok:3",
-    "cnbc_markets": "ok:2",
-    "cnbc_tech": "ok:19",
     "eia_energy": "ok:0",
+    "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:18",
+    "nextgov_all": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:25,new:0,fail:0",
-    "mix": "agent:62,official_rss:32"
+    "translation": "cached:24,new:0,fail:0",
+    "mix": "agent:62,official_rss:31"
   },
   "items": [
     {
@@ -2573,33 +2573,6 @@
         "NVDA"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "411d05fc9c77",
-      "published_at_utc": "2026-12-23T12:00:01Z",
-      "published_at_bjt": "2026-12-23 20:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "AI进入语音时代 OpenAI、Anthropic、Meta vie赢得用户",
-      "title_en": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
-      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-      "tickers": [
-        "ANT",
-        "META"
-      ],
-      "entities": [
-        "OpenAI",
-        "Anthropic"
-      ],
       "also_reported_by": []
     }
   ]
