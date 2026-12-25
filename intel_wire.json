@@ -1,24 +1,54 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T06:35:52Z",
-  "updated_at_bjt": "2026-12-25 14:35",
+  "updated_at_utc": "2026-12-25T07:35:46Z",
+  "updated_at_bjt": "2026-12-25 15:35",
   "window_hours": 48,
-  "total_items": 101,
+  "total_items": 102,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:34(drop:0)",
+    "agent_wires": "ok:agent:32(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
     "dcd_rss": "ok:20",
-    "nextgov_all": "ok:3",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:21",
+    "nextgov_all": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:26,new:0,fail:0",
-    "mix": "agent:67,official_rss:34"
+    "mix": "agent:68,official_rss:34"
   },
   "items": [
+    {
+      "id": "4175a2bb3b5d",
+      "published_at_utc": "2026-12-25T06:02:00Z",
+      "published_at_bjt": "2026-12-25 14:02",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "韩国关税厅称疑似遭AI黑客入侵报关系统，约86万人个人信息恐已泄露",
+      "title_en": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people",
+      "translated": true,
+      "summary_zh": "据路透社首尔周五报道，韩国关税厅表示怀疑黑客利用人工智能技术攻破其线上报关申报系统，可能导致约86万人的个人信息泄露。该机构称已于周二检测到异常访问并立即采取紧急安全措施予以拦截，目前仍在调查具体泄露规模与攻击路径，事件再次凸显AI驱动网络攻击对主权基础设施的安全威胁。",
+      "summary_en": "",
+      "url": "https://whtc.com/2026/12/25/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860000-people/",
+      "tickers": [
+        "PANW",
+        "CRWD",
+        "NET",
+        "FTNT"
+      ],
+      "entities": [
+        "Korea Customs Service",
+        "South Korea",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "04f2d1a7a3db",
       "published_at_utc": "2026-12-25T04:32:00Z",
