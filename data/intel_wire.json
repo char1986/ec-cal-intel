@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T18:05:44Z",
-  "updated_at_bjt": "2026-12-26 02:05",
+  "updated_at_utc": "2026-12-25T20:35:37Z",
+  "updated_at_bjt": "2026-12-26 04:35",
   "window_hours": 48,
-  "total_items": 67,
+  "total_items": 64,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:20(drop:0)",
+    "agent_wires": "ok:agent:18(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
+    "nextgov_all": "ok:1",
     "eia_energy": "ok:0",
     "cnbc_tech": "ok:14",
     "cnbc_markets": "ok:1",
-    "nextgov_all": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:14,new:0,fail:0",
-    "mix": "agent:49,official_rss:18"
+    "translation": "cached:16,new:0,fail:0",
+    "mix": "agent:46,official_rss:18"
   },
   "items": [
     {
@@ -1647,6 +1647,29 @@
       "also_reported_by": []
     },
     {
+      "id": "ef42926bbe9e",
+      "published_at_utc": "2026-12-23T21:55:01Z",
+      "published_at_bjt": "2026-12-24 05:55",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "SpaceX表示，在星链速度限制后，它发现乌克兰“广泛”未经授权使用无人机",
+      "title_en": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "tickers": [
+        "SPCX"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "cabb70e4cfed",
       "published_at_utc": "2026-12-23T21:40:00Z",
       "published_at_bjt": "2026-12-24 05:40",
@@ -1672,6 +1695,30 @@
         "Donald Trump",
         "Federal Reserve"
       ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f3da657f4068",
+      "published_at_utc": "2026-12-23T21:37:12Z",
+      "published_at_bjt": "2026-12-24 05:37",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Altimeter 的郭士纳在股价“太便宜而不容忽视”后重新买入 Nvidia 和 CoreWeave",
+      "title_en": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "tickers": [
+        "NVDA",
+        "CRWV"
+      ],
+      "entities": [],
       "also_reported_by": []
     },
     {
@@ -1777,144 +1824,6 @@
       "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "af9367e8f03c",
-      "published_at_utc": "2026-12-23T20:19:58Z",
-      "published_at_bjt": "2026-12-24 04:19",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "油价结算跌逾3%：布伦特跌3.46%至90.65美元，WTI跌3.62%至81.29美元，特朗普排除对伊朗立即军事行动",
-      "title_en": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
-      "translated": true,
-      "summary_zh": "Reuters周三报道，布伦特原油期货结算跌3.25美元、跌3.46%至每桶90.65美元，WTI原油期货结算跌3.05美元、跌3.62%至每桶81.29美元，两大基准均抹去周二涨幅但仍料创2021年以来最大年度百分比涨幅，特朗普称目前无对伊朗军事行动计划、美元守在21个月高位附近及美国原油库存意外增加82.8万桶共同施压。Baker Hughes称美国油气钻机总数本周增加2座至614座、为2024年4月以来最高且连续第三周增加，与此同时周三伊拉克巴士拉港附近领海又有3艘油轮遭无人机袭击、本周阿联酋与伊拉克沿海另有至少4艘油轮遇袭，霍尔木兹海峡附近袭击已令全球原油出口低于10月高位，供应风险仍为油价提供支撑。",
-      "summary_en": "",
-      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Energy Information Administration",
-        "Baker Hughes",
-        "Gadi Eisenkot",
-        "Basra",
-        "Strait of Hormuz",
-        "Vortexa"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ef42926bbe9e",
-      "published_at_utc": "2026-12-23T19:49:30Z",
-      "published_at_bjt": "2026-12-24 03:49",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "SpaceX表示，在星链速度限制后，它发现乌克兰“广泛”未经授权使用无人机",
-      "title_en": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "tickers": [
-        "SPCX"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "f3da657f4068",
-      "published_at_utc": "2026-12-23T18:50:01Z",
-      "published_at_bjt": "2026-12-24 02:50",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Altimeter 的郭士纳在股价“太便宜而不容忽视”后重新买入 Nvidia 和 CoreWeave",
-      "title_en": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "tickers": [
-        "NVDA",
-        "CRWV"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "b196be077870",
-      "published_at_utc": "2026-12-23T18:48:00Z",
-      "published_at_bjt": "2026-12-24 02:48",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国稀土矿商周三收盘大涨：Critical Metals涨35.7%、USA Rare Earth涨23%、MP Materials涨10.4%",
-      "title_en": "US rare earth miners rally after Reuters report on China export curbs",
-      "translated": true,
-      "summary_zh": "Reuters周三报道，美国稀土股在Reuters披露中国考虑扩大关键矿产出口限制以回应美国收紧芯片管制后大幅上涨，MP Materials涨10.4%、USA Rare Earth涨23%、Critical Metals涨35.7%、NioCorp涨4.9%，涨幅远超盘前水平。中国收紧供应可能加速美国本土稀土开采与加工能力建设，但北京尚未决定是否实施新措施且任何限制取决于美国芯片法案成为法律，2025年更广泛稀土管制的暂停将于1月10日到期，尽管周三大涨，MP Materials年内仍跌11%、USA Rare Earth跌逾40%、Critical Metals与NioCorp各跌约50%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/",
-      "tickers": [
-        "MP",
-        "USAR",
-        "CRML",
-        "NB"
-      ],
-      "entities": [
-        "MP Materials",
-        "USA Rare Earth",
-        "Critical Metals",
-        "NioCorp",
-        "China",
-        "Donald Trump"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9923ab4d3af4",
-      "published_at_utc": "2026-12-23T18:10:00Z",
-      "published_at_bjt": "2026-12-24 02:10",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特斯拉向私人客户交付首辆无方向盘Cybercab，售价29,990美元且面临美监管调查",
-      "title_en": "Tesla delivers first Cybercab to private customer amid US scrutiny",
-      "translated": true,
-      "summary_zh": "据路透社周三报道，马斯克在X平台宣布特斯拉已完成首辆无方向盘及踏板Cybercab向外部私人客户的交付（售价29,990美元，另收每月299美元自动驾驶订阅费，仅限已批准的Robotaxi运营区域使用），标志着其自动驾驶商业化从自营车队迈向零售。美国国家公路交通安全管理局（NHTSA）自9月起就该车型（涉约1,000辆）无方向盘、刹车踏板及后视镜的联邦安全标准合规认证展开调查，目前尚未认定违规。",
-      "summary_en": "",
-      "url": "https://ca.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5028010",
-      "tickers": [
-        "TSLA"
-      ],
-      "entities": [
-        "Tesla",
-        "Elon Musk",
-        "NHTSA",
-        "Cybercab",
-        "Reuters"
-      ],
       "also_reported_by": []
     }
   ]
