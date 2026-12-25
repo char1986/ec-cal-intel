@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T21:05:45Z",
-  "updated_at_bjt": "2026-12-26 05:05",
+  "updated_at_utc": "2026-12-25T21:28:31Z",
+  "updated_at_bjt": "2026-12-26 05:28",
   "window_hours": 48,
-  "total_items": 63,
+  "total_items": 62,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:15(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
-    "cnbc_markets": "ok:1",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:13",
     "nextgov_all": "ok:1",
+    "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:13",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:15,new:0,fail:0",
-    "mix": "agent:46,official_rss:17"
+    "translation": "cached:16,new:0,fail:0",
+    "mix": "agent:45,official_rss:17"
   },
   "items": [
     {
@@ -1647,6 +1647,27 @@
       "also_reported_by": []
     },
     {
+      "id": "39f4582f28e1",
+      "published_at_utc": "2026-12-23T22:12:49Z",
+      "published_at_bjt": "2026-12-24 06:12",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "特朗普考虑 AI 芯片出口法案，中美将贸易休战期延长六个月",
+      "title_en": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "ef42926bbe9e",
       "published_at_utc": "2026-12-23T21:55:01Z",
       "published_at_bjt": "2026-12-24 05:55",
@@ -1755,53 +1776,6 @@
         "Nvidia",
         "Broadcom",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "39f4582f28e1",
-      "published_at_utc": "2026-12-23T21:27:38Z",
-      "published_at_bjt": "2026-12-24 05:27",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "特朗普考虑 AI 芯片出口法案，中美将贸易休战期延长六个月",
-      "title_en": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "beefefbc1211",
-      "published_at_utc": "2026-12-23T21:18:50Z",
-      "published_at_bjt": "2026-12-24 05:18",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中美同意将釜山贸易协议延长6个月至2027年7月10日",
-      "title_en": "US and China agree on 6-month extension of Busan trade pact",
-      "translated": true,
-      "summary_zh": "美国财政部长贝森特与贸易代表格里尔联合宣布，中美已同意将2025年10月达成的釜山贸易协议延长6个月、至2027年7月10日，避免原定2027年1月10日到期带来的经济扰动。协议此前已延长一次，美方称将继续与中方合作推动更多生产回流美国并维护国家安全，但也抱怨美国企业在协议下仍难以获得足量中国稀土及其他关键矿产，关税与稀土供应悬念暂获半年缓冲。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
-      "tickers": [],
-      "entities": [
-        "Scott Bessent",
-        "Jamieson Greer",
-        "China",
-        "Busan Agreement"
       ],
       "also_reported_by": []
     }
