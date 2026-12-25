@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T05:50:06Z",
-  "updated_at_bjt": "2026-12-25 13:50",
-  "total_items": 36,
+  "updated_at_utc": "2026-12-25T06:05:05Z",
+  "updated_at_bjt": "2026-12-25 14:05",
+  "total_items": 34,
   "buckets": {
+    "wire_muse_2": "ok:16/16",
     "wire_gemini_2": "ok:14/14",
-    "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:18/18"
+    "wire_muse_1": "ok:4/4"
   },
   "items": [
     {
@@ -341,32 +341,6 @@
       "track_label": "华盛顿监管",
       "importance": 5,
       "source": "Reuters",
-      "title_zh": "特朗普称将很快签署对华AI芯片出口管制法案，明确不会否决",
-      "title_en": "Trump to sign chip export controls into law 'soon,' NBC News reports",
-      "summary_zh": "特朗普周四接受NBC News电话采访时表示，将签署国会两院一致通过的出口管制改革法案，全面收紧中国获取美国敏感AI芯片及芯片制造设备的渠道，并称该法案“可能引发很多问题，但我会签”。法案生效后将扩大国会对先进芯片出口许可的权力、要求企业追踪芯片防走私，并强制荷兰、日本等盟友收紧对华设备出口，冲击NVDA、AMD、AVGO与ASML，且北京已威胁以包括全面禁止稀土出口在内的措施报复，中美贸易休战延长6个月并不涵盖出口管制。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "NBC News",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-24T17:57:33Z",
-      "published_at_bjt": "2026-12-25 01:57",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
       "title_zh": "特朗普称将签署收紧对华AI芯片出口法案、不行使否决权，中国稀土反制风险升温",
       "title_en": "Trump to sign China AI chip crackdown bill despite retaliation threat",
       "summary_zh": "Reuters周四报道，特朗普在电话采访中对NBC News表示，尽管认为该法案“可能造成很多问题”，仍将签署国会两院一致通过的法案、全面收紧对华先进AI芯片与芯片制造设备出口管制，白宫未立即回应签署时间。该法案将赋予国会对先进芯片出口的更大权力、要求企业追踪芯片以防走私，并要求荷兰、日本等盟友对华实施更严的芯片设备出口限制，波及NVDA、AMD、AVGO与ASML，与此同时中国正考虑大幅收紧稀土出口、甚至全面禁运以作反制，且美方官员称中美贸易休战延长6个月并不涵盖出口管制。",
@@ -389,6 +363,32 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-24T17:57:33Z",
+      "published_at_bjt": "2026-12-25 01:57",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普称将很快签署对华AI芯片出口管制法案，明确不会否决",
+      "title_en": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "summary_zh": "特朗普周四接受NBC News电话采访时表示，将签署国会两院一致通过的出口管制改革法案，全面收紧中国获取美国敏感AI芯片及芯片制造设备的渠道，并称该法案“可能引发很多问题，但我会签”。法案生效后将扩大国会对先进芯片出口许可的权力、要求企业追踪芯片防走私，并强制荷兰、日本等盟友收紧对华设备出口，冲击NVDA、AMD、AVGO与ASML，且北京已威胁以包括全面禁止稀土出口在内的措施报复，中美贸易休战延长6个月并不涵盖出口管制。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "NBC News",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-24T17:57:00Z",
@@ -911,50 +911,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T05:45:00Z",
-      "published_at_bjt": "2026-12-24 13:45",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Focus Taiwan",
-      "title_zh": "台湾股市周四收涨2.06%至38040.02点，成交额5732.3亿新台币",
-      "title_en": "Taiwan shares close up 2.06%",
-      "summary_zh": "Focus Taiwan周四报道，台湾股市收盘上涨768.89点、涨2.06%，报38040.02点，成交额达5732.3亿新台币（约173.2亿美元），在中美贸易休战延长6个月与隔夜美股科技股反弹提振下收复38000点关口。台股为全球AI芯片供应链权重最高的市场之一，此次反弹显示芯片出口管制法案引发的抛售暂告一段落，但特朗普是否签署该法案及中国稀土反制仍是后续走势的关键变量。",
-      "summary_en": "",
-      "url": "https://focustaiwan.tw/business/202612240007",
-      "tickers": [],
-      "entities": [
-        "Taiwan shares",
-        "Taiex"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T05:35:00Z",
-      "published_at_bjt": "2026-12-24 13:35",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "亚洲股市普遍上涨押注特朗普否决芯片出口法案：日经涨0.6%、KOSPI涨0.5%、恒指涨0.5%",
-      "title_en": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
-      "summary_zh": "WSJ周四报道，亚洲股市普遍上涨，投资者押注特朗普可能否决国会本周一致通过的限制先进芯片及制造设备出口法案，特朗普此前称该法案若成法将伤害美国芯片业、令芯片市场崩盘并很可能引发大规模贸易战；日本日经指数涨0.6%、韩国KOSPI涨0.5%、新加坡海峡时报指数在假期缩短交易日收涨0.4%、香港恒生指数涨0.5%，上证综指则跌0.1%，美国费城半导体指数周三收涨1.8%。与此同时地缘紧张缓和令油价下跌，WTI原油期货跌0.5%至每桶80.93美元、布伦特原油期货跌0.7%至每桶90.00美元，现货黄金涨0.6%至每盎司3646美元，圣诞假期临近令市场流动性趋薄。",
-      "summary_en": "",
-      "url": "https://www.morningstar.com/news/dow-jones/2026122434/asian-equities-rise-on-hopes-for-trump-veto-of-us-chip-export-bill-update",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Nikkei",
-        "Kospi",
-        "Hang Seng",
-        "Shanghai Composite",
-        "PHLX Semiconductor Index"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
