@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T00:20:46Z",
-  "updated_at_bjt": "2026-12-25 08:20",
+  "updated_at_utc": "2026-12-25T00:35:49Z",
+  "updated_at_bjt": "2026-12-25 08:35",
   "window_hours": 48,
-  "total_items": 102,
+  "total_items": 101,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:41(drop:0)",
+    "agent_wires": "ok:agent:39(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:21",
+    "dcd_rss": "ok:20",
     "cnbc_markets": "ok:3",
+    "cnbc_tech": "ok:21",
     "nextgov_all": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:24,new:0,fail:0",
-    "mix": "agent:68,official_rss:34"
+    "mix": "agent:67,official_rss:34"
   },
   "items": [
     {
@@ -2852,39 +2852,6 @@
         "Brent crude",
         "WTI crude",
         "API"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b5f7aa698c16",
-      "published_at_utc": "2026-12-23T00:34:00Z",
-      "published_at_bjt": "2026-12-23 08:34",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "特朗普对芯片出口管制法案表态谨慎，亚洲股市反弹，韩国KOSPI涨2.4%、纳指100期货涨0.2%",
-      "title_en": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
-      "translated": true,
-      "summary_zh": "Bloomberg周三报道，特朗普对WSJ表示国会收紧芯片出口管制的法案若成法可能损害美国芯片产业后，亚洲股市开盘走高，MSCI亚太指数涨0.4%、韩国科技股权重较高的KOSPI涨2.4%，纳斯达克100指数期货涨0.2%、标普500期货涨0.1%。此前纳指100周二跌1.3%、NVDA因S&P下调评级跌4.6%，油价在周二大涨逾3%后于亚洲早盘企稳，美国10年期国债收益率持于5.02%，特朗普的谨慎表态令芯片股在法案签署不确定性下出现反弹。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-as-trump-cautious-on-chip-curbs:-markets-wrap/92586361",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Wall Street Journal",
-        "MSCI Asia Pacific",
-        "Kospi",
-        "Nasdaq 100",
-        "Nvidia",
-        "S&P Global Ratings",
-        "US Congress",
-        "China"
       ],
       "also_reported_by": []
     }
