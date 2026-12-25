@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T09:35:07Z",
-  "updated_at_bjt": "2026-12-25 17:35",
-  "total_items": 27,
+  "updated_at_utc": "2026-12-25T10:35:06Z",
+  "updated_at_bjt": "2026-12-25 18:35",
+  "total_items": 26,
   "buckets": {
+    "wire_muse_2": "ok:11/11",
     "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:12/12",
-    "wire_muse_2": "ok:12/12"
+    "wire_gemini_2": "ok:12/12"
   },
   "items": [
     {
@@ -367,32 +367,6 @@
       "track_label": "华盛顿监管",
       "importance": 5,
       "source": "Reuters",
-      "title_zh": "特朗普称将很快签署对华AI芯片出口管制法案，明确不会否决",
-      "title_en": "Trump to sign chip export controls into law 'soon,' NBC News reports",
-      "summary_zh": "特朗普周四接受NBC News电话采访时表示，将签署国会两院一致通过的出口管制改革法案，全面收紧中国获取美国敏感AI芯片及芯片制造设备的渠道，并称该法案“可能引发很多问题，但我会签”。法案生效后将扩大国会对先进芯片出口许可的权力、要求企业追踪芯片防走私，并强制荷兰、日本等盟友收紧对华设备出口，冲击NVDA、AMD、AVGO与ASML，且北京已威胁以包括全面禁止稀土出口在内的措施报复，中美贸易休战延长6个月并不涵盖出口管制。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "NBC News",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-24T17:57:33Z",
-      "published_at_bjt": "2026-12-25 01:57",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
       "title_zh": "特朗普称将签署收紧对华AI芯片出口法案、不行使否决权，中国稀土反制风险升温",
       "title_en": "Trump to sign China AI chip crackdown bill despite retaliation threat",
       "summary_zh": "Reuters周四报道，特朗普在电话采访中对NBC News表示，尽管认为该法案“可能造成很多问题”，仍将签署国会两院一致通过的法案、全面收紧对华先进AI芯片与芯片制造设备出口管制，白宫未立即回应签署时间。该法案将赋予国会对先进芯片出口的更大权力、要求企业追踪芯片以防走私，并要求荷兰、日本等盟友对华实施更严的芯片设备出口限制，波及NVDA、AMD、AVGO与ASML，与此同时中国正考虑大幅收紧稀土出口、甚至全面禁运以作反制，且美方官员称中美贸易休战延长6个月并不涵盖出口管制。",
@@ -415,6 +389,32 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-24T17:57:33Z",
+      "published_at_bjt": "2026-12-25 01:57",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普称将很快签署对华AI芯片出口管制法案，明确不会否决",
+      "title_en": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "summary_zh": "特朗普周四接受NBC News电话采访时表示，将签署国会两院一致通过的出口管制改革法案，全面收紧中国获取美国敏感AI芯片及芯片制造设备的渠道，并称该法案“可能引发很多问题，但我会签”。法案生效后将扩大国会对先进芯片出口许可的权力、要求企业追踪芯片防走私，并强制荷兰、日本等盟友收紧对华设备出口，冲击NVDA、AMD、AVGO与ASML，且北京已威胁以包括全面禁止稀土出口在内的措施报复，中美贸易休战延长6个月并不涵盖出口管制。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "NBC News",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-24T17:57:00Z",
@@ -705,37 +705,6 @@
         "Critical Metals",
         "Philadelphia Semiconductor Index",
         "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T09:42:00Z",
-      "published_at_bjt": "2026-12-24 17:42",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "美股AI反弹在圣诞前夕延续：标普500期货涨0.2%料连涨两周，布伦特原油跌0.8%至89.95美元",
-      "title_en": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
-      "summary_zh": "Bloomberg周四报道，标普500期货涨0.2%、纳斯达克100期货涨0.2%、道指期货涨0.3%，标普500料录得9月初以来首次连续两周上涨，Anthropic涨2.3%、MSFT与AMZN走高而芯片股在周三反弹后早盘小幅走弱，STOXX Europe 600截至伦敦时间09:36涨0.3%。布伦特原油跌0.8%至每桶89.95美元、现货黄金涨0.7%至每盎司3652.25美元、比特币涨2.7%至48170.93美元，离岸人民币涨0.4%至6.6839兑1美元，美国10年期国债收益率持稳于5.01%，霍尔木兹海峡运输保持强劲且美国柴油价格自7月以来首次跌破每加仑5美元缓解能源压力。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/us-stock-recovery-holds-up-as-oil-prices-fall:-markets-wrap/92591270",
-      "tickers": [
-        "MSFT",
-        "AMZN",
-        "TSM"
-      ],
-      "entities": [
-        "S&P 500",
-        "Anthropic",
-        "Microsoft",
-        "Amazon",
-        "STOXX Europe 600",
-        "Brent crude",
-        "Bitcoin",
-        "Taiwan Semiconductor Manufacturing Co.",
-        "Strait of Hormuz"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
