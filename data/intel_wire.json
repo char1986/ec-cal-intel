@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T13:35:39Z",
-  "updated_at_bjt": "2026-12-25 21:35",
+  "updated_at_utc": "2026-12-25T14:05:35Z",
+  "updated_at_bjt": "2026-12-25 22:05",
   "window_hours": 48,
-  "total_items": 84,
+  "total_items": 82,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:24(drop:0)",
@@ -11,12 +11,12 @@
     "dcd_rss": "ok:14",
     "eia_energy": "ok:0",
     "cnbc_markets": "ok:2",
-    "cnbc_tech": "ok:18",
     "nextgov_all": "ok:3",
+    "cnbc_tech": "ok:18",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:19,new:0,fail:0",
-    "mix": "agent:58,official_rss:26"
+    "translation": "cached:20,new:0,fail:0",
+    "mix": "agent:56,official_rss:26"
   },
   "items": [
     {
@@ -2153,6 +2153,27 @@
       "also_reported_by": []
     },
     {
+      "id": "b3712c49cbcb",
+      "published_at_utc": "2026-12-23T15:16:06Z",
+      "published_at_bjt": "2026-12-23 23:16",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "美联储首选指标显示核心通胀加速至三年高位",
+      "title_en": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "648b921cfd75",
       "published_at_utc": "2026-12-23T15:06:54Z",
       "published_at_bjt": "2026-12-23 23:06",
@@ -2272,86 +2293,6 @@
         "S&P 500",
         "Nasdaq",
         "Federal Reserve",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b3712c49cbcb",
-      "published_at_utc": "2026-12-23T14:01:37Z",
-      "published_at_bjt": "2026-12-23 22:01",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "美联储首选指标显示核心通胀加速至三年高位",
-      "title_en": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "c8b96dff5f16",
-      "published_at_utc": "2026-12-23T14:00:00Z",
-      "published_at_bjt": "2026-12-23 22:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "俄罗斯2026年油气收入料降6%至2020年以来最低，产量降3%至17年低点",
-      "title_en": "Russia's oil and gas revenue seen at six-year low despite price surge",
-      "translated": true,
-      "summary_zh": "Reuters周三测算，俄罗斯2026年油气收入料降6%至7.94万亿卢布（约960亿美元），为2020年以来最低且较财政部最初预算8.918万亿卢布低11%，尽管伊朗战争推高全球油价，燃料生产商税收返还大增与炼厂遇袭后产量下滑抵消了涨价收益；其中燃料阻尼机制补贴料翻倍至创纪录的2.24万亿卢布（约272.2亿美元），原油产量料降3%至4.94亿吨的17年低点。油气约占俄罗斯国家收入五分之一、军费开支达GDP的8%，12月油气收入虽料同比大涨63%至7300亿卢布，全年收入仍显示莫斯科难以把高油价转化为战争融资。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/russias-oil-gas-revenue-seen-six-year-low-despite-price-surge-2026-12-23/",
-      "tickers": [],
-      "entities": [
-        "Russia",
-        "Russian Finance Ministry",
-        "Ukraine",
-        "Iran"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a5a243ffa5fb",
-      "published_at_utc": "2026-12-23T13:45:00Z",
-      "published_at_bjt": "2026-12-23 21:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters / BEA",
-      "tier": 100,
-      "title_zh": "美国11月核心PCE同比升至3.4%、总体放缓至3.8%符合预期，巩固美联储1月加息押注",
-      "title_en": "Monthly US inflation slows as expected in November",
-      "translated": true,
-      "summary_zh": "美国商务部经济分析局（BEA）周三公布，受能源价格6月以来首次月度回落带动，美国11月PCE物价指数环比仅涨0.1%（前值0.3%）、同比升3.8%（前值3.9%）；但核心PCE环比涨0.2%、同比加速至3.4%（前值3.3%），个人消费支出环比超预期增0.4%（前值下修至0.2%）。核心通胀黏性令市场巩固美联储从当前4.00%—4.25%区间继续加息的预期，报告公布前1月26—27日加息25bp概率已达82.7%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
-      "tickers": [
-        "DXY",
-        "TLT",
-        "SPY",
-        "QQQ",
-        "GLD"
-      ],
-      "entities": [
-        "Bureau of Economic Analysis",
-        "Federal Reserve",
-        "CME FedWatch",
-        "FHN Financial",
         "Reuters"
       ],
       "also_reported_by": []
