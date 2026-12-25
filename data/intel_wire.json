@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T08:05:42Z",
-  "updated_at_bjt": "2026-12-25 16:05",
+  "updated_at_utc": "2026-12-25T08:45:25Z",
+  "updated_at_bjt": "2026-12-25 16:45",
   "window_hours": 48,
-  "total_items": 102,
+  "total_items": 99,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:32(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:2",
-    "cnbc_tech": "ok:21",
     "nextgov_all": "ok:3",
+    "dcd_rss": "ok:20",
+    "cnbc_tech": "ok:21",
+    "cnbc_markets": "ok:2",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:26,new:0,fail:0",
-    "mix": "agent:68,official_rss:34"
+    "mix": "agent:65,official_rss:34"
   },
   "items": [
     {
@@ -2747,117 +2747,6 @@
         "NVDA"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "19c5c67d6f81",
-      "published_at_utc": "2026-12-23T08:41:00Z",
-      "published_at_bjt": "2026-12-23 16:41",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Bloomberg / The Business Times",
-      "tier": 80,
-      "title_zh": "日本首相高市早苗公布创纪录151.7万亿日元2027财年预算，新发国债控制在39.5万亿日元",
-      "title_en": "Takaichi unveils record Japan Budget, keeps borrowing in check",
-      "translated": true,
-      "summary_zh": "据彭博社周三东京报道，日本首相高市早苗宣布明年4月开始的2027财年初始预算将达创纪录的151.7万亿日元（约合9280亿美元，较本财年122.3万亿日元大幅攀升），但通过整合补充预算、削减补贴及引入逾12万亿日元非税收入，新发国债规模将控制在39.5万亿日元、预计税收达创纪录的近100万亿日元。内阁预计于周五正式批准该预算及五年增长投资计划，消息后日本国债期货小幅走低、短端收益率上行。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/international/takaichi-unveils-record-japan-budget-keeps-borrowing-check",
-      "tickers": [
-        "USDJPY=X",
-        "EWJ",
-        "JGB"
-      ],
-      "entities": [
-        "Sanae Takaichi",
-        "Satsuki Katayama",
-        "Bank of Japan",
-        "Bloomberg"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9d0201fb225d",
-      "published_at_utc": "2026-12-23T08:39:43Z",
-      "published_at_bjt": "2026-12-23 16:39",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "独家：中国考虑扩大稀土出口限制甚至全面禁运，反制美国芯片法案",
-      "title_en": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "translated": true,
-      "summary_zh": "据两位知情人士，中国正考虑出台广泛的新稀土出口限制、包括可能全面禁运，以反制美国限制其获取先进AI芯片与芯片制造设备的法案，并评估将管制延伸至含有中国稀土的境外制造芯片设备；目前尚不清楚北京是否已决定实施或针对哪些市场。中国占2024年全球磁体用稀土精炼产量的91%和高性能烧结永磁体产量的94%，而贸易休战下暂停的广泛管制将于1月10日到期，若落地将直接冲击ASML等设备商以及美国与盟友的半导体供应链。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-      "tickers": [
-        "ASML",
-        "MP",
-        "LYC.AX",
-        "NVDA",
-        "AMD",
-        "INTC",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "entities": [
-        "China",
-        "MATCH Act",
-        "ASML",
-        "International Energy Agency",
-        "US Congress",
-        "Donald Trump",
-        "China Ministry of Commerce",
-        "IEA",
-        "Rob Jetten",
-        "DGA Group",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "88863962e551",
-      "published_at_utc": "2026-12-23T08:20:00Z",
-      "published_at_bjt": "2026-12-23 16:20",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "欧洲股市高开：STOXX 600涨0.57%，银行股涨1.2%，科技股在芯片管制抛售后反弹0.5%",
-      "title_en": "European shares rise on strength in banks, defence stocks",
-      "translated": true,
-      "summary_zh": "Reuters周三报道，欧洲股市高开，泛欧STOXX 600指数截至08:12 GMT涨0.57%至654.22点，欧洲银行股涨1.2%，法国巴黎银行、法国兴业银行、德国商业银行与德意志银行均涨逾1%，航空航天与国防股涨0.7%、法国赛峰涨1.2%。油价料终结五连涨，此前特朗普称对伊朗无立即行动计划且美国原油库存上升令油价承压，汉莎航空与法航各涨1%带动旅游休闲股涨0.9%，科技股在上一交易日因美国国会批准收紧对华先进AI芯片出口管制而大跌后反弹0.5%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/european-shares-rise-strength-banks-defence-stocks-2026-12-23/",
-      "tickers": [
-        "VGK",
-        "DB",
-        "BNP.PA",
-        "SAF.PA",
-        "LHA.DE"
-      ],
-      "entities": [
-        "STOXX 600",
-        "BNP Paribas",
-        "Societe Generale",
-        "Commerzbank",
-        "Deutsche Bank",
-        "Safran",
-        "Lufthansa",
-        "Air France",
-        "Donald Trump",
-        "Reuters"
-      ],
       "also_reported_by": []
     }
   ]
