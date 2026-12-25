@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T13:05:49Z",
-  "updated_at_bjt": "2026-12-25 21:05",
+  "updated_at_utc": "2026-12-25T13:35:39Z",
+  "updated_at_bjt": "2026-12-25 21:35",
   "window_hours": 48,
-  "total_items": 89,
+  "total_items": 84,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:25(drop:0)",
+    "agent_wires": "ok:agent:24(drop:0)",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:14",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:19",
     "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:18",
     "nextgov_all": "ok:3",
-    "dcd_rss": "ok:15",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:21,new:0,fail:0",
-    "mix": "agent:61,official_rss:28"
+    "translation": "cached:19,new:0,fail:0",
+    "mix": "agent:58,official_rss:26"
   },
   "items": [
     {
@@ -2354,126 +2354,6 @@
         "FHN Financial",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "be6dc24a445b",
-      "published_at_utc": "2026-12-23T13:35:00Z",
-      "published_at_bjt": "2026-12-23 21:35",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国11月核心资本品订单意外降1.5%，远逊预期增长0.7%，AI驱动的设备投资动能或放缓",
-      "title_en": "US core capital goods unexpectedly fall in November",
-      "translated": true,
-      "summary_zh": "美国商务部周三公布，11月不含飞机的非国防资本品订单意外降1.5%，远逊Reuters调查预期的增长0.7%，10月增幅下修至1.1%，核心资本品出货量持平（10月升0.5%），计算机及相关产品订单降2.7%、机械订单降2.0%、电气设备订单降0.3%，耐用品订单整体降1.6%。企业设备支出此前在AI激进投资推动下连续三个季度录得两位数增长，但AI投资融资疑问与社区反对数据中心建设上升，11月订单骤降显示四季度设备支出动能可能放缓。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/aerospace-defense/us-core-capital-goods-unexpectedly-fall-november-2026-12-23/",
-      "tickers": [
-        "BA"
-      ],
-      "entities": [
-        "US Census Bureau",
-        "Boeing",
-        "AI data centers"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a6da008cfb42",
-      "published_at_utc": "2026-12-23T13:30:00Z",
-      "published_at_bjt": "2026-12-23 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "U.S. Bureau of Economic Analysis",
-      "tier": 40,
-      "title_zh": "美国11月核心PCE同比升至3.4%，整体PCE同比3.8%高于预期",
-      "title_en": "Personal Income and Outlays, November 2026",
-      "translated": true,
-      "summary_zh": "美国11月PCE价格指数环比上涨0.1%、同比上涨3.8%，高于市场预期的3.7%；剔除食品和能源的核心PCE环比上涨0.2%符合预期，但同比由10月的3.3%升至3.4%，个人消费支出环比增长0.4%也强于预期的0.3%。这是2026年最后一份美国通胀报告，核心通胀仍远高于美联储2%目标且消费韧性未减，强化市场对美联储2027年1月再加息25个基点的定价。",
-      "summary_en": "",
-      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "U.S. Bureau of Economic Analysis"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "731671d88969",
-      "published_at_utc": "2026-12-23T13:30:00Z",
-      "published_at_bjt": "2026-12-23 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "U.S. Census Bureau",
-      "tier": 40,
-      "title_zh": "美国11月耐用品订单环比大跌1.6%，核心资本品订单意外下降1.5%",
-      "title_en": "Monthly Advance Report on Durable Goods Manufacturers' Shipments, Inventories and Orders, November 2026",
-      "translated": true,
-      "summary_zh": "美国11月耐用品新订单环比下降1.6%至3406亿美元，降幅远超市场预期的0.5%，结束此前连续五个月增长；剔除运输设备后订单下降0.2%，被视为企业设备投资先行指标的非国防资本品（剔除飞机）订单更意外下降1.5%至880亿美元。此前10月该核心指标增长1.1%，11月骤然转弱显示高利率环境下企业资本开支动能在年末明显降温。",
-      "summary_en": "",
-      "url": "http://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf",
-      "tickers": [],
-      "entities": [
-        "U.S. Census Bureau"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "54945466323c",
-      "published_at_utc": "2026-12-23T13:27:10Z",
-      "published_at_bjt": "2026-12-23 21:27",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "SpaceX 在试飞中首次回收 Starship 的助推器和火箭",
-      "title_en": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-      "tickers": [
-        "SPCX"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "6b840e5e7b88",
-      "published_at_utc": "2026-12-23T13:14:29Z",
-      "published_at_bjt": "2026-12-23 21:14",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "CoreWeave 计划在密西西比州埃利斯维尔建设 140MW 数据中心",
-      "title_en": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Will spend up to $6.1bn on the project",
-      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
-      "tickers": [
-        "CRWV"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
