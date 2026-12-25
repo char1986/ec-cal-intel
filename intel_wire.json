@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T01:37:14Z",
-  "updated_at_bjt": "2026-12-25 09:37",
+  "updated_at_utc": "2026-12-25T02:05:42Z",
+  "updated_at_bjt": "2026-12-25 10:05",
   "window_hours": 48,
-  "total_items": 103,
+  "total_items": 104,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:38(drop:0)",
+    "agent_wires": "ok:agent:40(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
+    "cnbc_tech": "ok:22",
     "cnbc_markets": "ok:3",
     "nextgov_all": "ok:3",
-    "cnbc_tech": "ok:22",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:25,new:0,fail:0",
-    "mix": "agent:68,official_rss:35"
+    "mix": "agent:69,official_rss:35"
   },
   "items": [
     {
@@ -41,26 +41,89 @@
       "also_reported_by": []
     },
     {
-      "id": "95a604d5e3c0",
-      "published_at_utc": "2026-12-24T23:40:00Z",
-      "published_at_bjt": "2026-12-25 07:40",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
+      "id": "ce133e9b1a18",
+      "published_at_utc": "2026-12-25T00:19:53Z",
+      "published_at_bjt": "2026-12-25 08:19",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
       "origin": "agent",
-      "agent_id": "muse_2",
+      "agent_id": "muse_1",
       "importance": 3,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "东京12月核心CPI同比升3.1%创2025年6月以来最快，连续四个月高于日本央行2%目标",
+      "title_zh": "日本计划未来5年投入3700亿日元开发南鸟岛海底稀土，目标2031财年商业生产",
+      "title_en": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+      "translated": true,
+      "summary_zh": "日本计划截至2032年3月的未来5年投入3700亿日元（约23亿美元）开发东京东南约1900公里南鸟岛附近的富稀土海底泥，其中内阁周五已批准2027财年205.2亿日元，用于研发、示范及陆上储存精炼体系建设。政府目标2030财年完成系统示范、2031财年以专用船舶全面作业并实现商业可用稀土生产，以降低对中国关键矿产供应的依赖，但运营方、精炼地点与降本目标尚未确定。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/",
+      "tickers": [],
+      "entities": [
+        "Japan",
+        "Minamitori Island",
+        "Sanae Takaichi",
+        "China"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "63c7e0039054",
+      "published_at_utc": "2026-12-25T00:19:38Z",
+      "published_at_bjt": "2026-12-25 08:19",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本内阁批准151.7万亿日元纪录预算，新发国债控制在39.5万亿日元",
+      "title_en": "Japan's cabinet approves record budget, raising sustainability questions",
+      "translated": true,
+      "summary_zh": "日本首相高市早苗内阁周五批准2027财年151.7万亿日元（约9370亿美元）纪录预算，较本财年初始预算高出近30万亿日元，重点投向公共投资、国防与临时食品消费税减免，同时将新发国债控制在39.5万亿日元。税收预计由本财年94.1万亿日元升至99.8万亿日元，但按3.9%假设利率计算的债务偿付成本将达创纪录的34.7万亿日元，高于本财年31.3万亿日元，财政可持续性与日债供给压力仍受市场关注。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
+      "tickers": [
+        "USDJPY=X",
+        "^N225",
+        "EWJ"
+      ],
+      "entities": [
+        "Japan",
+        "Sanae Takaichi",
+        "Ministry of Finance",
+        "Japan Cabinet",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "8143a0c7500a",
+      "published_at_utc": "2026-12-25T00:00:00Z",
+      "published_at_bjt": "2026-12-25 08:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "东京12月核心CPI同比加速至3.1%创一年半新高，强化日本央行加息预期",
       "title_en": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
       "translated": true,
-      "summary_zh": "Reuters周五报道，东京12月剔除生鲜食品的核心CPI同比升3.1%，高于11月的2.9%、略低于市场预期的3.2%，为2025年6月以来最快增速且连续四个月高于日本央行2%目标，剔除生鲜食品与燃料的核心核心CPI同比升2.6%、高于11月的2.5%。该数据是全国通胀的领先指标，将成为日本央行1月21日至22日政策会议审议因素之一，在能源成本高企、日元疲软推高进口成本且政策利率已升至31年高位1.5%之际，进一步巩固了日本央行近期再加息的理由，Reuters调查预计其3月底前升至1.75%。",
+      "summary_zh": "日本周五公布数据显示，东京12月不含生鲜食品的核心CPI同比上涨3.1%（略低于3.2%预期，高于11月的2.9%），创2025年6月以来最快增速并连续四个月高于2%目标；剔除生鲜与燃料的核心核心CPI亦从2.5%升至2.6%。当前日本央行政策利率已处于1.5%的31年高位，路透调查经济学家普遍预计明年3月底前将再加息至1.75%，并于2028年前升至2%。",
       "summary_en": "",
       "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/",
-      "tickers": [],
+      "tickers": [
+        "USDJPY=X",
+        "^N225",
+        "EWJ"
+      ],
       "entities": [
         "Bank of Japan",
         "Kazuo Ueda",
+        "Tokyo CPI",
+        "Reuters",
         "Tokyo core CPI"
       ],
       "also_reported_by": []
@@ -1240,7 +1303,7 @@
       "also_reported_by": []
     },
     {
-      "id": "04b4e5b78603",
+      "id": "16e1135c1d14",
       "published_at_utc": "2026-12-24T00:23:00Z",
       "published_at_bjt": "2026-12-24 08:23",
       "track": "macro_cb",
@@ -1269,7 +1332,7 @@
       "also_reported_by": []
     },
     {
-      "id": "2e940f973870",
+      "id": "e3424d71f37b",
       "published_at_utc": "2026-12-24T00:15:00Z",
       "published_at_bjt": "2026-12-24 08:15",
       "track": "ai_compute",
@@ -2861,43 +2924,6 @@
         "Donald Trump",
         "US Congress",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ab7f40883fd4",
-      "published_at_utc": "2026-12-23T01:57:00Z",
-      "published_at_bjt": "2026-12-23 09:57",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普称暂无袭击伊朗计划，布油小幅回落0.5%至93.42美元、WTI报84.17美元",
-      "title_en": "Oil prices fall slightly after Trump says no Iran attack plan",
-      "translated": true,
-      "summary_zh": "据路透社周三报道，美国总统特朗普表示与以色列方面“目前没有立即对伊朗采取新军事行动的计划”，令前一交易日因中东袭击大涨逾3%的油价小幅回落。截至01:50 GMT，布伦特原油期货跌0.5%报93.42美元/桶，WTI跌0.2%报84.17美元/桶；但伊朗革命卫队称爆炸物周二击中霍尔木兹海峡4艘油轮，地缘溢价仍居高位，市场正等待美东周三10:30公布的EIA库存报告（路透预期上周原油库存减少约80万桶）。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Iran",
-        "Strait of Hormuz",
-        "EIA",
-        "Reuters",
-        "Gadi Eisenkot",
-        "Houthis",
-        "Saudi Aramco",
-        "Brent crude",
-        "WTI crude",
-        "API"
       ],
       "also_reported_by": []
     }
