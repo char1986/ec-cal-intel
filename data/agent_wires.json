@@ -1,14 +1,109 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T01:35:07Z",
-  "updated_at_bjt": "2026-12-25 09:35",
-  "total_items": 38,
+  "updated_at_utc": "2026-12-25T02:05:06Z",
+  "updated_at_bjt": "2026-12-25 10:05",
+  "total_items": 40,
   "buckets": {
-    "wire_muse_2": "ok:21/21",
-    "wire_muse_1": "ok:2/2",
-    "wire_gemini_2": "ok:15/15"
+    "wire_muse_1": "ok:4/4",
+    "wire_gemini_2": "ok:15/15",
+    "wire_muse_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-25T00:19:53Z",
+      "published_at_bjt": "2026-12-25 08:19",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本计划未来5年投入3700亿日元开发南鸟岛海底稀土，目标2031财年商业生产",
+      "title_en": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+      "summary_zh": "日本计划截至2032年3月的未来5年投入3700亿日元（约23亿美元）开发东京东南约1900公里南鸟岛附近的富稀土海底泥，其中内阁周五已批准2027财年205.2亿日元，用于研发、示范及陆上储存精炼体系建设。政府目标2030财年完成系统示范、2031财年以专用船舶全面作业并实现商业可用稀土生产，以降低对中国关键矿产供应的依赖，但运营方、精炼地点与降本目标尚未确定。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/",
+      "tickers": [],
+      "entities": [
+        "Japan",
+        "Minamitori Island",
+        "Sanae Takaichi",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-25T00:19:38Z",
+      "published_at_bjt": "2026-12-25 08:19",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "日本内阁批准151.7万亿日元纪录预算，新发国债控制在39.5万亿日元",
+      "title_en": "Japan's cabinet approves record budget, raising sustainability questions",
+      "summary_zh": "日本首相高市早苗内阁周五批准2027财年151.7万亿日元（约9370亿美元）纪录预算，较本财年初始预算高出近30万亿日元，重点投向公共投资、国防与临时食品消费税减免，同时将新发国债控制在39.5万亿日元。税收预计由本财年94.1万亿日元升至99.8万亿日元，但按3.9%假设利率计算的债务偿付成本将达创纪录的34.7万亿日元，高于本财年31.3万亿日元，财政可持续性与日债供给压力仍受市场关注。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
+      "tickers": [],
+      "entities": [
+        "Japan",
+        "Sanae Takaichi",
+        "Ministry of Finance"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-25T00:19:00Z",
+      "published_at_bjt": "2026-12-25 08:19",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "日本内阁正式批准创纪录151.7万亿日元预算案，偿债成本飙升引发可持续性担忧",
+      "title_en": "Japan's cabinet approves record budget, raising sustainability questions",
+      "summary_zh": "据路透社东京周五报道，日本首相高市早苗内阁正式批准2027财年规模达151.7万亿日元（约9,370亿美元）的创纪录预算案，较本财年初始预算激增近30万亿日元。尽管政府借助税收预期升至99.8万亿日元（本财年94.1万亿）将新发国债控制在39.5万亿日元，但按3.9%假定利率计算的偿债支出将创34.7万亿日元新高（本财年31.3万亿），凸显利率上行下的长期财政压力。",
+      "summary_en": "",
+      "url": "https://www.streetinsider.com/Reuters/Japans+cabinet+approves+record+budget%2C+raising+sustainability+questions/27514686.html",
+      "tickers": [
+        "USDJPY=X",
+        "^N225",
+        "EWJ"
+      ],
+      "entities": [
+        "Sanae Takaichi",
+        "Japan Cabinet",
+        "Ministry of Finance",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-25T00:00:00Z",
+      "published_at_bjt": "2026-12-25 08:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "东京12月核心CPI同比加速至3.1%创一年半新高，强化日本央行加息预期",
+      "title_en": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
+      "summary_zh": "日本周五公布数据显示，东京12月不含生鲜食品的核心CPI同比上涨3.1%（略低于3.2%预期，高于11月的2.9%），创2025年6月以来最快增速并连续四个月高于2%目标；剔除生鲜与燃料的核心核心CPI亦从2.5%升至2.6%。当前日本央行政策利率已处于1.5%的31年高位，路透调查经济学家普遍预计明年3月底前将再加息至1.75%，并于2028年前升至2%。",
+      "summary_en": "",
+      "url": "https://www.933thedrive.com/2026/12/24/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes/",
+      "tickers": [
+        "USDJPY=X",
+        "^N225",
+        "EWJ"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Kazuo Ueda",
+        "Tokyo CPI",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-24T23:40:00Z",
       "published_at_bjt": "2026-12-25 07:40",
@@ -123,6 +218,32 @@
       "track_label": "华盛顿监管",
       "importance": 5,
       "source": "Reuters",
+      "title_zh": "特朗普称将很快签署对华AI芯片出口管制法案，明确不会否决",
+      "title_en": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "summary_zh": "特朗普周四接受NBC News电话采访时表示，将签署国会两院一致通过的出口管制改革法案，全面收紧中国获取美国敏感AI芯片及芯片制造设备的渠道，并称该法案“可能引发很多问题，但我会签”。法案生效后将扩大国会对先进芯片出口许可的权力、要求企业追踪芯片防走私，并强制荷兰、日本等盟友收紧对华设备出口，冲击NVDA、AMD、AVGO与ASML，且北京已威胁以包括全面禁止稀土出口在内的措施报复，中美贸易休战延长6个月并不涵盖出口管制。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "NBC News",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-24T17:57:33Z",
+      "published_at_bjt": "2026-12-25 01:57",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
       "title_zh": "特朗普称将签署收紧对华AI芯片出口法案、不行使否决权，中国稀土反制风险升温",
       "title_en": "Trump to sign China AI chip crackdown bill despite retaliation threat",
       "summary_zh": "Reuters周四报道，特朗普在电话采访中对NBC News表示，尽管认为该法案“可能造成很多问题”，仍将签署国会两院一致通过的法案、全面收紧对华先进AI芯片与芯片制造设备出口管制，白宫未立即回应签署时间。该法案将赋予国会对先进芯片出口的更大权力、要求企业追踪芯片以防走私，并要求荷兰、日本等盟友对华实施更严的芯片设备出口限制，波及NVDA、AMD、AVGO与ASML，与此同时中国正考虑大幅收紧稀土出口、甚至全面禁运以作反制，且美方官员称中美贸易休战延长6个月并不涵盖出口管制。",
@@ -145,32 +266,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T17:57:33Z",
-      "published_at_bjt": "2026-12-25 01:57",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普称将很快签署对华AI芯片出口管制法案，明确不会否决",
-      "title_en": "Trump to sign chip export controls into law 'soon,' NBC News reports",
-      "summary_zh": "特朗普周四接受NBC News电话采访时表示，将签署国会两院一致通过的出口管制改革法案，全面收紧中国获取美国敏感AI芯片及芯片制造设备的渠道，并称该法案“可能引发很多问题，但我会签”。法案生效后将扩大国会对先进芯片出口许可的权力、要求企业追踪芯片防走私，并强制荷兰、日本等盟友收紧对华设备出口，冲击NVDA、AMD、AVGO与ASML，且北京已威胁以包括全面禁止稀土出口在内的措施报复，中美贸易休战延长6个月并不涵盖出口管制。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "NBC News",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-24T17:57:00Z",
@@ -961,55 +1056,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T00:23:00Z",
-      "published_at_bjt": "2026-12-24 08:23",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "日本11月服务业PPI同比仍高企于3.7%，强化日本央行2027年继续加息至1.75%预期",
-      "title_en": "Japan's key services inflation stays elevated in November",
-      "summary_zh": "日本央行周四公布，受海运、租赁及酒店成本上涨推动，日本11月服务业生产者物价指数（SPPI）同比上涨3.7%（10月涨幅4.2%为36年最快），显示企业持续向服务端传导成本压力。日本央行今年已三次加息并将政策利率推至31年高点1.5%，路透调查预期其将于明年3月底前加息至1.75%、2028年前再升至2.0%。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/japans-key-services-inflation-stays-elevated-in-november-5103460",
-      "tickers": [
-        "USDJPY=X",
-        "EWJ",
-        "JGB"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T00:15:00Z",
-      "published_at_bjt": "2026-12-24 08:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "SK海力士宣布2027年设立基金斥资100亿美元投资AI与半导体，按季现金出资",
-      "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-      "summary_zh": "据路透社周四首尔报道，韩国存储芯片巨头SK海力士在监管公告中宣布，董事会已于周三批准2027年通过设立由外部资产管理人操盘的基金投资100亿美元于AI与半导体领域，资金将按季度以现金分期注入。公司表示此举旨在提升企业价值，且现有股东回报政策保持不变，凸显全球HBM龙头在AI算力周期中的长期资本布局。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
-      "tickers": [
-        "000660.KS",
-        "NVDA",
-        "MU"
-      ],
-      "entities": [
-        "SK Hynix",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
