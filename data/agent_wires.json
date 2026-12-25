@@ -1,14 +1,40 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T02:05:06Z",
-  "updated_at_bjt": "2026-12-25 10:05",
-  "total_items": 40,
+  "updated_at_utc": "2026-12-25T02:50:06Z",
+  "updated_at_bjt": "2026-12-25 10:50",
+  "total_items": 39,
   "buckets": {
+    "wire_gemini_2": "ok:14/14",
     "wire_muse_1": "ok:4/4",
-    "wire_gemini_2": "ok:15/15",
     "wire_muse_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-25T01:55:00Z",
+      "published_at_bjt": "2026-12-25 09:55",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本同意五年驻日美军分摊费用增逾50%至创纪录1.66万亿日元（约102.5亿美元）",
+      "title_en": "Japan agrees record $10 billion in US troop hosting payment",
+      "summary_zh": "据路透社东京周五报道，日本政府宣布将2027至2031财年五年期的驻日美军费用分摊额提高逾50%，从上一周期的约1.05万亿日元增至创纪录的1.66万亿日元（约102.5亿美元）。此前据日媒披露特朗普政府曾要求日方承担高达3万亿日元；该笔资金主要用于支付美军基地日籍雇员工资及维护等开支，在美日安保与亚太地缘博弈背景下达成折中。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/25/japan-agrees-record-10-billion-in-us-troop-hosting-payment",
+      "tickers": [
+        "USDJPY=X",
+        "^N225",
+        "7011.T"
+      ],
+      "entities": [
+        "Japan",
+        "United States",
+        "Donald Trump",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-25T00:19:53Z",
       "published_at_bjt": "2026-12-25 08:19",
@@ -975,61 +1001,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T02:15:00Z",
-      "published_at_bjt": "2026-12-24 10:15",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters / EIA",
-      "title_zh": "EIA官方美原油库存意外增82.8万桶叠加暂无攻伊计划，布油逼近90美元关口、伊拉克巴士拉港3艘油轮遇袭",
-      "title_en": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-      "summary_zh": "据路透社周四东京报道，在特朗普重申暂无对伊朗立即动武计划及官方数据偏空打压下，布伦特原油跌0.3%报90.34美元/桶，WTI跌0.1%报81.18美元/桶；美国能源信息署（EIA）周三公布截至12月18日当周原油库存意外增加82.8万桶至4.233亿桶（市场预期减少76.4万桶）。与此同时，伊拉克安全及港口消息人士称周三巴士拉港附近水域有3艘油轮遭无人机袭击，令中东航运风险依然高企。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/oil-prices-drop-supply-fears-recede-trump-rules-out/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE"
-      ],
-      "entities": [
-        "EIA",
-        "Donald Trump",
-        "Gadi Eisenkot",
-        "Basra",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T02:00:00Z",
-      "published_at_bjt": "2026-12-24 10:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "中美贸易休战延长6个月至7月10日提振亚太股市，台股涨1.5%、稀土股莱纳斯回吐3.4%",
-      "title_en": "US, China trade truce lends Christmas lift to stocks",
-      "summary_zh": "据路透社周四报道，特朗普政府宣布中美已同意将设定关税上限的釜山贸易休战协议延长6个月至2027年7月10日，提振节前亚太股市普遍走高：台湾加权指数涨1.5%，韩国KOSPI与日本日经指数均涨约0.5%。此前因预期中国收紧稀土出口而大涨的澳大利亚稀土巨头莱纳斯（Lynas Rare Earths）周四回吐3.4%，但分析指出美国芯片出口管制法案仍可能令关键矿产争端复燃。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/us-china-trade-truce-lends-christmas-lift-stocks/",
-      "tickers": [
-        "LYC.AX",
-        "MP",
-        "EWT",
-        "EWY",
-        "EWJ",
-        "FXI"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Lynas Rare Earths",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-24T01:58:21Z",
