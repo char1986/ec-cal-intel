@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T20:35:37Z",
-  "updated_at_bjt": "2026-12-26 04:35",
+  "updated_at_utc": "2026-12-25T21:05:45Z",
+  "updated_at_bjt": "2026-12-26 05:05",
   "window_hours": 48,
-  "total_items": 64,
+  "total_items": 63,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:18(drop:0)",
+    "agent_wires": "ok:agent:15(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
-    "nextgov_all": "ok:1",
-    "eia_energy": "ok:0",
-    "cnbc_tech": "ok:14",
     "cnbc_markets": "ok:1",
+    "eia_energy": "ok:0",
+    "cnbc_tech": "ok:13",
+    "nextgov_all": "ok:1",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:16,new:0,fail:0",
-    "mix": "agent:46,official_rss:18"
+    "translation": "cached:15,new:0,fail:0",
+    "mix": "agent:46,official_rss:17"
   },
   "items": [
     {
@@ -1803,27 +1803,6 @@
         "China",
         "Busan Agreement"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "01736c445389",
-      "published_at_utc": "2026-12-23T21:02:02Z",
-      "published_at_bjt": "2026-12-24 05:02",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "由于加息、量子担忧挑战机构需求，比特币的四年周期将在 2027 年面临重大考验",
-      "title_en": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
