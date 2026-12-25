@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T15:20:43Z",
-  "updated_at_bjt": "2026-12-25 23:20",
+  "updated_at_utc": "2026-12-25T15:35:43Z",
+  "updated_at_bjt": "2026-12-25 23:35",
   "window_hours": 48,
-  "total_items": 76,
+  "total_items": 73,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:22(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:10",
     "eia_energy": "ok:0",
+    "dcd_rss": "ok:9",
+    "nextgov_all": "ok:3",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:18",
-    "nextgov_all": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:16,new:0,fail:0",
-    "mix": "agent:54,official_rss:22"
+    "mix": "agent:52,official_rss:21"
   },
   "items": [
     {
@@ -1950,6 +1950,31 @@
       "also_reported_by": []
     },
     {
+      "id": "e8a158d16776",
+      "published_at_utc": "2026-12-23T17:38:57Z",
+      "published_at_bjt": "2026-12-24 01:38",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "新的 Anthropic 模型给华尔街留下了深刻的印象，尽管 AI 的采用、收入增长放缓",
+      "title_en": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as their predecessors. Analysts are watching whether stronger models will lift paid usage.",
+      "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "1d06245531b8",
       "published_at_utc": "2026-12-23T17:10:38Z",
       "published_at_bjt": "2026-12-24 01:10",
@@ -2060,102 +2085,6 @@
         "Critical Metals",
         "USA Rare Earth",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "e8a158d16776",
-      "published_at_utc": "2026-12-23T15:35:38Z",
-      "published_at_bjt": "2026-12-23 23:35",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "新的 Anthropic 模型给华尔街留下了深刻的印象，尽管 AI 的采用、收入增长放缓",
-      "title_en": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as their predecessors. Analysts are watching whether stronger models will lift paid usage.",
-      "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "74659f483f54",
-      "published_at_utc": "2026-12-23T15:30:47Z",
-      "published_at_bjt": "2026-12-23 23:30",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "数据中心承包商不缺工作，缺的是可见性",
-      "title_en": "Data center contractors aren’t short on work, they’re short on visibility",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
-      "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "c1a5d7a07c19",
-      "published_at_utc": "2026-12-23T15:30:00Z",
-      "published_at_bjt": "2026-12-23 23:30",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "U.S. Energy Information Administration",
-      "tier": 100,
-      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
-      "title_en": "Weekly Petroleum Status Report",
-      "translated": true,
-      "summary_zh": "美国能源信息署数据显示，截至12月18日当周美国商业原油库存增加82.8万桶至4.233亿桶，逆转Reuters调查预期的减少76.4万桶，俄克拉何马州库欣交割枢纽库存更增加120万桶。汽油库存增加90万桶至2.272亿桶、馏分油库存增加170万桶至1.15亿桶，数据公布后Brent原油期货跌3.24美元至每桶90.66美元、WTI跌3.22美元至81.12美元，库存意外累积叠加特朗普称暂无对伊朗军事行动计划，油价当日跌幅扩大。",
-      "summary_en": "",
-      "url": "https://www.eia.gov/petroleum/supply/weekly/",
-      "tickers": [],
-      "entities": [
-        "U.S. Energy Information Administration",
-        "Donald Trump",
-        "Iran"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9f011a630148",
-      "published_at_utc": "2026-12-23T15:30:00Z",
-      "published_at_bjt": "2026-12-23 23:30",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国原油库存意外增加82.8万桶，汽油与馏分油库存同步上升",
-      "title_en": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
-      "translated": true,
-      "summary_zh": "美国能源信息署（EIA）周三公布，截至12月18日当周美国原油库存增加82.8万桶至4.233亿桶，远逊Reuters调查预期的减少76.4万桶，库欣交割中心库存增加120万桶，炼厂原油加工量增加31.3万桶/日、开工率上升1.3个百分点。汽油库存增加90万桶至2.272亿桶（预期增加190万桶），包括柴油与取暖油的馏分油库存增加170万桶至1.15亿桶（预期增加110万桶），原油净进口增加128万桶/日，库存意外累积为油价增添下行压力。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/us-crude-stocks-gasoline-distillate-inventories-rise-eia-says-2026-12-23/",
-      "tickers": [],
-      "entities": [
-        "Energy Information Administration",
-        "Cushing",
-        "Reuters poll"
       ],
       "also_reported_by": []
     }
