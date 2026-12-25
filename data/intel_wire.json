@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T05:50:43Z",
-  "updated_at_bjt": "2026-12-25 13:50",
+  "updated_at_utc": "2026-12-25T06:05:41Z",
+  "updated_at_bjt": "2026-12-25 14:05",
   "window_hours": 48,
-  "total_items": 103,
+  "total_items": 101,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:36(drop:0)",
+    "agent_wires": "ok:agent:34(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:20",
     "eia_energy": "ok:0",
+    "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:21",
     "nextgov_all": "ok:3",
-    "cnbc_markets": "ok:2",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:25,new:0,fail:0",
-    "mix": "agent:69,official_rss:34"
+    "translation": "cached:26,new:0,fail:0",
+    "mix": "agent:67,official_rss:34"
   },
   "items": [
     {
@@ -2697,6 +2697,29 @@
       "also_reported_by": []
     },
     {
+      "id": "da622f7c73c8",
+      "published_at_utc": "2026-12-23T08:46:15Z",
+      "published_at_bjt": "2026-12-23 16:46",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "Nvidia 2026 年 700 亿美元的投资狂潮加深了 AI 公司对芯片制造商的依赖",
+      "title_en": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The chip giant has been given the nickname the \"central bank of AI.\"",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "19c5c67d6f81",
       "published_at_utc": "2026-12-23T08:41:00Z",
       "published_at_bjt": "2026-12-23 16:41",
@@ -2804,93 +2827,6 @@
         "Air France",
         "Donald Trump",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "110c01353d56",
-      "published_at_utc": "2026-12-23T06:04:00Z",
-      "published_at_bjt": "2026-12-23 14:04",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Teneo全球42万亿美元资本调查：59%受访者看好中国长期市场，58%CEO首忧AI与科技颠覆",
-      "title_en": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
-      "translated": true,
-      "summary_zh": "据路透社周三上海报道，CEO顾问机构Teneo对代表约42万亿美元市值与资产规模的逾400名上市公司CEO及340名机构投资者调查显示，59%受访者预计中国未来十年将是极其重要的投资市场（较上年41%大幅提升），但美国仍是CEO眼中首选目的地。展望2027年，58%的CEO将AI及数据/网络威胁列为首要颠覆风险，43%为关税与贸易政策变化做准备，48%预计面临宏观动荡（上年仅28%）。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
-      "tickers": [
-        "FXI",
-        "KWEB",
-        "SPY"
-      ],
-      "entities": [
-        "Teneo",
-        "Antony Blinken",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "da622f7c73c8",
-      "published_at_utc": "2026-12-23T06:00:01Z",
-      "published_at_bjt": "2026-12-23 14:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Nvidia 2026 年 700 亿美元的投资狂潮加深了 AI 公司对芯片制造商的依赖",
-      "title_en": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The chip giant has been given the nickname the \"central bank of AI.\"",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "dda73edf4f44",
-      "published_at_utc": "2026-12-23T05:58:00Z",
-      "published_at_bjt": "2026-12-23 13:58",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "亚洲稀土股大涨押注中国反制芯片管制：LS Eco Energy一度涨27%，MSCI亚太跌0.3%、纳指100期货跌0.3%",
-      "title_en": "Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap",
-      "translated": true,
-      "summary_zh": "Bloomberg周三午后报道，MSCI亚太指数跌0.3%、TSM为最大拖累，纳斯达克100指数期货跌0.3%、标普500期货跌0.2%，恒生指数涨2.1%（盘中一度涨2.8%），资金轮动至腾讯、阿里等大型科技股；市场押注中国可能以收紧关键矿产供应反制美国芯片出口管制，韩国LS Eco Energy一度大涨27%、日本Toyo Engineering涨12%。布伦特原油跌0.8%至每桶93.12美元、终结五连涨，此前特朗普称对伊朗无“立即”攻击计划，美国10年期国债收益率升1个基点至5.03%，市场等待周三公布的11月PCE数据，Bloomberg调查预计核心PCE环比升0.2%、整体PCE同比升3.7%。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/stocks-drop-on-concern-over-chip-curbs,-oil-falls:-markets-wrap/92586361",
-      "tickers": [
-        "TSM"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Taiwan Semiconductor Manufacturing Co.",
-        "MSCI Asia Pacific",
-        "Nasdaq 100",
-        "Hang Seng",
-        "Tencent",
-        "Alibaba",
-        "LS Eco Energy",
-        "Toyo Engineering",
-        "Brent crude",
-        "China"
       ],
       "also_reported_by": []
     }
