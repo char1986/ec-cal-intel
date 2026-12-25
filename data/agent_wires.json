@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T05:05:06Z",
-  "updated_at_bjt": "2026-12-25 13:05",
-  "total_items": 37,
+  "updated_at_utc": "2026-12-25T05:50:06Z",
+  "updated_at_bjt": "2026-12-25 13:50",
+  "total_items": 36,
   "buckets": {
+    "wire_gemini_2": "ok:14/14",
     "wire_muse_1": "ok:4/4",
-    "wire_gemini_2": "ok:15/15",
     "wire_muse_2": "ok:18/18"
   },
   "items": [
@@ -955,35 +955,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T05:10:00Z",
-      "published_at_bjt": "2026-12-24 13:10",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "FT / Reuters / Nikkei",
-      "title_zh": "日产股价飙涨12.83%，传重启与本田合并谈判并与丰田探讨发动机及混动合作",
-      "title_en": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports",
-      "summary_zh": "据《金融时报》、路透社及日经新闻周四报道，陷入资金紧张的日产汽车已重启与本田的早期合并谈判，同时丰田正接洽日产探讨发动机采购与混动技术合作（丰田否认目前考虑资本联盟），推动日产股价盘中一度飙涨14.55%、创2024年12月以来最大单日涨幅，本田与丰田早盘分别跌1.14%与0.5%。截至9月底日产持有现金2.35万亿日元但半年烧钱4,930亿日元，明年面临近6,000亿日元偿债成本，周三收盘市值仅约9,490亿日元。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/nissan-shares-jump-13-on-revived-honda-merger-toyota-tieup-reports-5103661",
-      "tickers": [
-        "7201.T",
-        "7267.T",
-        "7203.T",
-        "EWJ"
-      ],
-      "entities": [
-        "Nissan",
-        "Honda",
-        "Toyota",
-        "Financial Times",
-        "Nikkei",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
