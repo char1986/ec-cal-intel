@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T10:35:37Z",
-  "updated_at_bjt": "2026-12-25 18:35",
+  "updated_at_utc": "2026-12-25T11:05:43Z",
+  "updated_at_bjt": "2026-12-25 19:05",
   "window_hours": 48,
-  "total_items": 96,
+  "total_items": 94,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:26(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:19",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:2",
-    "cnbc_tech": "ok:20",
+    "dcd_rss": "ok:19",
     "nextgov_all": "ok:3",
+    "cnbc_tech": "ok:20",
+    "cnbc_markets": "ok:2",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:26,new:0,fail:0",
-    "mix": "agent:63,official_rss:33"
+    "mix": "agent:61,official_rss:33"
   },
   "items": [
     {
@@ -2591,76 +2591,6 @@
       "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "9430d00d281f",
-      "published_at_utc": "2026-12-23T10:52:00Z",
-      "published_at_bjt": "2026-12-23 18:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "SpaceX明年或采购约2500亿美元NVDA芯片，NVDA盘前涨0.7%；稀土矿商盘前大涨，美股期货企稳静待PCE",
-      "title_en": "US stock futures steady before inflation data; AI worries in focus",
-      "translated": true,
-      "summary_zh": "Reuters周三报道，NVDA盘前涨0.7%，此前《纽约时报》称SpaceX有望在明年采购约2500亿美元的NVDA芯片，报道发布前一天S&P Global Ratings刚将NVDA长期发行人信用评级下调一档至AA-；与此同时，中国考虑扩大稀土出口限制反制美国芯片法案，稀土矿商盘前大涨，MP Materials涨5.6%、USA Rare Earth涨6.6%、Critical Metals涨11%。美股期货企稳，道指期货涨0.32%、标普500期货涨0.12%、纳斯达克100期货涨0.04%，市场等待周三公布的11月PCE数据，预期整体PCE同比升3.7%、核心PCE同比升3.4%，市场已基本定价美联储1月加息25个基点。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
-      "tickers": [
-        "NVDA",
-        "MP",
-        "USAR",
-        "CRML",
-        "MU",
-        "SNDK",
-        "INTC"
-      ],
-      "entities": [
-        "SpaceX",
-        "Nvidia",
-        "New York Times",
-        "MP Materials",
-        "USA Rare Earth",
-        "Critical Metals",
-        "China",
-        "S&P Global Ratings",
-        "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "007a8e4ae237",
-      "published_at_utc": "2026-12-23T10:42:00Z",
-      "published_at_bjt": "2026-12-23 18:42",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "WSJ / Reuters",
-      "tier": 80,
-      "title_zh": "特朗普凌晨致信WSJ警告芯片出口法案恐引发大规模贸易战，称只应封锁Blackwell级芯片",
-      "title_en": "Trump says chip export bill will likely cause trade war: WSJ",
-      "translated": true,
-      "summary_zh": "据《华尔街日报》报道，美国总统特朗普在周三凌晨2点发送的短信中警告，国会通过的全面芯片出口管制法案将损害美国经济并“极可能引发大规模贸易战甚至更糟后果”，危及对华农产品出口且重创芯片股股价。他主张仅应封锁英伟达Blackwell及未来顶级芯片（“其余全部卖给他们”），同时未明确是否否决法案，并力挺商务部长卢特尼克称“我们在英特尔交易上赚了一大笔”。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/trump-says-chip-export-bill-will-likely-cause-trade-war-wsj-5102066",
-      "tickers": [
-        "NVDA",
-        "INTC",
-        "AMD",
-        "SOXX"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Howard Lutnick",
-        "Wall Street Journal",
-        "US Congress"
-      ],
       "also_reported_by": []
     }
   ]
