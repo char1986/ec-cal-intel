@@ -1,24 +1,54 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T11:05:43Z",
-  "updated_at_bjt": "2026-12-25 19:05",
+  "updated_at_utc": "2026-12-25T11:50:36Z",
+  "updated_at_bjt": "2026-12-25 19:50",
   "window_hours": 48,
   "total_items": 94,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:26(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
     "dcd_rss": "ok:19",
     "nextgov_all": "ok:3",
-    "cnbc_tech": "ok:20",
     "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:19",
+    "eia_energy": "ok:0",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:26,new:0,fail:0",
-    "mix": "agent:61,official_rss:33"
+    "translation": "cached:25,new:0,fail:0",
+    "mix": "agent:62,official_rss:32"
   },
   "items": [
+    {
+      "id": "83eaf892d14d",
+      "published_at_utc": "2026-12-25T11:06:00Z",
+      "published_at_bjt": "2026-12-25 19:06",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国央行货币政策委员会季度例会：维护金融市场稳定，保持流动性充裕并警惕债市非理性交易",
+      "title_en": "China's central bank vows to maintain financial market stability",
+      "translated": true,
+      "summary_zh": "据路透社北京周五报道，中国人民银行货币政策委员会发布12月19日季度例会官方声明，承诺维护金融市场稳定并保持流动性充裕供应。委员会同时强调要监测和评估债券市场运行状况，密切关注大型机构投资者的“非理性交易行为”，延续2027年财政与货币协同稳增长基调并防范债市单边拥挤风险。",
+      "summary_en": "",
+      "url": "https://kelo.com/2026/12/25/chinas-central-bank-vows-to-maintain-financial-market-stability/",
+      "tickers": [
+        "FXI",
+        "KWEB",
+        "ASHR",
+        "USDCNY=X"
+      ],
+      "entities": [
+        "People's Bank of China",
+        "Monetary Policy Committee",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "4175a2bb3b5d",
       "published_at_utc": "2026-12-25T06:02:00Z",
@@ -2570,27 +2600,6 @@
         "OpenAI",
         "Anthropic"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "af26206b9d47",
-      "published_at_utc": "2026-12-23T11:06:44Z",
-      "published_at_bjt": "2026-12-23 19:06",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "据报道，特朗普警告 AI 芯片出口限制风险“大规模贸易战”",
-      "title_en": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
-      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
