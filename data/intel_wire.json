@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T08:45:25Z",
-  "updated_at_bjt": "2026-12-25 16:45",
+  "updated_at_utc": "2026-12-25T09:05:40Z",
+  "updated_at_bjt": "2026-12-25 17:05",
   "window_hours": 48,
-  "total_items": 99,
+  "total_items": 98,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:32(drop:0)",
+    "agent_wires": "ok:agent:30(drop:0)",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:19",
     "eia_energy": "ok:0",
-    "nextgov_all": "ok:3",
-    "dcd_rss": "ok:20",
-    "cnbc_tech": "ok:21",
+    "cnbc_tech": "ok:20",
     "cnbc_markets": "ok:2",
+    "nextgov_all": "ok:3",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:26,new:0,fail:0",
-    "mix": "agent:65,official_rss:34"
+    "translation": "cached:25,new:0,fail:0",
+    "mix": "agent:65,official_rss:33"
   },
   "items": [
     {
@@ -2724,29 +2724,6 @@
         "Japan",
         "China"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "da622f7c73c8",
-      "published_at_utc": "2026-12-23T08:46:15Z",
-      "published_at_bjt": "2026-12-23 16:46",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Nvidia 2026 年 700 亿美元的投资狂潮加深了 AI 公司对芯片制造商的依赖",
-      "title_en": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The chip giant has been given the nickname the \"central bank of AI.\"",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
