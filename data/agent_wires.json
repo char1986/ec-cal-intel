@@ -1,14 +1,69 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T01:35:06Z",
-  "updated_at_bjt": "2026-12-26 09:35",
+  "updated_at_utc": "2026-12-26T02:05:06Z",
+  "updated_at_bjt": "2026-12-26 10:05",
   "total_items": 9,
   "buckets": {
-    "wire_muse_2": "ok:0/0",
     "wire_muse_1": "ok:0/0",
-    "wire_gemini_2": "ok:9/9"
+    "wire_gemini_2": "ok:9/9",
+    "wire_muse_2": "ok:0/0"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-26T01:14:00Z",
+      "published_at_bjt": "2026-12-26 09:14",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美军舰现身古巴近海，外界对美国发起军事打击及能源封锁升级的担忧加剧",
+      "title_en": "US warship spotted off Cuba as fears of military strike mount",
+      "summary_zh": "据路透社报道，美国海军远征机动基地舰“赫歇尔·伍迪·威廉姆斯号”圣诞假期期间在古巴近海航行，邮轮乘客拍下并向路透社提供了现场画面。在特朗普政府近期加强对古巴石油封锁、切断委内瑞拉对古原油出口背景下，美舰抵近进一步推升外界对加勒比海地缘军事升级与地区能源供应链外溢风险的担忧。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "ITA"
+      ],
+      "entities": [
+        "USS Hershel Woody Williams",
+        "U.S. Navy",
+        "Cuba",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-26T00:50:00Z",
+      "published_at_bjt": "2026-12-26 08:50",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "48小时圣诞停火刚结束，基辅市长称乌克兰首都再遭导弹袭击",
+      "title_en": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+      "summary_zh": "据路透社援引《海峡时报》报道，在俄乌双方三阶段节日停火的首轮48小时圣诞停火于周五21:01（格林尼治时间）结束后约一小时，基辅市长克利奇科表示首都遭到导弹袭击并敦促居民留在避难所。俄塔社证实圣诞停火已经结束，停火窗口破裂预示节后俄乌战火及针对能源基础设施的远程打击恐再度升温。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "NG=F",
+        "ITA"
+      ],
+      "entities": [
+        "Vitali Klitschko",
+        "Kyiv",
+        "Russia",
+        "Ukraine",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-25T13:40:00Z",
       "published_at_bjt": "2026-12-25 21:40",
@@ -187,58 +242,6 @@
         "Japan",
         "United States",
         "Donald Trump",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-25T00:19:00Z",
-      "published_at_bjt": "2026-12-25 08:19",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "日本内阁正式批准创纪录151.7万亿日元预算案，偿债成本飙升引发可持续性担忧",
-      "title_en": "Japan's cabinet approves record budget, raising sustainability questions",
-      "summary_zh": "据路透社东京周五报道，日本首相高市早苗内阁正式批准2027财年规模达151.7万亿日元（约9,370亿美元）的创纪录预算案，较本财年初始预算激增近30万亿日元。尽管政府借助税收预期升至99.8万亿日元（本财年94.1万亿）将新发国债控制在39.5万亿日元，但按3.9%假定利率计算的偿债支出将创34.7万亿日元新高（本财年31.3万亿），凸显利率上行下的长期财政压力。",
-      "summary_en": "",
-      "url": "https://www.streetinsider.com/Reuters/Japans+cabinet+approves+record+budget%2C+raising+sustainability+questions/27514686.html",
-      "tickers": [
-        "USDJPY=X",
-        "^N225",
-        "EWJ"
-      ],
-      "entities": [
-        "Sanae Takaichi",
-        "Japan Cabinet",
-        "Ministry of Finance",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-25T00:00:00Z",
-      "published_at_bjt": "2026-12-25 08:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "东京12月核心CPI同比加速至3.1%创一年半新高，强化日本央行加息预期",
-      "title_en": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
-      "summary_zh": "日本周五公布数据显示，东京12月不含生鲜食品的核心CPI同比上涨3.1%（略低于3.2%预期，高于11月的2.9%），创2025年6月以来最快增速并连续四个月高于2%目标；剔除生鲜与燃料的核心核心CPI亦从2.5%升至2.6%。当前日本央行政策利率已处于1.5%的31年高位，路透调查经济学家普遍预计明年3月底前将再加息至1.75%，并于2028年前升至2%。",
-      "summary_en": "",
-      "url": "https://www.933thedrive.com/2026/12/24/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes/",
-      "tickers": [
-        "USDJPY=X",
-        "^N225",
-        "EWJ"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda",
-        "Tokyo CPI",
         "Reuters"
       ],
       "origin": "agent",
