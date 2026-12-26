@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T10:50:34Z",
-  "updated_at_bjt": "2026-12-26 18:50",
+  "updated_at_utc": "2026-12-26T12:35:40Z",
+  "updated_at_bjt": "2026-12-26 20:35",
   "window_hours": 48,
-  "total_items": 32,
+  "total_items": 28,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:5(drop:0)",
+    "agent_wires": "ok:agent:4(drop:0)",
     "fed_press": "ok:0",
     "nextgov_all": "ok:1",
+    "dcd_rss": "ok:1",
     "eia_energy": "ok:0",
-    "dcd_rss": "ok:3",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:7",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:7,new:0,fail:0",
-    "mix": "agent:25,official_rss:7"
+    "translation": "cached:5,new:0,fail:0",
+    "mix": "agent:23,official_rss:5"
   },
   "items": [
     {
@@ -872,109 +872,6 @@
         "Taiwan Semiconductor Manufacturing Co.",
         "Strait of Hormuz"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "5e5929159267",
-      "published_at_utc": "2026-12-24T12:07:00Z",
-      "published_at_bjt": "2026-12-24 20:07",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "印度税务情报局传唤三星西南亚CEO，调查高端OLED电视零部件关税逃税案",
-      "title_en": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
-      "translated": true,
-      "summary_zh": "据路透社周四援引三名知情人士报道，印度税务情报局（DRI）已传唤三星电子西南亚CEO J.B. Park及其他高管，就高端电视OLED显示零部件涉嫌规避进口关税接受调查（当局怀疑三星与LG按5%缴税而非适用的15%税率）。此次传唤进一步加剧三星在印合规压力，该公司目前仍在抗辩另一起涉及电信设备进口的446亿卢比（约4.8亿美元）税务追缴令。",
-      "summary_en": "",
-      "url": "https://www.fidelity.com/news/article/company-news/202612240707RTRSNEWSCOMBINED_L4N47Z0JO_1",
-      "tickers": [
-        "005930.KS",
-        "066570.KS"
-      ],
-      "entities": [
-        "Samsung",
-        "J.B. Park",
-        "Directorate of Revenue Intelligence",
-        "LG Electronics",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a2e118744b3b",
-      "published_at_utc": "2026-12-24T11:16:00Z",
-      "published_at_bjt": "2026-12-24 19:16",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "荷兰法院裁定Meta立即停售智能眼镜并禁其用于AI训练，违者日罚10万欧元",
-      "title_en": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "translated": true,
-      "summary_zh": "据路透社周四阿姆斯特丹报道，荷兰法院以设备易被隐蔽偷拍、构成不可接受隐私威胁为由，裁定Meta须立即在荷兰停止销售智能眼镜，并禁止其处理荷兰居民录音录像或用于训练AI模型。自2027年1月18日起若不遵从，Meta将面临每日10万欧元（约10.675万美元）、上限1,000万欧元的罚款，该裁决成为全球对带摄像头智能眼镜最严厉的司法限制之一。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
-      "tickers": [
-        "META",
-        "EL.PA"
-      ],
-      "entities": [
-        "Meta",
-        "Amsterdam District Court",
-        "Consumentenbond",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ba3505461752",
-      "published_at_utc": "2026-12-24T10:57:00Z",
-      "published_at_bjt": "2026-12-24 18:57",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "Megaport 正在洽谈通过 Latitude.sh 提供价值 1.4 亿美元的 AI 基础设施",
-      "title_en": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Company continues string of compute deals since Latitude acquisition",
-      "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "a7d02f516771",
-      "published_at_utc": "2026-12-24T10:51:00Z",
-      "published_at_bjt": "2026-12-24 18:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "report",
-      "tier": 40,
-      "title_zh": "Megaspeed 在新加坡面临刑事指控",
-      "title_en": "Megaspeed to face criminal charges in Singapore",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Firm has been linked to illegal supply of Nvidia GPUs to China",
-      "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
