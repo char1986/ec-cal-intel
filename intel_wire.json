@@ -1,24 +1,56 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T06:05:42Z",
-  "updated_at_bjt": "2026-12-26 14:05",
+  "updated_at_utc": "2026-12-26T07:35:36Z",
+  "updated_at_bjt": "2026-12-26 15:35",
   "window_hours": 48,
-  "total_items": 43,
+  "total_items": 41,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:6(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
-    "eia_energy": "ok:0",
-    "cnbc_tech": "ok:8",
-    "cnbc_markets": "ok:1",
     "nextgov_all": "ok:1",
-    "ecb_press": "ok:1",
+    "eia_energy": "ok:0",
+    "cnbc_tech": "ok:7",
+    "cnbc_markets": "ok:0",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:31,official_rss:12"
+    "translation": "cached:10,new:0,fail:0",
+    "mix": "agent:31,official_rss:10"
   },
   "items": [
+    {
+      "id": "3b029b05d75f",
+      "published_at_utc": "2026-12-26T04:19:00Z",
+      "published_at_bjt": "2026-12-26 12:19",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "韩国总统宣布启动核动力潜艇研制并向美寻求浓缩铀燃料",
+      "title_en": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+      "translated": true,
+      "summary_zh": "据路透社首尔周六报道，韩国总统李在明在社交媒体宣布，韩国已启动核动力潜艇预算保障与详细设计工作，正依据双边核能协定与华盛顿展开工作级磋商以获取美方浓缩铀燃料。该项目源自李在明与特朗普去年10月达成的综合经贸与安全协议，将强化东北亚防务军工与核燃料供应链关注度。",
+      "summary_en": "",
+      "url": "https://wsau.com/2026/12/25/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel/",
+      "tickers": [
+        "CCJ",
+        "LEU",
+        "UEC",
+        "ITA",
+        "329180.KS"
+      ],
+      "entities": [
+        "Lee Jae Myung",
+        "South Korea",
+        "United States",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "c20eb47f6ba9",
       "published_at_utc": "2026-12-26T01:14:00Z",
@@ -1183,75 +1215,6 @@
         "Japan Tobacco",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c35896c5e896",
-      "published_at_utc": "2026-12-24T07:06:51Z",
-      "published_at_bjt": "2026-12-24 15:06",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Imperial Brands称倾向推荐Altria与日本烟草300.6亿英镑联合收购，正式要约期限延至1月15日",
-      "title_en": "Imperial Brands to consider $38 billion takeover offer from Altria, Japan Tobacco",
-      "translated": true,
-      "summary_zh": "Reuters周四报道，Imperial Brands表示董事会一致倾向推荐Altria与日本烟草每股40英镑现金、估值约300.6亿英镑（383.7亿美元）的“最佳及最终”联合收购方案，此前四次报价（每股36.40至38.50英镑）均遭拒绝，股东在交易完成前还可保留最高170.06便士的股息。英国收购委员会已将宣布正式要约或放弃的期限由周四17:00 GMT延至2027年1月15日，Imperial Brands股价周四涨5%，但公司强调仍需就监管审批与执行风险等其他条款达成一致，且不保证最终发出正式要约。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/transactional/imperial-brands-consider-38-billion-takeover-offer-altria-japan-tobacco-2026-12-24/",
-      "tickers": [
-        "MO"
-      ],
-      "entities": [
-        "Imperial Brands",
-        "Altria",
-        "Japan Tobacco"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "327ba23b8e61",
-      "published_at_utc": "2026-12-24T07:00:00Z",
-      "published_at_bjt": "2026-12-24 15:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "ECB",
-      "tier": 100,
-      "title_zh": "伊莎贝尔·施纳贝尔：法兰克福汇报采访",
-      "title_en": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "fcfa1ce2b9ff",
-      "published_at_utc": "2026-12-24T06:41:17Z",
-      "published_at_bjt": "2026-12-24 14:41",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "从 KOSPI 繁荣到韩国流行音乐 AI：该技术如何在 2026 年重塑韩国",
-      "title_en": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
