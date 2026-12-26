@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T00:35:54Z",
-  "updated_at_bjt": "2026-12-26 08:35",
+  "updated_at_utc": "2026-12-26T01:35:40Z",
+  "updated_at_bjt": "2026-12-26 09:35",
   "window_hours": 48,
-  "total_items": 53,
+  "total_items": 52,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:11(drop:0)",
+    "agent_wires": "ok:agent:9(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
     "eia_energy": "ok:0",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:9",
-    "nextgov_all": "ok:1",
     "ecb_press": "ok:1",
+    "nextgov_all": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:40,official_rss:13"
+    "mix": "agent:39,official_rss:13"
   },
   "items": [
     {
@@ -1500,41 +1500,6 @@
         "Nikkei",
         "Taiwan shares",
         "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "1607ff83ba6f",
-      "published_at_utc": "2026-12-24T00:46:00Z",
-      "published_at_bjt": "2026-12-24 08:46",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "亚洲股市受科技股反弹与中美贸易休战延长提振：MSCI亚太涨0.4%，日经期货涨0.7%，恒指期货跌0.3%",
-      "title_en": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
-      "translated": true,
-      "summary_zh": "Bloomberg周四早盘报道，MSCI亚太指数涨0.4%，日本、韩国与澳大利亚股市走高，日本Topix指数涨0.4%、日经225期货涨0.7%、澳大利亚S&P/ASX 200指数涨0.6%，恒生指数期货则跌0.3%，此前标普500指数涨0.8%、纳斯达克100指数涨1.2%，贝森特在美股收盘前宣布中美贸易休战延长6个月。市场同时消化SK海力士将向AI与半导体投资基金投入13.4万亿韩元（约100亿美元）的消息，美国10年期国债收益率持稳于5.01%、日本10年期国债收益率升2个基点至2.725%，日元报161.72兑1美元，WTI原油跌0.1%至每桶81.18美元、现货黄金跌0.2%至每盎司3616.34美元，特朗普是否签署芯片出口管制法案及中国稀土反制仍是AI交易的主要悬念。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-on-tech-rebound,-trade-truce:-markets-wrap/92591270",
-      "tickers": [
-        "SKHY",
-        "TSM"
-      ],
-      "entities": [
-        "MSCI Asia Pacific",
-        "SK Hynix",
-        "Scott Bessent",
-        "Donald Trump",
-        "Federal Reserve",
-        "JS Link",
-        "China Rare Earth Resources and Technology",
-        "Taiwan Semiconductor Manufacturing Co.",
-        "Strait of Hormuz",
-        "Brent crude"
       ],
       "also_reported_by": []
     }
