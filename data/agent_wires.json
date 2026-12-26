@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T22:35:06Z",
-  "updated_at_bjt": "2026-12-26 06:35",
-  "total_items": 14,
+  "updated_at_utc": "2026-12-26T00:05:06Z",
+  "updated_at_bjt": "2026-12-26 08:05",
+  "total_items": 13,
   "buckets": {
-    "wire_muse_1": "ok:2/2",
-    "wire_muse_2": "ok:3/3",
-    "wire_gemini_2": "ok:9/9"
+    "wire_muse_2": "ok:2/2",
+    "wire_gemini_2": "ok:9/9",
+    "wire_muse_1": "ok:2/2"
   },
   "items": [
     {
@@ -331,27 +331,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-24T23:40:00Z",
-      "published_at_bjt": "2026-12-25 07:40",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "东京12月核心CPI同比升3.1%创2025年6月以来最快，连续四个月高于日本央行2%目标",
-      "title_en": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
-      "summary_zh": "Reuters周五报道，东京12月剔除生鲜食品的核心CPI同比升3.1%，高于11月的2.9%、略低于市场预期的3.2%，为2025年6月以来最快增速且连续四个月高于日本央行2%目标，剔除生鲜食品与燃料的核心核心CPI同比升2.6%、高于11月的2.5%。该数据是全国通胀的领先指标，将成为日本央行1月21日至22日政策会议审议因素之一，在能源成本高企、日元疲软推高进口成本且政策利率已升至31年高位1.5%之际，进一步巩固了日本央行近期再加息的理由，Reuters调查预计其3月底前升至1.75%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda",
-        "Tokyo core CPI"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
