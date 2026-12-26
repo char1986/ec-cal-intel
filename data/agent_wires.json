@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T04:20:06Z",
-  "updated_at_bjt": "2026-12-26 12:20",
-  "total_items": 7,
+  "updated_at_utc": "2026-12-26T06:05:06Z",
+  "updated_at_bjt": "2026-12-26 14:05",
+  "total_items": 6,
   "buckets": {
-    "wire_gemini_2": "ok:7/7",
+    "wire_gemini_2": "ok:6/6",
     "wire_muse_1": "ok:0/0",
     "wire_muse_2": "ok:0/0"
   },
@@ -164,32 +164,6 @@
       "entities": [
         "Korea Customs Service",
         "South Korea",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-25T04:32:00Z",
-      "published_at_bjt": "2026-12-25 12:32",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "中国财政部工作会议定调2027年“更加积极有效”财政政策，拟扩大支出提振消费与投资",
-      "title_en": "China plans to boost spending next year to prop up economy",
-      "summary_zh": "据路透社北京周五报道，中国财政部在为期两天的全国财政工作会议后发布声明称，2027年将实施“更加积极有效”的财政政策，扩大财政支出为经济增长提供“强有力支撑”。声明提出强化促消费与扩大民间投资举措、加强财政货币政策协同、适度下达地方政府新增债务限额并持续化解隐性债务，同时加大对地方转移支付并向就业、育儿补贴和基本养老金倾斜。",
-      "summary_en": "",
-      "url": "https://www.streetinsider.com/Reuters/China+plans+to+boost+spending+next+year+to+prop+up+economy/27514700.html",
-      "tickers": [
-        "FXI",
-        "KWEB",
-        "ASHR",
-        "USDCNY=X"
-      ],
-      "entities": [
-        "China Ministry of Finance",
-        "National Fiscal Work Conference",
         "Reuters"
       ],
       "origin": "agent",
