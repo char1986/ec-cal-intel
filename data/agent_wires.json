@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T06:05:06Z",
-  "updated_at_bjt": "2026-12-26 14:05",
+  "updated_at_utc": "2026-12-26T07:35:06Z",
+  "updated_at_bjt": "2026-12-26 15:35",
   "total_items": 6,
   "buckets": {
     "wire_gemini_2": "ok:6/6",
@@ -9,6 +9,34 @@
     "wire_muse_2": "ok:0/0"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-26T04:19:00Z",
+      "published_at_bjt": "2026-12-26 12:19",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "韩国总统宣布启动核动力潜艇研制并向美寻求浓缩铀燃料",
+      "title_en": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+      "summary_zh": "据路透社首尔周六报道，韩国总统李在明在社交媒体宣布，韩国已启动核动力潜艇预算保障与详细设计工作，正依据双边核能协定与华盛顿展开工作级磋商以获取美方浓缩铀燃料。该项目源自李在明与特朗普去年10月达成的综合经贸与安全协议，将强化东北亚防务军工与核燃料供应链关注度。",
+      "summary_en": "",
+      "url": "https://wsau.com/2026/12/25/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel/",
+      "tickers": [
+        "CCJ",
+        "LEU",
+        "UEC",
+        "ITA",
+        "329180.KS"
+      ],
+      "entities": [
+        "Lee Jae Myung",
+        "South Korea",
+        "United States",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-26T01:14:00Z",
       "published_at_bjt": "2026-12-26 09:14",
@@ -138,32 +166,6 @@
         "GLP Japan",
         "Ares Management",
         "Tokyo District Court",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-25T06:02:00Z",
-      "published_at_bjt": "2026-12-25 14:02",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "韩国关税厅称疑似遭AI黑客入侵报关系统，约86万人个人信息恐已泄露",
-      "title_en": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people",
-      "summary_zh": "据路透社首尔周五报道，韩国关税厅表示怀疑黑客利用人工智能技术攻破其线上报关申报系统，可能导致约86万人的个人信息泄露。该机构称已于周二检测到异常访问并立即采取紧急安全措施予以拦截，目前仍在调查具体泄露规模与攻击路径，事件再次凸显AI驱动网络攻击对主权基础设施的安全威胁。",
-      "summary_en": "",
-      "url": "https://whtc.com/2026/12/25/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860000-people/",
-      "tickers": [
-        "PANW",
-        "CRWD",
-        "NET",
-        "FTNT"
-      ],
-      "entities": [
-        "Korea Customs Service",
-        "South Korea",
         "Reuters"
       ],
       "origin": "agent",
