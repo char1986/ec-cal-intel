@@ -1,24 +1,56 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T15:08:59Z",
-  "updated_at_bjt": "2026-12-26 23:08",
+  "updated_at_utc": "2026-12-26T15:35:40Z",
+  "updated_at_bjt": "2026-12-26 23:35",
   "window_hours": 48,
-  "total_items": 23,
+  "total_items": 24,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:5(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:1",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:6",
     "nextgov_all": "ok:0",
+    "dcd_rss": "ok:0",
+    "cnbc_markets": "ok:0",
     "ecb_press": "ok:0",
+    "cnbc_tech": "ok:6",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:4,new:0,fail:0",
-    "mix": "agent:19,official_rss:4"
+    "mix": "agent:20,official_rss:4"
   },
   "items": [
+    {
+      "id": "cfb0933a710d",
+      "published_at_utc": "2026-12-26T14:05:00Z",
+      "published_at_bjt": "2026-12-26 22:05",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "真主党旅发出威胁后，伊拉克宣布全国安全与军事力量进入最高戒备状态",
+      "title_en": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats",
+      "translated": true,
+      "summary_zh": "据路透社援引伊拉克安全媒体中心周六通报，在伊朗支持的武装组织真主党旅警告远离美驻巴格达使馆并威胁总理扎伊迪关联商业伙伴后，伊拉克已下令全国安全与军事部队提升至最高战备戒备等级并强化情报搜集。伊拉克作为OPEC第二大产油国，国内安全局势骤然紧张加剧市场对中东原油出口通道及海湾安全风险溢价的担忧。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-threats",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "ITA"
+      ],
+      "entities": [
+        "Iraq Security Media Cell",
+        "Kataib Hezbollah",
+        "Ali al-Zaidi",
+        "OPEC",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "6f04f78a9537",
       "published_at_utc": "2026-12-26T12:15:00Z",
