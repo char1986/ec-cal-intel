@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T02:35:06Z",
-  "updated_at_bjt": "2026-12-26 10:35",
-  "total_items": 8,
+  "updated_at_utc": "2026-12-26T04:20:06Z",
+  "updated_at_bjt": "2026-12-26 12:20",
+  "total_items": 7,
   "buckets": {
-    "wire_gemini_2": "ok:8/8",
+    "wire_gemini_2": "ok:7/7",
     "wire_muse_1": "ok:0/0",
     "wire_muse_2": "ok:0/0"
   },
@@ -190,32 +190,6 @@
       "entities": [
         "China Ministry of Finance",
         "National Fiscal Work Conference",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-25T02:55:00Z",
-      "published_at_bjt": "2026-12-25 10:55",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "台湾谴责中国大陆在台岛以东海域执法演训，敦促过往船只不予理会交通管制",
-      "title_en": "Taiwan condemns China maritime drills, urges ships to disregard orders",
-      "summary_zh": "据路透社报道，在中国交通运输部于台岛以东海域启动“专项执法”及搜救演训后，台湾航港局周四敦促周边海域航行船只无视中方海上交通管制指令，并称中方无权依据《联合国海洋法公约》对台周边水域实施管辖。中方表示此举是为回应日菲拟在台岛以东开展海域划界谈判；该海域紧邻亚太关键航运与芯片供应链通道，此前G7外长曾警告相关行动威胁航行自由。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders",
-      "tickers": [
-        "TSM",
-        "EWT",
-        "ZIM"
-      ],
-      "entities": [
-        "Taiwan Maritime and Port Bureau",
-        "China Ministry of Transport",
-        "G7",
         "Reuters"
       ],
       "origin": "agent",
