@@ -1,14 +1,42 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T13:05:06Z",
-  "updated_at_bjt": "2026-12-26 21:05",
+  "updated_at_utc": "2026-12-26T15:35:06Z",
+  "updated_at_bjt": "2026-12-26 23:35",
   "total_items": 5,
   "buckets": {
-    "wire_gemini_2": "ok:5/5",
     "wire_muse_1": "ok:0/0",
+    "wire_gemini_2": "ok:5/5",
     "wire_muse_2": "ok:0/0"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-26T14:05:00Z",
+      "published_at_bjt": "2026-12-26 22:05",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "真主党旅发出威胁后，伊拉克宣布全国安全与军事力量进入最高戒备状态",
+      "title_en": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats",
+      "summary_zh": "据路透社援引伊拉克安全媒体中心周六通报，在伊朗支持的武装组织真主党旅警告远离美驻巴格达使馆并威胁总理扎伊迪关联商业伙伴后，伊拉克已下令全国安全与军事部队提升至最高战备戒备等级并强化情报搜集。伊拉克作为OPEC第二大产油国，国内安全局势骤然紧张加剧市场对中东原油出口通道及海湾安全风险溢价的担忧。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-threats",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "ITA"
+      ],
+      "entities": [
+        "Iraq Security Media Cell",
+        "Kataib Hezbollah",
+        "Ali al-Zaidi",
+        "OPEC",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-26T12:15:00Z",
       "published_at_bjt": "2026-12-26 20:15",
@@ -116,32 +144,6 @@
         "Kyiv",
         "Russia",
         "Ukraine",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-25T13:40:00Z",
-      "published_at_bjt": "2026-12-25 21:40",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "俄罗斯政府称炼厂投产新设备以缓解燃料短缺，12月海运燃料进口环比料增13%",
-      "title_en": "Russian government says new equipment at oil plants will boost fuel supply",
-      "summary_zh": "据路透社莫斯科周五报道，俄罗斯副总理诺瓦克主持国内燃料市场会议后，俄政府宣布部分炼油厂已投产新装置以提升原油加工量和成品油国内供应。不过受乌克兰无人机持续袭击影响，行业与LSEG数据显示俄12月海运车用燃料进口量预计环比增长13%至约44万吨，俄方亦预计全年原油产量将跌至17年来最低水平。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/russian-government-says-new-equipment-oil-plants-will-boost-fuel-supply",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE"
-      ],
-      "entities": [
-        "Alexander Novak",
-        "Russia Energy Ministry",
-        "LSEG",
         "Reuters"
       ],
       "origin": "agent",
