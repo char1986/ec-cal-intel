@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T02:35:39Z",
-  "updated_at_bjt": "2026-12-26 10:35",
+  "updated_at_utc": "2026-12-26T04:20:36Z",
+  "updated_at_bjt": "2026-12-26 12:20",
   "window_hours": 48,
-  "total_items": 50,
+  "total_items": 48,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:8(drop:0)",
-    "dcd_rss": "ok:7",
+    "agent_wires": "ok:agent:7(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
+    "dcd_rss": "ok:7",
     "nextgov_all": "ok:1",
-    "cnbc_tech": "ok:9",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:9",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:37,official_rss:13"
+    "mix": "agent:35,official_rss:13"
   },
   "items": [
     {
@@ -1387,62 +1387,6 @@
         "Toyota",
         "Financial Times",
         "Nikkei",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "4e4e91024506",
-      "published_at_utc": "2026-12-24T04:06:00Z",
-      "published_at_bjt": "2026-12-24 12:06",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本央行行长植田称全球AI需求推高国内通胀，AI影响将是决定加息节奏与时机的关键因素",
-      "title_en": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-      "translated": true,
-      "summary_zh": "日本央行行长植田和男周四在演讲中表示，全球强劲的AI需求正推高日本国内通胀，AI的后续影响将是决定加息节奏与时机的关键因素之一，央行当前指引是根据经济、物价与金融形势加息并调整货币支持程度。植田称AI需求扩张已提振日本出口与企业利润、令经济保持温和复苏，但也推高全球存储芯片与铜等大宗商品价格，叠加日元疲软已大幅推高日本生产者价格并传导至个人电脑、平板等耐用品价格，若资本开支与出口继续增长还可能推高更广泛的通胀。",
-      "summary_en": "",
-      "url": "https://www.channelnewsasia.com/business/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-6735471",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "5e167a74bcd3",
-      "published_at_utc": "2026-12-24T03:00:00Z",
-      "published_at_bjt": "2026-12-24 11:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国交通运输部在台湾以东海域开展第二次专项执法及搜救演练，回应日菲划界谈判",
-      "title_en": "China launches maritime enforcement east of Taiwan",
-      "translated": true,
-      "summary_zh": "据路透社援引央视周四报道，中国交通运输部于周三在台湾以东海域启动第二次专项执法行动及搜救演练。官方称此举也是对日本与菲律宾单方面宣布在台湾以东海域启动划界谈判的必要回应，东亚海上安全与航运地缘风险再度升温。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/23/china-launches-maritime-enforcement-east-of-taiwan/",
-      "tickers": [
-        "EWT",
-        "TSM",
-        "EWJ"
-      ],
-      "entities": [
-        "Ministry of Transport",
-        "CCTV",
-        "Taiwan",
-        "Japan",
-        "Philippines",
         "Reuters"
       ],
       "also_reported_by": []
