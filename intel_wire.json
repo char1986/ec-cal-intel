@@ -1,24 +1,87 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T01:37:20Z",
-  "updated_at_bjt": "2026-12-26 09:37",
+  "updated_at_utc": "2026-12-26T02:05:38Z",
+  "updated_at_bjt": "2026-12-26 10:05",
   "window_hours": 48,
-  "total_items": 52,
+  "total_items": 53,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:9(drop:0)",
-    "nextgov_all": "ok:1",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
     "dcd_rss": "ok:7",
+    "eia_energy": "ok:0",
     "cnbc_tech": "ok:9",
     "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:1",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:39,official_rss:13"
+    "mix": "agent:40,official_rss:13"
   },
   "items": [
+    {
+      "id": "c20eb47f6ba9",
+      "published_at_utc": "2026-12-26T01:14:00Z",
+      "published_at_bjt": "2026-12-26 09:14",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美军舰现身古巴近海，外界对美国发起军事打击及能源封锁升级的担忧加剧",
+      "title_en": "US warship spotted off Cuba as fears of military strike mount",
+      "translated": true,
+      "summary_zh": "据路透社报道，美国海军远征机动基地舰“赫歇尔·伍迪·威廉姆斯号”圣诞假期期间在古巴近海航行，邮轮乘客拍下并向路透社提供了现场画面。在特朗普政府近期加强对古巴石油封锁、切断委内瑞拉对古原油出口背景下，美舰抵近进一步推升外界对加勒比海地缘军事升级与地区能源供应链外溢风险的担忧。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "ITA"
+      ],
+      "entities": [
+        "USS Hershel Woody Williams",
+        "U.S. Navy",
+        "Cuba",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c1cbc54cf29c",
+      "published_at_utc": "2026-12-26T00:50:00Z",
+      "published_at_bjt": "2026-12-26 08:50",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "48小时圣诞停火刚结束，基辅市长称乌克兰首都再遭导弹袭击",
+      "title_en": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+      "translated": true,
+      "summary_zh": "据路透社援引《海峡时报》报道，在俄乌双方三阶段节日停火的首轮48小时圣诞停火于周五21:01（格林尼治时间）结束后约一小时，基辅市长克利奇科表示首都遭到导弹袭击并敦促居民留在避难所。俄塔社证实圣诞停火已经结束，停火窗口破裂预示节后俄乌战火及针对能源基础设施的远程打击恐再度升温。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "NG=F",
+        "ITA"
+      ],
+      "entities": [
+        "Vitali Klitschko",
+        "Kyiv",
+        "Russia",
+        "Ukraine",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "a19af2bd9ba1",
       "published_at_utc": "2026-12-25T13:40:00Z",
@@ -334,7 +397,7 @@
       "also_reported_by": []
     },
     {
-      "id": "8143a0c7500a",
+      "id": "95a604d5e3c0",
       "published_at_utc": "2026-12-25T00:00:00Z",
       "published_at_bjt": "2026-12-25 08:00",
       "track": "macro_cb",
@@ -1462,44 +1525,6 @@
         "Gadi Eisenkot",
         "Basra",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "1668297506c7",
-      "published_at_utc": "2026-12-24T02:00:00Z",
-      "published_at_bjt": "2026-12-24 10:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中美贸易休战延长6个月至7月10日提振亚太股市，台股涨1.5%、稀土股莱纳斯回吐3.4%",
-      "title_en": "US, China trade truce lends Christmas lift to stocks",
-      "translated": true,
-      "summary_zh": "据路透社周四报道，特朗普政府宣布中美已同意将设定关税上限的釜山贸易休战协议延长6个月至2027年7月10日，提振节前亚太股市普遍走高：台湾加权指数涨1.5%，韩国KOSPI与日本日经指数均涨约0.5%。此前因预期中国收紧稀土出口而大涨的澳大利亚稀土巨头莱纳斯（Lynas Rare Earths）周四回吐3.4%，但分析指出美国芯片出口管制法案仍可能令关键矿产争端复燃。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
-      "tickers": [
-        "LYC.AX",
-        "MP",
-        "EWT",
-        "EWY",
-        "EWJ",
-        "FXI",
-        "NVDA"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Lynas Rare Earths",
-        "Reuters",
-        "Scott Bessent",
-        "KOSPI",
-        "Nikkei",
-        "Taiwan shares",
-        "Federal Reserve"
       ],
       "also_reported_by": []
     }
