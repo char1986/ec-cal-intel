@@ -1,14 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T12:35:06Z",
-  "updated_at_bjt": "2026-12-26 20:35",
-  "total_items": 4,
+  "updated_at_utc": "2026-12-26T13:05:06Z",
+  "updated_at_bjt": "2026-12-26 21:05",
+  "total_items": 5,
   "buckets": {
+    "wire_gemini_2": "ok:5/5",
     "wire_muse_1": "ok:0/0",
-    "wire_gemini_2": "ok:4/4",
     "wire_muse_2": "ok:0/0"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-26T12:15:00Z",
+      "published_at_bjt": "2026-12-26 20:15",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "伊拉克真主党旅警告远离美驻巴格达使馆，并向伊总理关联银行与企业发出3天最后通牒",
+      "title_en": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
+      "summary_zh": "据路透社报道，伊朗支持的伊拉克武装组织真主党旅周六警告美国驻巴格达使馆附近居民撤离，并要求与美方支持的伊拉克总理扎伊迪关联银行的储户在3天内取款、相关企业员工辞职。此前一天该组织宣称袭击了美军驻科威特基地，中东什叶派武装与美伊对抗升温，加剧市场对海湾原油外运与地缘冲突外溢的担忧。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "ITA"
+      ],
+      "entities": [
+        "Kataib Hezbollah",
+        "Ali al-Zaidi",
+        "Iraq",
+        "Iran",
+        "U.S. Embassy Baghdad",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-26T04:19:00Z",
       "published_at_bjt": "2026-12-26 12:19",
