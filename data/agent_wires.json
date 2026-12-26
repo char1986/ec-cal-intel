@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T00:35:07Z",
-  "updated_at_bjt": "2026-12-26 08:35",
-  "total_items": 11,
+  "updated_at_utc": "2026-12-26T01:35:06Z",
+  "updated_at_bjt": "2026-12-26 09:35",
+  "total_items": 9,
   "buckets": {
+    "wire_muse_2": "ok:0/0",
     "wire_muse_1": "ok:0/0",
-    "wire_muse_2": "ok:2/2",
     "wire_gemini_2": "ok:9/9"
   },
   "items": [
@@ -191,51 +191,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-25T00:51:45Z",
-      "published_at_bjt": "2026-12-25 08:51",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "日本内阁批准创纪录151.7万亿日元预算，新发国债控制在39.5万亿日元",
-      "title_en": "Japan's cabinet approves record budget, raising sustainability questions",
-      "summary_zh": "Reuters周五报道，日本首相高市早苗内阁批准下一财年创纪录的151.7万亿日元（约9370亿美元）预算，较本财年初始计划高出近30万亿日元，重点投向公共投资、国防支出与临时税收减免；得益于税收预计增至99.8万亿日元，新发国债发行被控制在39.5万亿日元、兑现约40万亿日元的借款承诺。该预算的平衡高度依赖通胀带来的税收增长，而按3.9%假设利率测算的债务偿付成本预计升至创纪录的34.7万亿日元（本财年31.3万亿日元），财政可持续性与日本国债收益率上行压力仍是市场焦点。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
-      "tickers": [],
-      "entities": [
-        "Sanae Takaichi",
-        "Japan cabinet",
-        "Japanese government bonds",
-        "Ministry of Finance"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-25T00:34:00Z",
-      "published_at_bjt": "2026-12-25 08:34",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "日本计划五年投入3700亿日元开发南鸟岛稀土海泥，目标2031财年商业化生产",
-      "title_en": "Japan plans $2.3 billion rare earth push at remote Pacific island",
-      "summary_zh": "Reuters周五报道，日本计划未来五年投入3700亿日元（约23亿美元），开发东京东南约1900公里南鸟岛周边富含稀土的海泥，目标自2031财年起实现商业化生产，以降低对中国关键矿产供应的依赖；其中内阁周五已批准2027财年205.2亿日元，用于研发与示范并建立商业生产体系。该计划包括深海提取、海上脱水与陆上储存精炼设施，政府拟在2030财年前完成系统示范、2031财年以专用船舶设备全面运营，生产成本下降仍是商业化的关键障碍。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/",
-      "tickers": [],
-      "entities": [
-        "Minamitori Island",
-        "Sanae Takaichi",
-        "rare earths",
-        "China",
-        "Chikyu"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-25T00:19:00Z",
