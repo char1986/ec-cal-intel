@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T00:05:47Z",
-  "updated_at_bjt": "2026-12-26 08:05",
+  "updated_at_utc": "2026-12-26T00:35:54Z",
+  "updated_at_bjt": "2026-12-26 08:35",
   "window_hours": 48,
-  "total_items": 55,
+  "total_items": 53,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:13(drop:0)",
+    "agent_wires": "ok:agent:11(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
     "eia_energy": "ok:0",
@@ -16,7 +16,7 @@
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:42,official_rss:13"
+    "mix": "agent:40,official_rss:13"
   },
   "items": [
     {
@@ -1535,65 +1535,6 @@
         "Taiwan Semiconductor Manufacturing Co.",
         "Strait of Hormuz",
         "Brent crude"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "16e1135c1d14",
-      "published_at_utc": "2026-12-24T00:23:00Z",
-      "published_at_bjt": "2026-12-24 08:23",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本11月服务业PPI同比仍高企于3.7%，强化日本央行2027年继续加息至1.75%预期",
-      "title_en": "Japan's key services inflation stays elevated in November",
-      "translated": true,
-      "summary_zh": "日本央行周四公布，受海运、租赁及酒店成本上涨推动，日本11月服务业生产者物价指数（SPPI）同比上涨3.7%（10月涨幅4.2%为36年最快），显示企业持续向服务端传导成本压力。日本央行今年已三次加息并将政策利率推至31年高点1.5%，路透调查预期其将于明年3月底前加息至1.75%、2028年前再升至2.0%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
-      "tickers": [
-        "USDJPY=X",
-        "EWJ",
-        "JGB"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Kazuo Ueda",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "e3424d71f37b",
-      "published_at_utc": "2026-12-24T00:15:00Z",
-      "published_at_bjt": "2026-12-24 08:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "SK海力士宣布2027年设立基金斥资100亿美元投资AI与半导体，按季现金出资",
-      "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-      "translated": true,
-      "summary_zh": "据路透社周四首尔报道，韩国存储芯片巨头SK海力士在监管公告中宣布，董事会已于周三批准2027年通过设立由外部资产管理人操盘的基金投资100亿美元于AI与半导体领域，资金将按季度以现金分期注入。公司表示此举旨在提升企业价值，且现有股东回报政策保持不变，凸显全球HBM龙头在AI算力周期中的长期资本布局。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
-      "tickers": [
-        "000660.KS",
-        "NVDA",
-        "MU",
-        "SKHY"
-      ],
-      "entities": [
-        "SK Hynix",
-        "Reuters",
-        "SK hynix"
       ],
       "also_reported_by": []
     }
