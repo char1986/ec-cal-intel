@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-26T19:36:45Z",
-  "updated_at_bjt": "2026-12-27 03:36",
+  "updated_at_utc": "2026-12-26T23:28:00Z",
+  "updated_at_bjt": "2026-12-27 07:28",
   "window_hours": 48,
-  "total_items": 18,
+  "total_items": 17,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:5(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:0",
-    "cnbc_tech": "ok:3",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:0",
     "nextgov_all": "ok:0",
+    "cnbc_tech": "ok:3",
+    "cnbc_markets": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:2,new:0,fail:0",
-    "mix": "agent:16,official_rss:2"
+    "mix": "agent:15,official_rss:2"
   },
   "items": [
     {
@@ -521,36 +521,6 @@
         "Tokyo CPI",
         "Reuters",
         "Tokyo core CPI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "328774d47589",
-      "published_at_utc": "2026-12-24T20:00:58Z",
-      "published_at_bjt": "2026-12-25 04:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "油价圣诞前夕结算基本持平：布伦特涨0.17%至90.80美元，WTI跌0.44%至80.93美元",
-      "title_en": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-      "translated": true,
-      "summary_zh": "Reuters周四报道，油价在圣诞前夕结算基本持平，布伦特原油期货涨15美分、涨0.17%至每桶90.80美元，WTI原油期货跌36美分、跌0.44%至每桶80.93美元，两大基准周三均跌逾3%，本周布伦特涨0.9%、WTI跌0.4%，年内料分别涨48%与40%，两大合约周五圣诞节休市。特朗普排除对伊朗立即军事行动令地缘风险溢价继续回吐，但胡塞武装宣称袭击沙特能源设施、阿曼附近两艘油轮遇袭（一宗造成多名人员伤亡），叠加美国原油库存意外增加82.8万桶至4.233亿桶，潜在供应风险与库存压力仍同时存在。",
-      "summary_en": "",
-      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236",
-      "tickers": [],
-      "entities": [
-        "Brent crude",
-        "West Texas Intermediate",
-        "Donald Trump",
-        "Iran",
-        "Houthis",
-        "Saudi Aramco",
-        "UK Maritime Trade Operations",
-        "Energy Information Administration"
       ],
       "also_reported_by": []
     }
