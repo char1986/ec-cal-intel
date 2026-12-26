@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-25T22:35:41Z",
-  "updated_at_bjt": "2026-12-26 06:35",
+  "updated_at_utc": "2026-12-26T00:05:47Z",
+  "updated_at_bjt": "2026-12-26 08:05",
   "window_hours": 48,
-  "total_items": 57,
+  "total_items": 55,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:14(drop:0)",
+    "agent_wires": "ok:agent:13(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:1",
-    "eia_energy": "ok:0",
     "dcd_rss": "ok:7",
-    "cnbc_tech": "ok:10",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:9",
+    "nextgov_all": "ok:1",
     "ecb_press": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:13,new:0,fail:0",
-    "mix": "agent:43,official_rss:14"
+    "translation": "cached:12,new:0,fail:0",
+    "mix": "agent:42,official_rss:13"
   },
   "items": [
     {
@@ -1594,55 +1594,6 @@
         "SK Hynix",
         "Reuters",
         "SK hynix"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "553918cb6b62",
-      "published_at_utc": "2026-12-23T23:58:09Z",
-      "published_at_bjt": "2026-12-24 07:58",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "印度内部通讯：世界上最大的数字市场之一采取行动遏制儿童使用社交媒体 AI",
-      "title_en": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "0c904ad2f884",
-      "published_at_utc": "2026-12-23T22:43:41Z",
-      "published_at_bjt": "2026-12-24 06:43",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 5,
-      "source": "Nikkei Asia",
-      "tier": 60,
-      "title_zh": "中美贸易休战延长6个月至2027年7月10日，贝森特称避免经济不必要扰动",
-      "title_en": "US-China trade truce extended 6 months to July 10, Bessent says",
-      "translated": true,
-      "summary_zh": "美国财政部长贝森特周三与贸易代表格里尔发表联合声明称，美国与中国已同意将2025年10月达成的釜山贸易协议延长6个月至2027年7月10日，以避免对经济造成不必要的扰动，同时美国将加大力度恢复关键产业；该协议原定1月10日到期，延长后双方将继续维持低关税并放松出口限制，包括中国稀土产品供应。消息在美股收盘前约10分钟公布并助推尾盘涨势，但与此同时特朗普尚未决定是否签署国会通过的收紧对华先进AI芯片与芯片设备出口管制法案，中国也在考虑扩大稀土出口限制反制，休战延长并未消除芯片与关键矿产领域的对抗风险。",
-      "summary_en": "",
-      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
-      "tickers": [],
-      "entities": [
-        "Scott Bessent",
-        "Jamieson Greer",
-        "Donald Trump",
-        "Xi Jinping",
-        "China",
-        "Busan Agreement"
       ],
       "also_reported_by": []
     }
