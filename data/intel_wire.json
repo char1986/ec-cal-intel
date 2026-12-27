@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T08:05:39Z",
-  "updated_at_bjt": "2026-12-27 16:05",
+  "updated_at_utc": "2026-12-27T09:05:42Z",
+  "updated_at_bjt": "2026-12-27 17:05",
   "window_hours": 48,
-  "total_items": 15,
+  "total_items": 17,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:9(drop:0)",
+    "agent_wires": "ok:agent:10(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:0",
     "eia_energy": "ok:0",
@@ -16,9 +16,42 @@
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:14,official_rss:1"
+    "mix": "agent:16,official_rss:1"
   },
   "items": [
+    {
+      "id": "1e014220d3bb",
+      "published_at_utc": "2026-12-27T08:16:00Z",
+      "published_at_bjt": "2026-12-27 16:16",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "俄国防部称夜间打击敖德萨东北26公里货船及乌多地电力设施",
+      "title_en": "Russia says it struck cargo vessel near Ukraine's Odesa",
+      "translated": true,
+      "summary_zh": "据路透社报道，俄罗斯国防部周日表示其部队夜间打击了位于黑海敖德萨市东北26公里处的一艘货船（俄方称运载军用物资），并击中扎波罗热一家电力变压器厂及乌克兰西部捷尔诺波尔与罗夫诺两处变电站。路透社称尚无法独立核实俄方说法，但黑海航运与乌克兰电网持续遇袭进一步抬升东欧供应链、粮运保险与欧洲能源波动风险。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/27/russia-says-it-struck-cargo-vessel-near-ukraine-s-odesa",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "WEAT",
+        "UNG"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Odesa",
+        "Black Sea",
+        "Zaporizhzhia",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "3164a5101674",
       "published_at_utc": "2026-12-27T05:33:00Z",
@@ -80,6 +113,36 @@
         "Gadi Eisenkot",
         "Abu Issa",
         "Lebanon",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "281dd18885f4",
+      "published_at_utc": "2026-12-27T01:39:00Z",
+      "published_at_bjt": "2026-12-27 09:39",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国11月规上工业利润增速骤降至4.9%创三个月新低，AI电子飙升103%但汽车家具承压",
+      "title_en": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+      "translated": true,
+      "summary_zh": "据路透社援引国家统计局周日详报，中国11月规模以上工业企业利润同比增长4.9%，较10月的20.1%大幅放缓至8月以来新低；1至11月累计利润7.45万亿元人民币（约1.12万亿美元），同比增长14.8%。结构分化显著：受益AI算力爆发，计算机通信及其他电子设备制造业利润飙升103.1%，而传统行业承压明显，家具制造业暴跌41.7%、汽车制造业下降28.5%。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/",
+      "tickers": [
+        "FXI",
+        "MCHI",
+        "KWEB",
+        "CNY=X"
+      ],
+      "entities": [
+        "National Bureau of Statistics of China",
+        "China",
         "Reuters"
       ],
       "also_reported_by": []
