@@ -1,24 +1,58 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T00:35:36Z",
-  "updated_at_bjt": "2026-12-27 08:35",
+  "updated_at_utc": "2026-12-27T01:05:44Z",
+  "updated_at_bjt": "2026-12-27 09:05",
   "window_hours": 48,
   "total_items": 16,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:6(drop:0)",
+    "agent_wires": "ok:agent:7(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
-    "nextgov_all": "ok:0",
     "dcd_rss": "ok:0",
-    "cnbc_tech": "ok:2",
+    "eia_energy": "ok:0",
+    "cnbc_tech": "ok:1",
     "cnbc_markets": "ok:0",
+    "nextgov_all": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:2,new:0,fail:0",
-    "mix": "agent:14,official_rss:2"
+    "translation": "cached:1,new:0,fail:0",
+    "mix": "agent:15,official_rss:1"
   },
   "items": [
+    {
+      "id": "61d7f698cb2b",
+      "published_at_utc": "2026-12-27T00:12:00Z",
+      "published_at_bjt": "2026-12-27 08:12",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "SK海力士启动下一代8层HBM4E量产，提前送样备战英伟达Vera Rubin Ultra",
+      "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "translated": true,
+      "summary_zh": "据路透社首尔周日报道，SK海力士宣布已启动下一代8层HBM4E高带宽内存芯片生产，采用第六代10纳米级（1c）DRAM工艺并实现32Gb单颗粒容量，以应对三星电子在AI数据中心存储芯片领域的加速追赶。Omdia分析师指出，此举主要面向多家全球客户提供商业认证样品，真正大规模放量将取决于最快明年下半年启动的英伟达Vera Rubin Ultra平台节奏，预计三星明年HBM出货量将逼近SK海力士。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2026/12/26/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "000660.KS",
+        "005930.KS",
+        "SKHY"
+      ],
+      "entities": [
+        "SK Hynix",
+        "Samsung Electronics",
+        "Nvidia",
+        "Omdia",
+        "Reuters",
+        "Samsung"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "0efb4df5467d",
       "published_at_utc": "2026-12-26T23:31:00Z",
@@ -44,6 +78,37 @@
         "SK hynix",
         "Samsung Electronics",
         "Nvidia"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "a5bd763b92b6",
+      "published_at_utc": "2026-12-26T23:05:00Z",
+      "published_at_bjt": "2026-12-27 07:05",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Coinbase证实黑客利用平台漏洞窃取部分公司资金，称客户资产未受影响",
+      "title_en": "Coinbase says hackers exploited bug to steal corporate cash",
+      "translated": true,
+      "summary_zh": "据路透社报道，加密货币交易所Coinbase首席安全官证实，黑客利用其平台漏洞窃取了“少量”公司自有现金，但强调漏洞已修复且客户资金未受影响；该回应源自社交媒体传闻称约8000万美元被提走，但公司未披露具体损失金额。此次事件发生在竞争对手币安遭遇63亿美元盗窃案两个月后，叠加市场对AI破解代码风险的担忧，加剧了加密资产板块安全焦虑。",
+      "summary_en": "",
+      "url": "https://whbl.com/2026/12/26/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/",
+      "tickers": [
+        "COIN",
+        "BTC-USD",
+        "ETH-USD",
+        "HOOD"
+      ],
+      "entities": [
+        "Coinbase",
+        "Jeff Lunglhofer",
+        "Binance",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -435,60 +500,6 @@
         "Japan",
         "United States",
         "Donald Trump",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "989c38500fea",
-      "published_at_utc": "2026-12-25T01:00:01Z",
-      "published_at_bjt": "2026-12-25 09:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "科技首席执行官的面试技巧：准备好解释你是如何发现 AI 错误的",
-      "title_en": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "63c7e0039054",
-      "published_at_utc": "2026-12-25T00:51:45Z",
-      "published_at_bjt": "2026-12-25 08:51",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本内阁批准创纪录151.7万亿日元预算，新发国债控制在39.5万亿日元",
-      "title_en": "Japan's cabinet approves record budget, raising sustainability questions",
-      "translated": true,
-      "summary_zh": "Reuters周五报道，日本首相高市早苗内阁批准下一财年创纪录的151.7万亿日元（约9370亿美元）预算，较本财年初始计划高出近30万亿日元，重点投向公共投资、国防支出与临时税收减免；得益于税收预计增至99.8万亿日元，新发国债发行被控制在39.5万亿日元、兑现约40万亿日元的借款承诺。该预算的平衡高度依赖通胀带来的税收增长，而按3.9%假设利率测算的债务偿付成本预计升至创纪录的34.7万亿日元（本财年31.3万亿日元），财政可持续性与日本国债收益率上行压力仍是市场焦点。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
-      "tickers": [
-        "USDJPY=X",
-        "^N225",
-        "EWJ"
-      ],
-      "entities": [
-        "Sanae Takaichi",
-        "Japan cabinet",
-        "Japanese government bonds",
-        "Ministry of Finance",
-        "Japan",
-        "Japan Cabinet",
         "Reuters"
       ],
       "also_reported_by": []
