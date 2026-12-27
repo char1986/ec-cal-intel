@@ -1,24 +1,58 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T09:56:48Z",
-  "updated_at_bjt": "2026-12-27 17:56",
+  "updated_at_utc": "2026-12-27T11:05:40Z",
+  "updated_at_bjt": "2026-12-27 19:05",
   "window_hours": 48,
   "total_items": 17,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:10(drop:0)",
+    "agent_wires": "ok:agent:12(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:0",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:1",
+    "dcd_rss": "ok:0",
     "nextgov_all": "ok:0",
+    "cnbc_tech": "ok:1",
+    "cnbc_markets": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
     "mix": "agent:16,official_rss:1"
   },
   "items": [
+    {
+      "id": "aa94cd856869",
+      "published_at_utc": "2026-12-27T10:15:00Z",
+      "published_at_bjt": "2026-12-27 18:15",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国商务部宣布完成两项对美贸易壁垒调查，暂未公布结论保留反制空间",
+      "title_en": "China completes US trade barrier probes, holds back findings",
+      "translated": true,
+      "summary_zh": "据路透社报道，中国商务部周日宣布已完成针对美方扰乱全球产业链供应链及阻碍绿色产品贸易的两项贸易壁垒调查并依法作出最终结论，但暂未披露具体结果，称将适时公布。该两项调查始于3月27日以对等回应美方发起的301调查，虽中美刚将贸易休战协议延长6个月至2027年7月10日，但在中方权衡反制美国新AI芯片管制立法之际，为跨国科技、半导体与绿色能源供应链保留了关键博弈筹码。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "FXI",
+        "MCHI",
+        "SMH"
+      ],
+      "entities": [
+        "Ministry of Commerce of China",
+        "United States",
+        "China",
+        "Section 301",
+        "Reuters",
+        "China Ministry of Commerce"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "1e014220d3bb",
       "published_at_utc": "2026-12-27T08:16:00Z",
@@ -509,37 +543,6 @@
       "entities": [
         "People's Bank of China",
         "Monetary Policy Committee",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "59127582e15f",
-      "published_at_utc": "2026-12-25T10:11:00Z",
-      "published_at_bjt": "2026-12-25 18:11",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本居民起诉Ares旗下GLP叫停东京大型数据中心项目，成日本首例直诉开发商案件",
-      "title_en": "Japan residents sue GLP to halt data centre project, first suit against developer",
-      "translated": true,
-      "summary_zh": "据路透社东京周五报道，东京郊区昭岛市居民向东京地方法院起诉美国Ares Management旗下GLP日本公司，要求叫停其在58.8公顷地块上建设8座数据中心与3座物流设施，律师称这是日本首例直接起诉数据中心开发商的案件。原告引用GLP预测称该数据中心年耗电将达约363亿千瓦时（约全市总量6倍）、年碳排约178万吨（约4倍），凸显日本AI算力基建扩张面临的社区与电力阻力。",
-      "summary_en": "",
-      "url": "https://wsau.com/2026/12/25/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer/",
-      "tickers": [
-        "ARES",
-        "EQIX",
-        "DLR",
-        "9432.T"
-      ],
-      "entities": [
-        "GLP Japan",
-        "Ares Management",
-        "Tokyo District Court",
         "Reuters"
       ],
       "also_reported_by": []
