@@ -1,24 +1,51 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T20:20:47Z",
-  "updated_at_bjt": "2026-12-28 04:20",
+  "updated_at_utc": "2026-12-27T21:05:42Z",
+  "updated_at_bjt": "2026-12-28 05:05",
   "window_hours": 48,
-  "total_items": 18,
+  "total_items": 19,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:14(drop:0)",
+    "agent_wires": "ok:agent:15(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:0",
-    "nextgov_all": "ok:0",
     "eia_energy": "ok:0",
     "cnbc_markets": "ok:0",
+    "nextgov_all": "ok:0",
     "cnbc_tech": "ok:1",
     "ecb_press": "ok:0",
+    "dcd_rss": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:17,official_rss:1"
+    "mix": "agent:18,official_rss:1"
   },
   "items": [
+    {
+      "id": "03990102c230",
+      "published_at_utc": "2026-12-27T20:02:00Z",
+      "published_at_bjt": "2026-12-28 04:02",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊朗高官称美国已邀伊朗直接谈判，德黑兰尚未回应",
+      "title_en": "US asked Iran for direct talks, says senior Iranian official",
+      "translated": true,
+      "summary_zh": "一名伊朗高级官员周日告诉路透社，美国副总统万斯本月早些时候（约三周前）提出与伊朗直接谈判以打破外交僵局并避免战事重启，邀请中附有WhatsApp号码，财长贝森特亦在信上联署，美方称已备好可直接向伊朗谈判代表提出的方案、无需中间人；但德黑兰至今尚未回应。双方仍在伊朗核计划与安全保证问题上分歧严重，霍尔木兹海峡这一全球石油运输要道仍笼罩在战事重启威胁之下，特朗普称将在新年决定战争下一步、但上周表示暂无进一步军事行动的即时计划。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/",
+      "tickers": [],
+      "entities": [
+        "JD Vance",
+        "Scott Bessent",
+        "Iran",
+        "Strait of Hormuz",
+        "Donald Trump"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "ae24fb769999",
       "published_at_utc": "2026-12-27T15:05:00Z",
