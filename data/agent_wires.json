@@ -1,14 +1,42 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T12:05:11Z",
-  "updated_at_bjt": "2026-12-27 20:05",
+  "updated_at_utc": "2026-12-27T13:05:07Z",
+  "updated_at_bjt": "2026-12-27 21:05",
   "total_items": 13,
   "buckets": {
-    "wire_muse_2": "ok:2/2",
     "wire_gemini_2": "ok:9/9",
-    "wire_muse_1": "ok:2/2"
+    "wire_muse_1": "ok:2/2",
+    "wire_muse_2": "ok:2/2"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-27T11:49:00Z",
+      "published_at_bjt": "2026-12-27 19:49",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "伊朗新财年草案将国防预算占比提至12.9%，美国封锁令海运原油停摆且通胀达91%",
+      "title_en": "Iran prioritises military spending as war squeezes finances",
+      "summary_zh": "据路透社迪拜报道，伊朗总统佩泽希齐扬周日向议会提交新财年预算草案，公共预算总额约380亿美元，并将国防拨款占比提至12.9%（较五年规划5%下限翻倍以上），另计划向央行举债31亿美元。尽管美军海上封锁已令伊朗海运原油出口自9月中旬停摆（Vortexa数据），草案仍按日出口60万桶原油测算收入，且11月CPI同比飙升91%（食品烟酒涨114.1%），凸显战时中东原油供应缺口与长期财政风险。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GC=F",
+        "XLE"
+      ],
+      "entities": [
+        "Iran",
+        "Masoud Pezeshkian",
+        "Vortexa",
+        "United States",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-27T10:34:42Z",
       "published_at_bjt": "2026-12-27 18:34",
@@ -317,35 +345,6 @@
         "Kataib Hezbollah",
         "Ali al-Zaidi",
         "OPEC",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-26T12:15:00Z",
-      "published_at_bjt": "2026-12-26 20:15",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "伊拉克真主党旅警告远离美驻巴格达使馆，并向伊总理关联银行与企业发出3天最后通牒",
-      "title_en": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
-      "summary_zh": "据路透社报道，伊朗支持的伊拉克武装组织真主党旅周六警告美国驻巴格达使馆附近居民撤离，并要求与美方支持的伊拉克总理扎伊迪关联银行的储户在3天内取款、相关企业员工辞职。此前一天该组织宣称袭击了美军驻科威特基地，中东什叶派武装与美伊对抗升温，加剧市场对海湾原油外运与地缘冲突外溢的担忧。",
-      "summary_en": "",
-      "url": "https://www.al-monitor.com/originals/2026/12/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "ITA"
-      ],
-      "entities": [
-        "Kataib Hezbollah",
-        "Ali al-Zaidi",
-        "Iraq",
-        "Iran",
-        "U.S. Embassy Baghdad",
         "Reuters"
       ],
       "origin": "agent",
