@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T06:20:41Z",
-  "updated_at_bjt": "2026-12-27 14:20",
+  "updated_at_utc": "2026-12-27T08:05:39Z",
+  "updated_at_bjt": "2026-12-27 16:05",
   "window_hours": 48,
-  "total_items": 14,
+  "total_items": 15,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:8(drop:0)",
+    "agent_wires": "ok:agent:9(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:0",
     "eia_energy": "ok:0",
@@ -16,9 +16,41 @@
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:13,official_rss:1"
+    "mix": "agent:14,official_rss:1"
   },
   "items": [
+    {
+      "id": "3164a5101674",
+      "published_at_utc": "2026-12-27T05:33:00Z",
+      "published_at_bjt": "2026-12-27 13:33",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透：AI驱动黑客攻破中国超50家第三方支付机构结算账户，金融监管已发预警",
+      "title_en": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "translated": true,
+      "summary_zh": "据路透社援引财新报道，黑客周四晚间利用AI工具攻破中国逾50家第三方支付机构结算账户，其中一家损失数百万元人民币（约数十万美元），攻击者篡改企业内部管理系统代码并向银行发送转账指令，涉及金蝶与用友等常用银企直联软件。这是9月下旬全球AI辅助金融网络攻击激增以来中国内地首例公开大规模事件，中国金融监管部门已于周五紧急要求金融机构强化网络安全防御，直接催化周一港A网络安全与银行IT板块异动。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/27/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports/",
+      "tickers": [
+        "0268.HK",
+        "600588.SS",
+        "PANW",
+        "CRWD"
+      ],
+      "entities": [
+        "Kingdee International",
+        "Yonyou Network",
+        "China",
+        "Caixin",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "95d185631447",
       "published_at_utc": "2026-12-27T05:00:00Z",
