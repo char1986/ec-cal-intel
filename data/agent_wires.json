@@ -1,14 +1,35 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T11:05:06Z",
-  "updated_at_bjt": "2026-12-27 19:05",
-  "total_items": 12,
+  "updated_at_utc": "2026-12-27T12:05:11Z",
+  "updated_at_bjt": "2026-12-27 20:05",
+  "total_items": 13,
   "buckets": {
-    "wire_muse_1": "ok:2/2",
+    "wire_muse_2": "ok:2/2",
     "wire_gemini_2": "ok:9/9",
-    "wire_muse_2": "ok:1/1"
+    "wire_muse_1": "ok:2/2"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-27T10:34:42Z",
+      "published_at_bjt": "2026-12-27 18:34",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "中国完成两项对美贸易壁垒调查，暂不公布结论",
+      "title_en": "China completes US trade barrier probes, holds back findings",
+      "summary_zh": "中国商务部周日宣布已完成两项针对美国贸易壁垒的调查并依法作出最终结论，但暂不公布结果、称将适时宣布；这两项调查于3月27日作为对华盛顿两项301调查（涉及包括中国在内的16个贸易伙伴产能过剩及强迫劳动）的对等回应启动，9月27日曾延长3个月至12月27日。此举发生在中美将贸易休战延长6个月至7月10日仅数日之后，且北京正权衡对美国限制其获取先进AI芯片新立法的报复，意味着关税与科技摩擦的下一步仍悬而未决。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+      "tickers": [],
+      "entities": [
+        "China Ministry of Commerce",
+        "Section 301",
+        "US-China trade truce"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-27T10:15:17Z",
       "published_at_bjt": "2026-12-27 18:15",
