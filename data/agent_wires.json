@@ -1,14 +1,39 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T01:05:06Z",
-  "updated_at_bjt": "2026-12-27 09:05",
-  "total_items": 7,
+  "updated_at_utc": "2026-12-27T01:35:06Z",
+  "updated_at_bjt": "2026-12-27 09:35",
+  "total_items": 8,
   "buckets": {
+    "wire_muse_2": "ok:1/1",
     "wire_gemini_2": "ok:6/6",
-    "wire_muse_1": "ok:1/1",
-    "wire_muse_2": "ok:0/0"
+    "wire_muse_1": "ok:1/1"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-27T00:12:14Z",
+      "published_at_bjt": "2026-12-27 08:12",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "SK海力士启动8层HBM4E量产，与三星争夺AI数据中心订单",
+      "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "summary_zh": "SK海力士周日宣布已启动下一代8层HBM4E芯片量产，该芯片采用第六代10纳米级（1c）DRAM技术、32Gb裸片，性能与能效较HBM4进一步提升，可向多家全球客户供应量产级样品用于认证。公司未披露向主要客户供货的具体时间，分析师预计真正大规模量产取决于英伟达Vera Rubin Ultra平台进度，最早或在2027年下半年，而三星HBM出货量明年有望与SK海力士相当，竞争明显加剧。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "SK Hynix",
+        "Samsung Electronics",
+        "Nvidia",
+        "HBM4E",
+        "Vera Rubin Ultra"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-27T00:12:00Z",
       "published_at_bjt": "2026-12-27 08:12",
