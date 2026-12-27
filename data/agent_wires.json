@@ -1,14 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T04:35:06Z",
-  "updated_at_bjt": "2026-12-27 12:35",
-  "total_items": 7,
+  "updated_at_utc": "2026-12-27T06:20:06Z",
+  "updated_at_bjt": "2026-12-27 14:20",
+  "total_items": 8,
   "buckets": {
-    "wire_gemini_2": "ok:5/5",
+    "wire_gemini_2": "ok:6/6",
     "wire_muse_1": "ok:1/1",
     "wire_muse_2": "ok:1/1"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-27T05:00:00Z",
+      "published_at_bjt": "2026-12-27 13:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "真主党证实其军事指挥官遭以军击毙，系6月美方斡旋停火以来距贝鲁特最近袭击",
+      "title_en": "Israeli military kills Hezbollah commander, group says",
+      "summary_zh": "据路透社报道，黎巴嫩真主党周日证实其军事指挥官阿布·伊萨（Mohammed Ali Sharf）在贝鲁特南郊黎巴嫩山地区遭以军空袭身亡，这是今年6月美方斡旋以黎停火以来距贝鲁特最近的一次打击。此次行动是新任以色列总理加迪·埃森科特12月10日执政以来首次针对真主党高级头目的精准打击，虽以军未调整边境平民安全指引，但叠加伊拉克战备升级，推升周一原油与避险黄金开盘风险溢价。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-hezbollah-commander-group-says",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GC=F",
+        "XLE"
+      ],
+      "entities": [
+        "Hezbollah",
+        "Israel Defense Forces",
+        "Gadi Eisenkot",
+        "Abu Issa",
+        "Lebanon",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-27T01:39:00Z",
       "published_at_bjt": "2026-12-27 09:39",
