@@ -1,24 +1,54 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T02:46:37Z",
-  "updated_at_bjt": "2026-12-27 10:46",
+  "updated_at_utc": "2026-12-27T03:20:41Z",
+  "updated_at_bjt": "2026-12-27 11:20",
   "window_hours": 48,
   "total_items": 15,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:8(drop:0)",
-    "fed_press": "ok:0",
-    "nextgov_all": "ok:0",
     "eia_energy": "ok:0",
+    "fed_press": "ok:0",
     "dcd_rss": "ok:0",
-    "cnbc_markets": "ok:0",
+    "nextgov_all": "ok:0",
     "cnbc_tech": "ok:1",
     "ecb_press": "ok:0",
+    "cnbc_markets": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
     "mix": "agent:14,official_rss:1"
   },
   "items": [
+    {
+      "id": "c00e713d6eae",
+      "published_at_utc": "2026-12-27T01:39:00Z",
+      "published_at_bjt": "2026-12-27 09:39",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国1至11月规模以上工业企业利润同比增长14.8%，增速较前10月放缓1.2个百分点",
+      "title_en": "China's industrial profits rise 14.8% in January-November",
+      "translated": true,
+      "summary_zh": "据路透社援引国家统计局周日数据，2026年1至11月中国年主营业务收入2000万元（约300万美元）及以上规模以上工业企业利润同比增长14.8%，较1至10月的16%增速回落1.2个百分点。利润维持双位数增长但边际放缓，为周一A股、港股开盘及工业金属与人民币资产定价提供关键宏观验证。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/",
+      "tickers": [
+        "FXI",
+        "MCHI",
+        "KWEB",
+        "CNY=X"
+      ],
+      "entities": [
+        "National Bureau of Statistics of China",
+        "China",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "471b33455801",
       "published_at_utc": "2026-12-27T00:12:00Z",
@@ -442,36 +472,6 @@
       "entities": [
         "China Ministry of Finance",
         "National Fiscal Work Conference",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "e9e40826bdf4",
-      "published_at_utc": "2026-12-25T02:55:00Z",
-      "published_at_bjt": "2026-12-25 10:55",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "台湾谴责中国大陆在台岛以东海域执法演训，敦促过往船只不予理会交通管制",
-      "title_en": "Taiwan condemns China maritime drills, urges ships to disregard orders",
-      "translated": true,
-      "summary_zh": "据路透社报道，在中国交通运输部于台岛以东海域启动“专项执法”及搜救演训后，台湾航港局周四敦促周边海域航行船只无视中方海上交通管制指令，并称中方无权依据《联合国海洋法公约》对台周边水域实施管辖。中方表示此举是为回应日菲拟在台岛以东开展海域划界谈判；该海域紧邻亚太关键航运与芯片供应链通道，此前G7外长曾警告相关行动威胁航行自由。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders",
-      "tickers": [
-        "TSM",
-        "EWT",
-        "ZIM"
-      ],
-      "entities": [
-        "Taiwan Maritime and Port Bureau",
-        "China Ministry of Transport",
-        "G7",
         "Reuters"
       ],
       "also_reported_by": []
