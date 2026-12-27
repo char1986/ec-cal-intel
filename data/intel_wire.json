@@ -1,24 +1,78 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T13:05:46Z",
-  "updated_at_bjt": "2026-12-27 21:05",
+  "updated_at_utc": "2026-12-27T15:35:43Z",
+  "updated_at_bjt": "2026-12-27 23:35",
   "window_hours": 48,
-  "total_items": 16,
+  "total_items": 18,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:13(drop:0)",
-    "dcd_rss": "ok:0",
+    "agent_wires": "ok:agent:14(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
-    "cnbc_tech": "ok:0",
-    "cnbc_markets": "ok:0",
+    "dcd_rss": "ok:0",
     "nextgov_all": "ok:0",
+    "cnbc_markets": "ok:0",
+    "eia_energy": "ok:0",
+    "cnbc_tech": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:0,new:0,fail:0",
-    "mix": "agent:16,official_rss:0"
+    "translation": "cached:0,new:1,fail:0",
+    "mix": "agent:17,official_rss:1"
   },
   "items": [
+    {
+      "id": "ae24fb769999",
+      "published_at_utc": "2026-12-27T15:05:00Z",
+      "published_at_bjt": "2026-12-27 23:05",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "泽连斯基称乌军近五年战争来首次纯用国产导弹打击俄境内导弹电子厂",
+      "title_en": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+      "translated": true,
+      "summary_zh": "据路透社报道，乌克兰总统泽连斯基周日宣布，乌军夜间首次完全使用国产导弹及弹道导弹（含FP-5、海王星巡航导弹及Sapsan、新型FP-7弹道导弹）打击俄罗斯布良斯克州Elektrodetal工厂，该厂生产“匕首”与“伊斯坎德尔”导弹电子部件。此举标志着乌克兰在西方风暴之影与ATACMS库存紧缺下已实现国产弹道导弹实战部署，进一步抬升俄境内炼油与国防设施遇袭风险及欧洲能源波动溢价。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/27/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "UNG",
+        "ITA"
+      ],
+      "entities": [
+        "Volodymyr Zelenskiy",
+        "Ukraine",
+        "Russia",
+        "Fire Point",
+        "Bryansk",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b25c4b390df4",
+      "published_at_utc": "2026-12-27T14:17:41Z",
+      "published_at_bjt": "2026-12-27 22:17",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "圣诞老人集会的希望与芯片出口的担忧相冲突。我们如何定位我们的投资组合",
+      "title_en": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "3cdb36ddf70d",
       "published_at_utc": "2026-12-27T11:49:00Z",
@@ -47,6 +101,39 @@
         "Masoud Pezeshkian",
         "Vortexa",
         "United States",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "af1acbdd3531",
+      "published_at_utc": "2026-12-27T11:20:00Z",
+      "published_at_bjt": "2026-12-27 19:20",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "以军出动8架战机对黎巴嫩东部贝卡谷地发动逾17次空袭，防长称将持续铁腕打击",
+      "title_en": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "translated": true,
+      "summary_zh": "据路透社报道，继周六击毙真主党军事指挥官后，以色列周日出动8架战机对黎巴嫩东部贝卡谷地真主党据点发动逾17次空袭，并发出9月初以来首次撤离警告。以色列新任总理埃森科特与防长利伯曼均表态将持续采取强硬军事行动，黎巴嫩总统约瑟夫·奥恩谴责此举严重违反6月停火协议，中东多线升级加剧周一早盘原油与黄金避险情绪。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GC=F",
+        "XLE"
+      ],
+      "entities": [
+        "Israel Defense Forces",
+        "Hezbollah",
+        "Gadi Eisenkot",
+        "Avigdor Lieberman",
+        "Lebanon",
         "Reuters"
       ],
       "also_reported_by": []
@@ -495,36 +582,6 @@
         "Kyiv",
         "Russia",
         "Ukraine",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a19af2bd9ba1",
-      "published_at_utc": "2026-12-25T13:40:00Z",
-      "published_at_bjt": "2026-12-25 21:40",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "俄罗斯政府称炼厂投产新设备以缓解燃料短缺，12月海运燃料进口环比料增13%",
-      "title_en": "Russian government says new equipment at oil plants will boost fuel supply",
-      "translated": true,
-      "summary_zh": "据路透社莫斯科周五报道，俄罗斯副总理诺瓦克主持国内燃料市场会议后，俄政府宣布部分炼油厂已投产新装置以提升原油加工量和成品油国内供应。不过受乌克兰无人机持续袭击影响，行业与LSEG数据显示俄12月海运车用燃料进口量预计环比增长13%至约44万吨，俄方亦预计全年原油产量将跌至17年来最低水平。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/russian-government-says-new-equipment-oil-plants-will-boost-fuel-supply",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE"
-      ],
-      "entities": [
-        "Alexander Novak",
-        "Russia Energy Ministry",
-        "LSEG",
         "Reuters"
       ],
       "also_reported_by": []
