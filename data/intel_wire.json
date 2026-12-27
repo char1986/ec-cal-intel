@@ -1,24 +1,57 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T04:35:42Z",
-  "updated_at_bjt": "2026-12-27 12:35",
+  "updated_at_utc": "2026-12-27T06:20:41Z",
+  "updated_at_bjt": "2026-12-27 14:20",
   "window_hours": 48,
   "total_items": 14,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:7(drop:0)",
+    "agent_wires": "ok:agent:8(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:0",
     "dcd_rss": "ok:0",
-    "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:1",
     "eia_energy": "ok:0",
+    "cnbc_tech": "ok:1",
+    "cnbc_markets": "ok:0",
+    "nextgov_all": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
     "mix": "agent:13,official_rss:1"
   },
   "items": [
+    {
+      "id": "95d185631447",
+      "published_at_utc": "2026-12-27T05:00:00Z",
+      "published_at_bjt": "2026-12-27 13:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "真主党证实其军事指挥官遭以军击毙，系6月美方斡旋停火以来距贝鲁特最近袭击",
+      "title_en": "Israeli military kills Hezbollah commander, group says",
+      "translated": true,
+      "summary_zh": "据路透社报道，黎巴嫩真主党周日证实其军事指挥官阿布·伊萨（Mohammed Ali Sharf）在贝鲁特南郊黎巴嫩山地区遭以军空袭身亡，这是今年6月美方斡旋以黎停火以来距贝鲁特最近的一次打击。此次行动是新任以色列总理加迪·埃森科特12月10日执政以来首次针对真主党高级头目的精准打击，虽以军未调整边境平民安全指引，但叠加伊拉克战备升级，推升周一原油与避险黄金开盘风险溢价。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-hezbollah-commander-group-says",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GC=F",
+        "XLE"
+      ],
+      "entities": [
+        "Hezbollah",
+        "Israel Defense Forces",
+        "Gadi Eisenkot",
+        "Abu Issa",
+        "Lebanon",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "c00e713d6eae",
       "published_at_utc": "2026-12-27T01:39:00Z",
@@ -412,36 +445,6 @@
         "GLP Japan",
         "Ares Management",
         "Tokyo District Court",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "4175a2bb3b5d",
-      "published_at_utc": "2026-12-25T06:02:00Z",
-      "published_at_bjt": "2026-12-25 14:02",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "韩国关税厅称疑似遭AI黑客入侵报关系统，约86万人个人信息恐已泄露",
-      "title_en": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people",
-      "translated": true,
-      "summary_zh": "据路透社首尔周五报道，韩国关税厅表示怀疑黑客利用人工智能技术攻破其线上报关申报系统，可能导致约86万人的个人信息泄露。该机构称已于周二检测到异常访问并立即采取紧急安全措施予以拦截，目前仍在调查具体泄露规模与攻击路径，事件再次凸显AI驱动网络攻击对主权基础设施的安全威胁。",
-      "summary_en": "",
-      "url": "https://whtc.com/2026/12/25/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860000-people/",
-      "tickers": [
-        "PANW",
-        "CRWD",
-        "NET",
-        "FTNT"
-      ],
-      "entities": [
-        "Korea Customs Service",
-        "South Korea",
         "Reuters"
       ],
       "also_reported_by": []
