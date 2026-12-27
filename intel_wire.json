@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T01:35:44Z",
-  "updated_at_bjt": "2026-12-27 09:35",
+  "updated_at_utc": "2026-12-27T02:46:37Z",
+  "updated_at_bjt": "2026-12-27 10:46",
   "window_hours": 48,
-  "total_items": 16,
+  "total_items": 15,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:8(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:0",
-    "cnbc_markets": "ok:0",
     "nextgov_all": "ok:0",
     "eia_energy": "ok:0",
+    "dcd_rss": "ok:0",
+    "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:15,official_rss:1"
+    "mix": "agent:14,official_rss:1"
   },
   "items": [
     {
-      "id": "61d7f698cb2b",
+      "id": "471b33455801",
       "published_at_utc": "2026-12-27T00:12:00Z",
       "published_at_bjt": "2026-12-27 08:12",
       "track": "ai_compute",
@@ -472,36 +472,6 @@
         "Taiwan Maritime and Port Bureau",
         "China Ministry of Transport",
         "G7",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d3f2fdb7c25c",
-      "published_at_utc": "2026-12-25T01:55:00Z",
-      "published_at_bjt": "2026-12-25 09:55",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "日本同意五年驻日美军分摊费用增逾50%至创纪录1.66万亿日元（约102.5亿美元）",
-      "title_en": "Japan agrees record $10 billion in US troop hosting payment",
-      "translated": true,
-      "summary_zh": "据路透社东京周五报道，日本政府宣布将2027至2031财年五年期的驻日美军费用分摊额提高逾50%，从上一周期的约1.05万亿日元增至创纪录的1.66万亿日元（约102.5亿美元）。此前据日媒披露特朗普政府曾要求日方承担高达3万亿日元；该笔资金主要用于支付美军基地日籍雇员工资及维护等开支，在美日安保与亚太地缘博弈背景下达成折中。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/25/japan-agrees-record-10-billion-in-us-troop-hosting-payment",
-      "tickers": [
-        "USDJPY=X",
-        "^N225",
-        "7011.T"
-      ],
-      "entities": [
-        "Japan",
-        "United States",
-        "Donald Trump",
         "Reuters"
       ],
       "also_reported_by": []
