@@ -1,14 +1,40 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T01:35:06Z",
-  "updated_at_bjt": "2026-12-27 09:35",
+  "updated_at_utc": "2026-12-27T03:20:06Z",
+  "updated_at_bjt": "2026-12-27 11:20",
   "total_items": 8,
   "buckets": {
-    "wire_muse_2": "ok:1/1",
     "wire_gemini_2": "ok:6/6",
-    "wire_muse_1": "ok:1/1"
+    "wire_muse_1": "ok:1/1",
+    "wire_muse_2": "ok:1/1"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-27T01:39:00Z",
+      "published_at_bjt": "2026-12-27 09:39",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "中国1至11月规模以上工业企业利润同比增长14.8%，增速较前10月放缓1.2个百分点",
+      "title_en": "China's industrial profits rise 14.8% in January-November",
+      "summary_zh": "据路透社援引国家统计局周日数据，2026年1至11月中国年主营业务收入2000万元（约300万美元）及以上规模以上工业企业利润同比增长14.8%，较1至10月的16%增速回落1.2个百分点。利润维持双位数增长但边际放缓，为周一A股、港股开盘及工业金属与人民币资产定价提供关键宏观验证。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/",
+      "tickers": [
+        "FXI",
+        "MCHI",
+        "KWEB",
+        "CNY=X"
+      ],
+      "entities": [
+        "National Bureau of Statistics of China",
+        "China",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-27T00:12:14Z",
       "published_at_bjt": "2026-12-27 08:12",
@@ -192,33 +218,6 @@
         "Lee Jae Myung",
         "South Korea",
         "United States",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-26T01:14:00Z",
-      "published_at_bjt": "2026-12-26 09:14",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美军舰现身古巴近海，外界对美国发起军事打击及能源封锁升级的担忧加剧",
-      "title_en": "US warship spotted off Cuba as fears of military strike mount",
-      "summary_zh": "据路透社报道，美国海军远征机动基地舰“赫歇尔·伍迪·威廉姆斯号”圣诞假期期间在古巴近海航行，邮轮乘客拍下并向路透社提供了现场画面。在特朗普政府近期加强对古巴石油封锁、切断委内瑞拉对古原油出口背景下，美舰抵近进一步推升外界对加勒比海地缘军事升级与地区能源供应链外溢风险的担忧。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "ITA"
-      ],
-      "entities": [
-        "USS Hershel Woody Williams",
-        "U.S. Navy",
-        "Cuba",
         "Reuters"
       ],
       "origin": "agent",
