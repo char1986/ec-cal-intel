@@ -1,24 +1,52 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T20:40:48Z",
-  "updated_at_bjt": "2026-12-29 04:40",
+  "updated_at_utc": "2026-12-28T21:05:35Z",
+  "updated_at_bjt": "2026-12-29 05:05",
   "window_hours": 48,
-  "total_items": 61,
+  "total_items": 63,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:54(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:56(drop:0)",
+    "fed_press": "err:HTTPError",
     "dcd_rss": "ok:2",
-    "cnbc_markets": "ok:2",
+    "nextgov_all": "ok:2",
     "eia_energy": "ok:0",
     "cnbc_tech": "ok:6",
-    "nextgov_all": "ok:2",
     "ecb_press": "ok:0",
+    "cnbc_markets": "ok:2",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:6,new:1,fail:0",
-    "mix": "agent:53,official_rss:8"
+    "translation": "cached:7,new:0,fail:0",
+    "mix": "agent:55,official_rss:8"
   },
   "items": [
+    {
+      "id": "ac3517265097",
+      "published_at_utc": "2026-12-28T20:24:00Z",
+      "published_at_bjt": "2026-12-29 04:24",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "油价周一结算走低，布伦特跌0.7%至90.15美元，市场对古巴打击反应平淡",
+      "title_en": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
+      "translated": true,
+      "summary_zh": "国际布伦特原油周一结算下跌0.7%至每桶90.15美元，WTI原油下跌1.3%至79.89美元，回吐了美国打击哈瓦那军事设施消息后早盘的涨幅。分析人士称古巴并非主要产油国、打击未改变原油供需基本面，美国汽油、柴油与原油库存均接近季节平均水平，市场焦点仍在中东局势。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844",
+      "tickers": [],
+      "entities": [
+        "Brent crude",
+        "WTI crude",
+        "Cuba",
+        "Havana",
+        "Donald Trump",
+        "Iran"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "67d78ffae5df",
       "published_at_utc": "2026-12-28T20:02:19Z",
@@ -41,6 +69,34 @@
       ],
       "entities": [
         "Anthropic"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c32da1bb635b",
+      "published_at_utc": "2026-12-28T19:35:00Z",
+      "published_at_bjt": "2026-12-29 03:35",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "古巴未报复美国空袭，美军战机仍在古巴上空待命",
+      "title_en": "US prepared for Cuba retaliation that never came",
+      "translated": true,
+      "summary_zh": "五角大楼称，美军在周一空袭前已为古巴可能的反击和撤离驻哈瓦那外交人员做好准备，并在关塔那摩湾海军基地部署了额外防御力量，但古巴未开火、也未采取报复行动。参联会主席凯恩表示，4架F-35A战机于美东时间凌晨1时57分击中目标，A-10与F-15E等美军飞机目前仍在空中待命，他同时警告哈瓦那不要误判形势。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/americas/us-prepared-cuba-retaliation-that-never-came-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "Pentagon",
+        "Cuba",
+        "Havana",
+        "Dan Caine",
+        "Guantanamo Bay",
+        "Donald Trump"
       ],
       "also_reported_by": []
     },
@@ -172,6 +228,38 @@
       "also_reported_by": []
     },
     {
+      "id": "9bd610661104",
+      "published_at_utc": "2026-12-28T15:36:00Z",
+      "published_at_bjt": "2026-12-28 23:36",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国将长鑫存储移出五角大楼“中国军事企业”名单",
+      "title_en": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+      "translated": true,
+      "summary_zh": "据周一公布的《联邦公报》文件，美国决定将中国存储芯片制造商长鑫存储（688825.SS）从五角大楼“中国军事企业”名单中移除，以执行美国哥伦比亚特区巡回上诉法院8月18日的裁决，长鑫此前曾就被列入名单起诉五角大楼。五角大楼称此次移除“不影响其权利”，保留今后基于补充理由重新列入的权利，此举发生在华盛顿正权衡进一步限制中国获取先进技术、且限制对华AI芯片法案即将生效之际。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+      "tickers": [
+        "MU",
+        "SKHY"
+      ],
+      "entities": [
+        "ChangXin Memory Technologies",
+        "CXMT",
+        "Pentagon",
+        "US Department of Defense",
+        "Federal Register",
+        "SK hynix",
+        "U.S. Department of Defense"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "edf751444f02",
       "published_at_utc": "2026-12-28T15:30:00Z",
       "published_at_bjt": "2026-12-28 23:30",
@@ -191,35 +279,6 @@
       "tickers": [],
       "entities": [
         "Federal Reserve Bank of Dallas"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9bd610661104",
-      "published_at_utc": "2026-12-28T15:23:55Z",
-      "published_at_bjt": "2026-12-28 23:23",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "五角大楼将长鑫存储移出中国军事企业名单，美光等存储股跌3%至5%",
-      "title_en": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-      "translated": true,
-      "summary_zh": "美国国防部在《联邦公报》通知中决定将中国最大DRAM厂商长鑫存储（CXMT）移出“中国军事企业”名单，理由是遵守哥伦比亚特区巡回上诉法院8月18日裁决，且保留以其他理由重新列入的权利。消息公布后美光（MU）与SK海力士美国上市股份周一下跌3%至5%，市场担忧CXMT在AI数据中心抢占内存供应、加剧价格竞争。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
-      "tickers": [
-        "MU",
-        "SKHY"
-      ],
-      "entities": [
-        "ChangXin Memory Technologies",
-        "CXMT",
-        "SK hynix",
-        "U.S. Department of Defense"
       ],
       "also_reported_by": []
     },
@@ -1004,8 +1063,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
