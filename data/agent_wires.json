@@ -1,14 +1,104 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T03:35:06Z",
-  "updated_at_bjt": "2026-12-28 11:35",
-  "total_items": 28,
+  "updated_at_utc": "2026-12-28T04:35:06Z",
+  "updated_at_bjt": "2026-12-28 12:35",
+  "total_items": 32,
   "buckets": {
+    "wire_muse_2": "ok:13/13",
     "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:16/16",
-    "wire_muse_2": "ok:9/9"
+    "wire_gemini_2": "ok:16/16"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T04:08:22Z",
+      "published_at_bjt": "2026-12-28 12:08",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "泰国批准台达电子4亿美元扩产，建AI服务器PCB与电气设备厂",
+      "title_en": "Thailand approves $400 million in new investment by Delta Electronics",
+      "summary_zh": "泰国投资促进委员会周一批准台达电子136亿泰铢（约3.9965亿美元）新投资，用于扩建制造业务，生产数据中心与人工智能服务器所需的印刷电路板和电气系统设备，产品计划出口给全球科技公司。项目预计2027年10月投产，台达目前在泰国雇佣2.5万名本地员工，此举延续了微软、Alphabet旗下Google等科技巨头近年在泰国的数据中心投资浪潮。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "Delta Electronics",
+        "Thailand Board of Investment",
+        "Microsoft",
+        "Google"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T03:52:00Z",
+      "published_at_bjt": "2026-12-28 11:52",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "特朗普称台湾是中国一部分，称芯片法案将严重损害中美关系",
+      "title_en": "Trump calls Taiwan part of China in social media post",
+      "summary_zh": "特朗普周日在Truth Social发文批评限制中国获取先进AI芯片的法案时称“几乎所有芯片都在中国（台湾！）制造”，将台湾称为中国的一部分，与美国长期以来对台海政策的表述相悖，并称该法案10天后即使无其签名也将成为法律、会严重损害中美关系。Axios与《华尔街日报》还报道，特朗普近日警告部分共和党议员，剥夺中国所需的AI芯片会使中国入侵台湾成为“不可避免”，白宫、美国国务院及中台外交部门均未立即回应置评请求，台积电作为全球最大芯片代工厂首当其冲。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
+      "tickers": [
+        "TSM"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Taiwan",
+        "China",
+        "TSMC",
+        "Export Controls Modernization Act of 2026"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T03:00:00Z",
+      "published_at_bjt": "2026-12-28 11:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "金价跌1%至3602美元，美联储1月加息预期升至85%",
+      "title_en": "Gold slips as firm dollar, Fed rate-hike bets weigh",
+      "summary_zh": "周一现货黄金在02:33 GMT跌1%至每盎司3602.04美元，美国2月黄金期货跌0.9%至3614.90美元，因美国通胀持续强化美联储明年进一步加息预期，交易员预计1月加息概率达85%，投资者同时等待周三公布的美联储最新会议纪要。金价上周四录得连续第三周下跌、本季累计跌逾13%，今年以来跌逾16%、迈向2013年以来最大年度跌幅，美元走强与假期清淡交投中的获利了结共同施压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "gold",
+        "US dollar",
+        "CME FedWatch"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T02:30:00Z",
+      "published_at_bjt": "2026-12-28 10:30",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "中国AI法草案提交全国人大常委会一审，拟分级分类监管",
+      "title_en": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+      "summary_zh": "据新华社报道，中国人工智能法草案周一提交全国人大常委会进行首次审议，草案提出建立分级、分类监管体系，并明确未履行安全义务的法律责任。草案还呼吁建立公平、包容的全球AI治理规则，这是中国在美国收紧AI芯片出口管制之际推进国内AI立法的实质一步。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "China",
+        "Xinhua",
+        "artificial intelligence law"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-28T02:23:48Z",
       "published_at_bjt": "2026-12-28 10:23",
