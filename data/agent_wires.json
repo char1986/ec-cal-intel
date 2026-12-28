@@ -1,14 +1,124 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T08:05:06Z",
-  "updated_at_bjt": "2026-12-28 16:05",
-  "total_items": 39,
+  "updated_at_utc": "2026-12-28T09:35:06Z",
+  "updated_at_bjt": "2026-12-28 17:35",
+  "total_items": 42,
   "buckets": {
-    "wire_muse_1": "ok:5/5",
-    "wire_muse_2": "ok:14/14",
-    "wire_gemini_2": "ok:20/20"
+    "wire_muse_1": "ok:6/6",
+    "wire_gemini_2": "ok:22/22",
+    "wire_muse_2": "ok:14/14"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T08:26:00Z",
+      "published_at_bjt": "2026-12-28 16:26",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "欧股开盘科技板块受芯片法案拖累跌0.6%，ASML重挫1.7%领跌斯托克600",
+      "title_en": "European shares muted as energy gains offset tech losses",
+      "summary_zh": "据路透社报道，周一圣诞长假后欧股恢复交易，泛欧斯托克600指数微涨0.09%报659.18点；科技指数下跌0.6%，光刻机巨头ASML大跌1.7%成为最大拖累，反映市场担忧美国《2026年出口管制现代化法案》自动生效加剧对华芯片设备限制。能源板块涨0.4%提供支撑，此外意大利电缆巨头普睿司曼宣布以2.25亿欧元（2.4066亿美元）全现金收购TKH集团光纤业务，预计2027年上半年交割。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/28/european-shares-muted-as-energy-gains-offset-tech-losses/",
+      "tickers": [
+        "ASML",
+        "^STOXX",
+        "PRY.MI",
+        "XLE",
+        "NVDA"
+      ],
+      "entities": [
+        "ASML Holding",
+        "Prysmian",
+        "TKH Group",
+        "STOXX 600",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T08:06:00Z",
+      "published_at_bjt": "2026-12-28 16:06",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普宣布美军打击古巴首都哈瓦那军事目标，伊朗谴责并加剧美欧地缘避险",
+      "title_en": "Trump says US hit military targets in Cuba",
+      "summary_zh": "据路透社报道，美国总统特朗普周一宣布美军打击了古巴首都哈瓦那的军事设施并摧毁了进攻性武器；CBS援引消息人士称行动于古巴时间凌晨3时（0700 GMT）开始，命中4座仓库单元且暂无后续打击计划，但白宫未予置评、古巴尚未回应。伊朗随即谴责此次袭击，在美国多州选民因伊朗战争推高油价而反对海外冲突及美国会即将易主背景下，此举进一步推升原油与避险资产波动风险。",
+      "summary_en": "",
+      "url": "https://www.thedailystar.net/news/world/news/trump-says-us-hit-military-targets-cuba-4371736",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GC=F",
+        "XLE",
+        "VIX"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Cuba",
+        "Havana",
+        "Iran",
+        "United States",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T07:45:00Z",
+      "published_at_bjt": "2026-12-28 15:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "市场押注美联储1月加息25基点概率达85%，欧元全年恐跌9%创2015年来最差",
+      "title_en": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
+      "summary_zh": "据路透社报道，CME FedWatch工具显示交易员目前押注美联储明年1月加息25个基点的概率高达85%，叠加对华芯片出口管制与Megaspeed涉案引发避险，美元指数涨0.1%至106.27（2026年累计涨8.1%，料创2022年来最佳）。政策分化下欧元平盘报1.0686（全年恐跌9%创2015年来最差，欧央行官员施托纳拉斯称2月大概率按兵不动），日元报162.205持续徘徊162干预警戒线下方。",
+      "summary_en": "",
+      "url": "https://www.globalbankingandfinance.com/euro-set-worst-year-since-2015-yen-intervention-watch/",
+      "tickers": [
+        "EURUSD=X",
+        "USDJPY=X",
+        "DX-Y.NYB",
+        "AUDUSD=X",
+        "NZDUSD=X"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "European Central Bank",
+        "Yannis Stournaras",
+        "Bank of Japan",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T07:17:26Z",
+      "published_at_bjt": "2026-12-28 15:17",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普称美军对古巴发动精确打击，摧毁哈瓦那军事设施与海军造船厂",
+      "title_en": "US hit military targets in Cuba, says Trump",
+      "summary_zh": "特朗普称美军南方司令部对古巴发动精确打击，摧毁哈瓦那港军事设施和海军造船厂，以消除其进攻性无人机与导弹计划，并警告古巴若对美国采取进攻行动将遭更强打击。打击后纳斯达克100指数期货跌幅扩大至约1.2%、标普500指数期货跌约0.6%，油价小幅走高，避险与加勒比航运、邮轮板块风险同步升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Cuba",
+        "Havana",
+        "US Southern Command"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-28T07:07:00Z",
       "published_at_bjt": "2026-12-28 15:07",
@@ -983,35 +1093,6 @@
         "United States",
         "China",
         "Section 301",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T08:16:00Z",
-      "published_at_bjt": "2026-12-27 16:16",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "俄国防部称夜间打击敖德萨东北26公里货船及乌多地电力设施",
-      "title_en": "Russia says it struck cargo vessel near Ukraine's Odesa",
-      "summary_zh": "据路透社报道，俄罗斯国防部周日表示其部队夜间打击了位于黑海敖德萨市东北26公里处的一艘货船（俄方称运载军用物资），并击中扎波罗热一家电力变压器厂及乌克兰西部捷尔诺波尔与罗夫诺两处变电站。路透社称尚无法独立核实俄方说法，但黑海航运与乌克兰电网持续遇袭进一步抬升东欧供应链、粮运保险与欧洲能源波动风险。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/27/russia-says-it-struck-cargo-vessel-near-ukraine-s-odesa",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "WEAT",
-        "UNG"
-      ],
-      "entities": [
-        "Russia",
-        "Ukraine",
-        "Odesa",
-        "Black Sea",
-        "Zaporizhzhia",
         "Reuters"
       ],
       "origin": "agent",
