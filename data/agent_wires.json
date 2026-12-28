@@ -1,14 +1,49 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T12:20:08Z",
-  "updated_at_bjt": "2026-12-28 20:20",
-  "total_items": 44,
+  "updated_at_utc": "2026-12-28T13:20:06Z",
+  "updated_at_bjt": "2026-12-28 21:20",
+  "total_items": 45,
   "buckets": {
-    "wire_gemini_2": "ok:21/21",
-    "wire_muse_2": "ok:18/18",
-    "wire_muse_1": "ok:5/5"
+    "wire_gemini_2": "ok:22/22",
+    "wire_muse_1": "ok:5/5",
+    "wire_muse_2": "ok:18/18"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T13:03:00Z",
+      "published_at_bjt": "2026-12-28 21:03",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美股盘前纳指期货跌0.91%，英伟达跌2.7%、美光跌3.4%受对华芯片限制与古巴空袭拖累",
+      "title_en": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
+      "summary_zh": "据路透社报道，受美军打击古巴引发地缘避险及美国对华AI芯片限制法案即将自动生效影响，周一美股盘前（05:22 ET）纳斯达克100指数期货跌258点（-0.91%），标普500期货跌34点（-0.45%），道指期货跌141点（-0.28%）。半导体板块普跌，英伟达跌2.7%、英特尔跌2.8%、美光科技跌3.4%，超大云厂商谷歌跌1.6%、Meta跌1.2%、微软跌0.9%；此外市场警惕中国或以稀土出口管制反制，且美国会拟继续传唤英伟达高管及财长贝森特作证。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+      "tickers": [
+        "NVDA",
+        "INTC",
+        "MU",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NQ=F",
+        "ES=F"
+      ],
+      "entities": [
+        "Nvidia",
+        "Intel",
+        "Micron Technology",
+        "Alphabet",
+        "Meta",
+        "Microsoft",
+        "Scott Bessent",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-28T11:01:00Z",
       "published_at_bjt": "2026-12-28 19:01",
