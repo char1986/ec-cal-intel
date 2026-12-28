@@ -1,24 +1,95 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T06:20:45Z",
-  "updated_at_bjt": "2026-12-28 14:20",
+  "updated_at_utc": "2026-12-28T07:35:45Z",
+  "updated_at_bjt": "2026-12-28 15:35",
   "window_hours": 48,
-  "total_items": 37,
+  "total_items": 38,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:36(drop:0)",
+    "agent_wires": "ok:agent:38(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:0",
     "dcd_rss": "ok:0",
-    "eia_energy": "ok:0",
-    "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:4",
+    "cnbc_markets": "ok:2",
+    "eia_energy": "ok:0",
+    "nextgov_all": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:3,new:0,fail:0",
-    "mix": "agent:34,official_rss:3"
+    "mix": "agent:35,official_rss:3"
   },
   "items": [
+    {
+      "id": "9022b1ea8741",
+      "published_at_utc": "2026-12-28T07:07:00Z",
+      "published_at_bjt": "2026-12-28 15:07",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "亚太股市午后跌幅扩大：KOSPI跌2%，日元贬至162.39创五个月新低再触干预警戒",
+      "title_en": "Stocks falter on chip worries; yen hits five-month low",
+      "translated": true,
+      "summary_zh": "据路透社新加坡报道，受美国对华AI芯片法案引发的贸易与估值担忧拖累，周一亚太股市普遍走弱，韩国KOSPI跌2%、恒指跌1%、日经跌0.7%、台湾加权指数跌0.4%，MSCI亚太指数跌0.7%（12月料跌超3%，连跌四个月）。避险买盘推动美元指数升0.2%至106.36，日元跌至162.39兑1美元（创7月底美日联合干预以来五个月新低），比特币跌逾2%至48579.18美元，布伦特报90.45美元（全年料涨49%，创2021年来最大年涨幅）。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
+      "tickers": [
+        "USDJPY=X",
+        "DX-Y.NYB",
+        "KOSPI",
+        "^HSI",
+        "^N225",
+        "BTC-USD",
+        "BZ=F"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Federal Reserve",
+        "MSCI Asia-Pacific",
+        "KOSPI",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "6972abe290b5",
+      "published_at_utc": "2026-12-28T05:53:00Z",
+      "published_at_bjt": "2026-12-28 13:53",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普发帖批芯片法案时称“台湾是中国的一部分”，触动台积电与台海政策敏感神经",
+      "title_en": "Trump calls Taiwan part of China in social media post",
+      "translated": true,
+      "summary_zh": "据路透社报道，美国总统特朗普周日在Truth Social发文批评《2026年出口管制现代化法案》（其称不签署但满10天后将自动生效）时，写道“记住，几乎所有芯片都是在中国（台湾！）制造的”，此番表述似乎偏离美国自1979年以来不对台湾主权作正式立场的传统政策。此外特朗普还曾警告共和党议员称限制对华芯片出口可能招致台海风险，叠加白宫与中美台官方尚未即时置评，直接加剧台积电、英伟达及半导体供应链地缘不确定性。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
+      "tickers": [
+        "TSM",
+        "2330.TW",
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "EWT"
+      ],
+      "entities": [
+        "Donald Trump",
+        "TSMC",
+        "Taiwan",
+        "China",
+        "United States",
+        "Reuters",
+        "Export Controls Modernization Act of 2026"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "2658da25e61d",
       "published_at_utc": "2026-12-28T05:21:00Z",
@@ -165,41 +236,11 @@
       "also_reported_by": []
     },
     {
-      "id": "de9e068f58d1",
-      "published_at_utc": "2026-12-28T03:52:00Z",
-      "published_at_bjt": "2026-12-28 11:52",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普称台湾是中国一部分，称芯片法案将严重损害中美关系",
-      "title_en": "Trump calls Taiwan part of China in social media post",
-      "translated": true,
-      "summary_zh": "特朗普周日在Truth Social发文批评限制中国获取先进AI芯片的法案时称“几乎所有芯片都在中国（台湾！）制造”，将台湾称为中国的一部分，与美国长期以来对台海政策的表述相悖，并称该法案10天后即使无其签名也将成为法律、会严重损害中美关系。Axios与《华尔街日报》还报道，特朗普近日警告部分共和党议员，剥夺中国所需的AI芯片会使中国入侵台湾成为“不可避免”，白宫、美国国务院及中台外交部门均未立即回应置评请求，台积电作为全球最大芯片代工厂首当其冲。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
-      "tickers": [
-        "TSM",
-        "NVDA"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Taiwan",
-        "China",
-        "TSMC",
-        "Export Controls Modernization Act of 2026"
-      ],
-      "also_reported_by": []
-    },
-    {
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
@@ -460,7 +501,11 @@
         "Nikkei 225",
         "Nasdaq futures",
         "Export Controls Modernization Act of 2026",
-        "China"
+        "China",
+        "Hang Seng",
+        "Japanese yen",
+        "US dollar index",
+        "Bank of Japan"
       ],
       "also_reported_by": []
     },
