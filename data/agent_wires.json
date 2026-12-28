@@ -1,14 +1,98 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T09:35:06Z",
-  "updated_at_bjt": "2026-12-28 17:35",
-  "total_items": 42,
+  "updated_at_utc": "2026-12-28T10:35:07Z",
+  "updated_at_bjt": "2026-12-28 18:35",
+  "total_items": 46,
   "buckets": {
-    "wire_muse_1": "ok:6/6",
-    "wire_gemini_2": "ok:22/22",
-    "wire_muse_2": "ok:14/14"
+    "wire_muse_2": "ok:17/17",
+    "wire_gemini_2": "ok:23/23",
+    "wire_muse_1": "ok:6/6"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T09:36:00Z",
+      "published_at_bjt": "2026-12-28 17:36",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "克里姆林宫定性美军打击古巴为“无端侵略”，称或冲击俄美关系",
+      "title_en": "Kremlin calls US strike on Cuba an 'unprovoked act of aggression' that may hurt US-Russia ties",
+      "summary_zh": "据路透社报道，克里姆林宫外交政策助理乌沙科夫周一称美军打击古巴哈瓦那军事设施是“无端侵略行为”，并警告此举可能在“一定程度上”影响俄美关系。俄罗斯此前曾向古巴输送石油援助，莫斯科的强硬表态进一步叠加美乌冬季停火分歧与中东航运风险，令能源与避险资产情绪维持紧绷。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/kremlin-calls-us-strike-on-cuba-an-unprovoked-act-of-aggression-that-may-hurt-us-russia-ties",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GC=F",
+        "XLE"
+      ],
+      "entities": [
+        "Yuri Ushakov",
+        "Kremlin",
+        "Russia",
+        "Cuba",
+        "United States",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T08:52:00Z",
+      "published_at_bjt": "2026-12-28 16:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "路透独家：防AI黑客与量子威胁，工农建三大行2027年网络安全预算拟增10%至15%",
+      "title_en": "Exclusive-Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
+      "summary_zh": "据路透社独家报道，在逾50家中国支付机构遭AI工具攻击及OpenAI、Anthropic与谷歌联合警示加密风险后，工商银行、农业银行与建设银行计划将2027年网络安全预算提高10%至15%（远高于今年不到5%的增幅），另有一家头部股份行拟将AI安全预算上调逾50%。同时大行员工被禁止使用OpenAI与Anthropic模型而转向本地部署的月之暗面、智谱与DeepSeek，叠加后量子密码（PQC）迁移单行年耗资料超5000万元人民币，利好本土信创与网络安全厂商。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/28/exclusive-chinese-banks-to-raise-cybersecurity-spending-in-2027-as-ai-hacking-fears-mount-sources-say/",
+      "tickers": [
+        "1398.HK",
+        "1288.HK",
+        "0939.HK",
+        "GOOGL",
+        "CRWD",
+        "PANW"
+      ],
+      "entities": [
+        "ICBC",
+        "ABC",
+        "CCB",
+        "OpenAI",
+        "Anthropic",
+        "DeepSeek",
+        "China UnionPay",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T08:36:00Z",
+      "published_at_bjt": "2026-12-28 16:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "Prysmian以2.25亿欧元收购TKH光纤业务，强化数据中心超大规模客户供应",
+      "title_en": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
+      "summary_zh": "意大利电缆制造商Prysmian周一宣布以2.25亿欧元（约2.4066亿美元）收购荷兰TKH Group的光纤业务，交易预计2027年上半年完成，被收购业务预计2026年录得1.26亿欧元营收与3300万欧元EBITDA。Prysmian称该交易将强化其向数据中心超大规模客户供货的能力，延续其今年包括收购美国电气产品制造商Atkore在内、押注AI驱动基础设施需求的一系列并购。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "Prysmian",
+        "TKH Group",
+        "Atkore",
+        "data centre hyperscalers"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-28T08:26:00Z",
       "published_at_bjt": "2026-12-28 16:26",
@@ -96,6 +180,55 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T07:39:00Z",
+      "published_at_bjt": "2026-12-28 15:39",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Nikkei Asia",
+      "title_zh": "新加坡起诉Megaspeed涉嫌非法转移576台英伟达芯片服务器，涉案约1.61亿美元",
+      "title_en": "Singapore charges Megaspeed over $161m Nvidia chip server transfers",
+      "summary_zh": "新加坡当局周一对Megaspeed International提出两项指控，指其涉嫌与Aperia International串谋，在2024年1月至5月非法将576台含英伟达芯片的服务器转移给Superphi，涉案金额约1.61亿美元，其中包括512台价值约1.42亿美元的戴尔H800服务器与64台价值约1900万美元的华硕H800服务器。案件依据新加坡《贪污、贩毒及其他严重罪行（没收利益）法》起诉，下一次聆讯定于2027年2月22日，这是英伟达芯片走私调查中首个对Megaspeed提起刑事诉讼的司法辖区。",
+      "summary_en": "",
+      "url": "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161m-nvidia-chip-server-transfers",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Megaspeed International",
+        "Aperia International",
+        "Superphi",
+        "Nvidia",
+        "Singapore Police Force",
+        "H800"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T07:19:00Z",
+      "published_at_bjt": "2026-12-28 15:19",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普称美军精确打击哈瓦那，摧毁古巴军事设施与海军造船厂",
+      "title_en": "Trump says US military launched precision strike against Cuba",
+      "summary_zh": "特朗普周一在Truth Social发文称，美军与美国南方司令部已对古巴发动精确打击，摧毁哈瓦那港的军事设施与海军造船厂，并称已消除其进攻性无人机与导弹计划的全部进攻性武器，行动“完全成功”。特朗普警告若古巴对美国采取任何进攻行动，将遭到“威力大得多、严厉得多”的打击，此次行动是其长期威胁古巴共产党领导层、并对该岛实施经济与石油封锁后的重大升级，地缘与能源供应风险骤然升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Cuba",
+        "Havana",
+        "US Southern Command",
+        "Pete Hegseth"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-28T07:17:26Z",
@@ -1068,35 +1201,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-27T10:15:00Z",
-      "published_at_bjt": "2026-12-27 18:15",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "中国商务部宣布完成两项对美贸易壁垒调查，暂未公布结论保留反制空间",
-      "title_en": "China completes US trade barrier probes, holds back findings",
-      "summary_zh": "据路透社报道，中国商务部周日宣布已完成针对美方扰乱全球产业链供应链及阻碍绿色产品贸易的两项贸易壁垒调查并依法作出最终结论，但暂未披露具体结果，称将适时公布。该两项调查始于3月27日以对等回应美方发起的301调查，虽中美刚将贸易休战协议延长6个月至2027年7月10日，但在中方权衡反制美国新AI芯片管制立法之际，为跨国科技、半导体与绿色能源供应链保留了关键博弈筹码。",
-      "summary_en": "",
-      "url": "https://wmbdradio.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings/",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "FXI",
-        "MCHI",
-        "SMH"
-      ],
-      "entities": [
-        "Ministry of Commerce of China",
-        "United States",
-        "China",
-        "Section 301",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
