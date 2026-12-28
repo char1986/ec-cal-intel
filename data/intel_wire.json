@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T00:35:47Z",
-  "updated_at_bjt": "2026-12-28 08:35",
+  "updated_at_utc": "2026-12-28T01:30:56Z",
+  "updated_at_bjt": "2026-12-28 09:30",
   "window_hours": 48,
-  "total_items": 22,
+  "total_items": 20,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:20(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:0",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:2",
-    "cnbc_markets": "ok:0",
     "nextgov_all": "ok:0",
+    "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:21,official_rss:1"
+    "mix": "agent:19,official_rss:1"
   },
   "items": [
     {
@@ -649,69 +649,6 @@
         "Lee Jae Myung",
         "South Korea",
         "United States",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c20eb47f6ba9",
-      "published_at_utc": "2026-12-26T01:14:00Z",
-      "published_at_bjt": "2026-12-26 09:14",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美军舰现身古巴近海，外界对美国发起军事打击及能源封锁升级的担忧加剧",
-      "title_en": "US warship spotted off Cuba as fears of military strike mount",
-      "translated": true,
-      "summary_zh": "据路透社报道，美国海军远征机动基地舰“赫歇尔·伍迪·威廉姆斯号”圣诞假期期间在古巴近海航行，邮轮乘客拍下并向路透社提供了现场画面。在特朗普政府近期加强对古巴石油封锁、切断委内瑞拉对古原油出口背景下，美舰抵近进一步推升外界对加勒比海地缘军事升级与地区能源供应链外溢风险的担忧。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "ITA"
-      ],
-      "entities": [
-        "USS Hershel Woody Williams",
-        "U.S. Navy",
-        "Cuba",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c1cbc54cf29c",
-      "published_at_utc": "2026-12-26T00:50:00Z",
-      "published_at_bjt": "2026-12-26 08:50",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "48小时圣诞停火刚结束，基辅市长称乌克兰首都再遭导弹袭击",
-      "title_en": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
-      "translated": true,
-      "summary_zh": "据路透社援引《海峡时报》报道，在俄乌双方三阶段节日停火的首轮48小时圣诞停火于周五21:01（格林尼治时间）结束后约一小时，基辅市长克利奇科表示首都遭到导弹袭击并敦促居民留在避难所。俄塔社证实圣诞停火已经结束，停火窗口破裂预示节后俄乌战火及针对能源基础设施的远程打击恐再度升温。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "NG=F",
-        "ITA"
-      ],
-      "entities": [
-        "Vitali Klitschko",
-        "Kyiv",
-        "Russia",
-        "Ukraine",
         "Reuters"
       ],
       "also_reported_by": []
