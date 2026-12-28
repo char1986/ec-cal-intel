@@ -1,14 +1,39 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T05:05:06Z",
-  "updated_at_bjt": "2026-12-28 13:05",
-  "total_items": 35,
+  "updated_at_utc": "2026-12-28T06:05:06Z",
+  "updated_at_bjt": "2026-12-28 14:05",
+  "total_items": 36,
   "buckets": {
+    "wire_muse_2": "ok:14/14",
     "wire_gemini_2": "ok:18/18",
-    "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:13/13"
+    "wire_muse_1": "ok:4/4"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T05:21:00Z",
+      "published_at_bjt": "2026-12-28 13:21",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Focus Taiwan",
+      "title_zh": "台湾外事部门驳斥特朗普涉台言论，称错误说法不利美台AI供应链合作",
+      "title_en": "Taiwan pushes back against Trump's reported claim that it is part of China",
+      "summary_zh": "台湾外事部门周一发表声明，重申台湾不是中华人民共和国的一部分，称“台湾就是台湾，‘台湾制造’就是台湾制造”，并指有关台湾主权的错误说法无助于台湾与美国共同确保全球AI供应链领导地位。此前特朗普在给共和党议员的信息及Truth Social帖文中称几乎所有芯片都在“中国（台湾）”制造，并警告限制对华芯片出口的法案将使中国攻击台湾成为“不可避免”，台北的公开驳斥使芯片出口管制争议进一步升级为美台供应链与台海地位之争。",
+      "summary_en": "",
+      "url": "https://focustaiwan.tw/politics/202612280007",
+      "tickers": [
+        "TSM"
+      ],
+      "entities": [
+        "Taiwan Ministry of Foreign Affairs",
+        "Donald Trump",
+        "China",
+        "TSMC",
+        "AI supply chain"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-28T04:15:43Z",
       "published_at_bjt": "2026-12-28 12:15",
