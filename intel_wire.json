@@ -1,24 +1,113 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T14:05:45Z",
-  "updated_at_bjt": "2026-12-28 22:05",
+  "updated_at_utc": "2026-12-28T15:20:44Z",
+  "updated_at_bjt": "2026-12-28 23:20",
   "window_hours": 48,
-  "total_items": 48,
+  "total_items": 52,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:46(drop:0)",
+    "agent_wires": "ok:agent:48(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:2",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:4",
     "nextgov_all": "ok:0",
     "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:4",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:5,new:0,fail:0",
-    "mix": "agent:43,official_rss:5"
+    "translation": "cached:5,new:1,fail:0",
+    "mix": "agent:46,official_rss:6"
   },
   "items": [
+    {
+      "id": "d076a56fc1bc",
+      "published_at_utc": "2026-12-28T14:21:13Z",
+      "published_at_bjt": "2026-12-28 22:21",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "特朗普表示，他将让出口管制法案在没有他签字的情况下成为法律",
+      "title_en": "Trump says he will let export control bill become law without his signature",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "8d74745dd640",
+      "published_at_utc": "2026-12-28T13:45:00Z",
+      "published_at_bjt": "2026-12-28 21:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "避险推升美元涨0.4%，日元盘中跌破162.89再刷五个月新低",
+      "title_en": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+      "translated": true,
+      "summary_zh": "据路透社伦敦报道，美军空袭古巴叠加对华AI芯片法案引发避险买盘，推动美元日内走强0.4%，日元兑美元一度贬至162.89（较亚盘162.39进一步下挫），创7月底美日联合干预以来五个月新低，随后小幅回稳至162.75。市场本周焦点锁定周三公布的美联储12月会议纪要，以研判通胀居高不下背景下的2027年进一步加息路径。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/27/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/",
+      "tickers": [
+        "USDJPY=X",
+        "DX-Y.NYB",
+        "BZ=F"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Bank of Japan",
+        "United States",
+        "Cuba",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "76779dc5db6b",
+      "published_at_utc": "2026-12-28T13:36:00Z",
+      "published_at_bjt": "2026-12-28 21:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股盘前稀土概念暴涨：MP涨4%、CRML涨13.6%，邮轮股跌逾3%",
+      "title_en": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
+      "translated": true,
+      "summary_zh": "据路透社报道，受中国或以稀土出口管制反制美国AI芯片法案的预期刺激，周一美股盘前稀土矿企大涨，MP Materials涨4%、Critical Metals暴涨13.6%、USA Rare Earth涨8.5%。与此同时，美军空袭古巴拖累皇家加勒比与嘉年华邮轮均跌逾3%，道指期货跌208点（-0.41%）、标普500期货跌44.75点（-0.6%）、纳斯达克100期货跌278.5点（-0.99%）。",
+      "summary_en": "",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-set-lower-open-china-ai-chip-bill-cuba-strikes-rattle",
+      "tickers": [
+        "MP",
+        "CRML",
+        "USAR",
+        "RCL",
+        "CCL",
+        "NVDA",
+        "MU",
+        "NQ=F"
+      ],
+      "entities": [
+        "MP Materials",
+        "Critical Metals",
+        "USA Rare Earth",
+        "Royal Caribbean",
+        "Carnival Corp",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "2ebdf4dbe6ab",
       "published_at_utc": "2026-12-28T13:30:00Z",
@@ -39,6 +128,38 @@
       "tickers": [],
       "entities": [
         "U.S. Census Bureau"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "130b3f497d8b",
+      "published_at_utc": "2026-12-28T13:25:00Z",
+      "published_at_bjt": "2026-12-28 21:25",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "油价因空袭古巴一度急涨1美元后回稳，伊朗外交部重申未满足条件绝不谈判",
+      "title_en": "Oil futures stabilise after spike from US strike on Cuba",
+      "translated": true,
+      "summary_zh": "据路透社报道，美军打击古巴哈瓦那后布伦特与WTI原油盘中一度急涨约1美元，随后因美方称暂无后续打击计划且古巴非核心产油国而回稳，布伦特报90.87美元/桶（+0.08%）、WTI报81.10美元/桶（+0.21%）。同日伊朗外交部发言人巴加埃证实三周前收到美方信息，但强硬表态除非明确条件获满足否则不会与美国谈判，霍尔木兹海峡封锁风险仍托底油价。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/27/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
+      "entities": [
+        "Esmaeil Baghaei",
+        "Iran",
+        "Cuba",
+        "Strait of Hormuz",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -617,8 +738,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
@@ -1037,8 +1158,7 @@
         "US Congress"
       ],
       "also_reported_by": [
-        "Nikkei Asia",
-        "CNBC"
+        "Nikkei Asia"
       ]
     },
     {
