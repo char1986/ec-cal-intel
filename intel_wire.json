@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T13:20:43Z",
-  "updated_at_bjt": "2026-12-28 21:20",
+  "updated_at_utc": "2026-12-28T14:05:45Z",
+  "updated_at_bjt": "2026-12-28 22:05",
   "window_hours": 48,
   "total_items": 48,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:45(drop:0)",
+    "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:0",
     "dcd_rss": "ok:2",
-    "cnbc_tech": "ok:4",
     "eia_energy": "ok:0",
+    "cnbc_tech": "ok:4",
+    "nextgov_all": "ok:0",
     "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
@@ -19,6 +19,29 @@
     "mix": "agent:43,official_rss:5"
   },
   "items": [
+    {
+      "id": "2ebdf4dbe6ab",
+      "published_at_utc": "2026-12-28T13:30:00Z",
+      "published_at_bjt": "2026-12-28 21:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "U.S. Census Bureau",
+      "tier": 40,
+      "title_zh": "美国11月商品贸易逆差初值扩大至1627亿美元，远超市场预期",
+      "title_en": "Monthly Advance Economic Indicators Report, November 2026",
+      "translated": true,
+      "summary_zh": "美国人口普查局公布，11月商品贸易逆差初值为1627亿美元，较10月修正后的1497亿美元扩大130亿美元、环比增8.7%，也远高于市场预期的约1458亿美元；当月商品出口降至2109亿美元、减少66亿美元，进口升至3736亿美元、增加65亿美元。逆差意外走阔意味着净出口对四季度GDP的拖累将大于此前估算，在美联储仍偏鹰的背景下，美元与美债收益率的下行空间进一步受限。",
+      "summary_en": "",
+      "url": "https://www.census.gov/econ/indicators/advance_report.pdf",
+      "tickers": [],
+      "entities": [
+        "U.S. Census Bureau"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "3074823618ea",
       "published_at_utc": "2026-12-28T13:03:00Z",
@@ -1486,38 +1509,6 @@
         "Coinbase",
         "Jeff Lunglhofer",
         "Binance",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "cfb0933a710d",
-      "published_at_utc": "2026-12-26T14:05:00Z",
-      "published_at_bjt": "2026-12-26 22:05",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "真主党旅发出威胁后，伊拉克宣布全国安全与军事力量进入最高戒备状态",
-      "title_en": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats",
-      "translated": true,
-      "summary_zh": "据路透社援引伊拉克安全媒体中心周六通报，在伊朗支持的武装组织真主党旅警告远离美驻巴格达使馆并威胁总理扎伊迪关联商业伙伴后，伊拉克已下令全国安全与军事部队提升至最高战备戒备等级并强化情报搜集。伊拉克作为OPEC第二大产油国，国内安全局势骤然紧张加剧市场对中东原油出口通道及海湾安全风险溢价的担忧。",
-      "summary_en": "",
-      "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-threats",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "ITA"
-      ],
-      "entities": [
-        "Iraq Security Media Cell",
-        "Kataib Hezbollah",
-        "Ali al-Zaidi",
-        "OPEC",
         "Reuters"
       ],
       "also_reported_by": []
