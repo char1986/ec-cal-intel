@@ -1,14 +1,38 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T15:20:06Z",
-  "updated_at_bjt": "2026-12-28 23:20",
-  "total_items": 48,
+  "updated_at_utc": "2026-12-28T16:35:06Z",
+  "updated_at_bjt": "2026-12-29 00:35",
+  "total_items": 49,
   "buckets": {
-    "wire_gemini_2": "ok:24/24",
+    "wire_muse_2": "ok:19/19",
     "wire_muse_1": "ok:6/6",
-    "wire_muse_2": "ok:18/18"
+    "wire_gemini_2": "ok:24/24"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T15:13:00Z",
+      "published_at_bjt": "2026-12-28 23:13",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "WSJ",
+      "title_zh": "特朗普称打击古巴只是“第一阶段”，只给哈瓦那短暂谈判窗口；古巴宣布与美国断交",
+      "title_en": "Trump Warns Cuba Against Retaliation for U.S. Strike",
+      "summary_zh": "特朗普周一在海湖庄园记者会上称，对哈瓦那的打击只是迫使古巴改变的“第一阶段”且“第一阶段不是结束”，美方愿意与古巴领导人谈判一小段时间、随后将采取行动，并警告古巴若报复将遭到“前所未见的武力”打击，国务卿鲁比奥已安排周一、周二与古巴高层举行重要会谈。古巴外长罗德里格斯同日宣布与美国断绝外交关系、将驱逐美国外交人员并停止接收美国遣返移民航班，总统迪亚斯-卡内尔否认古巴拥有进攻性武器并称打击造成1人受伤，美古关系破裂使进一步军事升级风险显著上升。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/trump-warns-cuba-against-retaliation-for-u-s-strike-3bKvlazWUvdPHLBtSAjx",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Cuba",
+        "Havana",
+        "Marco Rubio",
+        "Bruno Rodriguez",
+        "Miguel Diaz-Canel"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-28T13:45:00Z",
       "published_at_bjt": "2026-12-28 21:45",
