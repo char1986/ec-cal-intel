@@ -1,24 +1,49 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T20:20:45Z",
-  "updated_at_bjt": "2026-12-29 04:20",
+  "updated_at_utc": "2026-12-28T20:40:48Z",
+  "updated_at_bjt": "2026-12-29 04:40",
   "window_hours": 48,
-  "total_items": 60,
+  "total_items": 61,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:54(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
     "dcd_rss": "ok:2",
-    "nextgov_all": "ok:2",
-    "cnbc_tech": "ok:5",
     "cnbc_markets": "ok:2",
+    "eia_energy": "ok:0",
+    "cnbc_tech": "ok:6",
+    "nextgov_all": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:6,new:0,fail:0",
-    "mix": "agent:53,official_rss:7"
+    "translation": "cached:6,new:1,fail:0",
+    "mix": "agent:53,official_rss:8"
   },
   "items": [
+    {
+      "id": "67d78ffae5df",
+      "published_at_utc": "2026-12-28T20:02:19Z",
+      "published_at_bjt": "2026-12-29 04:02",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "股票遭受双重打击——加上我们的 Anthropic 投资案例",
+      "title_en": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "22635d7ce9a6",
       "published_at_utc": "2026-12-28T19:21:00Z",
@@ -979,8 +1004,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
