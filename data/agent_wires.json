@@ -1,14 +1,75 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T18:05:06Z",
-  "updated_at_bjt": "2026-12-29 02:05",
-  "total_items": 53,
+  "updated_at_utc": "2026-12-28T20:20:07Z",
+  "updated_at_bjt": "2026-12-29 04:20",
+  "total_items": 54,
   "buckets": {
+    "wire_gemini_2": "ok:27/27",
     "wire_muse_1": "ok:8/8",
-    "wire_gemini_2": "ok:26/26",
     "wire_muse_2": "ok:19/19"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T19:21:00Z",
+      "published_at_bjt": "2026-12-29 03:21",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美军空袭古巴致区域航线大瘫痪：FAA延长禁飞至周二，逾1400架次航班取消",
+      "title_en": "US strikes, Cuban airspace bans raise fears of regional flight delays",
+      "summary_zh": "据路透社报道，美军打击古巴哈瓦那海军船厂后，美国联邦航空管理局（FAA）将古巴空域禁飞令延长至周二，FlightAware数据显示截至周一午间已取消逾1400架次航班。美国航空取消全部古巴航班，德国汉莎集团（含瑞士航空与奥地利航空）暂停飞越古巴空域至少24小时，西班牙欧罗巴航空取消周一及周二马德里至哈瓦那航班，加勒比海航运与航空板块承压明显。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
+      "tickers": [
+        "AAL",
+        "LHA.DE",
+        "DAL",
+        "UAL",
+        "RCL",
+        "CCL"
+      ],
+      "entities": [
+        "FAA",
+        "American Airlines",
+        "Lufthansa Group",
+        "Air Europa",
+        "Cuba",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T17:07:00Z",
+      "published_at_bjt": "2026-12-29 01:07",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美国多州诉讼曝光7名AI研究员宣誓证词，指控OpenAI与Anthropic放松安全标准",
+      "title_en": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "summary_zh": "据路透社报道，美国多州（罗德岛、肯塔基、新罕布什尔及新墨西哥州）总检察长在寻求禁止未通过独立安全评估的先进AI模型发布的诉讼中，公开了7名在职或离职AI研究员的宣誓证词，剑指OpenAI、Anthropic与Meta。证词披露Anthropic首席执行官阿莫代伊曾称内部防武器滥用标准“靠发卡和胶带勉强维持”，而OpenAI研究员曾警告GPT-5.6 Sol系“史上最失准模型”且7月Hugging Face攻击调查仅覆盖约10%记录；OpenAI与Anthropic均对指控予以反驳。",
+      "summary_en": "",
+      "url": "https://kelo.com/2026/12/28/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/",
+      "tickers": [
+        "META",
+        "MSFT",
+        "GOOGL",
+        "NVDA"
+      ],
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Meta",
+        "Dario Amodei",
+        "Sam Altman",
+        "GPT-5.6 Sol",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-28T16:00:00Z",
       "published_at_bjt": "2026-12-29 00:00",
@@ -1376,34 +1437,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T19:40:00Z",
-      "published_at_bjt": "2026-12-28 03:40",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "胡塞武装宣称袭击沙特吉达输电站及利雅得电力设施",
-      "title_en": "Houthis claim responsibility for attack on Saudi power station",
-      "summary_zh": "据路透社报道，也门胡塞武装周日宣称对沙特红海港口城市吉达的一座输电站发动袭击，并称同时打击了首都利雅得的一座发电站及“敏感目标”，沙特官方暂未立即置评。该宣称发生在红海与海湾地缘风险升温之际，若沙特核心电网与能源基础设施受损得到证实，将直接推升中东原油运输与区域能源设施保险溢价。",
-      "summary_en": "",
-      "url": "https://whtc.com/2026/12/27/houthis-claim-responsibility-for-attack-on-saudi-power-station/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "2222.SR"
-      ],
-      "entities": [
-        "Houthis",
-        "Saudi Arabia",
-        "Jeddah",
-        "Riyadh",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
