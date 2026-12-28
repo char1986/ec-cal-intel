@@ -1,14 +1,104 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T06:20:08Z",
-  "updated_at_bjt": "2026-12-28 14:20",
-  "total_items": 36,
+  "updated_at_utc": "2026-12-28T07:35:06Z",
+  "updated_at_bjt": "2026-12-28 15:35",
+  "total_items": 38,
   "buckets": {
-    "wire_gemini_2": "ok:18/18",
     "wire_muse_2": "ok:14/14",
+    "wire_gemini_2": "ok:20/20",
     "wire_muse_1": "ok:4/4"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T07:07:00Z",
+      "published_at_bjt": "2026-12-28 15:07",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "亚太股市午后跌幅扩大：KOSPI跌2%，日元贬至162.39创五个月新低再触干预警戒",
+      "title_en": "Stocks falter on chip worries; yen hits five-month low",
+      "summary_zh": "据路透社新加坡报道，受美国对华AI芯片法案引发的贸易与估值担忧拖累，周一亚太股市普遍走弱，韩国KOSPI跌2%、恒指跌1%、日经跌0.7%、台湾加权指数跌0.4%，MSCI亚太指数跌0.7%（12月料跌超3%，连跌四个月）。避险买盘推动美元指数升0.2%至106.36，日元跌至162.39兑1美元（创7月底美日联合干预以来五个月新低），比特币跌逾2%至48579.18美元，布伦特报90.45美元（全年料涨49%，创2021年来最大年涨幅）。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
+      "tickers": [
+        "USDJPY=X",
+        "DX-Y.NYB",
+        "KOSPI",
+        "^HSI",
+        "^N225",
+        "BTC-USD",
+        "BZ=F"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Federal Reserve",
+        "MSCI Asia-Pacific",
+        "KOSPI",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T06:21:53Z",
+      "published_at_bjt": "2026-12-28 14:21",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "亚股跌势扩大：KOSPI跌2%、日元贬至162.39创五个月新低，芯片法案冲击AI交易",
+      "title_en": "Stocks falter on chip worries; yen hits five-month low",
+      "summary_zh": "周一全球股市走低，韩国科技股权重较高的KOSPI跌2%，日经指数跌0.7%，恒生指数跌1%，台湾加权指数跌0.4%，MSCI亚太指数跌0.7%并迈向12月累计跌逾3%、连续第四个月下跌，纳斯达克期货跌0.6%，特朗普放行限制中国获取先进AI芯片的法案令AI交易情绪再度脆弱。避险资金涌入美元，美元指数涨0.2%至106.36，日元贬至162.39兑1美元、为7月下旬美日联合干预以来最弱水平，东京干预风险升温，布伦特原油则跌0.4%至每桶90.45美元。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "KOSPI",
+        "Nikkei 225",
+        "Hang Seng",
+        "MSCI Asia-Pacific",
+        "Nasdaq futures",
+        "Japanese yen",
+        "US dollar index",
+        "Donald Trump",
+        "Export Controls Modernization Act of 2026",
+        "Bank of Japan"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T05:53:00Z",
+      "published_at_bjt": "2026-12-28 13:53",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普发帖批芯片法案时称“台湾是中国的一部分”，触动台积电与台海政策敏感神经",
+      "title_en": "Trump calls Taiwan part of China in social media post",
+      "summary_zh": "据路透社报道，美国总统特朗普周日在Truth Social发文批评《2026年出口管制现代化法案》（其称不签署但满10天后将自动生效）时，写道“记住，几乎所有芯片都是在中国（台湾！）制造的”，此番表述似乎偏离美国自1979年以来不对台湾主权作正式立场的传统政策。此外特朗普还曾警告共和党议员称限制对华芯片出口可能招致台海风险，叠加白宫与中美台官方尚未即时置评，直接加剧台积电、英伟达及半导体供应链地缘不确定性。",
+      "summary_en": "",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms",
+      "tickers": [
+        "TSM",
+        "2330.TW",
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "EWT"
+      ],
+      "entities": [
+        "Donald Trump",
+        "TSMC",
+        "Taiwan",
+        "China",
+        "United States",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-28T05:21:00Z",
       "published_at_bjt": "2026-12-28 13:21",
@@ -386,30 +476,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T01:20:00Z",
-      "published_at_bjt": "2026-12-28 09:20",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "亚股开盘承压，KOSPI跌逾1%、纳指期货跌0.56%，芯片出口法案阴影笼罩",
-      "title_en": "Stocks hesitant as US bill to curb China's chip access casts shadow",
-      "summary_zh": "周一亚股早盘走弱，韩国科技股权重较高的KOSPI跌逾1%，日经225指数跌0.1%，MSCI亚太指数跌0.1%，纳斯达克期货跌0.56%、标普500期货跌0.3%，投资者担忧美国限制中国获取先进AI芯片的法案将引发中美针锋相对的报复措施。美元指数报106.11、徘徊在12月中旬触及的21个月高位附近，日元报161.98兑1美元并令交易员警惕干预风险，市场本周还将聚焦周三公布的美联储会议纪要，以判断2027年进一步加息的路径。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "KOSPI",
-        "Nikkei 225",
-        "Nasdaq futures",
-        "Donald Trump",
-        "Export Controls Modernization Act of 2026",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-28T01:07:00Z",
