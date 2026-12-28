@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T03:05:44Z",
-  "updated_at_bjt": "2026-12-28 11:05",
+  "updated_at_utc": "2026-12-28T03:35:43Z",
+  "updated_at_bjt": "2026-12-28 11:35",
   "window_hours": 48,
-  "total_items": 27,
+  "total_items": 28,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:27(drop:0)",
+    "agent_wires": "ok:agent:28(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:0",
-    "nextgov_all": "ok:0",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:0",
+    "dcd_rss": "ok:0",
     "cnbc_tech": "ok:2",
     "ecb_press": "ok:0",
+    "cnbc_markets": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:26,official_rss:1"
+    "mix": "agent:27,official_rss:1"
   },
   "items": [
     {
@@ -36,14 +36,54 @@
       "summary_zh": "周一亚洲早盘油价回落，布伦特原油期货在01:39 GMT跌55美分、跌幅0.61%至每桶90.25美元，WTI跌50美分、跌幅0.62%至80.43美元，美国推动与伊朗直接谈判令市场对中东供应中断的担忧有所缓和。两大基准上周四在特朗普排除对伊朗立即军事行动后收平，分析人士称中东出口恢复、美国原油库存意外增加与2027年供应过剩预期共同施压，但伊朗尚未回应谈判邀请、周末阿曼附近油轮遇袭及沙特与胡塞武装紧张升级将限制油价下行空间。",
       "summary_en": "",
       "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
-      "tickers": [],
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
       "entities": [
         "Iran",
         "JD Vance",
         "Scott Bessent",
         "Strait of Hormuz",
         "Brent crude",
-        "WTI crude"
+        "WTI crude",
+        "Brent Crude",
+        "WTI",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "82d882cdd48e",
+      "published_at_utc": "2026-12-28T02:12:48Z",
+      "published_at_bjt": "2026-12-28 10:12",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "新加坡检方通知Megaspeed拟提起刑事指控，涉向中国走私英伟达先进AI芯片",
+      "title_en": "Singapore prosecutors say they have informed Megaspeed of intent to press charges",
+      "translated": true,
+      "summary_zh": "据路透社新加坡报道，新加坡检方周一表示已正式通知Megaspeed公司，拟就其涉嫌向中国走私英伟达先进AI芯片一案提起指控，但暂未披露具体罪名。此案正值美国国会推动的《2026年出口管制现代化法案》即将自动生效之际，凸显东南亚转口枢纽对英伟达及算力服务器供应链的合规执法明显升级。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/27/singapore-prosecutors-say-they-have-informed-megaspeed-of-intent-to-press-charges/",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "SMH",
+        "AMD"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Nvidia",
+        "Singapore",
+        "China",
+        "Reuters"
       ],
       "also_reported_by": []
     },
