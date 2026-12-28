@@ -1,14 +1,63 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T22:35:06Z",
-  "updated_at_bjt": "2026-12-28 06:35",
-  "total_items": 17,
+  "updated_at_utc": "2026-12-28T00:05:06Z",
+  "updated_at_bjt": "2026-12-28 08:05",
+  "total_items": 21,
   "buckets": {
-    "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:3/3",
-    "wire_gemini_2": "ok:10/10"
+    "wire_muse_2": "ok:5/5",
+    "wire_gemini_2": "ok:12/12",
+    "wire_muse_1": "ok:4/4"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-27T22:09:00Z",
+      "published_at_bjt": "2026-12-28 06:09",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Nikkei Asia",
+      "title_zh": "特朗普称不签署芯片出口法案但放行生效，称中国农产品采购计划已告吹",
+      "title_en": "Trump says he'll let export control bill become law without his signature",
+      "summary_zh": "特朗普周日在Truth Social发文称不会签署《2026年出口管制现代化法案》，称其没有必要且严重损害中美关系，但将允许这项国会两院一致通过的立法在无其签名情况下推进，美联社称该法案将于1月1日成为法律，内容包括禁止向中国出口英伟达Blackwell等最先进AI芯片、要求出口芯片加装位置验证技术并提高违规处罚。此举逆转了他12月24日对NBC所作将签署法案的表态，他还称中国原本准备将美国农产品采购量翻倍、如今该计划已经“告吹”，但北京尚未宣布取消任何采购承诺，中美贸易休战刚于上周延长至2027年7月10日，芯片与稀土摩擦的报复风险随之重新升温。",
+      "summary_en": "",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-ll-let-export-control-bill-become-law-without-his-signature",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Export Controls Modernization Act of 2026",
+        "Nvidia",
+        "China",
+        "US Congress"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-27T21:54:00Z",
+      "published_at_bjt": "2026-12-28 05:54",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "一艘油轮在阿曼海塞卜外海遭不明投射物击中，船员安全",
+      "title_en": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
+      "summary_zh": "英国海上贸易行动办公室（UKMTO）周日表示，一艘油轮在阿曼海塞卜东北18海里处被不明投射物击中，全体船员报告安全。海塞卜位于穆桑代姆半岛、霍尔木兹海峡入口处，该海峡在伊朗战争爆发前承载全球近五分之一的原油供应，此次袭击发生在圣诞假期后油价期货周一恢复交易之前，布伦特原油上周收于每桶90.80美元，航运遇袭消息可能在开盘时推高油价与战争风险保险费率。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Strait of Hormuz",
+        "Khasab",
+        "Oman"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-27T21:39:45Z",
       "published_at_bjt": "2026-12-28 05:39",
@@ -32,6 +81,66 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-27T21:39:00Z",
+      "published_at_bjt": "2026-12-28 05:39",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普改口称不会签署对华AI芯片出口管制法案，但允许其自动生效",
+      "title_en": "Trump says he will let export-control bill become law without his signature",
+      "summary_zh": "据路透社报道，美国总统特朗普周日在Truth Social发文改口称，不会签署旨在收紧对华先进AI芯片与半导体设备出口管制的《2026年出口管制现代化法案》，指其“不必要且严重损害中美关系”，但将允许该法案在不经签署的情况下自动成为法律。这一表态凸显白宫在维系中美贸易休战与国会强硬对华芯片监管之间的裂痕，直接牵动周一英伟达、台积电、博通、AMD及半导体设备板块开盘定价。",
+      "summary_en": "",
+      "url": "https://whbl.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "AVGO",
+        "AMD",
+        "SMH",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "United States",
+        "China",
+        "Nvidia",
+        "Export Controls Modernization Act of 2026",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-27T21:25:00Z",
+      "published_at_bjt": "2026-12-28 05:25",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "伊朗高官称美副总统万斯提议与伊直接谈判，以打破霍尔木兹海峡僵局",
+      "title_en": "US asked Iran for direct talks, says senior Iranian official",
+      "summary_zh": "据路透社报道，一名伊朗高级官员周日透露，美国副总统JD·万斯三周前（据Axios称美财长贝森特亦联署）向伊方发出直接谈判提议，以打破核计划与安全保障僵局并避免美伊冲突重燃。尽管德黑兰尚未正式回应，但特朗普上周会见以色列总理埃森科特后称美方暂无进一步对伊动武计划，外交缓和信号对周一早盘布伦特、WTI原油风险溢价与避险黄金构成压制。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GC=F",
+        "XLE"
+      ],
+      "entities": [
+        "JD Vance",
+        "Scott Bessent",
+        "Donald Trump",
+        "Iran",
+        "Strait of Hormuz",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-27T20:25:25Z",
@@ -77,6 +186,34 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-27T19:40:00Z",
+      "published_at_bjt": "2026-12-28 03:40",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "胡塞武装宣称袭击沙特吉达输电站及利雅得电力设施",
+      "title_en": "Houthis claim responsibility for attack on Saudi power station",
+      "summary_zh": "据路透社报道，也门胡塞武装周日宣称对沙特红海港口城市吉达的一座输电站发动袭击，并称同时打击了首都利雅得的一座发电站及“敏感目标”，沙特官方暂未立即置评。该宣称发生在红海与海湾地缘风险升温之际，若沙特核心电网与能源基础设施受损得到证实，将直接推升中东原油运输与区域能源设施保险溢价。",
+      "summary_en": "",
+      "url": "https://whtc.com/2026/12/27/houthis-claim-responsibility-for-attack-on-saudi-power-station/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "2222.SR"
+      ],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Jeddah",
+        "Riyadh",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-27T15:05:00Z",
@@ -421,33 +558,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-26T23:05:00Z",
-      "published_at_bjt": "2026-12-27 07:05",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Coinbase证实黑客利用平台漏洞窃取部分公司资金，称客户资产未受影响",
-      "title_en": "Coinbase says hackers exploited bug to steal corporate cash",
-      "summary_zh": "据路透社报道，加密货币交易所Coinbase首席安全官证实，黑客利用其平台漏洞窃取了“少量”公司自有现金，但强调漏洞已修复且客户资金未受影响；该回应源自社交媒体传闻称约8000万美元被提走，但公司未披露具体损失金额。此次事件发生在竞争对手币安遭遇63亿美元盗窃案两个月后，叠加市场对AI破解代码风险的担忧，加剧了加密资产板块安全焦虑。",
-      "summary_en": "",
-      "url": "https://whbl.com/2026/12/26/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/",
-      "tickers": [
-        "COIN",
-        "BTC-USD",
-        "ETH-USD",
-        "HOOD"
-      ],
-      "entities": [
-        "Coinbase",
-        "Jeff Lunglhofer",
-        "Binance",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
