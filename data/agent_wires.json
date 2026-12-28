@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T16:50:06Z",
-  "updated_at_bjt": "2026-12-29 00:50",
-  "total_items": 51,
+  "updated_at_utc": "2026-12-28T18:05:06Z",
+  "updated_at_bjt": "2026-12-29 02:05",
+  "total_items": 53,
   "buckets": {
+    "wire_muse_1": "ok:8/8",
     "wire_gemini_2": "ok:26/26",
-    "wire_muse_2": "ok:19/19",
-    "wire_muse_1": "ok:6/6"
+    "wire_muse_2": "ok:19/19"
   },
   "items": [
     {
@@ -40,6 +40,49 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T15:30:00Z",
+      "published_at_bjt": "2026-12-28 23:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Federal Reserve Bank of Dallas",
+      "title_zh": "达拉斯联储12月制造业活动指数转负，生产指数却跳升至20.2",
+      "title_en": "Texas Manufacturing Outlook Survey",
+      "summary_zh": "达拉斯联储公布，12月得州制造业一般商业活动指数由11月的6.8降至-1.9、转入负值，但生产指数跳升15.8点至20.2，新订单指数也由-1.0回升至5.1。原材料价格指数升至45.8、远高于28.2的长期均值，显示工厂产出加速的同时投入成本压力仍在加大，对美联储通胀判断构成偏鹰信号。",
+      "summary_en": "",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve Bank of Dallas"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-28T15:23:55Z",
+      "published_at_bjt": "2026-12-28 23:23",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "五角大楼将长鑫存储移出中国军事企业名单，美光等存储股跌3%至5%",
+      "title_en": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+      "summary_zh": "美国国防部在《联邦公报》通知中决定将中国最大DRAM厂商长鑫存储（CXMT）移出“中国军事企业”名单，理由是遵守哥伦比亚特区巡回上诉法院8月18日裁决，且保留以其他理由重新列入的权利。消息公布后美光（MU）与SK海力士美国上市股份周一下跌3%至5%，市场担忧CXMT在AI数据中心抢占内存供应、加剧价格竞争。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+      "tickers": [
+        "MU"
+      ],
+      "entities": [
+        "ChangXin Memory Technologies",
+        "CXMT",
+        "SK hynix",
+        "U.S. Department of Defense"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-28T15:13:00Z",
