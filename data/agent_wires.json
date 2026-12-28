@@ -1,14 +1,164 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T00:35:06Z",
-  "updated_at_bjt": "2026-12-28 08:35",
-  "total_items": 20,
+  "updated_at_utc": "2026-12-28T01:35:06Z",
+  "updated_at_bjt": "2026-12-28 09:35",
+  "total_items": 24,
   "buckets": {
-    "wire_muse_1": "ok:3/3",
-    "wire_muse_2": "ok:5/5",
-    "wire_gemini_2": "ok:12/12"
+    "wire_muse_2": "ok:6/6",
+    "wire_gemini_2": "ok:15/15",
+    "wire_muse_1": "ok:3/3"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T01:20:00Z",
+      "published_at_bjt": "2026-12-28 09:20",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "亚股开盘承压，KOSPI跌逾1%、纳指期货跌0.56%，芯片出口法案阴影笼罩",
+      "title_en": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+      "summary_zh": "周一亚股早盘走弱，韩国科技股权重较高的KOSPI跌逾1%，日经225指数跌0.1%，MSCI亚太指数跌0.1%，纳斯达克期货跌0.56%、标普500期货跌0.3%，投资者担忧美国限制中国获取先进AI芯片的法案将引发中美针锋相对的报复措施。美元指数报106.11、徘徊在12月中旬触及的21个月高位附近，日元报161.98兑1美元并令交易员警惕干预风险，市场本周还将聚焦周三公布的美联储会议纪要，以判断2027年进一步加息的路径。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "KOSPI",
+        "Nikkei 225",
+        "Nasdaq futures",
+        "Donald Trump",
+        "Export Controls Modernization Act of 2026",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T01:07:00Z",
+      "published_at_bjt": "2026-12-28 09:07",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "对华AI芯片法案阴霾压制周一开盘：KOSPI跌超1%，纳指期货跌0.56%，美元全年有望涨8%",
+      "title_en": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+      "summary_zh": "据路透社新加坡报道，在特朗普宣布将允许对华先进AI芯片出口管制法案不经签署自动生效后，周一亚太股市与美股期货承压，韩国KOSPI早盘跌超1%、纳指期货跌0.56%、标普期货跌0.3%、日经指数微跌0.1%。市场同时聚焦周三美联储会议纪要，交易员押注2027年至少再加息两次，推动美元指数稳守106.11高位（全年料涨约8%，创2022年来最强），美元兑日元报161.98引发干预警惕。",
+      "summary_en": "",
+      "url": "https://www.globalbankingandfinance.com/stocks-hesitant-us-bill-curb-chinas-chip-access-casts-shadow/",
+      "tickers": [
+        "NQ=F",
+        "ES=F",
+        "DX-Y.NYB",
+        "USDJPY=X",
+        "KOSPI",
+        "NVDA"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Federal Reserve",
+        "MSCI Asia-Pacific",
+        "KOSPI",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T00:40:00Z",
+      "published_at_bjt": "2026-12-28 08:40",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "日本央行12月会议意见摘要：弱日元推升通胀风险显著，延后加息存在较大隐患",
+      "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+      "summary_zh": "据路透社东京报道，日本央行周一公布的12月会议意见摘要显示，决策层重点辩论了日元疲软带来的输入型通胀风险，有委员称汇率波动已成为影响国内物价的最重要因素之一，并警告“在本轮会议推迟加息将伴随相当大的风险”。日本央行刚于12月18日将利率升至31年高位并暗示继续加息，在美元兑日元徘徊161.98一线之际，鹰派纪要强化了2027年进一步收紧货币政策的预期。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/27/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/",
+      "tickers": [
+        "USDJPY=X",
+        "EWJ",
+        "^N225"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Japan",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T00:15:00Z",
+      "published_at_bjt": "2026-12-28 08:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美联储加息预期压制无息资产，现货黄金早盘跌0.5%至3621美元/盎司",
+      "title_en": "Gold slips as Fed rate-hike bets dampen appeal",
+      "summary_zh": "据路透社报道，受市场押注美联储2027年继续加息及强势美元指数徘徊106上方影响，周一早盘现货黄金下跌0.5%至3621.48美元/盎司，美国2月黄金期货下跌0.3%至3635.60美元/盎司。在周三美联储最新会议纪要公布前，高美债收益率（10年期美债约5.02%）持续对贵金属与成长股估值构成压制。",
+      "summary_en": "",
+      "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html",
+      "tickers": [
+        "GC=F",
+        "XAUUSD=X",
+        "GLD",
+        "DX-Y.NYB"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "United States",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T00:01:00Z",
+      "published_at_bjt": "2026-12-28 08:01",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本11月工业产出环比仅增0.2%远逊预期，企业预计明年1月将跃升13.6%",
+      "title_en": "Japan November factory output edges up 0.2% month-on-month",
+      "summary_zh": "据路透社东京报道，日本政府周一公布的数据显示，11月工业产出环比微增0.2%，明显低于市场预期中值的1.2%。不过，经产省调查显示制造商预计季调后产出将在12月增长2.4%、并于2027年1月大幅跃升13.6%，为日本央行权衡出口动能与后续加息节奏提供关键参照。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220",
+      "tickers": [
+        "^N225",
+        "USDJPY=X",
+        "EWJ"
+      ],
+      "entities": [
+        "METI Japan",
+        "Japan",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-27T23:50:00Z",
+      "published_at_bjt": "2026-12-28 07:50",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "日本央行12月会议意见摘要：委员警告日元贬值推高物价，不加息风险相当大",
+      "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+      "summary_zh": "日本央行周一公布的12月会议意见摘要显示，政策委员重点讨论了日元疲软的通胀影响，一名委员称汇率走势是影响国内物价的最重要因素之一，并警告日元近期贬值可能令物价进一步上偏、在该次会议不加息蕴含相当大的风险。日本央行已在12月18日结束的会议上将利率上调至31年高位并暗示可能进一步加息，另一项意见指出日元正承受美国和欧洲加息带来的下行压力，弱势日元虽利好出口，却推高燃料与原材料进口成本。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "Bank of Japan",
+        "Japanese yen"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-27T22:09:00Z",
       "published_at_bjt": "2026-12-28 06:09",
@@ -478,59 +628,6 @@
       "entities": [
         "National Bureau of Statistics of China",
         "China",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T00:12:14Z",
-      "published_at_bjt": "2026-12-27 08:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "SK海力士启动8层HBM4E量产，与三星争夺AI数据中心订单",
-      "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-      "summary_zh": "SK海力士周日宣布已启动下一代8层HBM4E芯片量产，该芯片采用第六代10纳米级（1c）DRAM技术、32Gb裸片，性能与能效较HBM4进一步提升，可向多家全球客户供应量产级样品用于认证。公司未披露向主要客户供货的具体时间，分析师预计真正大规模量产取决于英伟达Vera Rubin Ultra平台进度，最早或在2027年下半年，而三星HBM出货量明年有望与SK海力士相当，竞争明显加剧。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "SK Hynix",
-        "Samsung Electronics",
-        "Nvidia",
-        "HBM4E",
-        "Vera Rubin Ultra"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T00:12:00Z",
-      "published_at_bjt": "2026-12-27 08:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "SK海力士启动下一代8层HBM4E量产，提前送样备战英伟达Vera Rubin Ultra",
-      "title_en": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-      "summary_zh": "据路透社首尔周日报道，SK海力士宣布已启动下一代8层HBM4E高带宽内存芯片生产，采用第六代10纳米级（1c）DRAM工艺并实现32Gb单颗粒容量，以应对三星电子在AI数据中心存储芯片领域的加速追赶。Omdia分析师指出，此举主要面向多家全球客户提供商业认证样品，真正大规模放量将取决于最快明年下半年启动的英伟达Vera Rubin Ultra平台节奏，预计三星明年HBM出货量将逼近SK海力士。",
-      "summary_en": "",
-      "url": "https://wmbdradio.com/2026/12/26/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/",
-      "tickers": [
-        "NVDA",
-        "MU",
-        "000660.KS",
-        "005930.KS"
-      ],
-      "entities": [
-        "SK Hynix",
-        "Samsung Electronics",
-        "Nvidia",
-        "Omdia",
         "Reuters"
       ],
       "origin": "agent",
