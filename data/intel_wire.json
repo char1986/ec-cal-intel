@@ -1,24 +1,50 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-27T22:35:42Z",
-  "updated_at_bjt": "2026-12-28 06:35",
+  "updated_at_utc": "2026-12-28T00:05:42Z",
+  "updated_at_bjt": "2026-12-28 08:05",
   "window_hours": 48,
-  "total_items": 20,
+  "total_items": 22,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:17(drop:0)",
+    "agent_wires": "ok:agent:21(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:0",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:1",
+    "dcd_rss": "ok:0",
+    "cnbc_tech": "ok:2",
     "nextgov_all": "ok:0",
+    "cnbc_markets": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:19,official_rss:1"
+    "mix": "agent:21,official_rss:1"
   },
   "items": [
+    {
+      "id": "07f626e48fc3",
+      "published_at_utc": "2026-12-27T21:54:00Z",
+      "published_at_bjt": "2026-12-28 05:54",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "一艘油轮在阿曼海塞卜外海遭不明投射物击中，船员安全",
+      "title_en": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
+      "translated": true,
+      "summary_zh": "英国海上贸易行动办公室（UKMTO）周日表示，一艘油轮在阿曼海塞卜东北18海里处被不明投射物击中，全体船员报告安全。海塞卜位于穆桑代姆半岛、霍尔木兹海峡入口处，该海峡在伊朗战争爆发前承载全球近五分之一的原油供应，此次袭击发生在圣诞假期后油价期货周一恢复交易之前，布伦特原油上周收于每桶90.80美元，航运遇袭消息可能在开盘时推高油价与战争风险保险费率。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Strait of Hormuz",
+        "Khasab",
+        "Oman"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "83cdd799c7af",
       "published_at_utc": "2026-12-27T21:39:45Z",
@@ -34,18 +60,29 @@
       "title_en": "Trump says he will let export-control bill become law without his signature",
       "translated": true,
       "summary_zh": "特朗普周日表示不会签署《2026年出口管制现代化法案》，称其没有必要且严重损害中美关系，但将允许法案在无其签名下推进；这逆转了他12月24日称会签署的表态，若他既不签署也不否决，该法案将于1月1日成为法律。该法案此前在参议院一致通过、众议院以331比0通过，要求出口芯片具备位置验证等防转移机制、提高违规处罚，并禁止向中国出售NVDA更先进的Blackwell芯片，意味着芯片股与中美科技摩擦的政策风险并未因特朗普拒绝签名而解除。",
-      "summary_en": "",
+      "summary_en": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
       "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
       "tickers": [
-        "NVDA"
+        "NVDA",
+        "TSM",
+        "AVGO",
+        "AMD",
+        "SMH",
+        "ASML"
       ],
       "entities": [
         "Donald Trump",
         "Export Controls Modernization Act of 2026",
         "Nvidia",
-        "China"
+        "China",
+        "United States",
+        "Reuters",
+        "US Congress"
       ],
-      "also_reported_by": []
+      "also_reported_by": [
+        "Nikkei Asia",
+        "CNBC"
+      ]
     },
     {
       "id": "03990102c230",
@@ -64,13 +101,51 @@
       "summary_zh": "一名伊朗高级官员周日对Reuters表示，美国副总统万斯本月早些时候提出与伊朗直接谈判以打破外交僵局并避免战事重启，邀请于三周前发出并附WhatsApp号码，财政部长贝森特亦共同署名，但德黑兰至今未回应。伊朗重申在七项条件满足前不会放松霍尔木兹海峡限制或恢复谈判，条件包括停止各线敌对行动、解除美国对伊朗港口的海上封锁与石油出口制裁并释放冻结资产；该海峡战前承载近五分之一全球原油供应，谈判无进展意味着油价的地缘风险溢价难以消退。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/",
-      "tickers": [],
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GC=F",
+        "XLE"
+      ],
       "entities": [
         "JD Vance",
         "Scott Bessent",
         "Iran",
         "Strait of Hormuz",
-        "Donald Trump"
+        "Donald Trump",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "eb5140ba5fdd",
+      "published_at_utc": "2026-12-27T19:40:00Z",
+      "published_at_bjt": "2026-12-28 03:40",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "胡塞武装宣称袭击沙特吉达输电站及利雅得电力设施",
+      "title_en": "Houthis claim responsibility for attack on Saudi power station",
+      "translated": true,
+      "summary_zh": "据路透社报道，也门胡塞武装周日宣称对沙特红海港口城市吉达的一座输电站发动袭击，并称同时打击了首都利雅得的一座发电站及“敏感目标”，沙特官方暂未立即置评。该宣称发生在红海与海湾地缘风险升温之际，若沙特核心电网与能源基础设施受损得到证实，将直接推升中东原油运输与区域能源设施保险溢价。",
+      "summary_en": "",
+      "url": "https://whtc.com/2026/12/27/houthis-claim-responsibility-for-attack-on-saudi-power-station/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "2222.SR"
+      ],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Jeddah",
+        "Riyadh",
+        "Reuters"
       ],
       "also_reported_by": []
     },
