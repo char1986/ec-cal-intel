@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T06:05:46Z",
-  "updated_at_bjt": "2026-12-28 14:05",
+  "updated_at_utc": "2026-12-28T06:20:45Z",
+  "updated_at_bjt": "2026-12-28 14:20",
   "window_hours": 48,
-  "total_items": 35,
+  "total_items": 37,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:36(drop:0)",
     "fed_press": "ok:0",
+    "nextgov_all": "ok:0",
     "dcd_rss": "ok:0",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:4",
-    "eia_energy": "ok:0",
-    "nextgov_all": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:3,new:0,fail:0",
-    "mix": "agent:32,official_rss:3"
+    "mix": "agent:34,official_rss:3"
   },
   "items": [
     {
@@ -45,6 +45,71 @@
         "China",
         "TSMC",
         "AI supply chain"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "98241f5ea938",
+      "published_at_utc": "2026-12-28T05:15:00Z",
+      "published_at_bjt": "2026-12-28 13:15",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "CNA / Reuters",
+      "tier": 80,
+      "title_zh": "Megaspeed案金额细节披露：涉转移576台总值1.618亿美元英伟达芯片戴尔服务器",
+      "title_en": "Singapore charges Megaspeed over alleged transfer of $161.8 million Nvidia servers",
+      "translated": true,
+      "summary_zh": "据新加坡亚洲新闻台（CNA）披露的起诉书细节，Megaspeed面临两项违反新加坡《严重犯罪利益没收法》的指控，涉2024年协助将576台总价值1.618亿美元的含英伟达芯片服务器转移至Superphi公司。其中首项指控涉及Aperia International向Superphi出售512台总值1.428亿美元的戴尔H800服务器，进一步加剧市场对戴尔及英伟达东南亚分销渠道合规审计与订单波动的关注。",
+      "summary_en": "",
+      "url": "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-alleged-transfer-of-161-8-million-nvidia-servers-101798432314583.html",
+      "tickers": [
+        "NVDA",
+        "DELL",
+        "SMH",
+        "TSM"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Dell",
+        "Nvidia",
+        "Superphi",
+        "Aperia International",
+        "Singapore"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "26d9fc5d5065",
+      "published_at_utc": "2026-12-28T04:15:00Z",
+      "published_at_bjt": "2026-12-28 12:15",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "俄外长拉夫罗夫明确拒绝乌克兰永久停火提议，称仅维持短期节日停火",
+      "title_en": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+      "translated": true,
+      "summary_zh": "据路透社报道，俄罗斯外长拉夫罗夫周一向塔斯社表示，俄方不会同意与乌克兰实现永久停火，称基辅仅意在借机“重整和恢复”军力。在双方准备进入第二轮冬季节日停火之际，该表态否决了泽连斯基延长两周停火至1月8日的建议，维持了欧洲能源基础设施与黑海粮食运输的地缘风险溢价。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/russia-won-t-agree-to-a-permanent-ceasefire-lavrov-tells-tass",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "UNG",
+        "WEAT"
+      ],
+      "entities": [
+        "Sergei Lavrov",
+        "Russia",
+        "Ukraine",
+        "Volodymyr Zelenskiy",
+        "Reuters"
       ],
       "also_reported_by": []
     },
