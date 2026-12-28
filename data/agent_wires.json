@@ -1,14 +1,39 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T04:35:06Z",
-  "updated_at_bjt": "2026-12-28 12:35",
-  "total_items": 32,
+  "updated_at_utc": "2026-12-28T05:05:06Z",
+  "updated_at_bjt": "2026-12-28 13:05",
+  "total_items": 35,
   "buckets": {
-    "wire_muse_2": "ok:13/13",
-    "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:16/16"
+    "wire_gemini_2": "ok:18/18",
+    "wire_muse_1": "ok:4/4",
+    "wire_muse_2": "ok:13/13"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T04:15:43Z",
+      "published_at_bjt": "2026-12-28 12:15",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "特朗普称台湾是中国一部分，并警告芯片管制或使大陆攻台“不可避免”",
+      "title_en": "Trump calls Taiwan part of China in social media post",
+      "summary_zh": "特朗普周日在宣布不签署芯片出口管制法案的帖子中称“几乎所有芯片都在中国（台湾！）制造”，将台湾表述为中国一部分，与美国长期以来对台湾主权不持官方立场、仅承认北京立场的“一个中国”政策明显不一致，白宫、国务院及中台外事部门暂未回应。Axios与WSJ同日报道，特朗普近日还警告部分共和党议员，剥夺中国所需的AI芯片将使大陆攻台变得“不可避免”；该表态把芯片管制的地缘风险直接压到TSM等台湾供应链估值上。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
+      "tickers": [
+        "TSM",
+        "NVDA"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Taiwan",
+        "China",
+        "TSMC"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-28T04:08:22Z",
       "published_at_bjt": "2026-12-28 12:08",
@@ -55,6 +80,32 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T03:39:00Z",
+      "published_at_bjt": "2026-12-28 11:39",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "新加坡检方正式对云服务商Megaspeed提起两项刑事指控，援引严重犯罪收益没收法案",
+      "title_en": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds",
+      "summary_zh": "据路透社新加坡报道，周一公布的起诉书显示，新加坡检方已依据没收严重犯罪收益相关法律，正式对涉嫌向中国走私英伟达先进AI芯片的云服务商Megaspeed提起两项刑事指控。这是新加坡在东南亚AI芯片转口管制上的实质性执法落地，预示涉英伟达高端算力芯片流向与资金链条的跨境追责将显著收紧。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/27/singapore-charges-megaspeed-with-two-offences-under-law-to-confiscate-crime-proceeds/",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "SMH"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Nvidia",
+        "Singapore",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-28T03:00:00Z",
@@ -146,6 +197,34 @@
         "Nvidia",
         "Singapore",
         "China",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T02:11:00Z",
+      "published_at_bjt": "2026-12-28 10:11",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "黑客经由供应商盗取安全证书入侵三星电子半导体云系统，韩国监管启动调查",
+      "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+      "summary_zh": "据路透社首尔报道，韩国议员周一援引政府网络安全机构消息称，黑客通过入侵一家供应商并窃取安全证书，成功侵入三星电子负责芯片业务的设备解决方案（Device Solutions）部门云系统，窃走逾1600个电话号码及145名员工姓名。韩国个人信息保护委员会已就此启动调查，三星作为韩国网络安全投入最大企业仍遭供应链穿透，加剧半导体与金融业AI时代网络安全合规压力。",
+      "summary_en": "",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/28/hackers-breached-samsung-electronics039-systems-by-infiltrating-vendor-mp-says",
+      "tickers": [
+        "005930.KS",
+        "MU",
+        "SKH",
+        "CRWD"
+      ],
+      "entities": [
+        "Samsung Electronics",
+        "Device Solutions",
+        "South Korea",
+        "Personal Information Protection Commission",
         "Reuters"
       ],
       "origin": "agent",
