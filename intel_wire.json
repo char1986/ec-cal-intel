@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T04:35:37Z",
-  "updated_at_bjt": "2026-12-28 12:35",
+  "updated_at_utc": "2026-12-28T05:05:45Z",
+  "updated_at_bjt": "2026-12-28 13:05",
   "window_hours": 48,
-  "total_items": 33,
+  "total_items": 34,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:32(drop:0)",
+    "agent_wires": "ok:agent:35(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:0",
-    "nextgov_all": "ok:0",
-    "cnbc_markets": "ok:2",
-    "cnbc_tech": "ok:4",
     "eia_energy": "ok:0",
+    "cnbc_tech": "ok:4",
+    "cnbc_markets": "ok:2",
+    "nextgov_all": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:1,new:2,fail:0",
-    "mix": "agent:30,official_rss:3"
+    "translation": "cached:3,new:0,fail:0",
+    "mix": "agent:31,official_rss:3"
   },
   "items": [
     {
@@ -88,7 +88,8 @@
       "summary_en": "",
       "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
       "tickers": [
-        "TSM"
+        "TSM",
+        "NVDA"
       ],
       "entities": [
         "Donald Trump",
@@ -103,8 +104,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
@@ -118,6 +119,36 @@
       "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "97f707330c95",
+      "published_at_utc": "2026-12-28T03:39:00Z",
+      "published_at_bjt": "2026-12-28 11:39",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "新加坡检方正式对云服务商Megaspeed提起两项刑事指控，援引严重犯罪收益没收法案",
+      "title_en": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds",
+      "translated": true,
+      "summary_zh": "据路透社新加坡报道，周一公布的起诉书显示，新加坡检方已依据没收严重犯罪收益相关法律，正式对涉嫌向中国走私英伟达先进AI芯片的云服务商Megaspeed提起两项刑事指控。这是新加坡在东南亚AI芯片转口管制上的实质性执法落地，预示涉英伟达高端算力芯片流向与资金链条的跨境追责将显著收紧。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/27/singapore-charges-megaspeed-with-two-offences-under-law-to-confiscate-crime-proceeds/",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "SMH"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Nvidia",
+        "Singapore",
+        "Reuters"
+      ],
       "also_reported_by": []
     },
     {
@@ -240,29 +271,36 @@
       "also_reported_by": []
     },
     {
-      "id": "910f1f6c7256",
-      "published_at_utc": "2026-12-28T02:05:52Z",
-      "published_at_bjt": "2026-12-28 10:05",
+      "id": "693a36649ba0",
+      "published_at_utc": "2026-12-28T02:11:00Z",
+      "published_at_bjt": "2026-12-28 10:11",
       "track": "ai_compute",
       "track_label": "AI与算力",
       "origin": "agent",
-      "agent_id": "muse_2",
+      "agent_id": "gemini_2",
       "importance": 3,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "黑客经供应商入侵三星电子云系统，逾1600个员工电话号码外泄",
+      "title_zh": "黑客经由供应商盗取安全证书入侵三星电子半导体云系统，韩国监管启动调查",
       "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
       "translated": true,
-      "summary_zh": "韩国国会议员金亨允周一援引政府网络安全机构称，黑客先攻破三星电子一家供应商、窃取其系统安全证书，随后进入三星负责半导体业务的Device Solutions部门云系统，窃取逾1600个员工电话号码与145名员工姓名。三星已向个人信息保护委员会报告、该委员会已启动调查，三星表示正等待调查结果，此次事件显示攻击者正通过大型企业集团的供应商绕过其安全防线。",
+      "summary_zh": "据路透社首尔报道，韩国议员周一援引政府网络安全机构消息称，黑客通过入侵一家供应商并窃取安全证书，成功侵入三星电子负责芯片业务的设备解决方案（Device Solutions）部门云系统，窃走逾1600个电话号码及145名员工姓名。韩国个人信息保护委员会已就此启动调查，三星作为韩国网络安全投入最大企业仍遭供应链穿透，加剧半导体与金融业AI时代网络安全合规压力。",
       "summary_en": "",
       "url": "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/",
-      "tickers": [],
+      "tickers": [
+        "005930.KS",
+        "MU",
+        "SKH",
+        "CRWD"
+      ],
       "entities": [
         "Samsung Electronics",
         "Device Solutions",
-        "Kim Hyung-yun",
+        "South Korea",
         "Personal Information Protection Commission",
-        "Samsung"
+        "Reuters",
+        "Samsung",
+        "Kim Hyung-yun"
       ],
       "also_reported_by": []
     },
