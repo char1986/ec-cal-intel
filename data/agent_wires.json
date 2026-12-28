@@ -1,14 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T22:35:06Z",
-  "updated_at_bjt": "2026-12-29 06:35",
-  "total_items": 54,
+  "updated_at_utc": "2026-12-28T23:20:06Z",
+  "updated_at_bjt": "2026-12-29 07:20",
+  "total_items": 53,
   "buckets": {
+    "wire_gemini_2": "ok:26/26",
     "wire_muse_1": "ok:6/6",
-    "wire_muse_2": "ok:21/21",
-    "wire_gemini_2": "ok:27/27"
+    "wire_muse_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T22:46:00Z",
+      "published_at_bjt": "2026-12-29 06:46",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美股收跌但芯片股探底回升：标普跌0.16%、纳指跌0.37%，成交147.6亿股",
+      "title_en": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
+      "summary_zh": "据路透社纽约报道，周一美股在清淡交投中小幅收跌：标普500指数跌11.96点（-0.16%）报7418.97点，纳斯达克综合指数跌93.37点（-0.37%）报25093.78点，道指跌56.85点（-0.11%）报50482.30点，全市场成交147.6亿股（低于20日均值187.5亿股）。芯片股盘中探底回升，但费城半导体指数年内涨幅已从6月中旬106%大幅收窄至约37%，且标普500年内11个行业中有7个跑赢大盘，显示资金正从高风险成长向价值与能源轮动。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/business/us-markets-nasdaq-sp-500-cuba-attack-6740301",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^SOX",
+        "COIN",
+        "MSTR",
+        "HOOD",
+        "RCL"
+      ],
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Philadelphia Semiconductor Index",
+        "Carson Group",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-28T20:24:00Z",
       "published_at_bjt": "2026-12-29 04:24",
@@ -1381,66 +1413,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T21:39:00Z",
-      "published_at_bjt": "2026-12-28 05:39",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普改口称不会签署对华AI芯片出口管制法案，但允许其自动生效",
-      "title_en": "Trump says he will let export-control bill become law without his signature",
-      "summary_zh": "据路透社报道，美国总统特朗普周日在Truth Social发文改口称，不会签署旨在收紧对华先进AI芯片与半导体设备出口管制的《2026年出口管制现代化法案》，指其“不必要且严重损害中美关系”，但将允许该法案在不经签署的情况下自动成为法律。这一表态凸显白宫在维系中美贸易休战与国会强硬对华芯片监管之间的裂痕，直接牵动周一英伟达、台积电、博通、AMD及半导体设备板块开盘定价。",
-      "summary_en": "",
-      "url": "https://whbl.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "AVGO",
-        "AMD",
-        "SMH",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "United States",
-        "China",
-        "Nvidia",
-        "Export Controls Modernization Act of 2026",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T21:25:00Z",
-      "published_at_bjt": "2026-12-28 05:25",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "伊朗高官称美副总统万斯提议与伊直接谈判，以打破霍尔木兹海峡僵局",
-      "title_en": "US asked Iran for direct talks, says senior Iranian official",
-      "summary_zh": "据路透社报道，一名伊朗高级官员周日透露，美国副总统JD·万斯三周前（据Axios称美财长贝森特亦联署）向伊方发出直接谈判提议，以打破核计划与安全保障僵局并避免美伊冲突重燃。尽管德黑兰尚未正式回应，但特朗普上周会见以色列总理埃森科特后称美方暂无进一步对伊动武计划，外交缓和信号对周一早盘布伦特、WTI原油风险溢价与避险黄金构成压制。",
-      "summary_en": "",
-      "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GC=F",
-        "XLE"
-      ],
-      "entities": [
-        "JD Vance",
-        "Scott Bessent",
-        "Donald Trump",
-        "Iran",
-        "Strait of Hormuz",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
