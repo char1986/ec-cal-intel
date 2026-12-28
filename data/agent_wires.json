@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T03:05:06Z",
-  "updated_at_bjt": "2026-12-28 11:05",
-  "total_items": 27,
+  "updated_at_utc": "2026-12-28T03:35:06Z",
+  "updated_at_bjt": "2026-12-28 11:35",
+  "total_items": 28,
   "buckets": {
-    "wire_muse_2": "ok:9/9",
     "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:15/15"
+    "wire_gemini_2": "ok:16/16",
+    "wire_muse_2": "ok:9/9"
   },
   "items": [
     {
@@ -32,6 +32,34 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T02:12:48Z",
+      "published_at_bjt": "2026-12-28 10:12",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "新加坡检方通知Megaspeed拟提起刑事指控，涉向中国走私英伟达先进AI芯片",
+      "title_en": "Singapore prosecutors say they have informed Megaspeed of intent to press charges",
+      "summary_zh": "据路透社新加坡报道，新加坡检方周一表示已正式通知Megaspeed公司，拟就其涉嫌向中国走私英伟达先进AI芯片一案提起指控，但暂未披露具体罪名。此案正值美国国会推动的《2026年出口管制现代化法案》即将自动生效之际，凸显东南亚转口枢纽对英伟达及算力服务器供应链的合规执法明显升级。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/27/singapore-prosecutors-say-they-have-informed-megaspeed-of-intent-to-press-charges/",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "SMH",
+        "AMD"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Nvidia",
+        "Singapore",
+        "China",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-28T02:05:52Z",
@@ -78,6 +106,35 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T01:39:00Z",
+      "published_at_bjt": "2026-12-28 09:39",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美伊直接谈判预期降温中东风险溢价，布伦特跌0.61%至90.25美元/桶",
+      "title_en": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
+      "summary_zh": "据路透社报道，受美国副总统万斯与财长贝森特提议与伊朗直接谈判消息影响，周一早盘布伦特原油期货跌0.55美元（-0.61%）至90.25美元/桶，WTI原油期货跌0.50美元（-0.62%）至80.43美元/桶。不过，伊朗尚未正式回应并重申解除海上封锁等七项前提条件，叠加阿曼附近油轮遇袭与沙特胡塞冲突升级，限制了油价进一步下行空间。",
+      "summary_en": "",
+      "url": "https://www.globalbankingandfinance.com/oil-falls-us-push-direct-talks-iran-reduces-middle-east/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
+      "entities": [
+        "Brent Crude",
+        "WTI",
+        "JD Vance",
+        "Scott Bessent",
+        "Iran",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-28T01:20:00Z",
@@ -672,32 +729,6 @@
         "Gadi Eisenkot",
         "Abu Issa",
         "Lebanon",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T01:39:00Z",
-      "published_at_bjt": "2026-12-27 09:39",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "中国11月规上工业利润增速骤降至4.9%创三个月新低，AI电子飙升103%但汽车家具承压",
-      "title_en": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
-      "summary_zh": "据路透社援引国家统计局周日详报，中国11月规模以上工业企业利润同比增长4.9%，较10月的20.1%大幅放缓至8月以来新低；1至11月累计利润7.45万亿元人民币（约1.12万亿美元），同比增长14.8%。结构分化显著：受益AI算力爆发，计算机通信及其他电子设备制造业利润飙升103.1%，而传统行业承压明显，家具制造业暴跌41.7%、汽车制造业下降28.5%。",
-      "summary_en": "",
-      "url": "https://wmbdradio.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/",
-      "tickers": [
-        "FXI",
-        "MCHI",
-        "KWEB",
-        "CNY=X"
-      ],
-      "entities": [
-        "National Bureau of Statistics of China",
-        "China",
         "Reuters"
       ],
       "origin": "agent",
