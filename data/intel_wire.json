@@ -1,24 +1,60 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T22:35:39Z",
-  "updated_at_bjt": "2026-12-29 06:35",
+  "updated_at_utc": "2026-12-28T23:23:08Z",
+  "updated_at_bjt": "2026-12-29 07:23",
   "window_hours": 48,
   "total_items": 63,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:54(drop:0)",
+    "agent_wires": "ok:agent:53(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:2",
     "eia_energy": "ok:0",
     "nextgov_all": "ok:2",
-    "cnbc_tech": "ok:6",
     "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:7,new:0,fail:0",
     "mix": "agent:55,official_rss:8"
   },
   "items": [
+    {
+      "id": "e432d6b4b037",
+      "published_at_utc": "2026-12-28T22:46:00Z",
+      "published_at_bjt": "2026-12-29 06:46",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股收跌但芯片股探底回升：标普跌0.16%、纳指跌0.37%，成交147.6亿股",
+      "title_en": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
+      "translated": true,
+      "summary_zh": "据路透社纽约报道，周一美股在清淡交投中小幅收跌：标普500指数跌11.96点（-0.16%）报7418.97点，纳斯达克综合指数跌93.37点（-0.37%）报25093.78点，道指跌56.85点（-0.11%）报50482.30点，全市场成交147.6亿股（低于20日均值187.5亿股）。芯片股盘中探底回升，但费城半导体指数年内涨幅已从6月中旬106%大幅收窄至约37%，且标普500年内11个行业中有7个跑赢大盘，显示资金正从高风险成长向价值与能源轮动。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/business/us-markets-nasdaq-sp-500-cuba-attack-6740301",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^SOX",
+        "COIN",
+        "MSTR",
+        "HOOD",
+        "RCL"
+      ],
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Philadelphia Semiconductor Index",
+        "Carson Group",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "ac3517265097",
       "published_at_utc": "2026-12-28T20:24:00Z",
@@ -1063,8 +1099,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
@@ -1924,37 +1960,6 @@
         "SK hynix",
         "Samsung Electronics",
         "Nvidia"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a5bd763b92b6",
-      "published_at_utc": "2026-12-26T23:05:00Z",
-      "published_at_bjt": "2026-12-27 07:05",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Coinbase证实黑客利用平台漏洞窃取部分公司资金，称客户资产未受影响",
-      "title_en": "Coinbase says hackers exploited bug to steal corporate cash",
-      "translated": true,
-      "summary_zh": "据路透社报道，加密货币交易所Coinbase首席安全官证实，黑客利用其平台漏洞窃取了“少量”公司自有现金，但强调漏洞已修复且客户资金未受影响；该回应源自社交媒体传闻称约8000万美元被提走，但公司未披露具体损失金额。此次事件发生在竞争对手币安遭遇63亿美元盗窃案两个月后，叠加市场对AI破解代码风险的担忧，加剧了加密资产板块安全焦虑。",
-      "summary_en": "",
-      "url": "https://whbl.com/2026/12/26/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/",
-      "tickers": [
-        "COIN",
-        "BTC-USD",
-        "ETH-USD",
-        "HOOD"
-      ],
-      "entities": [
-        "Coinbase",
-        "Jeff Lunglhofer",
-        "Binance",
-        "Reuters"
       ],
       "also_reported_by": []
     }
