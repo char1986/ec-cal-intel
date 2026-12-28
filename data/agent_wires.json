@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T21:05:06Z",
-  "updated_at_bjt": "2026-12-29 05:05",
-  "total_items": 56,
+  "updated_at_utc": "2026-12-28T22:35:06Z",
+  "updated_at_bjt": "2026-12-29 06:35",
+  "total_items": 54,
   "buckets": {
+    "wire_muse_1": "ok:6/6",
     "wire_muse_2": "ok:21/21",
-    "wire_gemini_2": "ok:27/27",
-    "wire_muse_1": "ok:8/8"
+    "wire_gemini_2": "ok:27/27"
   },
   "items": [
     {
@@ -1383,30 +1383,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-27T21:39:45Z",
-      "published_at_bjt": "2026-12-28 05:39",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普称不签署芯片出口管制法案、任其无签名成法，Blackwell对华禁令仍将生效",
-      "title_en": "Trump says he will let export-control bill become law without his signature",
-      "summary_zh": "特朗普周日表示不会签署《2026年出口管制现代化法案》，称其没有必要且严重损害中美关系，但将允许法案在无其签名下推进；这逆转了他12月24日称会签署的表态，若他既不签署也不否决，该法案将于1月1日成为法律。该法案此前在参议院一致通过、众议院以331比0通过，要求出口芯片具备位置验证等防转移机制、提高违规处罚，并禁止向中国出售NVDA更先进的Blackwell芯片，意味着芯片股与中美科技摩擦的政策风险并未因特朗普拒绝签名而解除。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Export Controls Modernization Act of 2026",
-        "Nvidia",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
       "published_at_utc": "2026-12-27T21:39:00Z",
       "published_at_bjt": "2026-12-28 05:39",
       "track": "policy_regulation",
@@ -1465,28 +1441,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T20:25:25Z",
-      "published_at_bjt": "2026-12-28 04:25",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "伊朗高官称万斯三周前邀德黑兰直接谈判，伊方至今未回应",
-      "title_en": "US asked Iran for direct talks, says senior Iranian official",
-      "summary_zh": "一名伊朗高级官员周日对Reuters表示，美国副总统万斯本月早些时候提出与伊朗直接谈判以打破外交僵局并避免战事重启，邀请于三周前发出并附WhatsApp号码，财政部长贝森特亦共同署名，但德黑兰至今未回应。伊朗重申在七项条件满足前不会放松霍尔木兹海峡限制或恢复谈判，条件包括停止各线敌对行动、解除美国对伊朗港口的海上封锁与石油出口制裁并释放冻结资产；该海峡战前承载近五分之一全球原油供应，谈判无进展意味着油价的地缘风险溢价难以消退。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/",
-      "tickers": [],
-      "entities": [
-        "JD Vance",
-        "Scott Bessent",
-        "Iran",
-        "Strait of Hormuz"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
