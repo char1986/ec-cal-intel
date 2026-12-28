@@ -1,24 +1,151 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T01:30:56Z",
-  "updated_at_bjt": "2026-12-28 09:30",
+  "updated_at_utc": "2026-12-28T01:35:42Z",
+  "updated_at_bjt": "2026-12-28 09:35",
   "window_hours": 48,
-  "total_items": 20,
+  "total_items": 24,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:20(drop:0)",
+    "agent_wires": "ok:agent:24(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:0",
     "eia_energy": "ok:0",
-    "nextgov_all": "ok:0",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:2",
+    "nextgov_all": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:1,new:0,fail:0",
-    "mix": "agent:19,official_rss:1"
+    "mix": "agent:23,official_rss:1"
   },
   "items": [
+    {
+      "id": "9fe0949a600e",
+      "published_at_utc": "2026-12-28T01:07:00Z",
+      "published_at_bjt": "2026-12-28 09:07",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "对华AI芯片法案阴霾压制周一开盘：KOSPI跌超1%，纳指期货跌0.56%，美元全年有望涨8%",
+      "title_en": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+      "translated": true,
+      "summary_zh": "据路透社新加坡报道，在特朗普宣布将允许对华先进AI芯片出口管制法案不经签署自动生效后，周一亚太股市与美股期货承压，韩国KOSPI早盘跌超1%、纳指期货跌0.56%、标普期货跌0.3%、日经指数微跌0.1%。市场同时聚焦周三美联储会议纪要，交易员押注2027年至少再加息两次，推动美元指数稳守106.11高位（全年料涨约8%，创2022年来最强），美元兑日元报161.98引发干预警惕。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+      "tickers": [
+        "NQ=F",
+        "ES=F",
+        "DX-Y.NYB",
+        "USDJPY=X",
+        "KOSPI",
+        "NVDA"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Federal Reserve",
+        "MSCI Asia-Pacific",
+        "KOSPI",
+        "Reuters",
+        "Nikkei 225",
+        "Nasdaq futures",
+        "Export Controls Modernization Act of 2026",
+        "China"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c21587f27360",
+      "published_at_utc": "2026-12-28T00:40:00Z",
+      "published_at_bjt": "2026-12-28 08:40",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本央行12月会议意见摘要：弱日元推升通胀风险显著，延后加息存在较大隐患",
+      "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+      "translated": true,
+      "summary_zh": "据路透社东京报道，日本央行周一公布的12月会议意见摘要显示，决策层重点辩论了日元疲软带来的输入型通胀风险，有委员称汇率波动已成为影响国内物价的最重要因素之一，并警告“在本轮会议推迟加息将伴随相当大的风险”。日本央行刚于12月18日将利率升至31年高位并暗示继续加息，在美元兑日元徘徊161.98一线之际，鹰派纪要强化了2027年进一步收紧货币政策的预期。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
+      "tickers": [
+        "USDJPY=X",
+        "EWJ",
+        "^N225"
+      ],
+      "entities": [
+        "Bank of Japan",
+        "Japan",
+        "Reuters",
+        "Japanese yen"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "ea72c2b0cce8",
+      "published_at_utc": "2026-12-28T00:15:00Z",
+      "published_at_bjt": "2026-12-28 08:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美联储加息预期压制无息资产，现货黄金早盘跌0.5%至3621美元/盎司",
+      "title_en": "Gold slips as Fed rate-hike bets dampen appeal",
+      "translated": true,
+      "summary_zh": "据路透社报道，受市场押注美联储2027年继续加息及强势美元指数徘徊106上方影响，周一早盘现货黄金下跌0.5%至3621.48美元/盎司，美国2月黄金期货下跌0.3%至3635.60美元/盎司。在周三美联储最新会议纪要公布前，高美债收益率（10年期美债约5.02%）持续对贵金属与成长股估值构成压制。",
+      "summary_en": "",
+      "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html",
+      "tickers": [
+        "GC=F",
+        "XAUUSD=X",
+        "GLD",
+        "DX-Y.NYB"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "United States",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c4b5f9ed1b1e",
+      "published_at_utc": "2026-12-28T00:01:00Z",
+      "published_at_bjt": "2026-12-28 08:01",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "日本11月工业产出环比仅增0.2%远逊预期，企业预计明年1月将跃升13.6%",
+      "title_en": "Japan November factory output edges up 0.2% month-on-month",
+      "translated": true,
+      "summary_zh": "据路透社东京报道，日本政府周一公布的数据显示，11月工业产出环比微增0.2%，明显低于市场预期中值的1.2%。不过，经产省调查显示制造商预计季调后产出将在12月增长2.4%、并于2027年1月大幅跃升13.6%，为日本央行权衡出口动能与后续加息节奏提供关键参照。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220",
+      "tickers": [
+        "^N225",
+        "USDJPY=X",
+        "EWJ"
+      ],
+      "entities": [
+        "METI Japan",
+        "Japan",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "07f626e48fc3",
       "published_at_utc": "2026-12-27T21:54:00Z",
