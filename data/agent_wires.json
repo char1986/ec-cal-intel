@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T12:35:06Z",
-  "updated_at_bjt": "2026-12-29 20:35",
-  "total_items": 46,
+  "updated_at_utc": "2026-12-29T13:05:08Z",
+  "updated_at_bjt": "2026-12-29 21:05",
+  "total_items": 48,
   "buckets": {
+    "wire_gemini_2": "ok:24/24",
     "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:20/20",
-    "wire_gemini_2": "ok:22/22"
+    "wire_muse_2": "ok:20/20"
   },
   "items": [
     {
@@ -32,6 +32,42 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-29T11:25:00Z",
+      "published_at_bjt": "2026-12-29 19:25",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "10年期美债收益率自12月4日来首破5%，美股盘前期货承压、IonQ获纳入标普中盘涨4.8%",
+      "title_en": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+      "summary_zh": "据路透社报道，受对华AI芯片限制法案与美军空袭古巴引发地缘不安影响，周二美股盘前道指期货跌105点（-0.21%）、标普500期货跌8.75点（-0.12%）、纳指100期货跌65点（-0.23%），基准10年期美债收益率自12月4日以来首次突破5%关口。芯片股盘前多数走弱，英特尔跌1.1%、AMD与博通各跌0.6%、英伟达持平（费城半导体指数年内仍涨逾38%）；量子计算股IonQ获纳入标普中盘400指数（1月4日生效），盘前大涨4.8%。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/",
+      "tickers": [
+        "ES=F",
+        "NQ=F",
+        "YM=F",
+        "^TNX",
+        "INTC",
+        "AMD",
+        "AVGO",
+        "NVDA",
+        "IONQ"
+      ],
+      "entities": [
+        "US Treasury",
+        "Intel",
+        "AMD",
+        "Broadcom",
+        "Nvidia",
+        "IonQ",
+        "Federal Reserve",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-29T11:25:00Z",
@@ -64,6 +100,30 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T10:02:00Z",
+      "published_at_bjt": "2026-12-29 18:02",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美监管机构升级特斯拉电子门把手调查至370万辆，覆盖Model S/X/3/Y及Cybertruck",
+      "title_en": "US expands Tesla door handle probe to 3.7 million vehicles",
+      "summary_zh": "据路透社报道，在接获多起乘员被困车内投诉后，美国汽车安全监管机构已将特斯拉电子门把手缺陷调查升级为“工程分析”阶段，并将覆盖范围扩大至约370万辆车，涵盖Model S、X、3、Y及Cybertruck全系车型。若监管部门最终认定存在安全缺陷，可能触发针对上述数百万辆特斯拉汽车的大规模召回要求。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
+      "tickers": [
+        "TSLA"
+      ],
+      "entities": [
+        "Tesla",
+        "NHTSA",
+        "Cybertruck",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-29T09:33:00Z",
