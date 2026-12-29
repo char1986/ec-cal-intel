@@ -1,24 +1,50 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T23:23:08Z",
-  "updated_at_bjt": "2026-12-29 07:23",
+  "updated_at_utc": "2026-12-29T00:05:46Z",
+  "updated_at_bjt": "2026-12-29 08:05",
   "window_hours": 48,
-  "total_items": 63,
+  "total_items": 64,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:53(drop:0)",
+    "agent_wires": "ok:agent:52(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:2",
     "eia_energy": "ok:0",
-    "nextgov_all": "ok:2",
     "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:6",
+    "nextgov_all": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:7,new:0,fail:0",
-    "mix": "agent:55,official_rss:8"
+    "mix": "agent:56,official_rss:8"
   },
   "items": [
+    {
+      "id": "c7ed8016d77b",
+      "published_at_utc": "2026-12-28T23:49:00Z",
+      "published_at_bjt": "2026-12-29 07:49",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "数千古巴人在哈瓦那游行抗议美国空袭，迪亚斯-卡内尔呼吁做好战斗准备",
+      "title_en": "Thousands of Cubans march in Havana to oppose US attack",
+      "translated": true,
+      "summary_zh": "数千名古巴人周一走上哈瓦那街头，谴责美国战机夜间轰炸该市军事设施，并誓言抵抗华盛顿的进一步军事行动，游行在总统迪亚斯-卡内尔发表讲话后开始，身着军装的他呼吁民众保持冷静、做好在入侵发生时战斗的准备。古巴官员称夜间空袭造成1人受伤，哈瓦那称特朗普以摧毁无人机等武器为由的打击理由是诽谤性借口，民众动员显示古巴领导层正以国内团结姿态回应美方施压，美古进一步升级的风险仍未消退。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/americas/thousands-cubans-march-havana-oppose-us-attack-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "Cuba",
+        "Havana",
+        "Miguel Diaz-Canel",
+        "Donald Trump"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "e432d6b4b037",
       "published_at_utc": "2026-12-28T22:46:00Z",
@@ -52,6 +78,33 @@
         "Philadelphia Semiconductor Index",
         "Carson Group",
         "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "2cd50695539c",
+      "published_at_utc": "2026-12-28T21:58:00Z",
+      "published_at_bjt": "2026-12-29 05:58",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "两艘油轮在霍尔木兹海峡附近遭不明投射物击中，1名船员受伤",
+      "title_en": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+      "translated": true,
+      "summary_zh": "英国海上贸易行动办公室（UKMTO）称，周一两艘油轮在阿曼附近穿越霍尔木兹海峡时遭不明投射物击中，其中一艘完成出港穿越的油轮在阿曼库姆扎尔以东9海里处被击中、1名船员受伤，但仍能靠自身动力继续航行。另一艘油轮在阿曼海塞卜以北7海里处被击中，全体船员报告安全且未报告环境影响，海塞卜位于霍尔木兹海峡入口的穆桑代姆半岛，该海峡在伊朗战争爆发前承载全球近五分之一的原油供应，袭击再度推高航运与能源供应风险。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Strait of Hormuz",
+        "Oman",
+        "Kumzar",
+        "Khasab"
       ],
       "also_reported_by": []
     },
@@ -1932,34 +1985,6 @@
         "Samsung",
         "HBM4E",
         "Vera Rubin Ultra"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "0efb4df5467d",
-      "published_at_utc": "2026-12-26T23:31:00Z",
-      "published_at_bjt": "2026-12-27 07:31",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "PR Newswire",
-      "tier": 40,
-      "title_zh": "SK海力士提前量产8层32GB HBM4E，速度超16Gbps、能效提升逾20%",
-      "title_en": "SK hynix Completes Development and Begins Mass Production of 'HBM4E'",
-      "translated": true,
-      "summary_zh": "SK海力士宣布完成下一代HBM4E开发并提前量产8层32GB版本，单引脚速度超过16Gbps、能效较HBM4提升逾20%，将先向多家全球客户供应量产级产品用于验证。此举有助于其在与三星的AI数据中心HBM竞争中保持领先，并为NVDA等AI加速器客户的下一代系统优化与放量供货铺路，但公司未披露向主要客户正式供货的时间。",
-      "summary_en": "",
-      "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html",
-      "tickers": [
-        "NVDA",
-        "SKHY"
-      ],
-      "entities": [
-        "SK hynix",
-        "Samsung Electronics",
-        "Nvidia"
       ],
       "also_reported_by": []
     }
