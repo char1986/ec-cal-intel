@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T14:50:46Z",
-  "updated_at_bjt": "2026-12-29 22:50",
+  "updated_at_utc": "2026-12-29T15:05:37Z",
+  "updated_at_bjt": "2026-12-29 23:05",
   "window_hours": 48,
-  "total_items": 85,
+  "total_items": 86,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:46(drop:0)",
+    "agent_wires": "ok:agent:48(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:3",
     "dcd_rss": "ok:3",
-    "cnbc_tech": "ok:7",
     "eia_energy": "ok:1",
+    "cnbc_tech": "ok:7",
+    "nextgov_all": "ok:3",
     "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:7,new:1,fail:0",
-    "mix": "agent:73,official_rss:12"
+    "translation": "cached:8,new:0,fail:0",
+    "mix": "agent:74,official_rss:12"
   },
   "items": [
     {
@@ -75,6 +75,33 @@
       "also_reported_by": []
     },
     {
+      "id": "fddab88be87b",
+      "published_at_utc": "2026-12-29T14:00:00Z",
+      "published_at_bjt": "2026-12-29 22:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "美国10月房价同比涨1.9%创放缓，实际房价连续第17个月下跌",
+      "title_en": "U.S. Home Price Growth Moderated Slightly in October",
+      "translated": true,
+      "summary_zh": "S&P Cotality Case-Shiller全国房价指数10月同比上涨1.9%，低于9月的2.1%，房价涨幅进一步放缓。同期消费者通胀为3.7%，实际房价连续第17个月下跌、与通胀的差距扩至约1.7个百分点，其中芝加哥房价同比涨6.5%领跑各大都会区，西雅图则跌2.8%为最大跌幅。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/housing/u-s-home-price-growth-moderated-slightly-in-october-d5d88135",
+      "tickers": [],
+      "entities": [
+        "S&P Cotality Case-Shiller",
+        "S&P Dow Jones Indices",
+        "Nicholas Godec",
+        "Chicago",
+        "Seattle"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "088ebc0dc86a",
       "published_at_utc": "2026-12-29T14:00:00Z",
       "published_at_bjt": "2026-12-29 22:00",
@@ -93,6 +120,31 @@
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "83ed7f72966d",
+      "published_at_utc": "2026-12-29T13:13:00Z",
+      "published_at_bjt": "2026-12-29 21:13",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国以旧换新补贴延至2027年，但智能手机、家电与燃油车被移出清单",
+      "title_en": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
+      "translated": true,
+      "summary_zh": "中国将消费品以旧换新补贴计划延长至2027年，新清单涵盖新能源汽车、清洁机器人、节水马桶与淋浴设备及厨房燃气灶具，但移除了今年符合补贴的冰箱、电视、电脑等家电以及智能手机、平板和2.0升及以下排量燃油乘用车。设备更新补贴亦延续至2027年并继续以超长期特别国债资金支持、金额未披露；今年该计划获2500亿元人民币（约374.7亿美元）资金、截至12月22日带动销售额逾2.4万亿元，而11月零售销售同比仅增0.5%，智能手机与家电需求的政策支撑将被撤走。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/retail-consumer/china-renews-consumer-goods-trade-in-scheme-leaves-out-smartphones-petrol-cars-2026-12-29/",
+      "tickers": [],
+      "entities": [
+        "China",
+        "National Development and Reform Commission",
+        "Ministry of Finance"
+      ],
       "also_reported_by": []
     },
     {
@@ -2556,39 +2608,6 @@
         "Saudi Arabia",
         "Jeddah",
         "Riyadh",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ae24fb769999",
-      "published_at_utc": "2026-12-27T15:05:00Z",
-      "published_at_bjt": "2026-12-27 23:05",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "泽连斯基称乌军近五年战争来首次纯用国产导弹打击俄境内导弹电子厂",
-      "title_en": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
-      "translated": true,
-      "summary_zh": "据路透社报道，乌克兰总统泽连斯基周日宣布，乌军夜间首次完全使用国产导弹及弹道导弹（含FP-5、海王星巡航导弹及Sapsan、新型FP-7弹道导弹）打击俄罗斯布良斯克州Elektrodetal工厂，该厂生产“匕首”与“伊斯坎德尔”导弹电子部件。此举标志着乌克兰在西方风暴之影与ATACMS库存紧缺下已实现国产弹道导弹实战部署，进一步抬升俄境内炼油与国防设施遇袭风险及欧洲能源波动溢价。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/27/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "UNG",
-        "ITA"
-      ],
-      "entities": [
-        "Volodymyr Zelenskiy",
-        "Ukraine",
-        "Russia",
-        "Fire Point",
-        "Bryansk",
         "Reuters"
       ],
       "also_reported_by": []
