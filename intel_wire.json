@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T09:05:45Z",
-  "updated_at_bjt": "2026-12-29 17:05",
+  "updated_at_utc": "2026-12-29T09:20:37Z",
+  "updated_at_bjt": "2026-12-29 17:20",
   "window_hours": 48,
-  "total_items": 78,
+  "total_items": 79,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:46(drop:0)",
-    "fed_press": "ok:0",
+    "agent_wires": "ok:agent:44(drop:0)",
     "dcd_rss": "ok:3",
+    "fed_press": "ok:0",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:8",
     "nextgov_all": "ok:3",
+    "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:7,new:1,fail:0",
-    "mix": "agent:67,official_rss:11"
+    "translation": "cached:8,new:0,fail:0",
+    "mix": "agent:68,official_rss:11"
   },
   "items": [
     {
@@ -36,13 +36,22 @@
       "summary_zh": "欧洲股市周二走高，泛欧STOXX 600指数截至格林尼治时间08:06涨0.2%至663.13点，因古巴未报复美国周一的军事打击、市场希望冲突不会升级，能源股领涨1%、科技股涨0.9%。霍尔木兹海峡航运遇袭与海湾地缘紧张推高油价并支撑能源股，但欧洲航空安全局建议避开哈瓦那飞行情报区后，多家主要航空公司暂停相关航班，旅游休闲股成为STOXX 600主要跌幅板块之一。",
       "summary_en": "",
       "url": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
-      "tickers": [],
+      "tickers": [
+        "^STOXX",
+        "CBK.DE",
+        "UCG.MI",
+        "BZ=F"
+      ],
       "entities": [
         "STOXX 600",
         "Cuba",
         "Strait of Hormuz",
         "European Union Aviation Safety Agency",
-        "Havana"
+        "Havana",
+        "EASA",
+        "Commerzbank",
+        "UniCredit",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -65,6 +74,37 @@
       "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "381d237b306d",
+      "published_at_utc": "2026-12-29T08:00:00Z",
+      "published_at_bjt": "2026-12-29 16:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "韩国国情院：朝鲜2026年窃取虚拟资产达69.5亿美元创历史新高，含币安逾60亿劫案",
+      "title_en": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
+      "translated": true,
+      "summary_zh": "据路透社首尔报道，韩国国家情报院（NIS）周二报告披露，朝鲜2026年自海外机构窃取虚拟资产高达9.3万亿韩元（约69.5亿美元），创历年最高纪录，其中包括10月FBI归咎于朝鲜的币安交易所逾60亿美元失窃案。报告警告2026年已成为网络威胁“拐点”，国家级黑客组织正加速利用AI实施攻击并渗透制造业、国防企业及供应商网络。",
+      "summary_en": "",
+      "url": "https://whbl.com/2026/12/29/north-korea-stole-virtual-assets-worth-6-9-billion-in-2026-seoul-says/",
+      "tickers": [
+        "BTC-USD",
+        "ETH-USD",
+        "COIN"
+      ],
+      "entities": [
+        "National Intelligence Service",
+        "Binance",
+        "FBI",
+        "North Korea",
+        "Reuters"
+      ],
       "also_reported_by": []
     },
     {
@@ -1731,8 +1771,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
