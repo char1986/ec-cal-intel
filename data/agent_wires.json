@@ -1,14 +1,82 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T06:35:07Z",
-  "updated_at_bjt": "2026-12-29 14:35",
-  "total_items": 42,
+  "updated_at_utc": "2026-12-29T07:35:06Z",
+  "updated_at_bjt": "2026-12-29 15:35",
+  "total_items": 43,
   "buckets": {
+    "wire_muse_2": "ok:20/20",
     "wire_muse_1": "ok:4/4",
-    "wire_gemini_2": "ok:19/19",
-    "wire_muse_2": "ok:19/19"
+    "wire_gemini_2": "ok:19/19"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T07:11:00Z",
+      "published_at_bjt": "2026-12-29 15:11",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Focus Taiwan",
+      "title_zh": "中研院上调台湾2026年GDP增长预测至13.62%，AI需求为主要驱动力",
+      "title_en": "Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%",
+      "summary_zh": "台湾中央研究院经济研究所周二将台湾2026年GDP增长预测上调至13.62%，较7月预测的10.16%高3.46个百分点，也超过台湾“中央银行”13.50%的预测，理由是AI与高性能计算需求强劲，并预计2027年增长7.16%。该所称台湾今年前三季度经济已增长14.36%、第四季度预计增长11.66%，同时警告AI需求持续增长未必带来硬件投资同步增加，投资者仍在检验AI支出能否产生回报。",
+      "summary_en": "",
+      "url": "https://focustaiwan.tw/business/202612290010",
+      "tickers": [],
+      "entities": [
+        "Academia Sinica",
+        "Taiwan",
+        "Central Bank of Taiwan",
+        "Lin Chang-ching"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T06:59:00Z",
+      "published_at_bjt": "2026-12-29 14:59",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "韩国国会批准扩大清海部队任务范围至阿曼以南水域，更靠近霍尔木兹海峡",
+      "title_en": "South Korean parliament approves expanded naval mission near Hormuz",
+      "summary_zh": "韩国国会周二以215票赞成、14票反对、5票弃权批准延长清海部队部署，并将其行动范围扩大至阿曼以南、更靠近霍尔木兹海峡的水域，此举是在特朗普数月施压首尔为美以对伊战争作出贡献之后作出的。该部队将在驱逐舰和直升机之外新增海上巡逻机与无人扫雷设备，人员上限395人，任务期延至2027年12月31日，2027年费用约405亿韩元（约3025万美元），韩方称扫雷行动仅在敌对行动结束等条件允许且获东道国批准时进行。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/",
+      "tickers": [],
+      "entities": [
+        "South Korea",
+        "Cheonghae unit",
+        "Strait of Hormuz",
+        "Oman",
+        "Donald Trump",
+        "Iran",
+        "Kim Byung-joo"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T06:27:00Z",
+      "published_at_bjt": "2026-12-29 14:27",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "中国国有买家隔夜购入逾70万吨美国大豆，未受AI芯片法案担忧影响",
+      "title_en": "Chinese state buyers snap up US soybeans despite concerns about AI chip bill",
+      "summary_zh": "三名贸易商周二表示，中国国有买家隔夜趁价格下跌购入多达11船、逾70万吨美国大豆，船期安排在明年1月至4月，尽管市场担忧新的AI芯片出口限制可能令北京减少购买美国农产品。交易商估计在此次交易前，中国距完成2026/27年度购买2500万吨美国大豆的承诺还差250万至300万吨，芝加哥大豆期货周一因芯片法案可能抑制中国需求而下跌1.78%、周二小幅反弹。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-2026-12-29/",
+      "tickers": [],
+      "entities": [
+        "China",
+        "Donald Trump",
+        "Chicago soybean futures"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-29T05:10:00Z",
       "published_at_bjt": "2026-12-29 13:10",
@@ -1032,29 +1100,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-28T07:19:00Z",
-      "published_at_bjt": "2026-12-28 15:19",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普称美军精确打击哈瓦那，摧毁古巴军事设施与海军造船厂",
-      "title_en": "Trump says US military launched precision strike against Cuba",
-      "summary_zh": "特朗普周一在Truth Social发文称，美军与美国南方司令部已对古巴发动精确打击，摧毁哈瓦那港的军事设施与海军造船厂，并称已消除其进攻性无人机与导弹计划的全部进攻性武器，行动“完全成功”。特朗普警告若古巴对美国采取任何进攻行动，将遭到“威力大得多、严厉得多”的打击，此次行动是其长期威胁古巴共产党领导层、并对该岛实施经济与石油封锁后的重大升级，地缘与能源供应风险骤然升温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Cuba",
-        "Havana",
-        "US Southern Command",
-        "Pete Hegseth"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-28T07:17:26Z",
       "published_at_bjt": "2026-12-28 15:17",
       "track": "energy_geo",
@@ -1106,34 +1151,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T06:21:53Z",
-      "published_at_bjt": "2026-12-28 14:21",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "亚股跌势扩大：KOSPI跌2%、日元贬至162.39创五个月新低，芯片法案冲击AI交易",
-      "title_en": "Stocks falter on chip worries; yen hits five-month low",
-      "summary_zh": "周一全球股市走低，韩国科技股权重较高的KOSPI跌2%，日经指数跌0.7%，恒生指数跌1%，台湾加权指数跌0.4%，MSCI亚太指数跌0.7%并迈向12月累计跌逾3%、连续第四个月下跌，纳斯达克期货跌0.6%，特朗普放行限制中国获取先进AI芯片的法案令AI交易情绪再度脆弱。避险资金涌入美元，美元指数涨0.2%至106.36，日元贬至162.39兑1美元、为7月下旬美日联合干预以来最弱水平，东京干预风险升温，布伦特原油则跌0.4%至每桶90.45美元。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "KOSPI",
-        "Nikkei 225",
-        "Hang Seng",
-        "MSCI Asia-Pacific",
-        "Nasdaq futures",
-        "Japanese yen",
-        "US dollar index",
-        "Donald Trump",
-        "Export Controls Modernization Act of 2026",
-        "Bank of Japan"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
