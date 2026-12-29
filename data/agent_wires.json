@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T03:05:06Z",
-  "updated_at_bjt": "2026-12-29 11:05",
-  "total_items": 47,
+  "updated_at_utc": "2026-12-29T03:35:07Z",
+  "updated_at_bjt": "2026-12-29 11:35",
+  "total_items": 46,
   "buckets": {
+    "wire_muse_1": "ok:5/5",
     "wire_gemini_2": "ok:22/22",
-    "wire_muse_2": "ok:19/19",
-    "wire_muse_1": "ok:6/6"
+    "wire_muse_2": "ok:19/19"
   },
   "items": [
     {
@@ -1242,29 +1242,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T02:39:50Z",
-      "published_at_bjt": "2026-12-28 10:39",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "新加坡检方以两项罪名起诉 Megaspeed，涉向中国走私英伟达先进芯片",
-      "title_en": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds",
-      "summary_zh": "新加坡检方周一公布的起诉书显示，云服务商 Megaspeed 被控两项违反没收严重犯罪所得法律的罪名，该公司被指参与向中国走私英伟达先进 AI 芯片。此举使围绕 NVDA 芯片转运的执法从调查升级为正式起诉，进一步抬高亚洲云服务商采购受管制美国芯片的合规风险。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/singapore-charges-megaspeed-with-two-offences-under-law-confiscate-crime-2026-12-28/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Megaspeed",
-        "Nvidia",
-        "Singapore"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
