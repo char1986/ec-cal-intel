@@ -1,14 +1,42 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T14:05:10Z",
-  "updated_at_bjt": "2026-12-29 22:05",
-  "total_items": 49,
+  "updated_at_utc": "2026-12-29T14:50:07Z",
+  "updated_at_bjt": "2026-12-29 22:50",
+  "total_items": 46,
   "buckets": {
+    "wire_gemini_2": "ok:21/21",
     "wire_muse_1": "ok:3/3",
-    "wire_muse_2": "ok:22/22",
-    "wire_gemini_2": "ok:24/24"
+    "wire_muse_2": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T14:38:00Z",
+      "published_at_bjt": "2026-12-29 22:38",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美股周二小幅低开：标普跌0.16%报7406.85，受对华芯片限制与美债破5%压制",
+      "title_en": "Wall St opens lower as AI trade worries, rising yields hurt risk appetite",
+      "summary_zh": "据路透社报道，受对华AI芯片出口限制前景、10年期美债收益率突破5%以及美军空袭古巴后地缘余波压制，周二美股三大指数微幅低开。开盘时道指跌25.8点（-0.05%）报50456.11点，标普500指数跌12.1点（-0.16%）报7406.85点，纳指跌34.1点（-0.14%）报25056.54点。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
+      "tickers": [
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "^TNX"
+      ],
+      "entities": [
+        "Wall Street",
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-29T11:56:00Z",
       "published_at_bjt": "2026-12-29 19:56",
@@ -1178,129 +1206,6 @@
         "Russia",
         "China",
         "Turkey",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T13:45:00Z",
-      "published_at_bjt": "2026-12-28 21:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "避险推升美元涨0.4%，日元盘中跌破162.89再刷五个月新低",
-      "title_en": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
-      "summary_zh": "据路透社伦敦报道，美军空袭古巴叠加对华AI芯片法案引发避险买盘，推动美元日内走强0.4%，日元兑美元一度贬至162.89（较亚盘162.39进一步下挫），创7月底美日联合干预以来五个月新低，随后小幅回稳至162.75。市场本周焦点锁定周三公布的美联储12月会议纪要，以研判通胀居高不下背景下的2027年进一步加息路径。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/27/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/",
-      "tickers": [
-        "USDJPY=X",
-        "DX-Y.NYB",
-        "BZ=F"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "Bank of Japan",
-        "United States",
-        "Cuba",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T13:36:00Z",
-      "published_at_bjt": "2026-12-28 21:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美股盘前稀土概念暴涨：MP涨4%、CRML涨13.6%，邮轮股跌逾3%",
-      "title_en": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
-      "summary_zh": "据路透社报道，受中国或以稀土出口管制反制美国AI芯片法案的预期刺激，周一美股盘前稀土矿企大涨，MP Materials涨4%、Critical Metals暴涨13.6%、USA Rare Earth涨8.5%。与此同时，美军空袭古巴拖累皇家加勒比与嘉年华邮轮均跌逾3%，道指期货跌208点（-0.41%）、标普500期货跌44.75点（-0.6%）、纳斯达克100期货跌278.5点（-0.99%）。",
-      "summary_en": "",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-set-lower-open-china-ai-chip-bill-cuba-strikes-rattle",
-      "tickers": [
-        "MP",
-        "CRML",
-        "USAR",
-        "RCL",
-        "CCL",
-        "NVDA",
-        "MU",
-        "NQ=F"
-      ],
-      "entities": [
-        "MP Materials",
-        "Critical Metals",
-        "USA Rare Earth",
-        "Royal Caribbean",
-        "Carnival Corp",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T13:25:00Z",
-      "published_at_bjt": "2026-12-28 21:25",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "油价因空袭古巴一度急涨1美元后回稳，伊朗外交部重申未满足条件绝不谈判",
-      "title_en": "Oil futures stabilise after spike from US strike on Cuba",
-      "summary_zh": "据路透社报道，美军打击古巴哈瓦那后布伦特与WTI原油盘中一度急涨约1美元，随后因美方称暂无后续打击计划且古巴非核心产油国而回稳，布伦特报90.87美元/桶（+0.08%）、WTI报81.10美元/桶（+0.21%）。同日伊朗外交部发言人巴加埃证实三周前收到美方信息，但强硬表态除非明确条件获满足否则不会与美国谈判，霍尔木兹海峡封锁风险仍托底油价。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/27/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "Esmaeil Baghaei",
-        "Iran",
-        "Cuba",
-        "Strait of Hormuz",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T13:03:00Z",
-      "published_at_bjt": "2026-12-28 21:03",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美股盘前纳指期货跌0.91%，英伟达跌2.7%、美光跌3.4%受对华芯片限制与古巴空袭拖累",
-      "title_en": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-      "summary_zh": "据路透社报道，受美军打击古巴引发地缘避险及美国对华AI芯片限制法案即将自动生效影响，周一美股盘前（05:22 ET）纳斯达克100指数期货跌258点（-0.91%），标普500期货跌34点（-0.45%），道指期货跌141点（-0.28%）。半导体板块普跌，英伟达跌2.7%、英特尔跌2.8%、美光科技跌3.4%，超大云厂商谷歌跌1.6%、Meta跌1.2%、微软跌0.9%；此外市场警惕中国或以稀土出口管制反制，且美国会拟继续传唤英伟达高管及财长贝森特作证。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
-      "tickers": [
-        "NVDA",
-        "INTC",
-        "MU",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NQ=F",
-        "ES=F"
-      ],
-      "entities": [
-        "Nvidia",
-        "Intel",
-        "Micron Technology",
-        "Alphabet",
-        "Meta",
-        "Microsoft",
-        "Scott Bessent",
         "Reuters"
       ],
       "origin": "agent",
