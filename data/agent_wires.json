@@ -1,14 +1,101 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T19:50:06Z",
-  "updated_at_bjt": "2026-12-30 03:50",
-  "total_items": 46,
+  "updated_at_utc": "2026-12-29T21:05:09Z",
+  "updated_at_bjt": "2026-12-30 05:05",
+  "total_items": 47,
   "buckets": {
+    "wire_muse_2": "ok:24/24",
     "wire_gemini_2": "ok:21/21",
-    "wire_muse_1": "ok:2/2",
-    "wire_muse_2": "ok:23/23"
+    "wire_muse_1": "ok:2/2"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T20:54:00Z",
+      "published_at_bjt": "2026-12-30 04:54",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "油价周二结算走低：布伦特跌0.9%至89.37美元，WTI跌1.2%至78.93美元",
+      "title_en": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
+      "summary_zh": "国际布伦特原油周二下跌0.9%至每桶89.37美元，WTI原油结算下跌1.2%至78.93美元，因波斯湾原油持续外运，抵消了伊朗加大袭击航运及拒绝与美国直接谈判带来的供应担忧。伊朗周一拒绝美方提出的直接谈判、要求谈判须涵盖美国制裁与海上封锁，美国则维持封锁且伊朗继续向穿越霍尔木兹海峡的油轮开火，布伦特守住90美元仍取决于海峡通航安全与谈判立场。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba",
+      "tickers": [],
+      "entities": [
+        "Brent crude",
+        "WTI crude",
+        "Iran",
+        "Strait of Hormuz",
+        "Persian Gulf",
+        "JD Vance",
+        "Scott Bessent",
+        "Cuba",
+        "Havana"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T20:20:00Z",
+      "published_at_bjt": "2026-12-30 04:20",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国联邦法官叫停 Kalshi、Coinbase 等平台的单股永续合约，CFTC 须在7天内整改",
+      "title_en": "US judge blocks Kalshi, Coinbase stock perpetuals",
+      "summary_zh": "曼哈顿联邦法官周二叫停美国监管机构上月允许 Kalshi、Bitnomial 与 Coinbase 提供基于个股价值的永续合约的决定，认定 CFTC 将单股永续合约违法归类为股票期货，可能使个人投资者承受远超直接交易股票所允许的杠杆。法官命令封锁 CFTC 的相关批准并给予该机构7天时间整改，此举是传统金融交易所的胜利，SEC 与 CFTC 对这类产品的监管权之争进一步升级。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/",
+      "tickers": [
+        "COIN",
+        "AAPL",
+        "GOOGL",
+        "WMT"
+      ],
+      "entities": [
+        "Kalshi",
+        "Bitnomial",
+        "Coinbase",
+        "CFTC",
+        "SEC",
+        "Lorna Schofield",
+        "Capital Markets Alliance Association",
+        "Cboe",
+        "Citadel Securities"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T19:16:00Z",
+      "published_at_bjt": "2026-12-30 03:16",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "英法在联合国安理会罕见与美国决裂，拒绝支持其对古巴的打击",
+      "title_en": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+      "summary_zh": "同为联合国安理会常任理事国的英国与法国周二在安理会紧急会议上罕见与北约盟友美国决裂，拒绝支持华盛顿对古巴的打击，法国称马克龙谴责美方军事行动违反国际法，英国大使则称未看到能在国际法上证明12月28日军事行动正当性的证据、因而无法支持。美国驻联合国大使沃尔茨为轰炸辩护，并在此前采访中称“所有选项都在桌面上”、特朗普决心在其任内看到一个自由的古巴，跨大西洋裂痕与古巴局势升级风险同步加深。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
+      "tickers": [],
+      "entities": [
+        "France",
+        "United Kingdom",
+        "United Nations Security Council",
+        "Cuba",
+        "Havana",
+        "Emmanuel Macron",
+        "Sarah MacIntosh",
+        "Mike Waltz",
+        "Donald Trump",
+        "Antonio Guterres"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-29T18:10:00Z",
       "published_at_bjt": "2026-12-30 02:10",
@@ -1171,54 +1258,6 @@
         "Oman",
         "Kumzar",
         "Khasab"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T20:24:00Z",
-      "published_at_bjt": "2026-12-29 04:24",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "油价周一结算走低，布伦特跌0.7%至90.15美元，市场对古巴打击反应平淡",
-      "title_en": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
-      "summary_zh": "国际布伦特原油周一结算下跌0.7%至每桶90.15美元，WTI原油下跌1.3%至79.89美元，回吐了美国打击哈瓦那军事设施消息后早盘的涨幅。分析人士称古巴并非主要产油国、打击未改变原油供需基本面，美国汽油、柴油与原油库存均接近季节平均水平，市场焦点仍在中东局势。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844",
-      "tickers": [],
-      "entities": [
-        "Brent crude",
-        "WTI crude",
-        "Cuba",
-        "Havana",
-        "Donald Trump",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T19:35:00Z",
-      "published_at_bjt": "2026-12-29 03:35",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "古巴未报复美国空袭，美军战机仍在古巴上空待命",
-      "title_en": "US prepared for Cuba retaliation that never came",
-      "summary_zh": "五角大楼称，美军在周一空袭前已为古巴可能的反击和撤离驻哈瓦那外交人员做好准备，并在关塔那摩湾海军基地部署了额外防御力量，但古巴未开火、也未采取报复行动。参联会主席凯恩表示，4架F-35A战机于美东时间凌晨1时57分击中目标，A-10与F-15E等美军飞机目前仍在空中待命，他同时警告哈瓦那不要误判形势。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/americas/us-prepared-cuba-retaliation-that-never-came-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Pentagon",
-        "Cuba",
-        "Havana",
-        "Dan Caine",
-        "Guantanamo Bay",
-        "Donald Trump"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
