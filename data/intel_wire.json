@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T16:35:44Z",
-  "updated_at_bjt": "2026-12-30 00:35",
+  "updated_at_utc": "2026-12-29T18:05:44Z",
+  "updated_at_bjt": "2026-12-30 02:05",
   "window_hours": 48,
   "total_items": 92,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:45(drop:0)",
+    "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:3",
     "nextgov_all": "ok:3",
-    "cnbc_tech": "ok:11",
-    "cnbc_markets": "ok:2",
-    "ecb_press": "ok:0",
     "eia_energy": "ok:1",
+    "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:11",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:8,new:3,fail:0",
-    "mix": "agent:76,official_rss:16"
+    "translation": "cached:10,new:0,fail:0",
+    "mix": "agent:77,official_rss:15"
   },
   "items": [
     {
@@ -64,29 +64,6 @@
       "summary_en": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
       "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
       "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "c60e6ba6748f",
-      "published_at_utc": "2026-12-29T16:11:44Z",
-      "published_at_bjt": "2026-12-30 00:11",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "谷歌称攻击者在网络漏洞中窃取了 Gemini AI 模型的代码",
-      "title_en": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "tickers": [
-        "GOOG"
-      ],
       "entities": [],
       "also_reported_by": []
     },
@@ -276,6 +253,36 @@
         "Oman"
       ],
       "also_reported_by": []
+    },
+    {
+      "id": "f685382b7589",
+      "published_at_utc": "2026-12-29T14:21:39Z",
+      "published_at_bjt": "2026-12-29 22:21",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Google披露Gemini两款模型代码圣诞期间被黑客窃取，Alphabet盘中跌近2%",
+      "title_en": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+      "translated": true,
+      "summary_zh": "Google周二披露，攻击者12月24日至25日利用员工凭证漏洞侵入独立云测试环境，窃取Gemini 4 Hydrogen与Gemini 4 Carbon两款已公开模型的代码副本，Alphabet已按SEC重大网络安全事件提交8-K。Google称已切断攻击者访问，未发现模型被篡改或客户、用户及训练数据被未经授权访问，Alphabet股价盘中一度跌近2%、跑输大盘。",
+      "summary_en": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+      "tickers": [
+        "GOOGL",
+        "GOOG"
+      ],
+      "entities": [
+        "Google",
+        "Alphabet",
+        "Gemini"
+      ],
+      "also_reported_by": [
+        "CNBC"
+      ]
     },
     {
       "id": "fddab88be87b",
@@ -2299,8 +2306,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
