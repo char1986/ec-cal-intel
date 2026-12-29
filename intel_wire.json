@@ -1,24 +1,59 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T07:35:40Z",
-  "updated_at_bjt": "2026-12-29 15:35",
+  "updated_at_utc": "2026-12-29T07:50:42Z",
+  "updated_at_bjt": "2026-12-29 15:50",
   "window_hours": 48,
-  "total_items": 73,
+  "total_items": 76,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:43(drop:0)",
-    "dcd_rss": "ok:2",
+    "agent_wires": "ok:agent:47(drop:0)",
     "fed_press": "ok:0",
-    "cnbc_tech": "ok:8",
-    "cnbc_markets": "ok:2",
-    "eia_energy": "ok:0",
     "nextgov_all": "ok:3",
+    "dcd_rss": "ok:2",
+    "eia_energy": "ok:0",
+    "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
+    "cnbc_tech": "ok:8",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:7,new:0,fail:0",
-    "mix": "agent:63,official_rss:10"
+    "mix": "agent:66,official_rss:10"
   },
   "items": [
+    {
+      "id": "84817ec2c414",
+      "published_at_utc": "2026-12-29T07:16:00Z",
+      "published_at_bjt": "2026-12-29 15:16",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "韩国国会批准扩大霍尔木兹海峡附近海军护航任务",
+      "title_en": "South Korean parliament approves expanded naval mission near Hormuz",
+      "translated": true,
+      "summary_zh": "据路透社报道，在近期霍尔木兹海峡油轮接连遇袭、海湾能源通道风险急剧升温背景下，韩国国会周二批准扩大在霍尔木兹海峡附近的海军护航任务部署。此举反映亚洲主要原油与LNG进口国正加快强化关键能源航道护卫能力，亦令中东航运与地缘博弈继续支撑高油价预期。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "EWY",
+        "XLE"
+      ],
+      "entities": [
+        "South Korea",
+        "Strait of Hormuz",
+        "Reuters",
+        "Cheonghae unit",
+        "Oman",
+        "Donald Trump",
+        "Iran",
+        "Kim Byung-joo"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "ae891a2c97d2",
       "published_at_utc": "2026-12-29T07:11:00Z",
@@ -46,35 +81,6 @@
       "also_reported_by": []
     },
     {
-      "id": "0c772e10986b",
-      "published_at_utc": "2026-12-29T06:59:00Z",
-      "published_at_bjt": "2026-12-29 14:59",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "韩国国会批准扩大清海部队任务范围至阿曼以南水域，更靠近霍尔木兹海峡",
-      "title_en": "South Korean parliament approves expanded naval mission near Hormuz",
-      "translated": true,
-      "summary_zh": "韩国国会周二以215票赞成、14票反对、5票弃权批准延长清海部队部署，并将其行动范围扩大至阿曼以南、更靠近霍尔木兹海峡的水域，此举是在特朗普数月施压首尔为美以对伊战争作出贡献之后作出的。该部队将在驱逐舰和直升机之外新增海上巡逻机与无人扫雷设备，人员上限395人，任务期延至2027年12月31日，2027年费用约405亿韩元（约3025万美元），韩方称扫雷行动仅在敌对行动结束等条件允许且获东道国批准时进行。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/",
-      "tickers": [],
-      "entities": [
-        "South Korea",
-        "Cheonghae unit",
-        "Strait of Hormuz",
-        "Oman",
-        "Donald Trump",
-        "Iran",
-        "Kim Byung-joo"
-      ],
-      "also_reported_by": []
-    },
-    {
       "id": "143b07404772",
       "published_at_utc": "2026-12-29T06:27:00Z",
       "published_at_bjt": "2026-12-29 14:27",
@@ -96,6 +102,71 @@
         "China",
         "Donald Trump",
         "Chicago soybean futures"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "e82e50ffa28e",
+      "published_at_utc": "2026-12-29T05:49:00Z",
+      "published_at_bjt": "2026-12-29 13:49",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "一艘载有17名印度海员货轮遭无人机袭击致1死并改航阿联酋",
+      "title_en": "Drone attack kills Indian seafarer on Antigua and Barbuda-flagged vessel",
+      "translated": true,
+      "summary_zh": "据路透社孟买报道，印度航运部长索诺瓦尔表示，悬挂安提瓜和巴布达国旗的货轮“Ocean Freedom”号周一遭无人机袭击，导致1名印度海员死亡，船上共载有17名印度海员。该船遇袭后已改航阿联酋，官方未披露遇袭具体坐标，但中东水域航运安全风险持续推高油轮保险与绕航成本。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/drone-attack-kills-indian-seafarer-on-antigua-and-barbuda-flagged-vessel",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "ZIM",
+        "STNG"
+      ],
+      "entities": [
+        "Sarbananda Sonowal",
+        "Ocean Freedom",
+        "UAE",
+        "India",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "e3522ece8ed5",
+      "published_at_utc": "2026-12-29T05:39:00Z",
+      "published_at_bjt": "2026-12-29 13:39",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透调查：受AI芯片出口繁荣推动，韩国12月出口同比料飙升87.9%",
+      "title_en": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
+      "translated": true,
+      "summary_zh": "据路透社首尔报道，周二发布的最新经济学家调查显示，受全球AI算力基础设施对存储芯片需求持续井喷带动，韩国12月出口额预计同比飙升87.9%。作为全球半导体与AI周期核心晴雨表，韩国出口数据将于1月1日正式公布，进一步印证SK海力士与三星电子高带宽存储（HBM）出货动能强劲。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/south-korea-december-exports-seen-rising-879-as-chip-boom-endures-reuters-poll-5105743",
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "MU",
+        "EWY",
+        "NVDA",
+        "SKHY"
+      ],
+      "entities": [
+        "South Korea",
+        "SK Hynix",
+        "Samsung Electronics",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -127,6 +198,35 @@
         "Nasdaq 100",
         "Federal Reserve",
         "Cuba"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "ff1863fe20c1",
+      "published_at_utc": "2026-12-29T05:06:00Z",
+      "published_at_bjt": "2026-12-29 13:06",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "韩国总统府公布2027年个税减免计划：上调最低两档起征门槛并提高餐补免税额",
+      "title_en": "South Korea plans income tax relief to address cost-of-living pressure",
+      "translated": true,
+      "summary_zh": "据路透社首尔报道，韩国总统府周二宣布计划上调最低两档个人所得税税率门槛并提高餐补免税上限，同时下调年收入逾1.2亿韩元（约8.96万美元）群体的扣除额度，以缓解生活成本压力。该方案需经国会批准并于2027年生效，背景下韩国2027年工薪个税预算收入已从2023年的59.1万亿韩元升至102.4万亿韩元。",
+      "summary_en": "",
+      "url": "https://www.thestar.com.my/news/world/2026/12/29/south-korea-plans-income-tax-relief-to-address-cost-of-living-pressure",
+      "tickers": [
+        "EWY",
+        "KRW=X",
+        "^KS11"
+      ],
+      "entities": [
+        "South Korea",
+        "National Assembly",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -200,6 +300,45 @@
       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "7ed6d384cde3",
+      "published_at_utc": "2026-12-29T03:33:00Z",
+      "published_at_bjt": "2026-12-29 11:33",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "五角大楼将长鑫存储（CXMT）移出涉军名单，美光与SK海力士美股承压跌2%-4%",
+      "title_en": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+      "translated": true,
+      "summary_zh": "据路透社报道，美国国防部周一在联邦公报发布公告，依据华盛顿特区联邦巡回上诉法院8月18日涉及禾赛科技的程序性裁决，将中国最大存储芯片制造商长鑫存储（CXMT）从涉军企业名单移除（但保留日后重新列入权利）。受此消息影响，美光科技与SK海力士美股周一跌2%至4%，长鑫存储上海股价周二涨1.1%（该公司7月IPO募资86亿美元，此前据《华尔街日报》报道苹果曾测试其iPhone与MacBook存储芯片）。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+      "tickers": [
+        "MU",
+        "000660.KS",
+        "005930.KS",
+        "AAPL",
+        "SKHY"
+      ],
+      "entities": [
+        "CXMT",
+        "US Department of Defense",
+        "Micron",
+        "SK Hynix",
+        "Apple",
+        "Reuters",
+        "ChangXin Memory Technologies",
+        "Pentagon",
+        "Federal Register",
+        "SK hynix",
+        "U.S. Department of Defense"
+      ],
       "also_reported_by": []
     },
     {
@@ -711,38 +850,6 @@
         "Critical Metals",
         "USA Rare Earth",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9bd610661104",
-      "published_at_utc": "2026-12-28T15:36:00Z",
-      "published_at_bjt": "2026-12-28 23:36",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国将长鑫存储移出五角大楼“中国军事企业”名单",
-      "title_en": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-      "translated": true,
-      "summary_zh": "据周一公布的《联邦公报》文件，美国决定将中国存储芯片制造商长鑫存储（688825.SS）从五角大楼“中国军事企业”名单中移除，以执行美国哥伦比亚特区巡回上诉法院8月18日的裁决，长鑫此前曾就被列入名单起诉五角大楼。五角大楼称此次移除“不影响其权利”，保留今后基于补充理由重新列入的权利，此举发生在华盛顿正权衡进一步限制中国获取先进技术、且限制对华AI芯片法案即将生效之际。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
-      "tickers": [
-        "MU",
-        "SKHY"
-      ],
-      "entities": [
-        "ChangXin Memory Technologies",
-        "CXMT",
-        "Pentagon",
-        "US Department of Defense",
-        "Federal Register",
-        "SK hynix",
-        "U.S. Department of Defense"
       ],
       "also_reported_by": []
     },
@@ -1550,8 +1657,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
