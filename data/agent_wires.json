@@ -1,14 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T03:35:07Z",
-  "updated_at_bjt": "2026-12-29 11:35",
-  "total_items": 46,
+  "updated_at_utc": "2026-12-29T04:35:06Z",
+  "updated_at_bjt": "2026-12-29 12:35",
+  "total_items": 45,
   "buckets": {
+    "wire_muse_2": "ok:18/18",
     "wire_muse_1": "ok:5/5",
-    "wire_gemini_2": "ok:22/22",
-    "wire_muse_2": "ok:19/19"
+    "wire_gemini_2": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T04:05:00Z",
+      "published_at_bjt": "2026-12-29 12:05",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "王毅谴责美国对古巴动武，称反对任意使用武力",
+      "title_en": "China says it opposes US action against Cuba",
+      "summary_zh": "中国外长王毅周二在北京钓鱼台国宾馆举行的中国外交研讨会上表示，中方反对美国对古巴任意使用武力，谴责一切公然违反国际法的行为，重申了外交部周一要求华盛顿立即停止军事行动的立场。王毅同时强调中美关系今年在两国领导人峰会后已趋于稳定，并称北京将继续反制“台独”挑衅、坚决维护国家统一与台海稳定，中国公开谴责使古巴局势的外溢与升级风险进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/china-says-it-opposes-us-action-against-cuba-2026-12-29/",
+      "tickers": [],
+      "entities": [
+        "Wang Yi",
+        "China",
+        "Cuba",
+        "Havana",
+        "Taiwan Strait"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T03:35:00Z",
+      "published_at_bjt": "2026-12-29 11:35",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "特朗普涉台言论引发台北对美国政策转向的担忧，国民党要求赖清德作出解释",
+      "title_en": "Trump's Taiwan remarks raise concerns over US policy shift",
+      "summary_zh": "特朗普周日在批评限制中国获取先进AI芯片法案的帖文中将台湾称为中国的一部分，周二在台北引发对华盛顿对台政策可能转向的警觉，在野党国民党要求赖清德与外事部门负责人林佳龙说明究竟掌握多少情况、具体应对措施为何。台湾行政机构负责人卓荣泰回应称台湾的身份与全球角色不应由地理定义、将与理念相近盟友打造“非红”民主供应链，执政党民进党资深立委王定宇则称美国国会通过严格芯片管制恰恰证明台湾不是中国，台积电所在的台湾与美台AI供应链合作再添政治不确定性。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/",
+      "tickers": [
+        "TSM"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Taiwan",
+        "China",
+        "KMT",
+        "Lai Ching-te",
+        "TSMC",
+        "Cho Jung-tai",
+        "Wang Ting-yu"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-29T01:48:00Z",
       "published_at_bjt": "2026-12-29 09:48",
@@ -1149,53 +1200,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-28T04:08:22Z",
-      "published_at_bjt": "2026-12-28 12:08",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "泰国批准台达电子4亿美元扩产，建AI服务器PCB与电气设备厂",
-      "title_en": "Thailand approves $400 million in new investment by Delta Electronics",
-      "summary_zh": "泰国投资促进委员会周一批准台达电子136亿泰铢（约3.9965亿美元）新投资，用于扩建制造业务，生产数据中心与人工智能服务器所需的印刷电路板和电气系统设备，产品计划出口给全球科技公司。项目预计2027年10月投产，台达目前在泰国雇佣2.5万名本地员工，此举延续了微软、Alphabet旗下Google等科技巨头近年在泰国的数据中心投资浪潮。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Delta Electronics",
-        "Thailand Board of Investment",
-        "Microsoft",
-        "Google"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T03:52:00Z",
-      "published_at_bjt": "2026-12-28 11:52",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "特朗普称台湾是中国一部分，称芯片法案将严重损害中美关系",
-      "title_en": "Trump calls Taiwan part of China in social media post",
-      "summary_zh": "特朗普周日在Truth Social发文批评限制中国获取先进AI芯片的法案时称“几乎所有芯片都在中国（台湾！）制造”，将台湾称为中国的一部分，与美国长期以来对台海政策的表述相悖，并称该法案10天后即使无其签名也将成为法律、会严重损害中美关系。Axios与《华尔街日报》还报道，特朗普近日警告部分共和党议员，剥夺中国所需的AI芯片会使中国入侵台湾成为“不可避免”，白宫、美国国务院及中台外交部门均未立即回应置评请求，台积电作为全球最大芯片代工厂首当其冲。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
-      "tickers": [
-        "TSM"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Taiwan",
-        "China",
-        "TSMC",
-        "Export Controls Modernization Act of 2026"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-28T03:39:00Z",
       "published_at_bjt": "2026-12-28 11:39",
       "track": "ai_compute",
@@ -1220,28 +1224,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T03:00:00Z",
-      "published_at_bjt": "2026-12-28 11:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "金价跌1%至3602美元，美联储1月加息预期升至85%",
-      "title_en": "Gold slips as firm dollar, Fed rate-hike bets weigh",
-      "summary_zh": "周一现货黄金在02:33 GMT跌1%至每盎司3602.04美元，美国2月黄金期货跌0.9%至3614.90美元，因美国通胀持续强化美联储明年进一步加息预期，交易员预计1月加息概率达85%，投资者同时等待周三公布的美联储最新会议纪要。金价上周四录得连续第三周下跌、本季累计跌逾13%，今年以来跌逾16%、迈向2013年以来最大年度跌幅，美元走强与假期清淡交投中的获利了结共同施压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "gold",
-        "US dollar",
-        "CME FedWatch"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
