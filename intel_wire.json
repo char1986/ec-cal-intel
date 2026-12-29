@@ -1,24 +1,100 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T14:15:13Z",
-  "updated_at_bjt": "2026-12-29 22:15",
+  "updated_at_utc": "2026-12-29T14:50:46Z",
+  "updated_at_bjt": "2026-12-29 22:50",
   "window_hours": 48,
-  "total_items": 83,
+  "total_items": 85,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:49(drop:0)",
+    "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:3",
-    "cnbc_tech": "ok:8",
-    "eia_energy": "ok:0",
     "nextgov_all": "ok:3",
+    "dcd_rss": "ok:3",
+    "cnbc_tech": "ok:7",
+    "eia_energy": "ok:1",
     "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
-    "sec_edgar": "ok:sec_31_tickers:0",
-    "translation": "cached:8,new:0,fail:0",
-    "mix": "agent:72,official_rss:11"
+    "sec_edgar": "ok:sec_31_tickers:1",
+    "translation": "cached:7,new:1,fail:0",
+    "mix": "agent:73,official_rss:12"
   },
   "items": [
+    {
+      "id": "04860cc2677f",
+      "published_at_utc": "2026-12-29T14:50:46Z",
+      "published_at_bjt": "2026-12-29 22:50",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 4,
+      "source": "SEC EDGAR",
+      "tier": 100,
+      "title_zh": "[SEC 8-K] GOOG（谷歌）提交重大事项公告（Item 1.05）",
+      "title_en": "GOOG (Alphabet) files SEC Form 8-K (Items 1.05)",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Official SEC EDGAR 8-K filing dated 2026-12-29 for Alphabet (GOOG).",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "tickers": [
+        "GOOG"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "07aeeaf200a8",
+      "published_at_utc": "2026-12-29T14:38:00Z",
+      "published_at_bjt": "2026-12-29 22:38",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股周二小幅低开：标普跌0.16%报7406.85，受对华芯片限制与美债破5%压制",
+      "title_en": "Wall St opens lower as AI trade worries, rising yields hurt risk appetite",
+      "translated": true,
+      "summary_zh": "据路透社报道，受对华AI芯片出口限制前景、10年期美债收益率突破5%以及美军空袭古巴后地缘余波压制，周二美股三大指数微幅低开。开盘时道指跌25.8点（-0.05%）报50456.11点，标普500指数跌12.1点（-0.16%）报7406.85点，纳指跌34.1点（-0.14%）报25056.54点。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
+      "tickers": [
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "^TNX"
+      ],
+      "entities": [
+        "Wall Street",
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "088ebc0dc86a",
+      "published_at_utc": "2026-12-29T14:00:00Z",
+      "published_at_bjt": "2026-12-29 22:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 4,
+      "source": "EIA",
+      "tier": 100,
+      "title_zh": "2026年第三季度美国对墨西哥的天然气管道出口创历史新高",
+      "title_en": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "df644cc59fb4",
       "published_at_utc": "2026-12-29T11:56:00Z",
@@ -1422,7 +1498,7 @@
       "also_reported_by": []
     },
     {
-      "id": "3074823618ea",
+      "id": "8c71c187617f",
       "published_at_utc": "2026-12-28T13:03:00Z",
       "published_at_bjt": "2026-12-28 21:03",
       "track": "ai_compute",
@@ -2515,27 +2591,6 @@
         "Bryansk",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b25c4b390df4",
-      "published_at_utc": "2026-12-27T14:17:41Z",
-      "published_at_bjt": "2026-12-27 22:17",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "圣诞老人集会的希望与芯片出口的担忧相冲突。我们如何定位我们的投资组合",
-      "title_en": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
