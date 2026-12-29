@@ -1,14 +1,70 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T09:20:06Z",
-  "updated_at_bjt": "2026-12-29 17:20",
-  "total_items": 44,
+  "updated_at_utc": "2026-12-29T10:20:06Z",
+  "updated_at_bjt": "2026-12-29 18:20",
+  "total_items": 45,
   "buckets": {
-    "wire_gemini_2": "ok:21/21",
-    "wire_muse_2": "ok:20/20",
-    "wire_muse_1": "ok:3/3"
+    "wire_gemini_2": "ok:22/22",
+    "wire_muse_1": "ok:3/3",
+    "wire_muse_2": "ok:20/20"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T09:33:00Z",
+      "published_at_bjt": "2026-12-29 17:33",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "布油升至90.89美元、WTI涨1.16%至80.81美元，俄夜袭致乌克兰9州局部停电",
+      "title_en": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+      "summary_zh": "据路透社报道，霍尔木兹海峡油轮遇袭持续推升供应溢价，周二欧盘布伦特原油涨0.8%（+0.74美元）报90.89美元/桶，WTI原油涨1.16%（+0.93美元）报80.81美元/桶，叠加美国战略石油储备降至2.557亿桶（1982年来新低）。与此同时，俄军夜间空袭乌克兰导致扎波罗热至少3人死亡及9个地区局部断电，欧洲能源与避险神经持续紧绷。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO",
+        "TTF=F"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Ukraine",
+        "Russia",
+        "Zaporizhzhia",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T08:36:00Z",
+      "published_at_bjt": "2026-12-29 16:36",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "现货黄金反弹0.3%报3602.22美元，但全年跌超16%料创2013年来最大年度跌幅",
+      "title_en": "PRECIOUS-Gold ticks up as dollar rally pauses",
+      "summary_zh": "据路透社报道，随着美元指数在高位暂停上涨，现货黄金周二反弹0.3%至3602.22美元/盎司（前一日跌超1%），纽约2月期金涨0.3%报3615.00美元/盎司。然而受中东战争推升通胀促使全球央行加息压制，黄金2026年迄今已累计下跌逾16%，正迈向2013年以来最大年度跌幅，市场正静待周三美联储会议纪要（联邦基金利率期货定价1月27日加息25基点概率达82.7%）。",
+      "summary_en": "",
+      "url": "https://www.kfh.com/dam/jcr:61aedb5d-0d06-4826-a709-084763b60d32/KFH%20Daily_2026.12.29.pdf",
+      "tickers": [
+        "GC=F",
+        "GLD",
+        "DX-Y.NYB",
+        "USDJPY=X"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Spot Gold",
+        "FOMC",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-29T08:21:00Z",
       "published_at_bjt": "2026-12-29 16:21",
@@ -1136,35 +1192,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T09:36:00Z",
-      "published_at_bjt": "2026-12-28 17:36",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "克里姆林宫定性美军打击古巴为“无端侵略”，称或冲击俄美关系",
-      "title_en": "Kremlin calls US strike on Cuba an 'unprovoked act of aggression' that may hurt US-Russia ties",
-      "summary_zh": "据路透社报道，克里姆林宫外交政策助理乌沙科夫周一称美军打击古巴哈瓦那军事设施是“无端侵略行为”，并警告此举可能在“一定程度上”影响俄美关系。俄罗斯此前曾向古巴输送石油援助，莫斯科的强硬表态进一步叠加美乌冬季停火分歧与中东航运风险，令能源与避险资产情绪维持紧绷。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/kremlin-calls-us-strike-on-cuba-an-unprovoked-act-of-aggression-that-may-hurt-us-russia-ties",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GC=F",
-        "XLE"
-      ],
-      "entities": [
-        "Yuri Ushakov",
-        "Kremlin",
-        "Russia",
-        "Cuba",
-        "United States",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
