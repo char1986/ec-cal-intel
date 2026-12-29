@@ -1,24 +1,49 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T15:05:37Z",
-  "updated_at_bjt": "2026-12-29 23:05",
+  "updated_at_utc": "2026-12-29T15:35:40Z",
+  "updated_at_bjt": "2026-12-29 23:35",
   "window_hours": 48,
-  "total_items": 86,
+  "total_items": 87,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:48(drop:0)",
+    "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:3",
-    "eia_energy": "ok:1",
-    "cnbc_tech": "ok:7",
     "nextgov_all": "ok:3",
     "cnbc_markets": "ok:2",
+    "eia_energy": "ok:1",
+    "cnbc_tech": "ok:8",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:8,new:0,fail:0",
-    "mix": "agent:74,official_rss:12"
+    "translation": "cached:8,new:1,fail:0",
+    "mix": "agent:74,official_rss:13"
   },
   "items": [
+    {
+      "id": "5bb498c09f8a",
+      "published_at_utc": "2026-12-29T14:59:31Z",
+      "published_at_bjt": "2026-12-29 22:59",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "在隐私强烈反对后，Anthropic 结束了桌面上的克劳德数据收集测试",
+      "title_en": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "04860cc2677f",
       "published_at_utc": "2026-12-29T14:50:46Z",
@@ -2124,8 +2149,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
