@@ -1,14 +1,59 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T08:05:06Z",
-  "updated_at_bjt": "2026-12-29 16:05",
+  "updated_at_utc": "2026-12-29T09:05:07Z",
+  "updated_at_bjt": "2026-12-29 17:05",
   "total_items": 46,
   "buckets": {
+    "wire_muse_2": "ok:20/20",
     "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:23/23",
-    "wire_muse_2": "ok:20/20"
+    "wire_gemini_2": "ok:23/23"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T08:06:00Z",
+      "published_at_bjt": "2026-12-29 16:06",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧洲股市走高：STOXX 600涨0.2%，能源股涨1%、科技股涨0.9%",
+      "title_en": "European shares climb as Cuba does not retaliate to US strikes",
+      "summary_zh": "欧洲股市周二走高，泛欧STOXX 600指数截至格林尼治时间08:06涨0.2%至663.13点，因古巴未报复美国周一的军事打击、市场希望冲突不会升级，能源股领涨1%、科技股涨0.9%。霍尔木兹海峡航运遇袭与海湾地缘紧张推高油价并支撑能源股，但欧洲航空安全局建议避开哈瓦那飞行情报区后，多家主要航空公司暂停相关航班，旅游休闲股成为STOXX 600主要跌幅板块之一。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "Cuba",
+        "Strait of Hormuz",
+        "European Union Aviation Safety Agency",
+        "Havana"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T07:52:00Z",
+      "published_at_bjt": "2026-12-29 15:52",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "意大利反垄断机构对电缆制造商罚款约2.18亿欧元，Prysmian因举报获完全豁免",
+      "title_en": "Italy's antitrust watchdog fines cable makers €218 million over price-fixing cartel",
+      "summary_zh": "意大利反垄断机构周二表示，已对数家低压铜缆制造商合计罚款约2.18亿欧元（约2.326亿美元），因其协调价格与商业策略、违反欧盟竞争规则，其中8家企业被指长期结成限制竞争、保护利润的卡特尔。电缆制造商Prysmian因提供使监管机构得以揭露该卡特尔的信息而获完全罚款豁免，另有3家企业因提供补充证据获减罚，涉案企业协调价目表、折扣及针对铜成本波动的价格调整机制。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/litigation/italys-antitrust-watchdog-fines-cable-makers-218-million-over-price-fixing-2026-12-29/",
+      "tickers": [],
+      "entities": [
+        "Italy antitrust authority",
+        "Prysmian",
+        "IRCE",
+        "European Union"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-29T07:16:00Z",
       "published_at_bjt": "2026-12-29 15:16",
@@ -1100,28 +1145,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-28T08:36:00Z",
-      "published_at_bjt": "2026-12-28 16:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "Prysmian以2.25亿欧元收购TKH光纤业务，强化数据中心超大规模客户供应",
-      "title_en": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
-      "summary_zh": "意大利电缆制造商Prysmian周一宣布以2.25亿欧元（约2.4066亿美元）收购荷兰TKH Group的光纤业务，交易预计2027年上半年完成，被收购业务预计2026年录得1.26亿欧元营收与3300万欧元EBITDA。Prysmian称该交易将强化其向数据中心超大规模客户供货的能力，延续其今年包括收购美国电气产品制造商Atkore在内、押注AI驱动基础设施需求的一系列并购。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Prysmian",
-        "TKH Group",
-        "Atkore",
-        "data centre hyperscalers"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-28T08:26:00Z",
       "published_at_bjt": "2026-12-28 16:26",
       "track": "ai_compute",
@@ -1208,32 +1231,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T07:39:00Z",
-      "published_at_bjt": "2026-12-28 15:39",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Nikkei Asia",
-      "title_zh": "新加坡起诉Megaspeed涉嫌非法转移576台英伟达芯片服务器，涉案约1.61亿美元",
-      "title_en": "Singapore charges Megaspeed over $161m Nvidia chip server transfers",
-      "summary_zh": "新加坡当局周一对Megaspeed International提出两项指控，指其涉嫌与Aperia International串谋，在2024年1月至5月非法将576台含英伟达芯片的服务器转移给Superphi，涉案金额约1.61亿美元，其中包括512台价值约1.42亿美元的戴尔H800服务器与64台价值约1900万美元的华硕H800服务器。案件依据新加坡《贪污、贩毒及其他严重罪行（没收利益）法》起诉，下一次聆讯定于2027年2月22日，这是英伟达芯片走私调查中首个对Megaspeed提起刑事诉讼的司法辖区。",
-      "summary_en": "",
-      "url": "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161m-nvidia-chip-server-transfers",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Megaspeed International",
-        "Aperia International",
-        "Superphi",
-        "Nvidia",
-        "Singapore Police Force",
-        "H800"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
