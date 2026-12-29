@@ -1,14 +1,38 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T12:05:06Z",
-  "updated_at_bjt": "2026-12-29 20:05",
-  "total_items": 45,
+  "updated_at_utc": "2026-12-29T12:35:06Z",
+  "updated_at_bjt": "2026-12-29 20:35",
+  "total_items": 46,
   "buckets": {
+    "wire_muse_1": "ok:4/4",
     "wire_muse_2": "ok:20/20",
-    "wire_gemini_2": "ok:22/22",
-    "wire_muse_1": "ok:3/3"
+    "wire_gemini_2": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T11:25:15Z",
+      "published_at_bjt": "2026-12-29 19:25",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美债收益率跳升、10年期重返5%以上，美股期货与芯片股盘前走低",
+      "title_en": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+      "summary_zh": "周二美债收益率跳升，基准10年期收益率升破5%、为12月4日以来首次，美东时间05:45道指、标普500与纳斯达克100 E-mini期货分别跌0.21%、0.12%和0.23%。芯片股盘前普遍走低，英特尔跌1.1%、AMD与博通各跌0.6%、NVDA持平，投资者同时等待周三公布的美联储12月会议纪要。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "INTC"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-29T11:25:00Z",
       "published_at_bjt": "2026-12-29 19:25",
