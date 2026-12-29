@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T10:20:06Z",
-  "updated_at_bjt": "2026-12-29 18:20",
+  "updated_at_utc": "2026-12-29T10:35:06Z",
+  "updated_at_bjt": "2026-12-29 18:35",
   "total_items": 45,
   "buckets": {
+    "wire_muse_2": "ok:20/20",
     "wire_gemini_2": "ok:22/22",
-    "wire_muse_1": "ok:3/3",
-    "wire_muse_2": "ok:20/20"
+    "wire_muse_1": "ok:3/3"
   },
   "items": [
     {
@@ -37,6 +37,34 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T09:22:00Z",
+      "published_at_bjt": "2026-12-29 17:22",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美欧债收益率走高：美国10年期国债收益率升至5.095%，创近四周高位",
+      "title_en": "Treasury and European Yields Rise on Improved Risk Sentiment, Higher Oil Prices",
+      "summary_zh": "美国10年期国债收益率周二欧洲早盘上升5个基点至5.091%、随后进一步升至近四周高位5.095%，德国10年期国债收益率升至3.316%的近四周高位，法国10年期国债收益率升至4.768%的一个月高位，英国10年期国债收益率上升6个基点至5.106%，美元指数DXY则跌0.1%至106.342。风险偏好改善源于市场乐观认为美国周一对哈瓦那海军船厂的打击不会升级为更广泛冲突，而伊朗拒绝与美国直接谈判推高油价、加剧通胀担忧，避险国债需求随之减弱，年末流动性清淡也可能放大债市波动。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
+      "tickers": [],
+      "entities": [
+        "US Treasury",
+        "Tradeweb",
+        "German Bunds",
+        "French OATs",
+        "UK gilts",
+        "DXY",
+        "Cuba",
+        "Havana",
+        "Iran",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-29T08:36:00Z",
@@ -1164,31 +1192,6 @@
         "Meta",
         "Microsoft",
         "Nasdaq 100"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T09:57:00Z",
-      "published_at_bjt": "2026-12-28 17:57",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "克里姆林宫称美国打击古巴是“无端侵略”，或损害美俄关系",
-      "title_en": "Kremlin calls US strike on Cuba an 'unprovoked act of aggression' that may hurt US-Russia ties",
-      "summary_zh": "克里姆林宫周一将美国对古巴的打击称为“无端侵略行为”，外交政策助理乌沙科夫表示俄方以最坚决的方式谴责此次行动，并称这一敌对行动可能在某种程度上影响美俄关系，俄方仍在研究已发生的情况。古巴与莫斯科长期保持友好关系，古巴外长今年2月曾在莫斯科会见普京与拉夫罗夫，俄罗斯其后向古巴运送了一批人道主义石油援助，俄方表态使古巴局势的外溢风险进一步上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/americas/kremlin-calls-us-strike-cuba-an-unprovoked-act-aggression-that-may-hurt-us-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Kremlin",
-        "Yuri Ushakov",
-        "Cuba",
-        "Havana",
-        "Donald Trump",
-        "Bruno Rodriguez",
-        "Sergei Lavrov"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
