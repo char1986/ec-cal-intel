@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T13:35:07Z",
-  "updated_at_bjt": "2026-12-29 21:35",
-  "total_items": 50,
+  "updated_at_utc": "2026-12-29T14:05:10Z",
+  "updated_at_bjt": "2026-12-29 22:05",
+  "total_items": 49,
   "buckets": {
+    "wire_muse_1": "ok:3/3",
     "wire_muse_2": "ok:22/22",
-    "wire_gemini_2": "ok:24/24",
-    "wire_muse_1": "ok:4/4"
+    "wire_gemini_2": "ok:24/24"
   },
   "items": [
     {
@@ -1242,25 +1242,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T13:30:00Z",
-      "published_at_bjt": "2026-12-28 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "U.S. Census Bureau",
-      "title_zh": "美国11月商品贸易逆差初值扩大至1627亿美元，远超市场预期",
-      "title_en": "Monthly Advance Economic Indicators Report, November 2026",
-      "summary_zh": "美国人口普查局公布，11月商品贸易逆差初值为1627亿美元，较10月修正后的1497亿美元扩大130亿美元、环比增8.7%，也远高于市场预期的约1458亿美元；当月商品出口降至2109亿美元、减少66亿美元，进口升至3736亿美元、增加65亿美元。逆差意外走阔意味着净出口对四季度GDP的拖累将大于此前估算，在美联储仍偏鹰的背景下，美元与美债收益率的下行空间进一步受限。",
-      "summary_en": "",
-      "url": "https://www.census.gov/econ/indicators/advance_report.pdf",
-      "tickers": [],
-      "entities": [
-        "U.S. Census Bureau"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-28T13:25:00Z",
