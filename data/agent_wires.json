@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T10:35:06Z",
-  "updated_at_bjt": "2026-12-29 18:35",
+  "updated_at_utc": "2026-12-29T12:05:06Z",
+  "updated_at_bjt": "2026-12-29 20:05",
   "total_items": 45,
   "buckets": {
     "wire_muse_2": "ok:20/20",
@@ -9,6 +9,38 @@
     "wire_muse_1": "ok:3/3"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T11:25:00Z",
+      "published_at_bjt": "2026-12-29 19:25",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美股期货走低：纳指期货跌0.23%，AMD与AVGO盘前各跌0.6%",
+      "title_en": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+      "summary_zh": "美股股指期货周二走低，美东时间05:45道指期货跌105点、跌幅0.21%，标普500期货跌8.75点、跌幅0.12%，纳斯达克100期货跌65点、跌幅0.23%，因对华芯片出口限制临近、美国打击古巴带来的地缘不确定性以及美债收益率上升共同压制风险偏好。芯片股盘前普跌，英特尔跌1.1%、AMD与AVGO各跌0.6%、NVDA持平，美国10年期国债收益率升至5%以上、为12月4日以来首次，投资者同时等待周三公布的美联储12月会议纪要。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "tickers": [
+        "AMD",
+        "AVGO",
+        "NVDA"
+      ],
+      "entities": [
+        "Nasdaq 100",
+        "S&P 500",
+        "Dow Jones",
+        "Intel",
+        "Advanced Micro Devices",
+        "Broadcom",
+        "Nvidia",
+        "Federal Reserve",
+        "Cuba",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-29T09:33:00Z",
       "published_at_bjt": "2026-12-29 17:33",
@@ -1161,40 +1193,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T11:01:00Z",
-      "published_at_bjt": "2026-12-28 19:01",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美股期货下跌：纳指期货跌0.91%，NVDA盘前跌2.7%、MU跌3.4%",
-      "title_en": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-      "summary_zh": "周一美股指数期货走低，美东时间05:22道指期货跌141点、跌幅0.28%，标普500期货跌34点、跌幅0.45%，纳斯达克100期货跌258点、跌幅0.91%，古巴打击引发的地缘紧张与对华先进AI芯片限制法案即将生效共同打击风险偏好。半导体股盘前普跌，NVDA跌2.7%、英特尔跌2.8%、MU跌3.4%，Alphabet跌1.6%、META跌1.2%、MSFT跌0.9%，报道称中国正权衡以稀土出口限制报复，AI交易在今年最后一个交易周再度承压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
-      "tickers": [
-        "NVDA",
-        "MU",
-        "GOOGL",
-        "META",
-        "MSFT"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Cuba",
-        "Havana",
-        "Nvidia",
-        "Micron Technology",
-        "Intel",
-        "Alphabet",
-        "Meta",
-        "Microsoft",
-        "Nasdaq 100"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
