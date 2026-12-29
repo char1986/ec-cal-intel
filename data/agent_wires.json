@@ -1,14 +1,78 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T15:35:07Z",
-  "updated_at_bjt": "2026-12-29 23:35",
-  "total_items": 46,
+  "updated_at_utc": "2026-12-29T16:35:06Z",
+  "updated_at_bjt": "2026-12-30 00:35",
+  "total_items": 45,
   "buckets": {
-    "wire_muse_1": "ok:1/1",
-    "wire_muse_2": "ok:24/24",
-    "wire_gemini_2": "ok:21/21"
+    "wire_gemini_2": "ok:21/21",
+    "wire_muse_2": "ok:23/23",
+    "wire_muse_1": "ok:1/1"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T16:01:00Z",
+      "published_at_bjt": "2026-12-30 00:01",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "路透独家：面对伊拉克政府压力，伊朗加大对伊拉克什叶派民兵武装武器与资金输送",
+      "title_en": "Exclusive-Iran boosts arms and cash to Iraqi militia ally facing government pressure",
+      "summary_zh": "据路透社迪拜独家报道，为反制伊拉克亲美总理试图整合解散民兵旅的举措，伊朗已加大对伊拉克盟友“真主旅”（Kataib Hezbollah）的武器与现金供应。美国财长贝森特此前亦承诺持续打击伊朗地区代理势力及其资金链，海湾安全与原油供应风险同步升温。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/exclusive-iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
+      "entities": [
+        "Iran",
+        "Kataib Hezbollah",
+        "Iraq",
+        "Scott Bessent",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T15:18:00Z",
+      "published_at_bjt": "2026-12-29 23:18",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "AP News",
+      "title_zh": "美股周二早盘涨跌互现，芯片股续跌：MU跌2.1%、ALAB跌3.6%",
+      "title_en": "Wall Street opens mostly lower as declines in travel and tech stocks weigh on market",
+      "summary_zh": "美东时间周二10:08，道指涨73点、涨幅0.1%，标普500与纳斯达克综合指数各跌0.1%，旅游股在美国打击哈瓦那海军船厂次日继续承压，挪威邮轮跌2%、嘉年华跌0.6%、美国航空跌0.8%。芯片股在周五生效的对华先进芯片及芯片制造设备限制法实施前继续走弱，MU跌2.1%、ALAB跌3.6%、AMD跌0.7%、NVDA跌0.2%，Alphabet与Meta连续第二日下跌，美国10年期国债收益率则从周一尾盘的5.03%升至5.07%。",
+      "summary_en": "",
+      "url": "https://member.compuserve.com/pf/story/0001/20261229/8073a570b4d5bb0bf674b10c9cfafad6",
+      "tickers": [
+        "MU",
+        "ALAB",
+        "AMD",
+        "NVDA",
+        "GOOGL",
+        "META"
+      ],
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Cuba",
+        "Havana",
+        "Norwegian Cruise Line Holdings",
+        "Carnival",
+        "American Airlines",
+        "Alphabet",
+        "Meta",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-29T14:38:00Z",
       "published_at_bjt": "2026-12-29 22:38",
@@ -32,6 +96,35 @@
         "S&P 500",
         "Nasdaq Composite",
         "Dow Jones",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T14:22:00Z",
+      "published_at_bjt": "2026-12-29 22:22",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "波斯湾袭击再升级：UKMTO通报伊拉克法奥港外及霍尔木兹海峡再有油轮遇袭",
+      "title_en": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
+      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）周二通报，一枚不明投射物在伊拉克法奥港（Al Faw）以南42海里处一艘油轮右舷附近爆炸，同时霍尔木兹海峡另有油轮遭遇袭击。继周一阿曼附近两艘油轮遇袭后，海湾核心原油外运通道连续两日发生武装袭船事件，持续支撑油价地缘溢价与油轮运价。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "STNG",
+        "FRO",
+        "XLE"
+      ],
+      "entities": [
+        "UKMTO",
+        "Al Faw",
+        "Iraq",
+        "Strait of Hormuz",
         "Reuters"
       ],
       "origin": "agent",
@@ -1096,117 +1189,6 @@
         "Dario Amodei",
         "Sam Altman",
         "GPT-5.6 Sol",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T16:00:00Z",
-      "published_at_bjt": "2026-12-29 00:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美股低开纳指跌0.62%、标普跌0.48%，稀土股续涨而COIN跌4.5%",
-      "title_en": "Wall St drops on China bill jitters, Cuba strikes; chipmakers fall",
-      "summary_zh": "据路透社报道，受对华AI芯片限制法案与美军空袭古巴拖累，周一美股三大指数开盘齐跌：道指跌83.2点（-0.16%）报50455.94点，标普500指数跌35.9点（-0.48%）报7395点，纳斯达克综合指数跌155.3点（-0.62%）报25031.82点。板块分化显著，稀土股延续涨势（CRML涨4.7%、USAR涨7.4%），而加密货币随比特币回调走弱（Coinbase跌4.5%、Robinhood跌2.7%），纳斯达克下跌家数与上涨家数比达2.17:1。",
-      "summary_en": "",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-drops-china-bill-jitters-cuba-strikes-chipmakers-fall",
-      "tickers": [
-        "^IXIC",
-        "^GSPC",
-        "^DJI",
-        "COIN",
-        "HOOD",
-        "CRML",
-        "USAR"
-      ],
-      "entities": [
-        "Wall Street",
-        "Coinbase",
-        "Robinhood",
-        "Critical Metals",
-        "USA Rare Earth",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T15:36:00Z",
-      "published_at_bjt": "2026-12-28 23:36",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国将长鑫存储移出五角大楼“中国军事企业”名单",
-      "title_en": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-      "summary_zh": "据周一公布的《联邦公报》文件，美国决定将中国存储芯片制造商长鑫存储（688825.SS）从五角大楼“中国军事企业”名单中移除，以执行美国哥伦比亚特区巡回上诉法院8月18日的裁决，长鑫此前曾就被列入名单起诉五角大楼。五角大楼称此次移除“不影响其权利”，保留今后基于补充理由重新列入的权利，此举发生在华盛顿正权衡进一步限制中国获取先进技术、且限制对华AI芯片法案即将生效之际。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
-      "tickers": [
-        "MU"
-      ],
-      "entities": [
-        "ChangXin Memory Technologies",
-        "CXMT",
-        "Pentagon",
-        "US Department of Defense",
-        "Federal Register"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T15:13:00Z",
-      "published_at_bjt": "2026-12-28 23:13",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "WSJ",
-      "title_zh": "特朗普称打击古巴只是“第一阶段”，只给哈瓦那短暂谈判窗口；古巴宣布与美国断交",
-      "title_en": "Trump Warns Cuba Against Retaliation for U.S. Strike",
-      "summary_zh": "特朗普周一在海湖庄园记者会上称，对哈瓦那的打击只是迫使古巴改变的“第一阶段”且“第一阶段不是结束”，美方愿意与古巴领导人谈判一小段时间、随后将采取行动，并警告古巴若报复将遭到“前所未见的武力”打击，国务卿鲁比奥已安排周一、周二与古巴高层举行重要会谈。古巴外长罗德里格斯同日宣布与美国断绝外交关系、将驱逐美国外交人员并停止接收美国遣返移民航班，总统迪亚斯-卡内尔否认古巴拥有进攻性武器并称打击造成1人受伤，美古关系破裂使进一步军事升级风险显著上升。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/trump-warns-cuba-against-retaliation-for-u-s-strike-3bKvlazWUvdPHLBtSAjx",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Cuba",
-        "Havana",
-        "Marco Rubio",
-        "Bruno Rodriguez",
-        "Miguel Diaz-Canel"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T14:51:00Z",
-      "published_at_bjt": "2026-12-28 22:51",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "欧盟1月1日全面禁运俄LNG在即，俄副总理称250亿至300亿方气源将转向中土越",
-      "title_en": "Russia to redirect LNG supplies away from Europe as EU ban looms",
-      "summary_zh": "据路透社莫斯科报道，随着欧盟针对俄罗斯液化天然气（LNG）的进口禁令将于2027年1月1日正式生效，俄副总理诺瓦克周一称此举为“能源自杀”，预计欧洲每年将失去250亿至300亿立方米俄LNG供应。俄罗斯已完成替代安排并将从2027年起把原供欧气源转往其他市场，最大LNG生产商诺瓦泰克（Novatek）已宣布与土耳其、中国及越南买家达成承购协议。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
-      "tickers": [
-        "UNG",
-        "TTF=F",
-        "BZ=F",
-        "LNG"
-      ],
-      "entities": [
-        "Alexander Novak",
-        "Novatek",
-        "European Union",
-        "Russia",
-        "China",
-        "Turkey",
         "Reuters"
       ],
       "origin": "agent",
