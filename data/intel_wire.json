@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T10:35:42Z",
-  "updated_at_bjt": "2026-12-29 18:35",
+  "updated_at_utc": "2026-12-29T12:05:42Z",
+  "updated_at_bjt": "2026-12-29 20:05",
   "window_hours": 48,
-  "total_items": 81,
+  "total_items": 80,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:45(drop:0)",
@@ -11,14 +11,51 @@
     "nextgov_all": "ok:3",
     "eia_energy": "ok:0",
     "dcd_rss": "ok:3",
-    "cnbc_tech": "ok:8",
     "cnbc_markets": "ok:2",
+    "cnbc_tech": "ok:8",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:8,new:0,fail:0",
-    "mix": "agent:70,official_rss:11"
+    "mix": "agent:69,official_rss:11"
   },
   "items": [
+    {
+      "id": "357a82cab138",
+      "published_at_utc": "2026-12-29T11:25:00Z",
+      "published_at_bjt": "2026-12-29 19:25",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股期货走低：纳指期货跌0.23%，AMD与AVGO盘前各跌0.6%",
+      "title_en": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+      "translated": true,
+      "summary_zh": "美股股指期货周二走低，美东时间05:45道指期货跌105点、跌幅0.21%，标普500期货跌8.75点、跌幅0.12%，纳斯达克100期货跌65点、跌幅0.23%，因对华芯片出口限制临近、美国打击古巴带来的地缘不确定性以及美债收益率上升共同压制风险偏好。芯片股盘前普跌，英特尔跌1.1%、AMD与AVGO各跌0.6%、NVDA持平，美国10年期国债收益率升至5%以上、为12月4日以来首次，投资者同时等待周三公布的美联储12月会议纪要。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "tickers": [
+        "AMD",
+        "AVGO",
+        "NVDA",
+        "INTC"
+      ],
+      "entities": [
+        "Nasdaq 100",
+        "S&P 500",
+        "Dow Jones",
+        "Intel",
+        "Advanced Micro Devices",
+        "Broadcom",
+        "Nvidia",
+        "Federal Reserve",
+        "Cuba",
+        "China"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "a0a94cab1540",
       "published_at_utc": "2026-12-29T09:33:00Z",
@@ -1867,8 +1904,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
@@ -2407,71 +2444,6 @@
       "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "3cdb36ddf70d",
-      "published_at_utc": "2026-12-27T11:49:00Z",
-      "published_at_bjt": "2026-12-27 19:49",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "伊朗新财年草案将国防预算占比提至12.9%，美国封锁令海运原油停摆且通胀达91%",
-      "title_en": "Iran prioritises military spending as war squeezes finances",
-      "translated": true,
-      "summary_zh": "据路透社迪拜报道，伊朗总统佩泽希齐扬周日向议会提交新财年预算草案，公共预算总额约380亿美元，并将国防拨款占比提至12.9%（较五年规划5%下限翻倍以上），另计划向央行举债31亿美元。尽管美军海上封锁已令伊朗海运原油出口自9月中旬停摆（Vortexa数据），草案仍按日出口60万桶原油测算收入，且11月CPI同比飙升91%（食品烟酒涨114.1%），凸显战时中东原油供应缺口与长期财政风险。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GC=F",
-        "XLE"
-      ],
-      "entities": [
-        "Iran",
-        "Masoud Pezeshkian",
-        "Vortexa",
-        "United States",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "af1acbdd3531",
-      "published_at_utc": "2026-12-27T11:20:00Z",
-      "published_at_bjt": "2026-12-27 19:20",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "以军出动8架战机对黎巴嫩东部贝卡谷地发动逾17次空袭，防长称将持续铁腕打击",
-      "title_en": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-      "translated": true,
-      "summary_zh": "据路透社报道，继周六击毙真主党军事指挥官后，以色列周日出动8架战机对黎巴嫩东部贝卡谷地真主党据点发动逾17次空袭，并发出9月初以来首次撤离警告。以色列新任总理埃森科特与防长利伯曼均表态将持续采取强硬军事行动，黎巴嫩总统约瑟夫·奥恩谴责此举严重违反6月停火协议，中东多线升级加剧周一早盘原油与黄金避险情绪。",
-      "summary_en": "",
-      "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GC=F",
-        "XLE"
-      ],
-      "entities": [
-        "Israel Defense Forces",
-        "Hezbollah",
-        "Gadi Eisenkot",
-        "Avigdor Lieberman",
-        "Lebanon",
-        "Reuters"
-      ],
       "also_reported_by": []
     }
   ]
