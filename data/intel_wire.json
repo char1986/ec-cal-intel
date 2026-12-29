@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T06:05:39Z",
-  "updated_at_bjt": "2026-12-29 14:05",
+  "updated_at_utc": "2026-12-29T06:35:45Z",
+  "updated_at_bjt": "2026-12-29 14:35",
   "window_hours": 48,
   "total_items": 70,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:44(drop:0)",
+    "agent_wires": "ok:agent:42(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:2",
     "eia_energy": "ok:0",
+    "nextgov_all": "ok:3",
     "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:8",
-    "nextgov_all": "ok:3",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:7,new:0,fail:0",
@@ -1286,7 +1286,7 @@
       "also_reported_by": []
     },
     {
-      "id": "6972abe290b5",
+      "id": "de9e068f58d1",
       "published_at_utc": "2026-12-28T05:53:00Z",
       "published_at_bjt": "2026-12-28 13:53",
       "track": "policy_regulation",
