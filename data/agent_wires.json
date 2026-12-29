@@ -1,14 +1,40 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T07:35:06Z",
-  "updated_at_bjt": "2026-12-29 15:35",
-  "total_items": 43,
+  "updated_at_utc": "2026-12-29T07:50:06Z",
+  "updated_at_bjt": "2026-12-29 15:50",
+  "total_items": 47,
   "buckets": {
+    "wire_gemini_2": "ok:23/23",
     "wire_muse_2": "ok:20/20",
-    "wire_muse_1": "ok:4/4",
-    "wire_gemini_2": "ok:19/19"
+    "wire_muse_1": "ok:4/4"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T07:16:00Z",
+      "published_at_bjt": "2026-12-29 15:16",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "韩国国会批准扩大霍尔木兹海峡附近海军护航任务",
+      "title_en": "South Korean parliament approves expanded naval mission near Hormuz",
+      "summary_zh": "据路透社报道，在近期霍尔木兹海峡油轮接连遇袭、海湾能源通道风险急剧升温背景下，韩国国会周二批准扩大在霍尔木兹海峡附近的海军护航任务部署。此举反映亚洲主要原油与LNG进口国正加快强化关键能源航道护卫能力，亦令中东航运与地缘博弈继续支撑高油价预期。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/29/south-korean-parliament-approves-expanded-naval-mission-near-hormuz/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "EWY",
+        "XLE"
+      ],
+      "entities": [
+        "South Korea",
+        "Strait of Hormuz",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-29T07:11:00Z",
       "published_at_bjt": "2026-12-29 15:11",
@@ -78,6 +104,62 @@
       "agent_id": "muse_2"
     },
     {
+      "published_at_utc": "2026-12-29T05:49:00Z",
+      "published_at_bjt": "2026-12-29 13:49",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "一艘载有17名印度海员货轮遭无人机袭击致1死并改航阿联酋",
+      "title_en": "Drone attack kills Indian seafarer on Antigua and Barbuda-flagged vessel",
+      "summary_zh": "据路透社孟买报道，印度航运部长索诺瓦尔表示，悬挂安提瓜和巴布达国旗的货轮“Ocean Freedom”号周一遭无人机袭击，导致1名印度海员死亡，船上共载有17名印度海员。该船遇袭后已改航阿联酋，官方未披露遇袭具体坐标，但中东水域航运安全风险持续推高油轮保险与绕航成本。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/drone-attack-kills-indian-seafarer-on-antigua-and-barbuda-flagged-vessel",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "ZIM",
+        "STNG"
+      ],
+      "entities": [
+        "Sarbananda Sonowal",
+        "Ocean Freedom",
+        "UAE",
+        "India",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T05:39:00Z",
+      "published_at_bjt": "2026-12-29 13:39",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "路透调查：受AI芯片出口繁荣推动，韩国12月出口同比料飙升87.9%",
+      "title_en": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
+      "summary_zh": "据路透社首尔报道，周二发布的最新经济学家调查显示，受全球AI算力基础设施对存储芯片需求持续井喷带动，韩国12月出口额预计同比飙升87.9%。作为全球半导体与AI周期核心晴雨表，韩国出口数据将于1月1日正式公布，进一步印证SK海力士与三星电子高带宽存储（HBM）出货动能强劲。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/south-korea-december-exports-seen-rising-879-as-chip-boom-endures-reuters-poll-5105743",
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "MU",
+        "EWY",
+        "NVDA"
+      ],
+      "entities": [
+        "South Korea",
+        "SK Hynix",
+        "Samsung Electronics",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
       "published_at_utc": "2026-12-29T05:10:00Z",
       "published_at_bjt": "2026-12-29 13:10",
       "track": "ai_compute",
@@ -101,6 +183,31 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T05:06:00Z",
+      "published_at_bjt": "2026-12-29 13:06",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "韩国总统府公布2027年个税减免计划：上调最低两档起征门槛并提高餐补免税额",
+      "title_en": "South Korea plans income tax relief to address cost-of-living pressure",
+      "summary_zh": "据路透社首尔报道，韩国总统府周二宣布计划上调最低两档个人所得税税率门槛并提高餐补免税上限，同时下调年收入逾1.2亿韩元（约8.96万美元）群体的扣除额度，以缓解生活成本压力。该方案需经国会批准并于2027年生效，背景下韩国2027年工薪个税预算收入已从2023年的59.1万亿韩元升至102.4万亿韩元。",
+      "summary_en": "",
+      "url": "https://www.thestar.com.my/news/world/2026/12/29/south-korea-plans-income-tax-relief-to-address-cost-of-living-pressure",
+      "tickers": [
+        "EWY",
+        "KRW=X",
+        "^KS11"
+      ],
+      "entities": [
+        "South Korea",
+        "National Assembly",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-29T04:19:00Z",
@@ -172,6 +279,35 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T03:33:00Z",
+      "published_at_bjt": "2026-12-29 11:33",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "五角大楼将长鑫存储（CXMT）移出涉军名单，美光与SK海力士美股承压跌2%-4%",
+      "title_en": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+      "summary_zh": "据路透社报道，美国国防部周一在联邦公报发布公告，依据华盛顿特区联邦巡回上诉法院8月18日涉及禾赛科技的程序性裁决，将中国最大存储芯片制造商长鑫存储（CXMT）从涉军企业名单移除（但保留日后重新列入权利）。受此消息影响，美光科技与SK海力士美股周一跌2%至4%，长鑫存储上海股价周二涨1.1%（该公司7月IPO募资86亿美元，此前据《华尔街日报》报道苹果曾测试其iPhone与MacBook存储芯片）。",
+      "summary_en": "",
+      "url": "https://www.jpost.com/international/article-919630",
+      "tickers": [
+        "MU",
+        "000660.KS",
+        "005930.KS",
+        "AAPL"
+      ],
+      "entities": [
+        "CXMT",
+        "US Department of Defense",
+        "Micron",
+        "SK Hynix",
+        "Apple",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-29T03:28:00Z",
@@ -1120,37 +1256,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-28T07:07:00Z",
-      "published_at_bjt": "2026-12-28 15:07",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "亚太股市午后跌幅扩大：KOSPI跌2%，日元贬至162.39创五个月新低再触干预警戒",
-      "title_en": "Stocks falter on chip worries; yen hits five-month low",
-      "summary_zh": "据路透社新加坡报道，受美国对华AI芯片法案引发的贸易与估值担忧拖累，周一亚太股市普遍走弱，韩国KOSPI跌2%、恒指跌1%、日经跌0.7%、台湾加权指数跌0.4%，MSCI亚太指数跌0.7%（12月料跌超3%，连跌四个月）。避险买盘推动美元指数升0.2%至106.36，日元跌至162.39兑1美元（创7月底美日联合干预以来五个月新低），比特币跌逾2%至48579.18美元，布伦特报90.45美元（全年料涨49%，创2021年来最大年涨幅）。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
-      "tickers": [
-        "USDJPY=X",
-        "DX-Y.NYB",
-        "KOSPI",
-        "^HSI",
-        "^N225",
-        "BTC-USD",
-        "BZ=F"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Federal Reserve",
-        "MSCI Asia-Pacific",
-        "KOSPI",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
