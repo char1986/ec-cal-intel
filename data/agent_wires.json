@@ -1,14 +1,36 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-28T23:20:06Z",
-  "updated_at_bjt": "2026-12-29 07:20",
-  "total_items": 53,
+  "updated_at_utc": "2026-12-29T00:05:06Z",
+  "updated_at_bjt": "2026-12-29 08:05",
+  "total_items": 52,
   "buckets": {
+    "wire_muse_2": "ok:20/20",
     "wire_gemini_2": "ok:26/26",
-    "wire_muse_1": "ok:6/6",
-    "wire_muse_2": "ok:21/21"
+    "wire_muse_1": "ok:6/6"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-28T23:49:00Z",
+      "published_at_bjt": "2026-12-29 07:49",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "数千古巴人在哈瓦那游行抗议美国空袭，迪亚斯-卡内尔呼吁做好战斗准备",
+      "title_en": "Thousands of Cubans march in Havana to oppose US attack",
+      "summary_zh": "数千名古巴人周一走上哈瓦那街头，谴责美国战机夜间轰炸该市军事设施，并誓言抵抗华盛顿的进一步军事行动，游行在总统迪亚斯-卡内尔发表讲话后开始，身着军装的他呼吁民众保持冷静、做好在入侵发生时战斗的准备。古巴官员称夜间空袭造成1人受伤，哈瓦那称特朗普以摧毁无人机等武器为由的打击理由是诽谤性借口，民众动员显示古巴领导层正以国内团结姿态回应美方施压，美古进一步升级的风险仍未消退。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/americas/thousands-cubans-march-havana-oppose-us-attack-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "Cuba",
+        "Havana",
+        "Miguel Diaz-Canel",
+        "Donald Trump"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-28T22:46:00Z",
       "published_at_bjt": "2026-12-29 06:46",
@@ -40,6 +62,29 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-28T21:58:00Z",
+      "published_at_bjt": "2026-12-29 05:58",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "两艘油轮在霍尔木兹海峡附近遭不明投射物击中，1名船员受伤",
+      "title_en": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+      "summary_zh": "英国海上贸易行动办公室（UKMTO）称，周一两艘油轮在阿曼附近穿越霍尔木兹海峡时遭不明投射物击中，其中一艘完成出港穿越的油轮在阿曼库姆扎尔以东9海里处被击中、1名船员受伤，但仍能靠自身动力继续航行。另一艘油轮在阿曼海塞卜以北7海里处被击中，全体船员报告安全且未报告环境影响，海塞卜位于霍尔木兹海峡入口的穆桑代姆半岛，该海峡在伊朗战争爆发前承载全球近五分之一的原油供应，袭击再度推高航运与能源供应风险。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Strait of Hormuz",
+        "Oman",
+        "Kumzar",
+        "Khasab"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-28T20:24:00Z",
@@ -1344,75 +1389,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T23:50:00Z",
-      "published_at_bjt": "2026-12-28 07:50",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "日本央行12月会议意见摘要：委员警告日元贬值推高物价，不加息风险相当大",
-      "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
-      "summary_zh": "日本央行周一公布的12月会议意见摘要显示，政策委员重点讨论了日元疲软的通胀影响，一名委员称汇率走势是影响国内物价的最重要因素之一，并警告日元近期贬值可能令物价进一步上偏、在该次会议不加息蕴含相当大的风险。日本央行已在12月18日结束的会议上将利率上调至31年高位并暗示可能进一步加息，另一项意见指出日元正承受美国和欧洲加息带来的下行压力，弱势日元虽利好出口，却推高燃料与原材料进口成本。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Bank of Japan",
-        "Japanese yen"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T22:09:00Z",
-      "published_at_bjt": "2026-12-28 06:09",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Nikkei Asia",
-      "title_zh": "特朗普称不签署芯片出口法案但放行生效，称中国农产品采购计划已告吹",
-      "title_en": "Trump says he'll let export control bill become law without his signature",
-      "summary_zh": "特朗普周日在Truth Social发文称不会签署《2026年出口管制现代化法案》，称其没有必要且严重损害中美关系，但将允许这项国会两院一致通过的立法在无其签名情况下推进，美联社称该法案将于1月1日成为法律，内容包括禁止向中国出口英伟达Blackwell等最先进AI芯片、要求出口芯片加装位置验证技术并提高违规处罚。此举逆转了他12月24日对NBC所作将签署法案的表态，他还称中国原本准备将美国农产品采购量翻倍、如今该计划已经“告吹”，但北京尚未宣布取消任何采购承诺，中美贸易休战刚于上周延长至2027年7月10日，芯片与稀土摩擦的报复风险随之重新升温。",
-      "summary_en": "",
-      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-ll-let-export-control-bill-become-law-without-his-signature",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Export Controls Modernization Act of 2026",
-        "Nvidia",
-        "China",
-        "US Congress"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-27T21:54:00Z",
-      "published_at_bjt": "2026-12-28 05:54",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "一艘油轮在阿曼海塞卜外海遭不明投射物击中，船员安全",
-      "title_en": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
-      "summary_zh": "英国海上贸易行动办公室（UKMTO）周日表示，一艘油轮在阿曼海塞卜东北18海里处被不明投射物击中，全体船员报告安全。海塞卜位于穆桑代姆半岛、霍尔木兹海峡入口处，该海峡在伊朗战争爆发前承载全球近五分之一的原油供应，此次袭击发生在圣诞假期后油价期货周一恢复交易之前，布伦特原油上周收于每桶90.80美元，航运遇袭消息可能在开盘时推高油价与战争风险保险费率。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/",
-      "tickers": [],
-      "entities": [
-        "UKMTO",
-        "Strait of Hormuz",
-        "Khasab",
-        "Oman"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
