@@ -1,14 +1,61 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T13:05:08Z",
-  "updated_at_bjt": "2026-12-29 21:05",
-  "total_items": 48,
+  "updated_at_utc": "2026-12-29T13:35:07Z",
+  "updated_at_bjt": "2026-12-29 21:35",
+  "total_items": 50,
   "buckets": {
+    "wire_muse_2": "ok:22/22",
     "wire_gemini_2": "ok:24/24",
-    "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:20/20"
+    "wire_muse_1": "ok:4/4"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T11:56:00Z",
+      "published_at_bjt": "2026-12-29 19:56",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "伊拉克外海油轮附近发生不明投射物爆炸，霍尔木兹另一艘油轮周一遭击中起火",
+      "title_en": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
+      "summary_zh": "英国海上贸易行动办公室（UKMTO）称，周二一枚不明投射物在伊拉克法奥以南42海里处一艘油轮右舷附近爆炸，未报告船体损坏、人员伤亡或环境影响。UKMTO另称，一艘驶出霍尔木兹海峡的油轮周一在阿曼海塞卜附近左舷遭不明投射物击中并起火、火势已被扑灭，海湾能源航运遭袭范围从霍尔木兹延伸至伊拉克外海，供应风险再度升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+      "tickers": [],
+      "entities": [
+        "UKMTO",
+        "Al Faw",
+        "Iraq",
+        "Strait of Hormuz",
+        "Khasab",
+        "Oman"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T11:46:00Z",
+      "published_at_bjt": "2026-12-29 19:46",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "英镑回升至1.2795美元，英国30年期国债收益率跳升逾10个基点至5.67%",
+      "title_en": "Sterling edges up as market reaction to Cuba strike eases",
+      "summary_zh": "英镑周二上涨0.2%至1.2795美元，从周一美国打击古巴后避险美元需求推低的1.2771美元低点回升，因古巴未报复令汇市情绪趋稳。但英国长债遭抛售，30年期英国国债收益率较平安夜收盘跳升逾10个基点至5.67%、创12月4日以来最高，交易员预计英国央行2月加息25个基点的概率为70%，市场同时等待周三公布的美联储12月会议纪要。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/sterling-edges-up-market-reaction-cuba-strike-eases-2026-12-29/",
+      "tickers": [],
+      "entities": [
+        "Sterling",
+        "UK gilts",
+        "Bank of England",
+        "Federal Reserve",
+        "Cuba"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-29T11:25:15Z",
       "published_at_bjt": "2026-12-29 19:25",
