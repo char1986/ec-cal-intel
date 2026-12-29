@@ -1,14 +1,59 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T05:05:09Z",
-  "updated_at_bjt": "2026-12-29 13:05",
-  "total_items": 43,
+  "updated_at_utc": "2026-12-29T06:05:07Z",
+  "updated_at_bjt": "2026-12-29 14:05",
+  "total_items": 44,
   "buckets": {
+    "wire_muse_2": "ok:19/19",
     "wire_muse_1": "ok:4/4",
-    "wire_gemini_2": "ok:21/21",
-    "wire_muse_2": "ok:18/18"
+    "wire_gemini_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T05:10:00Z",
+      "published_at_bjt": "2026-12-29 13:10",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "亚洲科技股午间扩大涨幅：半导体指数涨2.1%创一周最大涨幅，纳指期货转涨0.2%",
+      "title_en": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+      "summary_zh": "亚洲股市周二午间涨幅扩大，MSCI亚太指数涨0.9%，由台湾和韩国市场领涨，区域半导体相关股票指数涨2.1%、创一周来最大涨幅，SK海力士、爱德万测试和联发科均走高，纳斯达克100指数期货抹去早盘跌幅、转涨0.2%。美国10年期国债收益率上升4个基点至5.06%，彭博美元指数跌0.1%，投资者暂时看淡美国收紧对华先进芯片出口限制与打击古巴带来的地缘紧张，焦点转向周三公布的美联储12月会议纪要。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/stocks-advance-on-tech%3b-treasuries-and-dollar-slip%3a-markets-wrap/92608019",
+      "tickers": [],
+      "entities": [
+        "MSCI Asia Pacific",
+        "SK Hynix",
+        "Advantest",
+        "MediaTek",
+        "Nasdaq 100",
+        "Federal Reserve",
+        "Cuba"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T04:19:00Z",
+      "published_at_bjt": "2026-12-29 12:19",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Nikkei Asia",
+      "title_zh": "万科拟重组130亿元境内债券，港股跌1.3%至1.51港元创历史新低",
+      "title_en": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
+      "summary_zh": "万科周一晚间公告拟对13只境内债券进行全面重组，涉及金额130亿元人民币（约19亿美元），并表示待形成方案后将召开债券持有人会议寻求批准，其香港上市股份周二上午跌1.3%至1.51港元、创历史新低。万科股价今年已跌逾53%，其最大股东为深圳市国资地铁运营商，公司另有两只合计13亿美元的境外债券分别于2027年和2029年到期，流动性压力与中国房地产市场低迷仍未缓解。",
+      "summary_en": "",
+      "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
+      "tickers": [],
+      "entities": [
+        "China Vanke",
+        "Shenzhen Metro"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-29T04:05:00Z",
       "published_at_bjt": "2026-12-29 12:05",
@@ -1120,31 +1165,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T05:21:00Z",
-      "published_at_bjt": "2026-12-28 13:21",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Focus Taiwan",
-      "title_zh": "台湾外事部门驳斥特朗普涉台言论，称错误说法不利美台AI供应链合作",
-      "title_en": "Taiwan pushes back against Trump's reported claim that it is part of China",
-      "summary_zh": "台湾外事部门周一发表声明，重申台湾不是中华人民共和国的一部分，称“台湾就是台湾，‘台湾制造’就是台湾制造”，并指有关台湾主权的错误说法无助于台湾与美国共同确保全球AI供应链领导地位。此前特朗普在给共和党议员的信息及Truth Social帖文中称几乎所有芯片都在“中国（台湾）”制造，并警告限制对华芯片出口的法案将使中国攻击台湾成为“不可避免”，台北的公开驳斥使芯片出口管制争议进一步升级为美台供应链与台海地位之争。",
-      "summary_en": "",
-      "url": "https://focustaiwan.tw/politics/202612280007",
-      "tickers": [
-        "TSM"
-      ],
-      "entities": [
-        "Taiwan Ministry of Foreign Affairs",
-        "Donald Trump",
-        "China",
-        "TSMC",
-        "AI supply chain"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-28T05:15:00Z",
