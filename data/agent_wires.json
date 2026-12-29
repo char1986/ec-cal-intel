@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T06:05:07Z",
-  "updated_at_bjt": "2026-12-29 14:05",
-  "total_items": 44,
+  "updated_at_utc": "2026-12-29T06:35:07Z",
+  "updated_at_bjt": "2026-12-29 14:35",
+  "total_items": 42,
   "buckets": {
-    "wire_muse_2": "ok:19/19",
     "wire_muse_1": "ok:4/4",
-    "wire_gemini_2": "ok:21/21"
+    "wire_gemini_2": "ok:19/19",
+    "wire_muse_2": "ok:19/19"
   },
   "items": [
     {
@@ -1134,66 +1134,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T05:53:00Z",
-      "published_at_bjt": "2026-12-28 13:53",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普发帖批芯片法案时称“台湾是中国的一部分”，触动台积电与台海政策敏感神经",
-      "title_en": "Trump calls Taiwan part of China in social media post",
-      "summary_zh": "据路透社报道，美国总统特朗普周日在Truth Social发文批评《2026年出口管制现代化法案》（其称不签署但满10天后将自动生效）时，写道“记住，几乎所有芯片都是在中国（台湾！）制造的”，此番表述似乎偏离美国自1979年以来不对台湾主权作正式立场的传统政策。此外特朗普还曾警告共和党议员称限制对华芯片出口可能招致台海风险，叠加白宫与中美台官方尚未即时置评，直接加剧台积电、英伟达及半导体供应链地缘不确定性。",
-      "summary_en": "",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms",
-      "tickers": [
-        "TSM",
-        "2330.TW",
-        "NVDA",
-        "AVGO",
-        "AMD",
-        "EWT"
-      ],
-      "entities": [
-        "Donald Trump",
-        "TSMC",
-        "Taiwan",
-        "China",
-        "United States",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T05:15:00Z",
-      "published_at_bjt": "2026-12-28 13:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "CNA / Reuters",
-      "title_zh": "Megaspeed案金额细节披露：涉转移576台总值1.618亿美元英伟达芯片戴尔服务器",
-      "title_en": "Singapore charges Megaspeed over alleged transfer of $161.8 million Nvidia servers",
-      "summary_zh": "据新加坡亚洲新闻台（CNA）披露的起诉书细节，Megaspeed面临两项违反新加坡《严重犯罪利益没收法》的指控，涉2024年协助将576台总价值1.618亿美元的含英伟达芯片服务器转移至Superphi公司。其中首项指控涉及Aperia International向Superphi出售512台总值1.428亿美元的戴尔H800服务器，进一步加剧市场对戴尔及英伟达东南亚分销渠道合规审计与订单波动的关注。",
-      "summary_en": "",
-      "url": "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-alleged-transfer-of-161-8-million-nvidia-servers-101798432314583.html",
-      "tickers": [
-        "NVDA",
-        "DELL",
-        "SMH",
-        "TSM"
-      ],
-      "entities": [
-        "Megaspeed",
-        "Dell",
-        "Nvidia",
-        "Superphi",
-        "Aperia International",
-        "Singapore"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
