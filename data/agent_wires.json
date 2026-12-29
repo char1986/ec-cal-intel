@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T07:50:06Z",
-  "updated_at_bjt": "2026-12-29 15:50",
-  "total_items": 47,
+  "updated_at_utc": "2026-12-29T08:05:06Z",
+  "updated_at_bjt": "2026-12-29 16:05",
+  "total_items": 46,
   "buckets": {
+    "wire_muse_1": "ok:3/3",
     "wire_gemini_2": "ok:23/23",
-    "wire_muse_2": "ok:20/20",
-    "wire_muse_1": "ok:4/4"
+    "wire_muse_2": "ok:20/20"
   },
   "items": [
     {
@@ -1234,28 +1234,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T07:17:26Z",
-      "published_at_bjt": "2026-12-28 15:17",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普称美军对古巴发动精确打击，摧毁哈瓦那军事设施与海军造船厂",
-      "title_en": "US hit military targets in Cuba, says Trump",
-      "summary_zh": "特朗普称美军南方司令部对古巴发动精确打击，摧毁哈瓦那港军事设施和海军造船厂，以消除其进攻性无人机与导弹计划，并警告古巴若对美国采取进攻行动将遭更强打击。打击后纳斯达克100指数期货跌幅扩大至约1.2%、标普500指数期货跌约0.6%，油价小幅走高，避险与加勒比航运、邮轮板块风险同步升温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Cuba",
-        "Havana",
-        "US Southern Command"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
