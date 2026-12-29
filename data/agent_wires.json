@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T04:35:06Z",
-  "updated_at_bjt": "2026-12-29 12:35",
-  "total_items": 45,
+  "updated_at_utc": "2026-12-29T04:50:06Z",
+  "updated_at_bjt": "2026-12-29 12:50",
+  "total_items": 44,
   "buckets": {
+    "wire_gemini_2": "ok:21/21",
     "wire_muse_2": "ok:18/18",
-    "wire_muse_1": "ok:5/5",
-    "wire_gemini_2": "ok:22/22"
+    "wire_muse_1": "ok:5/5"
   },
   "items": [
     {
@@ -59,6 +59,35 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T03:28:00Z",
+      "published_at_bjt": "2026-12-29 11:28",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "特朗普涉台言论引发台北警惕美政策转向，台行政院长强调打造“非红供应链”",
+      "title_en": "Trump's Taiwan remarks raise concerns over US policy shift",
+      "summary_zh": "据路透社台北报道，美国总统特朗普周日在批评对华AI芯片限制法案时将台湾描述为中国一部分，引发台北方面高度警惕美国对台政策或出现转向，国民党周二要求赖清德政府就此作出具体交代。作为全球最大晶圆代工厂台积电（TSMC）所在地，台行政院长卓荣泰呼吁构建“非红”民主供应链，民进党高层亦反驳称美国会通过严厉芯片出口管制恰恰表明两岸并非一体。",
+      "summary_en": "",
+      "url": "https://whbl.com/2026/12/28/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift/",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "EWT",
+        "AVGO"
+      ],
+      "entities": [
+        "Donald Trump",
+        "TSMC",
+        "Cho Jung-tai",
+        "Lai Ching-te",
+        "Taiwan",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-29T01:48:00Z",
@@ -1170,60 +1199,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-28T04:15:00Z",
-      "published_at_bjt": "2026-12-28 12:15",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "俄外长拉夫罗夫明确拒绝乌克兰永久停火提议，称仅维持短期节日停火",
-      "title_en": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
-      "summary_zh": "据路透社报道，俄罗斯外长拉夫罗夫周一向塔斯社表示，俄方不会同意与乌克兰实现永久停火，称基辅仅意在借机“重整和恢复”军力。在双方准备进入第二轮冬季节日停火之际，该表态否决了泽连斯基延长两周停火至1月8日的建议，维持了欧洲能源基础设施与黑海粮食运输的地缘风险溢价。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/russia-won-t-agree-to-a-permanent-ceasefire-lavrov-tells-tass",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "UNG",
-        "WEAT"
-      ],
-      "entities": [
-        "Sergei Lavrov",
-        "Russia",
-        "Ukraine",
-        "Volodymyr Zelenskiy",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T03:39:00Z",
-      "published_at_bjt": "2026-12-28 11:39",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "新加坡检方正式对云服务商Megaspeed提起两项刑事指控，援引严重犯罪收益没收法案",
-      "title_en": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds",
-      "summary_zh": "据路透社新加坡报道，周一公布的起诉书显示，新加坡检方已依据没收严重犯罪收益相关法律，正式对涉嫌向中国走私英伟达先进AI芯片的云服务商Megaspeed提起两项刑事指控。这是新加坡在东南亚AI芯片转口管制上的实质性执法落地，预示涉英伟达高端算力芯片流向与资金链条的跨境追责将显著收紧。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/27/singapore-charges-megaspeed-with-two-offences-under-law-to-confiscate-crime-proceeds/",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "SMH"
-      ],
-      "entities": [
-        "Megaspeed",
-        "Nvidia",
-        "Singapore",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
