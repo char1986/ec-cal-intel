@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T18:05:44Z",
-  "updated_at_bjt": "2026-12-30 02:05",
+  "updated_at_utc": "2026-12-29T19:50:45Z",
+  "updated_at_bjt": "2026-12-30 03:50",
   "window_hours": 48,
   "total_items": 92,
   "source_health": {
@@ -9,16 +9,96 @@
     "agent_wires": "ok:agent:46(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:3",
-    "nextgov_all": "ok:3",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:2",
+    "nextgov_all": "ok:3",
     "cnbc_tech": "ok:11",
+    "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:10,new:0,fail:0",
+    "translation": "cached:9,new:0,fail:0",
     "mix": "agent:77,official_rss:15"
   },
   "items": [
+    {
+      "id": "2a074c145b3c",
+      "published_at_utc": "2026-12-29T18:10:00Z",
+      "published_at_bjt": "2026-12-30 02:10",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "谷歌披露黑客窃取Gemini 4两款模型代码，股价跌1.48%、硅谷AI安全警报骤升",
+      "title_en": "Google says hacker stole code of two Gemini AI models in data breach",
+      "translated": true,
+      "summary_zh": "据路透社报道，Alphabet旗下谷歌周二披露，一名黑客利用“涉及员工凭证”的漏洞闯入其云端测试环境，在周四与周五窃取了Gemini 4 Hydrogen和Gemini 4 Carbon两款AI模型的代码副本，成为硅谷大型科技公司首批公开的前沿AI技术失窃案，消息打压Alphabet股价跌1.48%、标普500跌0.43%、纳指跌0.57%。谷歌称目前无证据显示客户、用户或训练数据受损，也未确认核心模型权重是否外泄，但就在两天前法国AI公司Mistral刚披露测试环境发生安全事件，前沿AI实验室正全面加码反情报与安全投入。",
+      "summary_en": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+      "tickers": [
+        "GOOGL",
+        "MSFT",
+        "NVDA",
+        "CRWD",
+        "PANW",
+        "GOOG"
+      ],
+      "entities": [
+        "Google",
+        "Alphabet",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Carbon",
+        "Mistral",
+        "Reuters",
+        "Gemini"
+      ],
+      "also_reported_by": [
+        "CNBC"
+      ]
+    },
+    {
+      "id": "27e3fefebe83",
+      "published_at_utc": "2026-12-29T17:08:00Z",
+      "published_at_bjt": "2026-12-30 01:08",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透深度：黄仁勋风波下英伟达AI垄断松动，谷歌TPU明年晶圆代工量拟追平英伟达",
+      "title_en": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+      "translated": true,
+      "summary_zh": "据路透社报道，受黄仁勋短暂辞职复职及国会审查风波冲击，云巨头正加快多元化算力布局：谷歌正将自研TPU芯片向外销售，其在晶圆代工厂的明年排产规模预计将大致追平英伟达；微软亦明确表示不愿受制于单一供应商并推进自研芯片。尽管业内称英伟达与Coherent光互连协议及英特尔、迈威尔合作不太可能松动，且英伟达上季营收仍达1158亿美元（同比大增103%，下财年指引增75%），但AI算力市场竞争格局已出现实质性松动。",
+      "summary_en": "",
+      "url": "https://www.globalbankingandfinance.com/nvidias-grip-ai-market-loosens-huangs-troubles-persist/",
+      "tickers": [
+        "NVDA",
+        "GOOGL",
+        "MSFT",
+        "AMD",
+        "AVGO",
+        "TSM",
+        "COHR",
+        "MRVL",
+        "INTC",
+        "GOOG"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Google TPU",
+        "Microsoft",
+        "AMD",
+        "TSMC",
+        "Coherent",
+        "Marvell",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "a99446999aae",
       "published_at_utc": "2026-12-29T16:16:00Z",
@@ -253,36 +333,6 @@
         "Oman"
       ],
       "also_reported_by": []
-    },
-    {
-      "id": "f685382b7589",
-      "published_at_utc": "2026-12-29T14:21:39Z",
-      "published_at_bjt": "2026-12-29 22:21",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Google披露Gemini两款模型代码圣诞期间被黑客窃取，Alphabet盘中跌近2%",
-      "title_en": "Google says attacker stole code of two Gemini AI models in testing environment breach",
-      "translated": true,
-      "summary_zh": "Google周二披露，攻击者12月24日至25日利用员工凭证漏洞侵入独立云测试环境，窃取Gemini 4 Hydrogen与Gemini 4 Carbon两款已公开模型的代码副本，Alphabet已按SEC重大网络安全事件提交8-K。Google称已切断攻击者访问，未发现模型被篡改或客户、用户及训练数据被未经授权访问，Alphabet股价盘中一度跌近2%、跑输大盘。",
-      "summary_en": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-      "tickers": [
-        "GOOGL",
-        "GOOG"
-      ],
-      "entities": [
-        "Google",
-        "Alphabet",
-        "Gemini"
-      ],
-      "also_reported_by": [
-        "CNBC"
-      ]
     },
     {
       "id": "fddab88be87b",
@@ -2306,8 +2356,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
@@ -2758,38 +2808,6 @@
         "Iran",
         "Strait of Hormuz",
         "Donald Trump",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "eb5140ba5fdd",
-      "published_at_utc": "2026-12-27T19:40:00Z",
-      "published_at_bjt": "2026-12-28 03:40",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "胡塞武装宣称袭击沙特吉达输电站及利雅得电力设施",
-      "title_en": "Houthis claim responsibility for attack on Saudi power station",
-      "translated": true,
-      "summary_zh": "据路透社报道，也门胡塞武装周日宣称对沙特红海港口城市吉达的一座输电站发动袭击，并称同时打击了首都利雅得的一座发电站及“敏感目标”，沙特官方暂未立即置评。该宣称发生在红海与海湾地缘风险升温之际，若沙特核心电网与能源基础设施受损得到证实，将直接推升中东原油运输与区域能源设施保险溢价。",
-      "summary_en": "",
-      "url": "https://whtc.com/2026/12/27/houthis-claim-responsibility-for-attack-on-saudi-power-station/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "2222.SR"
-      ],
-      "entities": [
-        "Houthis",
-        "Saudi Arabia",
-        "Jeddah",
-        "Riyadh",
         "Reuters"
       ],
       "also_reported_by": []
