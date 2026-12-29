@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T01:36:17Z",
-  "updated_at_bjt": "2026-12-29 09:36",
+  "updated_at_utc": "2026-12-29T03:05:39Z",
+  "updated_at_bjt": "2026-12-29 11:05",
   "window_hours": 48,
   "total_items": 67,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:52(drop:0)",
-    "nextgov_all": "ok:2",
+    "agent_wires": "ok:agent:47(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
     "dcd_rss": "ok:2",
+    "eia_energy": "ok:0",
     "cnbc_tech": "ok:7",
+    "nextgov_all": "ok:3",
     "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
@@ -19,6 +19,71 @@
     "mix": "agent:58,official_rss:9"
   },
   "items": [
+    {
+      "id": "a0b98ef31c7d",
+      "published_at_utc": "2026-12-29T01:44:00Z",
+      "published_at_bjt": "2026-12-29 09:44",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "霍尔木兹两艘油轮遇袭且美SPR跌至2.557亿桶创1982年来新低，布油重返90.56美元",
+      "title_en": "Oil edges up as Hormuz attacks stoke supply concern",
+      "translated": true,
+      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）证实周一又有两艘油轮在阿曼附近穿越霍尔木兹海峡时遇袭，叠加美国能源部数据显示美国战略石油储备（SPR）上周降至2.557亿桶（创1982年有记录以来新低），推动周二亚盘布伦特原油涨0.5%至90.56美元/桶（周一收跌0.7%报90.15美元），WTI涨0.6%至80.33美元/桶。布油今年以来累计上涨逾48%，市场持续警惕伊朗拒绝在未解除封锁与制裁前谈判带来的供应中断风险。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/oil-edges-hormuz-attacks-stoke-supply-concern",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
+      "entities": [
+        "UKMTO",
+        "US Department of Energy",
+        "Strategic Petroleum Reserve",
+        "Strait of Hormuz",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "ac617ed154b0",
+      "published_at_utc": "2026-12-29T01:05:00Z",
+      "published_at_bjt": "2026-12-29 09:05",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "英国FCA警告消费者勿向AI代理共享银行密码，点名OpenAI与Meta并披露汇丰已禁用",
+      "title_en": "UK watchdog tells consumers not to share bank details with AI agents",
+      "translated": true,
+      "summary_zh": "据路透社伦敦报道，随着OpenAI的ChatGPT Dots与Meta的Muse等个人AI代理普及，英国金融行为监管局（FCA）周二警告消费者切勿向AI代理提供银行密码或登录凭证，其调查显示1/8受访成年人愿意授权AI代理在未逐笔确认下代投100英镑（约127美元），且18至24岁人群使用率达近三分之一。汇丰银行等英国机构已禁止客户通过AI代理访问账户或发起支付，FCA此前亦警示科技平台若AI代理越界提供金融建议将面临执法。",
+      "summary_en": "",
+      "url": "https://www.933thedrive.com/2026/12/28/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents/",
+      "tickers": [
+        "META",
+        "HSBC",
+        "MSFT"
+      ],
+      "entities": [
+        "Financial Conduct Authority",
+        "OpenAI",
+        "ChatGPT Dots",
+        "Meta",
+        "Muse",
+        "HSBC",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "de51438d4d10",
       "published_at_utc": "2026-12-29T00:53:00Z",
@@ -36,7 +101,14 @@
       "summary_zh": "亚洲股市周二走高，日经指数涨0.8%、韩国股市涨1.1%、MSCI除日本外亚太指数涨0.2%，因美国打击古巴后哈瓦那未采取报复行动，市场希望事态得到控制。美元指数持稳于106.37、日元报162.65兑1美元仍处7月美日联合干预以来高位附近，美国10年期国债收益率微降至5.0256%，布伦特原油持稳于每桶90.15美元，投资者焦点转向周三公布的美联储会议纪要。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
-      "tickers": [],
+      "tickers": [
+        "^N225",
+        "^KS11",
+        "^TNX",
+        "GC=F",
+        "ES=F",
+        "NQ=F"
+      ],
       "entities": [
         "Nikkei 225",
         "KOSPI",
@@ -44,7 +116,10 @@
         "Cuba",
         "Federal Reserve",
         "Japanese yen",
-        "Brent crude"
+        "Brent crude",
+        "US Treasury",
+        "MSCI",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -1423,7 +1498,7 @@
       "also_reported_by": []
     },
     {
-      "id": "693a36649ba0",
+      "id": "910f1f6c7256",
       "published_at_utc": "2026-12-28T02:11:00Z",
       "published_at_bjt": "2026-12-28 10:11",
       "track": "ai_compute",
@@ -1992,66 +2067,6 @@
         "Gadi Eisenkot",
         "Abu Issa",
         "Lebanon",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "281dd18885f4",
-      "published_at_utc": "2026-12-27T01:39:00Z",
-      "published_at_bjt": "2026-12-27 09:39",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国11月规上工业利润增速骤降至4.9%创三个月新低，AI电子飙升103%但汽车家具承压",
-      "title_en": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
-      "translated": true,
-      "summary_zh": "据路透社援引国家统计局周日详报，中国11月规模以上工业企业利润同比增长4.9%，较10月的20.1%大幅放缓至8月以来新低；1至11月累计利润7.45万亿元人民币（约1.12万亿美元），同比增长14.8%。结构分化显著：受益AI算力爆发，计算机通信及其他电子设备制造业利润飙升103.1%，而传统行业承压明显，家具制造业暴跌41.7%、汽车制造业下降28.5%。",
-      "summary_en": "",
-      "url": "https://wmbdradio.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/",
-      "tickers": [
-        "FXI",
-        "MCHI",
-        "KWEB",
-        "CNY=X"
-      ],
-      "entities": [
-        "National Bureau of Statistics of China",
-        "China",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c00e713d6eae",
-      "published_at_utc": "2026-12-27T01:39:00Z",
-      "published_at_bjt": "2026-12-27 09:39",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国1至11月规模以上工业企业利润同比增长14.8%，增速较前10月放缓1.2个百分点",
-      "title_en": "China's industrial profits rise 14.8% in January-November",
-      "translated": true,
-      "summary_zh": "据路透社援引国家统计局周日数据，2026年1至11月中国年主营业务收入2000万元（约300万美元）及以上规模以上工业企业利润同比增长14.8%，较1至10月的16%增速回落1.2个百分点。利润维持双位数增长但边际放缓，为周一A股、港股开盘及工业金属与人民币资产定价提供关键宏观验证。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/",
-      "tickers": [
-        "FXI",
-        "MCHI",
-        "KWEB",
-        "CNY=X"
-      ],
-      "entities": [
-        "National Bureau of Statistics of China",
-        "China",
         "Reuters"
       ],
       "also_reported_by": []
