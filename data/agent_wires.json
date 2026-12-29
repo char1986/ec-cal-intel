@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T00:05:06Z",
-  "updated_at_bjt": "2026-12-29 08:05",
-  "total_items": 52,
+  "updated_at_utc": "2026-12-29T01:05:06Z",
+  "updated_at_bjt": "2026-12-29 09:05",
+  "total_items": 49,
   "buckets": {
-    "wire_muse_2": "ok:20/20",
-    "wire_gemini_2": "ok:26/26",
-    "wire_muse_1": "ok:6/6"
+    "wire_gemini_2": "ok:23/23",
+    "wire_muse_1": "ok:6/6",
+    "wire_muse_2": "ok:20/20"
   },
   "items": [
     {
@@ -1309,82 +1309,6 @@
         "Federal Reserve",
         "MSCI Asia-Pacific",
         "KOSPI",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T00:40:00Z",
-      "published_at_bjt": "2026-12-28 08:40",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "日本央行12月会议意见摘要：弱日元推升通胀风险显著，延后加息存在较大隐患",
-      "title_en": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
-      "summary_zh": "据路透社东京报道，日本央行周一公布的12月会议意见摘要显示，决策层重点辩论了日元疲软带来的输入型通胀风险，有委员称汇率波动已成为影响国内物价的最重要因素之一，并警告“在本轮会议推迟加息将伴随相当大的风险”。日本央行刚于12月18日将利率升至31年高位并暗示继续加息，在美元兑日元徘徊161.98一线之际，鹰派纪要强化了2027年进一步收紧货币政策的预期。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/27/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/",
-      "tickers": [
-        "USDJPY=X",
-        "EWJ",
-        "^N225"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Japan",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T00:15:00Z",
-      "published_at_bjt": "2026-12-28 08:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美联储加息预期压制无息资产，现货黄金早盘跌0.5%至3621美元/盎司",
-      "title_en": "Gold slips as Fed rate-hike bets dampen appeal",
-      "summary_zh": "据路透社报道，受市场押注美联储2027年继续加息及强势美元指数徘徊106上方影响，周一早盘现货黄金下跌0.5%至3621.48美元/盎司，美国2月黄金期货下跌0.3%至3635.60美元/盎司。在周三美联储最新会议纪要公布前，高美债收益率（10年期美债约5.02%）持续对贵金属与成长股估值构成压制。",
-      "summary_en": "",
-      "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html",
-      "tickers": [
-        "GC=F",
-        "XAUUSD=X",
-        "GLD",
-        "DX-Y.NYB"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "United States",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T00:01:00Z",
-      "published_at_bjt": "2026-12-28 08:01",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "日本11月工业产出环比仅增0.2%远逊预期，企业预计明年1月将跃升13.6%",
-      "title_en": "Japan November factory output edges up 0.2% month-on-month",
-      "summary_zh": "据路透社东京报道，日本政府周一公布的数据显示，11月工业产出环比微增0.2%，明显低于市场预期中值的1.2%。不过，经产省调查显示制造商预计季调后产出将在12月增长2.4%、并于2027年1月大幅跃升13.6%，为日本央行权衡出口动能与后续加息节奏提供关键参照。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220",
-      "tickers": [
-        "^N225",
-        "USDJPY=X",
-        "EWJ"
-      ],
-      "entities": [
-        "METI Japan",
-        "Japan",
         "Reuters"
       ],
       "origin": "agent",
