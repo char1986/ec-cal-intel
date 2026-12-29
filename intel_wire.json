@@ -1,24 +1,79 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T05:05:48Z",
-  "updated_at_bjt": "2026-12-29 13:05",
+  "updated_at_utc": "2026-12-29T06:05:39Z",
+  "updated_at_bjt": "2026-12-29 14:05",
   "window_hours": 48,
-  "total_items": 69,
+  "total_items": 70,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:43(drop:0)",
+    "agent_wires": "ok:agent:44(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
     "dcd_rss": "ok:2",
+    "eia_energy": "ok:0",
+    "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:8",
     "nextgov_all": "ok:3",
-    "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:7,new:0,fail:0",
-    "mix": "agent:59,official_rss:10"
+    "mix": "agent:60,official_rss:10"
   },
   "items": [
+    {
+      "id": "bbf60ae41aed",
+      "published_at_utc": "2026-12-29T05:10:00Z",
+      "published_at_bjt": "2026-12-29 13:10",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "亚洲科技股午间扩大涨幅：半导体指数涨2.1%创一周最大涨幅，纳指期货转涨0.2%",
+      "title_en": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+      "translated": true,
+      "summary_zh": "亚洲股市周二午间涨幅扩大，MSCI亚太指数涨0.9%，由台湾和韩国市场领涨，区域半导体相关股票指数涨2.1%、创一周来最大涨幅，SK海力士、爱德万测试和联发科均走高，纳斯达克100指数期货抹去早盘跌幅、转涨0.2%。美国10年期国债收益率上升4个基点至5.06%，彭博美元指数跌0.1%，投资者暂时看淡美国收紧对华先进芯片出口限制与打击古巴带来的地缘紧张，焦点转向周三公布的美联储12月会议纪要。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/stocks-advance-on-tech%3b-treasuries-and-dollar-slip%3a-markets-wrap/92608019",
+      "tickers": [
+        "SKHY"
+      ],
+      "entities": [
+        "MSCI Asia Pacific",
+        "SK Hynix",
+        "Advantest",
+        "MediaTek",
+        "Nasdaq 100",
+        "Federal Reserve",
+        "Cuba"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "4518a5b3a00d",
+      "published_at_utc": "2026-12-29T04:19:00Z",
+      "published_at_bjt": "2026-12-29 12:19",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Nikkei Asia",
+      "tier": 60,
+      "title_zh": "万科拟重组130亿元境内债券，港股跌1.3%至1.51港元创历史新低",
+      "title_en": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
+      "translated": true,
+      "summary_zh": "万科周一晚间公告拟对13只境内债券进行全面重组，涉及金额130亿元人民币（约19亿美元），并表示待形成方案后将召开债券持有人会议寻求批准，其香港上市股份周二上午跌1.3%至1.51港元、创历史新低。万科股价今年已跌逾53%，其最大股东为深圳市国资地铁运营商，公司另有两只合计13亿美元的境外债券分别于2027年和2029年到期，流动性压力与中国房地产市场低迷仍未缓解。",
+      "summary_en": "",
+      "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
+      "tickers": [],
+      "entities": [
+        "China Vanke",
+        "Shenzhen Metro"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "6debe609c422",
       "published_at_utc": "2026-12-29T04:05:00Z",
@@ -1415,8 +1470,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
@@ -2086,38 +2141,6 @@
         "Odesa",
         "Black Sea",
         "Zaporizhzhia",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "3164a5101674",
-      "published_at_utc": "2026-12-27T05:33:00Z",
-      "published_at_bjt": "2026-12-27 13:33",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透：AI驱动黑客攻破中国超50家第三方支付机构结算账户，金融监管已发预警",
-      "title_en": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "translated": true,
-      "summary_zh": "据路透社援引财新报道，黑客周四晚间利用AI工具攻破中国逾50家第三方支付机构结算账户，其中一家损失数百万元人民币（约数十万美元），攻击者篡改企业内部管理系统代码并向银行发送转账指令，涉及金蝶与用友等常用银企直联软件。这是9月下旬全球AI辅助金融网络攻击激增以来中国内地首例公开大规模事件，中国金融监管部门已于周五紧急要求金融机构强化网络安全防御，直接催化周一港A网络安全与银行IT板块异动。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/27/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports/",
-      "tickers": [
-        "0268.HK",
-        "600588.SS",
-        "PANW",
-        "CRWD"
-      ],
-      "entities": [
-        "Kingdee International",
-        "Yonyou Network",
-        "China",
-        "Caixin",
         "Reuters"
       ],
       "also_reported_by": []
