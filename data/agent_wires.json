@@ -1,14 +1,101 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T01:35:06Z",
-  "updated_at_bjt": "2026-12-29 09:35",
-  "total_items": 52,
+  "updated_at_utc": "2026-12-29T03:05:06Z",
+  "updated_at_bjt": "2026-12-29 11:05",
+  "total_items": 47,
   "buckets": {
-    "wire_muse_2": "ok:23/23",
-    "wire_gemini_2": "ok:23/23",
+    "wire_gemini_2": "ok:22/22",
+    "wire_muse_2": "ok:19/19",
     "wire_muse_1": "ok:6/6"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-29T01:48:00Z",
+      "published_at_bjt": "2026-12-29 09:48",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "亚股周二反弹：日经涨0.8%、韩股涨1.1%，10年期美债收益率报5.0256%",
+      "title_en": "Asia shares gain on hopes Cuba tensions will be brief",
+      "summary_zh": "据路透社悉尼报道，因市场预期美军空袭古巴不会引发报复且冲突可控，周二亚股小幅走高：日经225指数涨0.8%，韩国股指涨1.1%，MSCI亚太除日本指数涨0.2%。债市与贵金属方面，10年期美债收益率微降至5.0256%，现货黄金涨0.3%报3602美元/盎司，标普500期货小跌0.2%、纳指期货持平。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/asia-shares-gain-hopes-cuba-tensions-will-be-brief",
+      "tickers": [
+        "^N225",
+        "^KS11",
+        "^TNX",
+        "GC=F",
+        "ES=F",
+        "NQ=F"
+      ],
+      "entities": [
+        "Nikkei 225",
+        "KOSPI",
+        "US Treasury",
+        "MSCI",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T01:44:00Z",
+      "published_at_bjt": "2026-12-29 09:44",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "霍尔木兹两艘油轮遇袭且美SPR跌至2.557亿桶创1982年来新低，布油重返90.56美元",
+      "title_en": "Oil edges up as Hormuz attacks stoke supply concern",
+      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）证实周一又有两艘油轮在阿曼附近穿越霍尔木兹海峡时遇袭，叠加美国能源部数据显示美国战略石油储备（SPR）上周降至2.557亿桶（创1982年有记录以来新低），推动周二亚盘布伦特原油涨0.5%至90.56美元/桶（周一收跌0.7%报90.15美元），WTI涨0.6%至80.33美元/桶。布油今年以来累计上涨逾48%，市场持续警惕伊朗拒绝在未解除封锁与制裁前谈判带来的供应中断风险。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/oil-edges-hormuz-attacks-stoke-supply-concern",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
+      "entities": [
+        "UKMTO",
+        "US Department of Energy",
+        "Strategic Petroleum Reserve",
+        "Strait of Hormuz",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-29T01:05:00Z",
+      "published_at_bjt": "2026-12-29 09:05",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "英国FCA警告消费者勿向AI代理共享银行密码，点名OpenAI与Meta并披露汇丰已禁用",
+      "title_en": "UK watchdog tells consumers not to share bank details with AI agents",
+      "summary_zh": "据路透社伦敦报道，随着OpenAI的ChatGPT Dots与Meta的Muse等个人AI代理普及，英国金融行为监管局（FCA）周二警告消费者切勿向AI代理提供银行密码或登录凭证，其调查显示1/8受访成年人愿意授权AI代理在未逐笔确认下代投100英镑（约127美元），且18至24岁人群使用率达近三分之一。汇丰银行等英国机构已禁止客户通过AI代理访问账户或发起支付，FCA此前亦警示科技平台若AI代理越界提供金融建议将面临执法。",
+      "summary_en": "",
+      "url": "https://www.933thedrive.com/2026/12/28/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents/",
+      "tickers": [
+        "META",
+        "HSBC",
+        "MSFT"
+      ],
+      "entities": [
+        "Financial Conduct Authority",
+        "OpenAI",
+        "ChatGPT Dots",
+        "Meta",
+        "Muse",
+        "HSBC",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-29T00:53:00Z",
       "published_at_bjt": "2026-12-29 08:53",
@@ -1178,212 +1265,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-28T02:30:00Z",
-      "published_at_bjt": "2026-12-28 10:30",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "中国AI法草案提交全国人大常委会一审，拟分级分类监管",
-      "title_en": "China submits draft AI bill to top legislature for first review, Xinhua reports",
-      "summary_zh": "据新华社报道，中国人工智能法草案周一提交全国人大常委会进行首次审议，草案提出建立分级、分类监管体系，并明确未履行安全义务的法律责任。草案还呼吁建立公平、包容的全球AI治理规则，这是中国在美国收紧AI芯片出口管制之际推进国内AI立法的实质一步。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "China",
-        "Xinhua",
-        "artificial intelligence law"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T02:23:48Z",
-      "published_at_bjt": "2026-12-28 10:23",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "油价周一回落，布伦特跌0.61%至90.25美元，美伊直接谈判希望压过油轮遇袭",
-      "title_en": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
-      "summary_zh": "周一亚洲早盘油价回落，布伦特原油期货在01:39 GMT跌55美分、跌幅0.61%至每桶90.25美元，WTI跌50美分、跌幅0.62%至80.43美元，美国推动与伊朗直接谈判令市场对中东供应中断的担忧有所缓和。两大基准上周四在特朗普排除对伊朗立即军事行动后收平，分析人士称中东出口恢复、美国原油库存意外增加与2027年供应过剩预期共同施压，但伊朗尚未回应谈判邀请、周末阿曼附近油轮遇袭及沙特与胡塞武装紧张升级将限制油价下行空间。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Iran",
-        "JD Vance",
-        "Scott Bessent",
-        "Strait of Hormuz",
-        "Brent crude",
-        "WTI crude"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T02:12:48Z",
-      "published_at_bjt": "2026-12-28 10:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "新加坡检方通知Megaspeed拟提起刑事指控，涉向中国走私英伟达先进AI芯片",
-      "title_en": "Singapore prosecutors say they have informed Megaspeed of intent to press charges",
-      "summary_zh": "据路透社新加坡报道，新加坡检方周一表示已正式通知Megaspeed公司，拟就其涉嫌向中国走私英伟达先进AI芯片一案提起指控，但暂未披露具体罪名。此案正值美国国会推动的《2026年出口管制现代化法案》即将自动生效之际，凸显东南亚转口枢纽对英伟达及算力服务器供应链的合规执法明显升级。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/27/singapore-prosecutors-say-they-have-informed-megaspeed-of-intent-to-press-charges/",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "SMH",
-        "AMD"
-      ],
-      "entities": [
-        "Megaspeed",
-        "Nvidia",
-        "Singapore",
-        "China",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T02:11:00Z",
-      "published_at_bjt": "2026-12-28 10:11",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "黑客经由供应商盗取安全证书入侵三星电子半导体云系统，韩国监管启动调查",
-      "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-      "summary_zh": "据路透社首尔报道，韩国议员周一援引政府网络安全机构消息称，黑客通过入侵一家供应商并窃取安全证书，成功侵入三星电子负责芯片业务的设备解决方案（Device Solutions）部门云系统，窃走逾1600个电话号码及145名员工姓名。韩国个人信息保护委员会已就此启动调查，三星作为韩国网络安全投入最大企业仍遭供应链穿透，加剧半导体与金融业AI时代网络安全合规压力。",
-      "summary_en": "",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/28/hackers-breached-samsung-electronics039-systems-by-infiltrating-vendor-mp-says",
-      "tickers": [
-        "005930.KS",
-        "MU",
-        "SKH",
-        "CRWD"
-      ],
-      "entities": [
-        "Samsung Electronics",
-        "Device Solutions",
-        "South Korea",
-        "Personal Information Protection Commission",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T02:05:52Z",
-      "published_at_bjt": "2026-12-28 10:05",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "黑客经供应商入侵三星电子云系统，逾1600个员工电话号码外泄",
-      "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-      "summary_zh": "韩国国会议员金亨允周一援引政府网络安全机构称，黑客先攻破三星电子一家供应商、窃取其系统安全证书，随后进入三星负责半导体业务的Device Solutions部门云系统，窃取逾1600个员工电话号码与145名员工姓名。三星已向个人信息保护委员会报告、该委员会已启动调查，三星表示正等待调查结果，此次事件显示攻击者正通过大型企业集团的供应商绕过其安全防线。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Samsung Electronics",
-        "Device Solutions",
-        "Kim Hyung-yun",
-        "Personal Information Protection Commission"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T01:56:11Z",
-      "published_at_bjt": "2026-12-28 09:56",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "欧元迈向2015年以来最差年度表现，日元逼近162干预红线",
-      "title_en": "Euro set for worst year since 2015; yen on intervention watch",
-      "summary_zh": "欧元周一微涨0.2%至1.0705美元，但2026年累计跌幅仍达8.9%、迈向2015年以来最差年度表现，因市场预期美联储继续加息而欧洲央行紧缩周期暂停，交易员预计美联储1月加息25个基点的概率达85%，美元指数报106.13、今年累计上涨近8%。日元微升0.1%至161.955兑1美元，仍逼近今年早些时候触发日本官方干预的162水平，ECB政策委员斯图纳拉斯上周称欧洲央行2月会议极可能维持利率不变。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "European Central Bank",
-        "Yannis Stournaras",
-        "Japanese yen",
-        "euro",
-        "US dollar index"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T01:39:00Z",
-      "published_at_bjt": "2026-12-28 09:39",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美伊直接谈判预期降温中东风险溢价，布伦特跌0.61%至90.25美元/桶",
-      "title_en": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
-      "summary_zh": "据路透社报道，受美国副总统万斯与财长贝森特提议与伊朗直接谈判消息影响，周一早盘布伦特原油期货跌0.55美元（-0.61%）至90.25美元/桶，WTI原油期货跌0.50美元（-0.62%）至80.43美元/桶。不过，伊朗尚未正式回应并重申解除海上封锁等七项前提条件，叠加阿曼附近油轮遇袭与沙特胡塞冲突升级，限制了油价进一步下行空间。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/oil-falls-us-push-direct-talks-iran-reduces-middle-east/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "Brent Crude",
-        "WTI",
-        "JD Vance",
-        "Scott Bessent",
-        "Iran",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-28T01:07:00Z",
-      "published_at_bjt": "2026-12-28 09:07",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "对华AI芯片法案阴霾压制周一开盘：KOSPI跌超1%，纳指期货跌0.56%，美元全年有望涨8%",
-      "title_en": "Stocks hesitant as US bill to curb China's chip access casts shadow",
-      "summary_zh": "据路透社新加坡报道，在特朗普宣布将允许对华先进AI芯片出口管制法案不经签署自动生效后，周一亚太股市与美股期货承压，韩国KOSPI早盘跌超1%、纳指期货跌0.56%、标普期货跌0.3%、日经指数微跌0.1%。市场同时聚焦周三美联储会议纪要，交易员押注2027年至少再加息两次，推动美元指数稳守106.11高位（全年料涨约8%，创2022年来最强），美元兑日元报161.98引发干预警惕。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/stocks-hesitant-us-bill-curb-chinas-chip-access-casts-shadow/",
-      "tickers": [
-        "NQ=F",
-        "ES=F",
-        "DX-Y.NYB",
-        "USDJPY=X",
-        "KOSPI",
-        "NVDA"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Federal Reserve",
-        "MSCI Asia-Pacific",
-        "KOSPI",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
