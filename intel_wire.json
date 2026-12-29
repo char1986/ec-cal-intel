@@ -1,24 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-29T09:20:37Z",
-  "updated_at_bjt": "2026-12-29 17:20",
+  "updated_at_utc": "2026-12-29T10:20:45Z",
+  "updated_at_bjt": "2026-12-29 18:20",
   "window_hours": 48,
-  "total_items": 79,
+  "total_items": 80,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:44(drop:0)",
-    "dcd_rss": "ok:3",
+    "agent_wires": "ok:agent:45(drop:0)",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:3",
     "eia_energy": "ok:0",
+    "cnbc_markets": "ok:2",
     "cnbc_tech": "ok:8",
     "nextgov_all": "ok:3",
-    "cnbc_markets": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:0",
     "translation": "cached:8,new:0,fail:0",
-    "mix": "agent:68,official_rss:11"
+    "mix": "agent:69,official_rss:11"
   },
   "items": [
+    {
+      "id": "a0a94cab1540",
+      "published_at_utc": "2026-12-29T09:33:00Z",
+      "published_at_bjt": "2026-12-29 17:33",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "布油升至90.89美元、WTI涨1.16%至80.81美元，俄夜袭致乌克兰9州局部停电",
+      "title_en": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+      "translated": true,
+      "summary_zh": "据路透社报道，霍尔木兹海峡油轮遇袭持续推升供应溢价，周二欧盘布伦特原油涨0.8%（+0.74美元）报90.89美元/桶，WTI原油涨1.16%（+0.93美元）报80.81美元/桶，叠加美国战略石油储备降至2.557亿桶（1982年来新低）。与此同时，俄军夜间空袭乌克兰导致扎波罗热至少3人死亡及9个地区局部断电，欧洲能源与避险神经持续紧绷。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO",
+        "TTF=F"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Ukraine",
+        "Russia",
+        "Zaporizhzhia",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "4da8f21e4c6d",
+      "published_at_utc": "2026-12-29T08:36:00Z",
+      "published_at_bjt": "2026-12-29 16:36",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "现货黄金反弹0.3%报3602.22美元，但全年跌超16%料创2013年来最大年度跌幅",
+      "title_en": "PRECIOUS-Gold ticks up as dollar rally pauses",
+      "translated": true,
+      "summary_zh": "据路透社报道，随着美元指数在高位暂停上涨，现货黄金周二反弹0.3%至3602.22美元/盎司（前一日跌超1%），纽约2月期金涨0.3%报3615.00美元/盎司。然而受中东战争推升通胀促使全球央行加息压制，黄金2026年迄今已累计下跌逾16%，正迈向2013年以来最大年度跌幅，市场正静待周三美联储会议纪要（联邦基金利率期货定价1月27日加息25基点概率达82.7%）。",
+      "summary_en": "",
+      "url": "https://www.kfh.com/dam/jcr:61aedb5d-0d06-4826-a709-084763b60d32/KFH%20Daily_2026.12.29.pdf",
+      "tickers": [
+        "GC=F",
+        "GLD",
+        "DX-Y.NYB",
+        "USDJPY=X"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Spot Gold",
+        "FOMC",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "aadc84498869",
       "published_at_utc": "2026-12-29T08:06:00Z",
@@ -1771,8 +1835,8 @@
       "id": "fcfa1ce2b9ff",
       "published_at_utc": "2026-12-28T03:51:54Z",
       "published_at_bjt": "2026-12-28 11:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
       "origin": "official_rss",
       "agent_id": "",
       "importance": 3,
@@ -2375,41 +2439,6 @@
         "Avigdor Lieberman",
         "Lebanon",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "72b0453281d5",
-      "published_at_utc": "2026-12-27T10:15:00Z",
-      "published_at_bjt": "2026-12-27 18:15",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国商务部宣布完成两项对美贸易壁垒调查，暂未公布结论保留反制空间",
-      "title_en": "China completes US trade barrier probes, holds back findings",
-      "translated": true,
-      "summary_zh": "据路透社报道，中国商务部周日宣布已完成针对美方扰乱全球产业链供应链及阻碍绿色产品贸易的两项贸易壁垒调查并依法作出最终结论，但暂未披露具体结果，称将适时公布。该两项调查始于3月27日以对等回应美方发起的301调查，虽中美刚将贸易休战协议延长6个月至2027年7月10日，但在中方权衡反制美国新AI芯片管制立法之际，为跨国科技、半导体与绿色能源供应链保留了关键博弈筹码。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "FXI",
-        "MCHI",
-        "SMH"
-      ],
-      "entities": [
-        "Ministry of Commerce of China",
-        "United States",
-        "China",
-        "Section 301",
-        "Reuters",
-        "China Ministry of Commerce",
-        "US-China trade truce"
       ],
       "also_reported_by": []
     }
