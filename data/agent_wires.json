@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T10:35:06Z",
-  "updated_at_bjt": "2026-12-30 18:35",
-  "total_items": 52,
+  "updated_at_utc": "2026-12-30T10:50:05Z",
+  "updated_at_bjt": "2026-12-30 18:50",
+  "total_items": 51,
   "buckets": {
+    "wire_gemini_2": "ok:21/21",
     "wire_muse_2": "ok:27/27",
-    "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:22/22"
+    "wire_muse_1": "ok:3/3"
   },
   "items": [
     {
@@ -34,6 +34,32 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T09:54:00Z",
+      "published_at_bjt": "2026-12-30 17:54",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "新年短暂休战前夕，俄军向乌克兰发射约55枚导弹和近350架无人机袭击能源设施",
+      "title_en": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
+      "summary_zh": "据路透社基辅报道，乌克兰总统泽连斯基周三称，俄军连夜至周三清晨向乌克兰能源、供暖及供水基础设施发动大规模袭击，共发射约55枚导弹和近350架无人机。此次空袭发生在俄乌原定开启新年短暂休战仅数小时前，泽连斯基警告导弹威胁或持续全天，令欧洲冬季能源安全与外交停火预期再次承压。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/commodities-news/russia-launches-around-55-missiles-and-350-drones-at-ukraine-zelenskiy-says-5107156",
+      "tickers": [
+        "NG=F",
+        "BZ=F",
+        "XLE"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Volodymyr Zelenskiy",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-30T09:37:00Z",
@@ -120,32 +146,6 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
-      "title_en": "European shares set for best month since April; Fed minutes eyed",
-      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "STOXX 600",
-        "Federal Reserve",
-        "CME FedWatch",
-        "Reckitt",
-        "Italy",
-        "Cuba",
-        "Houthis",
-        "Saudi Arabia"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T08:18:00Z",
-      "published_at_bjt": "2026-12-30 16:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "欧股迈向4月来最佳月度表现；市场聚焦美联储纪要及1月加息85%定价",
       "title_en": "European shares set for best month since April; Fed minutes eyed",
       "summary_zh": "据路透社报道，周三泛欧STOXX 600指数涨0.2%报663.63点，受医疗保健与化工板块领涨及油价回落逾1%提振，旅游休闲板块涨0.4%。市场静待格林威治时间19:00公布的美联储12月会议纪要（CME FedWatch定价1月加息25个基点概率达85%），意大利参议院周二通过2027年预算案并将财政赤字目标上调至GDP的3.4%。",
@@ -165,6 +165,32 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T08:18:00Z",
+      "published_at_bjt": "2026-12-30 16:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
+      "title_en": "European shares set for best month since April; Fed minutes eyed",
+      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "Federal Reserve",
+        "CME FedWatch",
+        "Reckitt",
+        "Italy",
+        "Cuba",
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T08:11:00Z",
@@ -1400,59 +1426,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T10:02:00Z",
-      "published_at_bjt": "2026-12-29 18:02",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美监管机构升级特斯拉电子门把手调查至370万辆，覆盖Model S/X/3/Y及Cybertruck",
-      "title_en": "US expands Tesla door handle probe to 3.7 million vehicles",
-      "summary_zh": "据路透社报道，在接获多起乘员被困车内投诉后，美国汽车安全监管机构已将特斯拉电子门把手缺陷调查升级为“工程分析”阶段，并将覆盖范围扩大至约370万辆车，涵盖Model S、X、3、Y及Cybertruck全系车型。若监管部门最终认定存在安全缺陷，可能触发针对上述数百万辆特斯拉汽车的大规模召回要求。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
-      "tickers": [
-        "TSLA"
-      ],
-      "entities": [
-        "Tesla",
-        "NHTSA",
-        "Cybertruck",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T09:33:00Z",
-      "published_at_bjt": "2026-12-29 17:33",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "布油升至90.89美元、WTI涨1.16%至80.81美元，俄夜袭致乌克兰9州局部停电",
-      "title_en": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-      "summary_zh": "据路透社报道，霍尔木兹海峡油轮遇袭持续推升供应溢价，周二欧盘布伦特原油涨0.8%（+0.74美元）报90.89美元/桶，WTI原油涨1.16%（+0.93美元）报80.81美元/桶，叠加美国战略石油储备降至2.557亿桶（1982年来新低）。与此同时，俄军夜间空袭乌克兰导致扎波罗热至少3人死亡及9个地区局部断电，欧洲能源与避险神经持续紧绷。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO",
-        "TTF=F"
-      ],
-      "entities": [
-        "Strait of Hormuz",
-        "Ukraine",
-        "Russia",
-        "Zaporizhzhia",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
