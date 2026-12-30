@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T10:35:39Z",
-  "updated_at_bjt": "2026-12-30 18:35",
+  "updated_at_utc": "2026-12-30T10:50:37Z",
+  "updated_at_bjt": "2026-12-30 18:50",
   "window_hours": 48,
-  "total_items": 95,
+  "total_items": 96,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:52(drop:0)",
+    "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:3",
+    "eia_energy": "ok:1",
     "cnbc_tech": "ok:14",
     "cnbc_markets": "ok:0",
     "nextgov_all": "ok:5",
-    "eia_energy": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:77,official_rss:18"
+    "mix": "agent:78,official_rss:18"
   },
   "items": [
     {
@@ -46,6 +46,36 @@
         "Spanish inflation",
         "euro",
         "Japanese yen"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "eaf082fcb640",
+      "published_at_utc": "2026-12-30T09:54:00Z",
+      "published_at_bjt": "2026-12-30 17:54",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "新年短暂休战前夕，俄军向乌克兰发射约55枚导弹和近350架无人机袭击能源设施",
+      "title_en": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
+      "translated": true,
+      "summary_zh": "据路透社基辅报道，乌克兰总统泽连斯基周三称，俄军连夜至周三清晨向乌克兰能源、供暖及供水基础设施发动大规模袭击，共发射约55枚导弹和近350架无人机。此次空袭发生在俄乌原定开启新年短暂休战仅数小时前，泽连斯基警告导弹威胁或持续全天，令欧洲冬季能源安全与外交停火预期再次承压。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/commodities-news/russia-launches-around-55-missiles-and-350-drones-at-ukraine-zelenskiy-says-5107156",
+      "tickers": [
+        "NG=F",
+        "BZ=F",
+        "XLE"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Volodymyr Zelenskiy",
+        "Reuters"
       ],
       "also_reported_by": []
     },
