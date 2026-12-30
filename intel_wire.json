@@ -1,24 +1,56 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T11:05:47Z",
-  "updated_at_bjt": "2026-12-30 19:05",
+  "updated_at_utc": "2026-12-30T11:50:40Z",
+  "updated_at_bjt": "2026-12-30 19:50",
   "window_hours": 48,
   "total_items": 96,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:52(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:3",
-    "eia_energy": "ok:1",
     "nextgov_all": "ok:5",
-    "cnbc_markets": "ok:0",
+    "dcd_rss": "ok:2",
     "cnbc_tech": "ok:14",
+    "cnbc_markets": "ok:0",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:78,official_rss:18"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:79,official_rss:17"
   },
   "items": [
+    {
+      "id": "68aae950afd1",
+      "published_at_utc": "2026-12-30T11:36:00Z",
+      "published_at_bjt": "2026-12-30 19:36",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "油价欧盘扩大跌逾2.3%：布油跌破88报87.36、WTI报77.13，全年仍料大涨43%与34%",
+      "title_en": "Oil falls more than 2% on rising US inventories",
+      "translated": true,
+      "summary_zh": "据路透社伦敦报道，受API原油库存意外激增850万桶（市场预期减少52.5万桶）压制，周三欧盘布伦特原油跌2.01美元（-2.3%）报87.36美元/桶，WTI跌1.80美元（-2.3%）报77.13美元/桶。尽管面临胡塞武装袭击沙特与美军空袭古巴等地缘扰动，MUFG指出2027年全球供应过剩预期正加大油价下行压力；但全年布油与WTI仍有望分别大涨约43%与34%，创2021年来最大年度涨幅。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/oil-falls-more-2-rising-us-inventories",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
+      "entities": [
+        "API",
+        "EIA",
+        "MUFG",
+        "KCM Trade",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "bd2134518363",
       "published_at_utc": "2026-12-30T10:07:00Z",
@@ -2938,27 +2970,6 @@
         "Havana",
         "Nasdaq 100"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7b737548c674",
-      "published_at_utc": "2026-12-28T11:40:31Z",
-      "published_at_bjt": "2026-12-28 19:40",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "燃气轮机作为主要动力：当现场工厂成为公用事业时会发生什么变化",
-      "title_en": "Gas turbines as prime power: what changes when the on-site plant is the utility",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
-      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
