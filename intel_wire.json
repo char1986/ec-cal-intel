@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T07:35:40Z",
-  "updated_at_bjt": "2026-12-30 15:35",
+  "updated_at_utc": "2026-12-30T07:50:37Z",
+  "updated_at_bjt": "2026-12-30 15:50",
   "window_hours": 48,
-  "total_items": 95,
+  "total_items": 94,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:50(drop:0)",
+    "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:3",
-    "eia_energy": "ok:1",
     "cnbc_tech": "ok:14",
-    "cnbc_markets": "ok:0",
+    "eia_energy": "ok:1",
     "nextgov_all": "ok:5",
+    "cnbc_markets": "ok:0",
     "ecb_press": "ok:0",
+    "dcd_rss": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:1,fail:0",
-    "mix": "agent:77,official_rss:18"
+    "translation": "cached:12,new:0,fail:0",
+    "mix": "agent:76,official_rss:18"
   },
   "items": [
     {
@@ -44,25 +44,35 @@
       "also_reported_by": []
     },
     {
-      "id": "bf9d13ab1d4e",
-      "published_at_utc": "2026-12-30T06:49:00Z",
-      "published_at_bjt": "2026-12-30 14:49",
+      "id": "d261b320c47e",
+      "published_at_utc": "2026-12-30T06:46:00Z",
+      "published_at_bjt": "2026-12-30 14:46",
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
       "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
+      "agent_id": "gemini_2",
+      "importance": 4,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "印度央行要求银行模拟逾24种AI驱动网络攻击与欺诈场景，测试后10天内须提交结果",
+      "title_zh": "路透独家：AI网络威胁激增，印度央行强制银行演练逾24种网攻场景并限10日汇报",
       "title_en": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
       "translated": true,
-      "summary_zh": "据三名知情人士透露，印度储备银行上周以书面通知要求各银行模拟逾24种网络攻击与欺诈场景，包括客户银行凭证与一次性密码系统被攻破，以及IMPS即时转账与RTGS大额转账等关键支付基础设施受袭，银行须在测试完成后10天内向央行提交结果，此举将自愿性的红队演练升级为强制性压力测试。印度受监管机构今年已报告384起网络事件、为去年的两倍多，损失总额达41.9亿卢比，仅本月就有五家印度银行报告遭袭，AI工具令黑客攻击能力提升正迫使各国监管机构收紧金融业网络防御要求。",
+      "summary_zh": "据路透社孟买独家报道，印度央行（RBI）上周下发机密指令，要求银行模拟逾24种涵盖客户凭证盗取、一次性密码及IMPS/RTGS核心支付系统的AI网络攻击与欺诈场景，并在测试完成后10日内提交结果。今年以来印度受监管机构共报告384起网络事件（同比翻倍余）、损失达41.9亿卢比，仅本月已有5家银行遇袭（一家小银行失窃逾9亿卢比约合962万美元），新加坡金管局与英国央行亦同步收紧AI网安压力测试。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
-      "tickers": [],
+      "tickers": [
+        "INDA",
+        "HDB",
+        "IBN",
+        "CRWD",
+        "PANW"
+      ],
       "entities": [
         "Reserve Bank of India",
+        "CERT-In",
+        "MAS",
+        "Bank of England",
+        "Reuters",
         "IMPS",
         "RTGS",
         "Indian Computer Emergency Response Team"
@@ -93,6 +103,40 @@
       ],
       "entities": [
         "OpenAI"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "76eae243a7fc",
+      "published_at_utc": "2026-12-30T05:25:00Z",
+      "published_at_bjt": "2026-12-30 13:25",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "UKMTO证实不明投射物击中沙特阿美吉赞炼厂油轮，红海40万桶/日枢纽面临威胁",
+      "title_en": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+      "translated": true,
+      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）周三证实，一枚不明投射物击中停靠在沙特阿美红海吉赞（Jazan）炼厂（日加工能力40万桶）的一艘油轮，目前船员安全、暂未发现环境影响；沙特民防部门稍早发布警告后数分钟解除险情。此次袭船标志着航运风险已从霍尔木兹海峡扩散至红海曼德海峡这一替代外运通道，进一步推高地区航运保险费率与绕航成本。",
+      "summary_en": "",
+      "url": "https://www.gdnonline.com/Details/1417220/Saudi-Arabia-lifts-Jazan-alert-UKMTO-says-tanker-hit-at-refinery",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "2222.SR",
+        "STNG",
+        "FRO",
+        "XLE"
+      ],
+      "entities": [
+        "UKMTO",
+        "Saudi Aramco",
+        "Jazan Refinery",
+        "Red Sea",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -2866,69 +2910,6 @@
         "GOOG"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "5ee126fb1b3a",
-      "published_at_utc": "2026-12-28T07:45:00Z",
-      "published_at_bjt": "2026-12-28 15:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "市场押注美联储1月加息25基点概率达85%，欧元全年恐跌9%创2015年来最差",
-      "title_en": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
-      "translated": true,
-      "summary_zh": "据路透社报道，CME FedWatch工具显示交易员目前押注美联储明年1月加息25个基点的概率高达85%，叠加对华芯片出口管制与Megaspeed涉案引发避险，美元指数涨0.1%至106.27（2026年累计涨8.1%，料创2022年来最佳）。政策分化下欧元平盘报1.0686（全年恐跌9%创2015年来最差，欧央行官员施托纳拉斯称2月大概率按兵不动），日元报162.205持续徘徊162干预警戒线下方。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/euro-set-worst-year-since-2015-yen-intervention-watch/",
-      "tickers": [
-        "EURUSD=X",
-        "USDJPY=X",
-        "DX-Y.NYB",
-        "AUDUSD=X",
-        "NZDUSD=X"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "European Central Bank",
-        "Yannis Stournaras",
-        "Bank of Japan",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "3d00247105d3",
-      "published_at_utc": "2026-12-28T07:39:00Z",
-      "published_at_bjt": "2026-12-28 15:39",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Nikkei Asia",
-      "tier": 60,
-      "title_zh": "新加坡起诉Megaspeed涉嫌非法转移576台英伟达芯片服务器，涉案约1.61亿美元",
-      "title_en": "Singapore charges Megaspeed over $161m Nvidia chip server transfers",
-      "translated": true,
-      "summary_zh": "新加坡当局周一对Megaspeed International提出两项指控，指其涉嫌与Aperia International串谋，在2024年1月至5月非法将576台含英伟达芯片的服务器转移给Superphi，涉案金额约1.61亿美元，其中包括512台价值约1.42亿美元的戴尔H800服务器与64台价值约1900万美元的华硕H800服务器。案件依据新加坡《贪污、贩毒及其他严重罪行（没收利益）法》起诉，下一次聆讯定于2027年2月22日，这是英伟达芯片走私调查中首个对Megaspeed提起刑事诉讼的司法辖区。",
-      "summary_en": "",
-      "url": "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161m-nvidia-chip-server-transfers",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Megaspeed International",
-        "Aperia International",
-        "Superphi",
-        "Nvidia",
-        "Singapore Police Force",
-        "H800"
-      ],
       "also_reported_by": []
     }
   ]
