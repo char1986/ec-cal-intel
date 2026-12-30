@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T12:35:47Z",
-  "updated_at_bjt": "2026-12-30 20:35",
+  "updated_at_utc": "2026-12-30T13:35:38Z",
+  "updated_at_bjt": "2026-12-30 21:35",
   "window_hours": 48,
-  "total_items": 100,
+  "total_items": 101,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:51(drop:0)",
+    "agent_wires": "ok:agent:55(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:3",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:14",
+    "cnbc_markets": "ok:0",
     "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:82,official_rss:18"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:83,official_rss:18"
   },
   "items": [
     {
@@ -38,6 +38,92 @@
       "url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "d7e06743e157",
+      "published_at_utc": "2026-12-30T12:00:00Z",
+      "published_at_bjt": "2026-12-30 20:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "PR Newswire",
+      "tier": 40,
+      "title_zh": "Sharon AI完成3.3亿美元战略融资，由Oaktree锚定、发行价溢价约25%",
+      "title_en": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
+      "translated": true,
+      "summary_zh": "Sharon AI周三宣布已签署3.3亿美元战略融资的证券购买协议，融资获超额认购并由Oaktree旗下基金锚定，发行价为每单位38.14美元、较12月29日收盘价溢价约25%，预计2027年1月初交割，资金将用于订购Albury科技园首期80兆瓦的网络与长周期算力设备。其中1亿美元将用于认购土地、电力与厂房开发商Stark Focus Group（拟更名为Barry AI）的可转换优先票据，首期80兆瓦数据中心预计2027年下半年投入服务，公司预计2027年可供出售的GPU容量约184兆瓦。",
+      "summary_en": "",
+      "url": "https://www.tradingview.com/news/prnewswire:9b21f38ed2274:0-sharon-ai-announces-oversubscribed-us-330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/",
+      "tickers": [
+        "SHAZ"
+      ],
+      "entities": [
+        "Sharon AI",
+        "Oaktree Capital Management",
+        "Stark Focus Group",
+        "Barry AI",
+        "Albury Technology Park"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "03d71675acb4",
+      "published_at_utc": "2026-12-30T12:00:00Z",
+      "published_at_bjt": "2026-12-30 20:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "PR Newswire",
+      "tier": 40,
+      "title_zh": "Sharon AI签下9.2亿美元GPU算力合同，客户须预付2.3亿美元",
+      "title_en": "Sharon AI Signs US$920 Million GPU Contract for 10.6 MW Over 4.75 Years",
+      "translated": true,
+      "summary_zh": "Sharon AI周三宣布与一家美国AI原生公司签下4.75年期、约10.6兆瓦GPU算力协议，合同总价值约9.2亿美元、年均约1.93亿美元，折合每兆瓦每年1820万美元且单价高于此前同等容量合同，客户须预付25%即约2.3亿美元，公司拟用以偿还该GPU集群的优先债务。公司称新签及修订协议合计新增逾25亿美元合同总价值、以替代因美国商务部BIS临时最终规则而终止的合同，但其合同总价值仍从11月16日的96亿美元降至12月30日的89亿美元，显示出口管制对海外算力合同的冲击尚未完全对冲。",
+      "summary_en": "",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261230cn27748/sharon-ai-signs-us920-million-gpu-contract-for-106-mw-over-475-years",
+      "tickers": [
+        "SHAZ"
+      ],
+      "entities": [
+        "Sharon AI",
+        "Bureau of Industry and Security",
+        "NVIDIA"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "7c7959876394",
+      "published_at_utc": "2026-12-30T11:57:00Z",
+      "published_at_bjt": "2026-12-30 19:57",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特斯拉有望终结三年交付下滑：预期Q4交付47.9万辆增14.6%，首批Cybercab已售出",
+      "title_en": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines",
+      "translated": true,
+      "summary_zh": "据路透社报道，Visible Alpha一致预期显示特斯拉本周六公布的Q4交付量约47.9万辆（同比增14.6%），推动2026年全年交付约180万辆（同比增9.8%），为三年来首次年度正增长；欧洲市场反弹对冲了中国销量下滑及美国取消7500美元税收抵免的影响。此外，特斯拉上周已向外部客户交付首辆无方向盘Cybercab（定价29990美元），且受监管FSD已获欧盟成员国支持并于12月4日在中国部分车型启动推送。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/30/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines/",
+      "tickers": [
+        "TSLA"
+      ],
+      "entities": [
+        "Tesla",
+        "Elon Musk",
+        "Cybercab",
+        "Visible Alpha",
+        "Cox Automotive",
+        "Reuters"
+      ],
       "also_reported_by": []
     },
     {
@@ -100,6 +186,37 @@
       "also_reported_by": []
     },
     {
+      "id": "9d1c0e974ece",
+      "published_at_utc": "2026-12-30T10:59:00Z",
+      "published_at_bjt": "2026-12-30 18:59",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Stellantis以8.12亿美元将美国印第安纳电池合资工厂49%股权售予三星SDI",
+      "title_en": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
+      "translated": true,
+      "summary_zh": "据路透社报道，Stellantis周三同意以约8.12亿美元（1.08万亿韩元）现金将其持有的美国印第安纳州StarPlus Energy合资电池工厂49%股权出售给三星SDI，交易需获美国能源部批准并预计2027年完成。交易完成后三星SDI将实现100%控股，并将其作为其在北美的第二座全资电池制造基地（同时布局固定式储能电池业务）。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/stellantis-sell-us-battery-jv-stake-samsung-sdi-812-million",
+      "tickers": [
+        "STLA",
+        "006400.KS"
+      ],
+      "entities": [
+        "Stellantis",
+        "Samsung SDI",
+        "StarPlus Energy",
+        "US Department of Energy",
+        "Reuters",
+        "Samsung"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "39b383f854d4",
       "published_at_utc": "2026-12-30T10:46:00Z",
       "published_at_bjt": "2026-12-30 18:46",
@@ -123,7 +240,12 @@
         "FTNT",
         "AVGO",
         "AMD",
-        "NVDA"
+        "NVDA",
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "INTC",
+        "GOOG"
       ],
       "entities": [
         "Alphabet",
@@ -137,7 +259,9 @@
         "Intel",
         "Nvidia",
         "Federal Reserve",
-        "CME FedWatch"
+        "CME FedWatch",
+        "Wall Street",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -2988,105 +3112,6 @@
         "Royal Caribbean",
         "Carnival Corp",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "2ebdf4dbe6ab",
-      "published_at_utc": "2026-12-28T13:30:00Z",
-      "published_at_bjt": "2026-12-28 21:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "U.S. Census Bureau",
-      "tier": 40,
-      "title_zh": "美国11月商品贸易逆差初值扩大至1627亿美元，远超市场预期",
-      "title_en": "Monthly Advance Economic Indicators Report, November 2026",
-      "translated": true,
-      "summary_zh": "美国人口普查局公布，11月商品贸易逆差初值为1627亿美元，较10月修正后的1497亿美元扩大130亿美元、环比增8.7%，也远高于市场预期的约1458亿美元；当月商品出口降至2109亿美元、减少66亿美元，进口升至3736亿美元、增加65亿美元。逆差意外走阔意味着净出口对四季度GDP的拖累将大于此前估算，在美联储仍偏鹰的背景下，美元与美债收益率的下行空间进一步受限。",
-      "summary_en": "",
-      "url": "https://www.census.gov/econ/indicators/advance_report.pdf",
-      "tickers": [],
-      "entities": [
-        "U.S. Census Bureau"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "130b3f497d8b",
-      "published_at_utc": "2026-12-28T13:25:00Z",
-      "published_at_bjt": "2026-12-28 21:25",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "油价因空袭古巴一度急涨1美元后回稳，伊朗外交部重申未满足条件绝不谈判",
-      "title_en": "Oil futures stabilise after spike from US strike on Cuba",
-      "translated": true,
-      "summary_zh": "据路透社报道，美军打击古巴哈瓦那后布伦特与WTI原油盘中一度急涨约1美元，随后因美方称暂无后续打击计划且古巴非核心产油国而回稳，布伦特报90.87美元/桶（+0.08%）、WTI报81.10美元/桶（+0.21%）。同日伊朗外交部发言人巴加埃证实三周前收到美方信息，但强硬表态除非明确条件获满足否则不会与美国谈判，霍尔木兹海峡封锁风险仍托底油价。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/27/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "Esmaeil Baghaei",
-        "Iran",
-        "Cuba",
-        "Strait of Hormuz",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "8c71c187617f",
-      "published_at_utc": "2026-12-28T13:03:00Z",
-      "published_at_bjt": "2026-12-28 21:03",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美股盘前纳指期货跌0.91%，英伟达跌2.7%、美光跌3.4%受对华芯片限制与古巴空袭拖累",
-      "title_en": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-      "translated": true,
-      "summary_zh": "据路透社报道，受美军打击古巴引发地缘避险及美国对华AI芯片限制法案即将自动生效影响，周一美股盘前（05:22 ET）纳斯达克100指数期货跌258点（-0.91%），标普500期货跌34点（-0.45%），道指期货跌141点（-0.28%）。半导体板块普跌，英伟达跌2.7%、英特尔跌2.8%、美光科技跌3.4%，超大云厂商谷歌跌1.6%、Meta跌1.2%、微软跌0.9%；此外市场警惕中国或以稀土出口管制反制，且美国会拟继续传唤英伟达高管及财长贝森特作证。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
-      "tickers": [
-        "NVDA",
-        "INTC",
-        "MU",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NQ=F",
-        "ES=F",
-        "GOOG"
-      ],
-      "entities": [
-        "Nvidia",
-        "Intel",
-        "Micron Technology",
-        "Alphabet",
-        "Meta",
-        "Microsoft",
-        "Scott Bessent",
-        "Reuters",
-        "Donald Trump",
-        "Cuba",
-        "Havana",
-        "Nasdaq 100"
       ],
       "also_reported_by": []
     }
