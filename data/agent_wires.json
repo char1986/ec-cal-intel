@@ -1,14 +1,35 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T15:05:08Z",
-  "updated_at_bjt": "2026-12-30 23:05",
+  "updated_at_utc": "2026-12-30T15:35:10Z",
+  "updated_at_bjt": "2026-12-30 23:35",
   "total_items": 58,
   "buckets": {
+    "wire_muse_1": "ok:4/4",
     "wire_muse_2": "ok:30/30",
-    "wire_gemini_2": "ok:24/24",
-    "wire_muse_1": "ok:4/4"
+    "wire_gemini_2": "ok:24/24"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
+      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
+      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
+      "tickers": [],
+      "entities": [
+        "MNI Indicators",
+        "ISM-Chicago",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2026-12-30T14:45:00Z",
       "published_at_bjt": "2026-12-30 22:45",
@@ -1582,29 +1603,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T14:21:39Z",
-      "published_at_bjt": "2026-12-29 22:21",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Google披露Gemini两款模型代码圣诞期间被黑客窃取，Alphabet盘中跌近2%",
-      "title_en": "Google says attacker stole code of two Gemini AI models in testing environment breach",
-      "summary_zh": "Google周二披露，攻击者12月24日至25日利用员工凭证漏洞侵入独立云测试环境，窃取Gemini 4 Hydrogen与Gemini 4 Carbon两款已公开模型的代码副本，Alphabet已按SEC重大网络安全事件提交8-K。Google称已切断攻击者访问，未发现模型被篡改或客户、用户及训练数据被未经授权访问，Alphabet股价盘中一度跌近2%、跑输大盘。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-      "tickers": [
-        "GOOGL"
-      ],
-      "entities": [
-        "Google",
-        "Alphabet",
-        "Gemini"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
