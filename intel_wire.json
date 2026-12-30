@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T22:23:18Z",
-  "updated_at_bjt": "2026-12-31 06:23",
+  "updated_at_utc": "2026-12-30T22:35:41Z",
+  "updated_at_bjt": "2026-12-31 06:35",
   "window_hours": 48,
-  "total_items": 109,
+  "total_items": 110,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:61(drop:0)",
+    "agent_wires": "ok:agent:63(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:2",
-    "nextgov_all": "ok:7",
-    "ecb_press": "ok:0",
     "cnbc_tech": "ok:13",
     "cnbc_markets": "ok:0",
+    "nextgov_all": "ok:7",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:1,fail:0",
-    "mix": "agent:88,official_rss:21"
+    "translation": "cached:12,new:0,fail:0",
+    "mix": "agent:89,official_rss:21"
   },
   "items": [
     {
@@ -178,6 +178,37 @@
         "FOMC",
         "CME FedWatch",
         "Nasdaq"
+      ],
+      "also_reported_by": [
+        "Federal Reserve"
+      ]
+    },
+    {
+      "id": "6dcaf52aff63",
+      "published_at_utc": "2026-12-30T18:36:33Z",
+      "published_at_bjt": "2026-12-31 02:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Anthropic在Google AI代码被盗同期挫败黑客入侵企图，称无迹象显示数据被窃",
+      "title_en": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "translated": true,
+      "summary_zh": "知情人士周三向Reuters表示，Anthropic检测并挫败了与Google周二披露的入侵手法类似的系统入侵企图，且没有迹象显示任何内容被窃，源代码、客户与员工数据、模型及模型权重均未受影响。此前Google称攻击者在12月24日至25日窃取了其新发布AI模型Gemini 4 Hydrogen与Gemini 4 Carbon的软件代码，前沿AI实验室的模型知识产权安全风险骤升，相关AI股的网络安全支出与监管审查压力同步加大。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "tickers": [
+        "ANT",
+        "GOOGL",
+        "GOOG"
+      ],
+      "entities": [
+        "Anthropic",
+        "Google",
+        "Alphabet"
       ],
       "also_reported_by": []
     },
