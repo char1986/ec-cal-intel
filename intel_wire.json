@@ -1,24 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T21:05:47Z",
-  "updated_at_bjt": "2026-12-31 05:05",
+  "updated_at_utc": "2026-12-30T22:23:18Z",
+  "updated_at_bjt": "2026-12-31 06:23",
   "window_hours": 48,
   "total_items": 109,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:61(drop:0)",
-    "dcd_rss": "ok:4",
     "fed_press": "ok:0",
+    "dcd_rss": "ok:4",
     "eia_energy": "ok:2",
+    "nextgov_all": "ok:7",
+    "ecb_press": "ok:0",
     "cnbc_tech": "ok:13",
     "cnbc_markets": "ok:0",
-    "nextgov_all": "ok:6",
-    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:89,official_rss:20"
+    "translation": "cached:11,new:1,fail:0",
+    "mix": "agent:88,official_rss:21"
   },
   "items": [
+    {
+      "id": "d84c3cc7a863",
+      "published_at_utc": "2026-12-30T22:00:00Z",
+      "published_at_bjt": "2026-12-31 06:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Nextgov",
+      "tier": 60,
+      "title_zh": "美国官员详细介绍了 AI 实验室最近的发现所带来的最大风险的密码学",
+      "title_en": "US officials detail cryptography most at risk from recent AI labs’ discoveries",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Officials called for immediate safeguards on systems that use certain methods, including an older digital signature standard they believe some U.S. critical infrastructure operators may still rely on.",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "2132cc3bece6",
       "published_at_utc": "2026-12-30T20:44:00Z",
@@ -3268,33 +3289,6 @@
         "Philadelphia Semiconductor Index",
         "Carson Group",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "2cd50695539c",
-      "published_at_utc": "2026-12-28T21:58:00Z",
-      "published_at_bjt": "2026-12-29 05:58",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "两艘油轮在霍尔木兹海峡附近遭不明投射物击中，1名船员受伤",
-      "title_en": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
-      "translated": true,
-      "summary_zh": "英国海上贸易行动办公室（UKMTO）称，周一两艘油轮在阿曼附近穿越霍尔木兹海峡时遭不明投射物击中，其中一艘完成出港穿越的油轮在阿曼库姆扎尔以东9海里处被击中、1名船员受伤，但仍能靠自身动力继续航行。另一艘油轮在阿曼海塞卜以北7海里处被击中，全体船员报告安全且未报告环境影响，海塞卜位于霍尔木兹海峡入口的穆桑代姆半岛，该海峡在伊朗战争爆发前承载全球近五分之一的原油供应，袭击再度推高航运与能源供应风险。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "UKMTO",
-        "Strait of Hormuz",
-        "Oman",
-        "Kumzar",
-        "Khasab"
       ],
       "also_reported_by": []
     }
