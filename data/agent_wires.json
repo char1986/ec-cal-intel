@@ -1,14 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T03:05:07Z",
-  "updated_at_bjt": "2026-12-30 11:05",
-  "total_items": 52,
+  "updated_at_utc": "2026-12-30T04:35:08Z",
+  "updated_at_bjt": "2026-12-30 12:35",
+  "total_items": 51,
   "buckets": {
-    "wire_gemini_2": "ok:24/24",
-    "wire_muse_2": "ok:25/25",
-    "wire_muse_1": "ok:3/3"
+    "wire_muse_2": "ok:24/24",
+    "wire_muse_1": "ok:3/3",
+    "wire_gemini_2": "ok:24/24"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T03:47:00Z",
+      "published_at_bjt": "2026-12-30 11:47",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "三星电子股价本季跌34%创2000年以来最差季度，KOSPI本季跌25%创26年最差",
+      "title_en": "Samsung shares poised for worst quarter in 26 years on AI doubts",
+      "summary_zh": "三星电子周三在首尔年内最后一个交易日跌逾2%，本季累计跌幅达34%、料创2000年以来最差季度，SK海力士跌逾3%、料创2008年以来最大季度跌幅，因AI情绪恶化令存储芯片利润前景蒙阴。韩国KOSPI本季以来跌25%、料创26年最差季度并为全球主要股指中表现最弱者，尽管该指数今年仍涨逾20%，分析师已开始下调三星与SK海力士2027年和2028年盈利预期，理由是芯片价格下跌、产能增加及AI建设放缓。",
+      "summary_en": "",
+      "url": "https://www.theedgesingapore.com/news/tech/samsung-shares-poised-worst-quarter-26-years-ai-doubts",
+      "tickers": [],
+      "entities": [
+        "Samsung Electronics",
+        "SK Hynix",
+        "Kospi",
+        "Taiex",
+        "eToro",
+        "Josh Gilbert"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T02:45:00Z",
+      "published_at_bjt": "2026-12-30 10:45",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "金正恩称朝鲜今年已在三地部署机动与地下ICBM系统，两支新战略导弹部队1月起战备值班",
+      "title_en": "Key points from North Korean leader Kim Jong Un's year-end policy speech",
+      "summary_zh": "金正恩在最高人民会议年终讲话中表示，朝鲜今年已在三个地点部署机动和地下洲际弹道导弹（ICBM）系统、未披露地点与导弹细节，两支新组建的战略导弹部队将从1月起配合该系统执行“战备值班”，分析师称这是朝鲜首次公开宣布部署据信可打到美国西海岸的导弹。金正恩同时谴责美国袭击古巴、称其“再次越过国际关系红线”，但表示对特朗普有“好感”且个人关系极佳，并称若华盛顿尊重朝鲜的核国家地位，两国没有理由不能相处融洽，东北亚地缘风险与美朝再接触预期同步升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/key-points-north-korean-leader-kim-jong-uns-year-end-policy-speech-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "Kim Jong Un",
+        "North Korea",
+        "ICBM",
+        "Donald Trump",
+        "Cuba",
+        "China",
+        "Russia",
+        "South Korea",
+        "Japan"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-30T02:33:00Z",
       "published_at_bjt": "2026-12-30 10:33",
@@ -1305,77 +1356,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T04:19:00Z",
-      "published_at_bjt": "2026-12-29 12:19",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Nikkei Asia",
-      "title_zh": "万科拟重组130亿元境内债券，港股跌1.3%至1.51港元创历史新低",
-      "title_en": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
-      "summary_zh": "万科周一晚间公告拟对13只境内债券进行全面重组，涉及金额130亿元人民币（约19亿美元），并表示待形成方案后将召开债券持有人会议寻求批准，其香港上市股份周二上午跌1.3%至1.51港元、创历史新低。万科股价今年已跌逾53%，其最大股东为深圳市国资地铁运营商，公司另有两只合计13亿美元的境外债券分别于2027年和2029年到期，流动性压力与中国房地产市场低迷仍未缓解。",
-      "summary_en": "",
-      "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
-      "tickers": [],
-      "entities": [
-        "China Vanke",
-        "Shenzhen Metro"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T04:05:00Z",
-      "published_at_bjt": "2026-12-29 12:05",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "王毅谴责美国对古巴动武，称反对任意使用武力",
-      "title_en": "China says it opposes US action against Cuba",
-      "summary_zh": "中国外长王毅周二在北京钓鱼台国宾馆举行的中国外交研讨会上表示，中方反对美国对古巴任意使用武力，谴责一切公然违反国际法的行为，重申了外交部周一要求华盛顿立即停止军事行动的立场。王毅同时强调中美关系今年在两国领导人峰会后已趋于稳定，并称北京将继续反制“台独”挑衅、坚决维护国家统一与台海稳定，中国公开谴责使古巴局势的外溢与升级风险进一步上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/china-says-it-opposes-us-action-against-cuba-2026-12-29/",
-      "tickers": [],
-      "entities": [
-        "Wang Yi",
-        "China",
-        "Cuba",
-        "Havana",
-        "Taiwan Strait"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T03:35:00Z",
-      "published_at_bjt": "2026-12-29 11:35",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "特朗普涉台言论引发台北对美国政策转向的担忧，国民党要求赖清德作出解释",
-      "title_en": "Trump's Taiwan remarks raise concerns over US policy shift",
-      "summary_zh": "特朗普周日在批评限制中国获取先进AI芯片法案的帖文中将台湾称为中国的一部分，周二在台北引发对华盛顿对台政策可能转向的警觉，在野党国民党要求赖清德与外事部门负责人林佳龙说明究竟掌握多少情况、具体应对措施为何。台湾行政机构负责人卓荣泰回应称台湾的身份与全球角色不应由地理定义、将与理念相近盟友打造“非红”民主供应链，执政党民进党资深立委王定宇则称美国国会通过严格芯片管制恰恰证明台湾不是中国，台积电所在的台湾与美台AI供应链合作再添政治不确定性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/",
-      "tickers": [
-        "TSM"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Taiwan",
-        "China",
-        "KMT",
-        "Lai Ching-te",
-        "TSMC",
-        "Cho Jung-tai",
-        "Wang Ting-yu"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-29T03:33:00Z",
