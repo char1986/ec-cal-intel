@@ -1,24 +1,72 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T13:35:38Z",
-  "updated_at_bjt": "2026-12-30 21:35",
+  "updated_at_utc": "2026-12-30T14:06:41Z",
+  "updated_at_bjt": "2026-12-30 22:06",
   "window_hours": 48,
   "total_items": 101,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:55(drop:0)",
+    "agent_wires": "ok:agent:56(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:3",
-    "eia_energy": "ok:1",
-    "cnbc_tech": "ok:14",
+    "eia_energy": "ok:2",
     "cnbc_markets": "ok:0",
     "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
+    "cnbc_tech": "ok:14",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:83,official_rss:18"
+    "translation": "cached:11,new:1,fail:0",
+    "mix": "agent:82,official_rss:19"
   },
   "items": [
+    {
+      "id": "ef9539f2652b",
+      "published_at_utc": "2026-12-30T14:00:00Z",
+      "published_at_bjt": "2026-12-30 22:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 4,
+      "source": "EIA",
+      "tier": 100,
+      "title_zh": "绕过霍尔木兹海峡的管道为中东原油提供重要出口",
+      "title_en": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pipelines move crude oil to the ports o...",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "ae94c8051166",
+      "published_at_utc": "2026-12-30T12:30:00Z",
+      "published_at_bjt": "2026-12-30 20:30",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "NRG Energy",
+      "tier": 40,
+      "title_zh": "NRG与未具名AI超大规模云商签15年1GW购电协议，拟投32亿美元建德州燃气电厂",
+      "title_en": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas",
+      "translated": true,
+      "summary_zh": "NRG Energy周三宣布与一家投资级全球云与AI超大规模企业签署长期购电协议，为约1GW新增数据中心负荷供电，协议自商业运营起覆盖15年预期收益，客户未具名。NRG将在德州Donie附近开发、拥有并运营1.2GW联合循环燃气电厂，总投资约32亿美元、余下200MW供ERCOT电网，预计首台机组2029年末投运、2030年初达全额合同容量，全面运营后年调整后EBITDA约5亿美元。",
+      "summary_en": "",
+      "url": "https://www.nrg.com/en/about/newsroom/2026/46251",
+      "tickers": [
+        "NRG"
+      ],
+      "entities": [
+        "NRG Energy",
+        "ERCOT",
+        "GE Vernova"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "1e9b7fa2034c",
       "published_at_utc": "2026-12-30T12:00:44Z",
@@ -3045,74 +3093,6 @@
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "8d74745dd640",
-      "published_at_utc": "2026-12-28T13:45:00Z",
-      "published_at_bjt": "2026-12-28 21:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "避险推升美元涨0.4%，日元盘中跌破162.89再刷五个月新低",
-      "title_en": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
-      "translated": true,
-      "summary_zh": "据路透社伦敦报道，美军空袭古巴叠加对华AI芯片法案引发避险买盘，推动美元日内走强0.4%，日元兑美元一度贬至162.89（较亚盘162.39进一步下挫），创7月底美日联合干预以来五个月新低，随后小幅回稳至162.75。市场本周焦点锁定周三公布的美联储12月会议纪要，以研判通胀居高不下背景下的2027年进一步加息路径。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/27/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/",
-      "tickers": [
-        "USDJPY=X",
-        "DX-Y.NYB",
-        "BZ=F"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "Bank of Japan",
-        "United States",
-        "Cuba",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "76779dc5db6b",
-      "published_at_utc": "2026-12-28T13:36:00Z",
-      "published_at_bjt": "2026-12-28 21:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美股盘前稀土概念暴涨：MP涨4%、CRML涨13.6%，邮轮股跌逾3%",
-      "title_en": "Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
-      "translated": true,
-      "summary_zh": "据路透社报道，受中国或以稀土出口管制反制美国AI芯片法案的预期刺激，周一美股盘前稀土矿企大涨，MP Materials涨4%、Critical Metals暴涨13.6%、USA Rare Earth涨8.5%。与此同时，美军空袭古巴拖累皇家加勒比与嘉年华邮轮均跌逾3%，道指期货跌208点（-0.41%）、标普500期货跌44.75点（-0.6%）、纳斯达克100期货跌278.5点（-0.99%）。",
-      "summary_en": "",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-set-lower-open-china-ai-chip-bill-cuba-strikes-rattle",
-      "tickers": [
-        "MP",
-        "CRML",
-        "USAR",
-        "RCL",
-        "CCL",
-        "NVDA",
-        "MU",
-        "NQ=F"
-      ],
-      "entities": [
-        "MP Materials",
-        "Critical Metals",
-        "USA Rare Earth",
-        "Royal Caribbean",
-        "Carnival Corp",
-        "Reuters"
-      ],
       "also_reported_by": []
     }
   ]
