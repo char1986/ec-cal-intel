@@ -1,14 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T09:05:07Z",
-  "updated_at_bjt": "2026-12-30 17:05",
-  "total_items": 50,
+  "updated_at_utc": "2026-12-30T10:35:06Z",
+  "updated_at_bjt": "2026-12-30 18:35",
+  "total_items": 52,
   "buckets": {
-    "wire_muse_2": "ok:25/25",
-    "wire_gemini_2": "ok:22/22",
-    "wire_muse_1": "ok:3/3"
+    "wire_muse_2": "ok:27/27",
+    "wire_muse_1": "ok:3/3",
+    "wire_gemini_2": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T10:07:00Z",
+      "published_at_bjt": "2026-12-30 18:07",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "美债收益率与美元持稳等待美联储纪要：10年期收益率约5.08%，纳指期货涨0.2%",
+      "title_en": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
+      "summary_zh": "美国10年期国债收益率徘徊在5.08%附近、美元基本持平并料创2024年以来最佳年度表现，纳斯达克100期货涨0.2%、标普500期货持平，欧洲STOXX 600涨0.3%，布伦特原油则跌1.6%至每桶87.92美元。交易员预计美联储下月加息25个基点的概率近90%、4月可能再加息且年中前或第三次加息，今晚公布的12月会议纪要将决定高估值科技股与AI交易面临的压力方向。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "STOXX 600",
+        "Nasdaq 100",
+        "S&P 500",
+        "Brent crude",
+        "Spanish inflation",
+        "euro",
+        "Japanese yen"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T09:37:00Z",
+      "published_at_bjt": "2026-12-30 17:37",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "WSJ",
+      "title_zh": "SK海力士拟向ASML采购65.3亿欧元DUV光刻设备，约合69.4亿美元",
+      "title_en": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+      "summary_zh": "SK海力士周三披露，计划在未来两年向ASML采购价值65.3亿欧元（约合69.4亿美元）的深紫外（DUV）光刻设备以支撑存储芯片生产，最后一批预计2028年底前交付，金额包含设备、安装与改造费用并将随机器交付分期支付。该订单相当于SK海力士2025年末总资产的5.3%，显示其在AI存储需求前景受质疑之际仍大举锁定中长期产能，SK海力士股价周三收跌2.85%至112.4万韩元。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "SK Hynix",
+        "ASML Holding",
+        "DUV lithography"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T08:38:00Z",
+      "published_at_bjt": "2026-12-30 16:38",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "印尼称NVDA芯片仅供国内数据中心、不转出口，回应美国转运担忧",
+      "title_en": "Indonesia says it does not re-export Nvidia chips",
+      "summary_zh": "印尼首席经济部长Airlangga Hartarto周三表示，印尼数据中心使用的NVDA芯片仅满足国内运营需求、不向其他国家转出口或转售，并称美国政府对可能的芯片转运表示担忧，印尼正准备出台加强数字生态与高性能计算硬件治理的法规。此前新加坡云计算公司Megaspeed的印尼子公司已被特朗普政府列入贸易黑名单，印尼现有数据中心总容量800兆瓦、另有1.3吉瓦在建，其表态意在保住AI数据中心外资流入。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/indonesia-says-it-does-not-re-export-nvidia-chips-2026-12-30/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Indonesia",
+        "Airlangga Hartarto",
+        "Nvidia",
+        "Megaspeed",
+        "Pax Silica"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-30T08:35:00Z",
       "published_at_bjt": "2026-12-30 16:35",
@@ -1379,34 +1453,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T09:22:00Z",
-      "published_at_bjt": "2026-12-29 17:22",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美欧债收益率走高：美国10年期国债收益率升至5.095%，创近四周高位",
-      "title_en": "Treasury and European Yields Rise on Improved Risk Sentiment, Higher Oil Prices",
-      "summary_zh": "美国10年期国债收益率周二欧洲早盘上升5个基点至5.091%、随后进一步升至近四周高位5.095%，德国10年期国债收益率升至3.316%的近四周高位，法国10年期国债收益率升至4.768%的一个月高位，英国10年期国债收益率上升6个基点至5.106%，美元指数DXY则跌0.1%至106.342。风险偏好改善源于市场乐观认为美国周一对哈瓦那海军船厂的打击不会升级为更广泛冲突，而伊朗拒绝与美国直接谈判推高油价、加剧通胀担忧，避险国债需求随之减弱，年末流动性清淡也可能放大债市波动。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
-      "tickers": [],
-      "entities": [
-        "US Treasury",
-        "Tradeweb",
-        "German Bunds",
-        "French OATs",
-        "UK gilts",
-        "DXY",
-        "Cuba",
-        "Havana",
-        "Iran",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
