@@ -1,24 +1,56 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T18:05:41Z",
-  "updated_at_bjt": "2026-12-31 02:05",
+  "updated_at_utc": "2026-12-30T20:20:45Z",
+  "updated_at_bjt": "2026-12-31 04:20",
   "window_hours": 48,
-  "total_items": 108,
+  "total_items": 106,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:61(drop:0)",
+    "agent_wires": "ok:agent:60(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:5",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:2",
-    "cnbc_tech": "ok:15",
     "cnbc_markets": "ok:0",
+    "cnbc_tech": "ok:13",
     "ecb_press": "ok:0",
+    "nextgov_all": "ok:6",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:3,fail:0",
-    "mix": "agent:87,official_rss:21"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:86,official_rss:20"
   },
   "items": [
+    {
+      "id": "52425f7e7b29",
+      "published_at_utc": "2026-12-30T19:00:00Z",
+      "published_at_bjt": "2026-12-31 03:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Federal Reserve / Nasdaq",
+      "tier": 100,
+      "title_zh": "美联储12月会议纪要放鹰：“几乎所有”委员支持继续加息，个别提及超25基点选项",
+      "title_en": "Fed Minutes Reveal 'Almost All' Participants Favor Further Rate Hikes",
+      "translated": true,
+      "summary_zh": "美联储周三公布的12月8—9日FOMC会议纪要显示，“几乎所有”与会委员认为进一步加息可能是合适的，个别委员甚至指出若通胀未向2%取得令人信服的进展，不排除加息幅度超过25个基点。纪要同时点名数据中心建设投资放缓或能源价格回落能否有效降温通胀仍存不确定性，并警告网络安全事件可能加剧下行风险、呼吁加强支付系统数据监测；目前CME定价1月26—27日会议再加息25基点概率达85%。",
+      "summary_en": "",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "tickers": [
+        "DX-Y.NYB",
+        "^TNX",
+        "^GSPC",
+        "^IXIC",
+        "GLD"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "FOMC",
+        "CME FedWatch",
+        "Nasdaq"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "dfab0a595383",
       "published_at_utc": "2026-12-30T17:20:35Z",
@@ -1833,7 +1865,7 @@
       "also_reported_by": []
     },
     {
-      "id": "2a074c145b3c",
+      "id": "f685382b7589",
       "published_at_utc": "2026-12-29T18:10:00Z",
       "published_at_bjt": "2026-12-30 02:10",
       "track": "ai_compute",
@@ -3182,94 +3214,6 @@
         "Havana",
         "Donald Trump",
         "Iran"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "67d78ffae5df",
-      "published_at_utc": "2026-12-28T20:02:19Z",
-      "published_at_bjt": "2026-12-29 04:02",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "股票遭受双重打击——加上我们的 Anthropic 投资案例",
-      "title_en": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c32da1bb635b",
-      "published_at_utc": "2026-12-28T19:35:00Z",
-      "published_at_bjt": "2026-12-29 03:35",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "古巴未报复美国空袭，美军战机仍在古巴上空待命",
-      "title_en": "US prepared for Cuba retaliation that never came",
-      "translated": true,
-      "summary_zh": "五角大楼称，美军在周一空袭前已为古巴可能的反击和撤离驻哈瓦那外交人员做好准备，并在关塔那摩湾海军基地部署了额外防御力量，但古巴未开火、也未采取报复行动。参联会主席凯恩表示，4架F-35A战机于美东时间凌晨1时57分击中目标，A-10与F-15E等美军飞机目前仍在空中待命，他同时警告哈瓦那不要误判形势。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/americas/us-prepared-cuba-retaliation-that-never-came-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Pentagon",
-        "Cuba",
-        "Havana",
-        "Dan Caine",
-        "Guantanamo Bay",
-        "Donald Trump"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "22635d7ce9a6",
-      "published_at_utc": "2026-12-28T19:21:00Z",
-      "published_at_bjt": "2026-12-29 03:21",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美军空袭古巴致区域航线大瘫痪：FAA延长禁飞至周二，逾1400架次航班取消",
-      "title_en": "US strikes, Cuban airspace bans raise fears of regional flight delays",
-      "translated": true,
-      "summary_zh": "据路透社报道，美军打击古巴哈瓦那海军船厂后，美国联邦航空管理局（FAA）将古巴空域禁飞令延长至周二，FlightAware数据显示截至周一午间已取消逾1400架次航班。美国航空取消全部古巴航班，德国汉莎集团（含瑞士航空与奥地利航空）暂停飞越古巴空域至少24小时，西班牙欧罗巴航空取消周一及周二马德里至哈瓦那航班，加勒比海航运与航空板块承压明显。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
-      "tickers": [
-        "AAL",
-        "LHA.DE",
-        "DAL",
-        "UAL",
-        "RCL",
-        "CCL"
-      ],
-      "entities": [
-        "FAA",
-        "American Airlines",
-        "Lufthansa Group",
-        "Air Europa",
-        "Cuba",
-        "Reuters"
       ],
       "also_reported_by": []
     }
