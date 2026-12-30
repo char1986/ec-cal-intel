@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T10:50:05Z",
-  "updated_at_bjt": "2026-12-30 18:50",
-  "total_items": 51,
+  "updated_at_utc": "2026-12-30T11:05:06Z",
+  "updated_at_bjt": "2026-12-30 19:05",
+  "total_items": 52,
   "buckets": {
+    "wire_muse_1": "ok:4/4",
     "wire_gemini_2": "ok:21/21",
-    "wire_muse_2": "ok:27/27",
-    "wire_muse_1": "ok:3/3"
+    "wire_muse_2": "ok:27/27"
   },
   "items": [
     {
@@ -191,6 +191,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T08:11:23Z",
+      "published_at_bjt": "2026-12-30 16:11",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "SK海力士拟斥资69.4亿美元向ASML采购DUV光刻机，为期两年",
+      "title_en": "South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion",
+      "summary_zh": "SK海力士周三在监管文件中披露，计划两年内向ASML采购价值65.3亿欧元（约69.4亿美元）的深紫外（DUV）光刻扫描设备，用于扩充存储芯片产能。该订单为ASML锁定一笔大额设备收入，也显示HBM与DRAM扩产的资本开支仍在高位，利好半导体设备链需求可见度。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+      "tickers": [
+        "ASML"
+      ],
+      "entities": [
+        "SK Hynix",
+        "ASML"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T08:11:00Z",
