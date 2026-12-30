@@ -1,14 +1,145 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T02:05:08Z",
-  "updated_at_bjt": "2026-12-30 10:05",
-  "total_items": 47,
+  "updated_at_utc": "2026-12-30T03:05:07Z",
+  "updated_at_bjt": "2026-12-30 11:05",
+  "total_items": 52,
   "buckets": {
-    "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:22/22",
-    "wire_muse_2": "ok:22/22"
+    "wire_gemini_2": "ok:24/24",
+    "wire_muse_2": "ok:25/25",
+    "wire_muse_1": "ok:3/3"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T02:33:00Z",
+      "published_at_bjt": "2026-12-30 10:33",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "沙特民防解除吉赞危险警告，威胁在警告发出数分钟后消退",
+      "title_en": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
+      "summary_zh": "沙特民防部门周三在对南部吉赞地区发出潜在危险警报数分钟后宣布威胁已经消退，但未说明威胁性质，也未表示是否有设施受影响；吉赞临近也门，境内有沙特阿美一座日加工40万桶原油的炼油厂。胡塞武装此前称袭击了纳季兰、吉赞能源设施及延布以东的阿美泵站，并要求疏散吉达、延布等7个沙特红海港口，沙特方面尚未证实袭击说法，红海能源航运风险仍未解除。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "Saudi Arabia",
+        "Jazan",
+        "Houthis",
+        "Saudi Aramco",
+        "Red Sea",
+        "Yanbu",
+        "Jeddah",
+        "Bab el-Mandeb Strait",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T02:18:00Z",
+      "published_at_bjt": "2026-12-30 10:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美元守在22个月高位附近，DXY报106.78、日元162.745逼近干预区间",
+      "title_en": "Dollar perched near 22-month high ahead of Fed minutes",
+      "summary_zh": "美元周三守在22个月高位附近，美元指数DXY基本持平于106.78、全年涨幅接近9%，为十多年来最大年度涨幅，交易员预计美联储明年1月加息25个基点的概率为83.8%、明年累计加息56个基点，美国10年期国债收益率约5.06%。日元报162.745兑1美元、接近五个月低点及7月美日联合干预前水平，干预猜测升温；离岸人民币则升至6.6656兑1美元的三周高点，中国人民银行将官方中间价设在2022年7月以来最强水平。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "DXY",
+        "Federal Reserve",
+        "Japanese yen",
+        "People's Bank of China",
+        "offshore yuan",
+        "euro",
+        "Bank of Japan"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T02:07:00Z",
+      "published_at_bjt": "2026-12-30 10:07",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "两家中国芯片设计商港股首秀暴涨：CVA高开107.8%散户超购6379倍、XTX高开60.4%",
+      "title_en": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+      "summary_zh": "据路透社香港报道，中国芯片设计商深圳CVA Innovation与XTX Technology周三在港交所挂牌首日大涨，两家合计募资9.731亿港元（约1.24亿美元）。其中车规及消费电子芯片商CVA开盘报80.80港元（较38.88港元发行价涨107.8%，散户超购6378.59倍）；存储芯片商XTX开盘报60.75港元（较37.88港元涨60.4%，散户超购403.3倍），同日另有两家科技企业以市况为由推迟上市。",
+      "summary_en": "",
+      "url": "https://wkzo.com/2026/12/29/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts/",
+      "tickers": [
+        "^HSI",
+        "^HSTECH"
+      ],
+      "entities": [
+        "CVA Innovation",
+        "XTX Technology",
+        "HKEX",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T02:01:00Z",
+      "published_at_bjt": "2026-12-30 10:01",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "API原油库存激增850万桶压制油价：布油跌0.84%报88.62，两艘LNG船避开佛罗里达海峡",
+      "title_en": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+      "summary_zh": "据路透社报道，美国石油协会（API）周二数据显示上周美国原油库存大增850万桶，令周三亚盘布伦特原油跌0.84%（-0.75美元）报88.62美元/桶、WTI跌0.60%报78.46美元/桶，暂时盖过胡塞武装宣称袭击沙特阿美延布东泵站的影响。与此同时，船运追踪数据显示受美军空袭古巴影响，已有两艘LNG运输船改道避开佛罗里达海峡转向尤卡坦海峡。",
+      "summary_en": "",
+      "url": "https://ca.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5031627",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "NG=F",
+        "XLE"
+      ],
+      "entities": [
+        "API",
+        "EIA",
+        "Saudi Aramco",
+        "Florida Straits",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T02:01:00Z",
+      "published_at_bjt": "2026-12-30 10:01",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "油价早盘走低：布伦特跌0.84%至88.62美元，美国原油库存据报增加850万桶",
+      "title_en": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+      "summary_zh": "布伦特原油期货周三截至格林尼治时间01:27下跌75美分、跌幅0.84%，至每桶88.62美元，WTI原油期货下跌47美分、跌幅0.60%，至78.46美元，市场未理会胡塞武装对沙特能源设施的新袭击及美国对古巴的打击。美国石油协会数据显示美国上周原油库存增加850万桶，库存累积压过地缘风险溢价，市场接下来等待美国能源信息署周三公布的官方周度库存报告。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "Brent crude",
+        "WTI crude",
+        "American Petroleum Institute",
+        "US Energy Information Administration",
+        "Houthis",
+        "Saudi Arabia",
+        "Aramco",
+        "Cuba"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-30T01:33:00Z",
       "published_at_bjt": "2026-12-30 09:33",
