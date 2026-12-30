@@ -1,14 +1,42 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T18:05:06Z",
-  "updated_at_bjt": "2026-12-31 02:05",
-  "total_items": 61,
+  "updated_at_utc": "2026-12-30T20:20:06Z",
+  "updated_at_bjt": "2026-12-31 04:20",
+  "total_items": 60,
   "buckets": {
+    "wire_gemini_2": "ok:24/24",
     "wire_muse_1": "ok:5/5",
-    "wire_muse_2": "ok:31/31",
-    "wire_gemini_2": "ok:25/25"
+    "wire_muse_2": "ok:31/31"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T19:00:00Z",
+      "published_at_bjt": "2026-12-31 03:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 5,
+      "source": "Federal Reserve / Nasdaq",
+      "title_zh": "美联储12月会议纪要放鹰：“几乎所有”委员支持继续加息，个别提及超25基点选项",
+      "title_en": "Fed Minutes Reveal 'Almost All' Participants Favor Further Rate Hikes",
+      "summary_zh": "美联储周三公布的12月8—9日FOMC会议纪要显示，“几乎所有”与会委员认为进一步加息可能是合适的，个别委员甚至指出若通胀未向2%取得令人信服的进展，不排除加息幅度超过25个基点。纪要同时点名数据中心建设投资放缓或能源价格回落能否有效降温通胀仍存不确定性，并警告网络安全事件可能加剧下行风险、呼吁加强支付系统数据监测；目前CME定价1月26—27日会议再加息25基点概率达85%。",
+      "summary_en": "",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "tickers": [
+        "DX-Y.NYB",
+        "^TNX",
+        "^GSPC",
+        "^IXIC",
+        "GLD"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "FOMC",
+        "CME FedWatch",
+        "Nasdaq"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-30T16:13:00Z",
       "published_at_bjt": "2026-12-31 00:13",
@@ -111,6 +139,32 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "MNI / TradingView",
+      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
+      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
+      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
+      "summary_en": "",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
+      "tickers": [
+        "^GSPC",
+        "^DJI",
+        "DX-Y.NYB",
+        "^TNX"
+      ],
+      "entities": [
+        "Chicago PMI",
+        "MNI",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "WSJ",
       "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
       "title_en": "Chicago Business Activity Rose at Slower Pace in December",
@@ -146,32 +200,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "MNI / TradingView",
-      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
-      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
-      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
-      "summary_en": "",
-      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
-      "tickers": [
-        "^GSPC",
-        "^DJI",
-        "DX-Y.NYB",
-        "^TNX"
-      ],
-      "entities": [
-        "Chicago PMI",
-        "MNI",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -686,32 +714,6 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
-      "title_en": "European shares set for best month since April; Fed minutes eyed",
-      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "STOXX 600",
-        "Federal Reserve",
-        "CME FedWatch",
-        "Reckitt",
-        "Italy",
-        "Cuba",
-        "Houthis",
-        "Saudi Arabia"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T08:18:00Z",
-      "published_at_bjt": "2026-12-30 16:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "欧股迈向4月来最佳月度表现；市场聚焦美联储纪要及1月加息85%定价",
       "title_en": "European shares set for best month since April; Fed minutes eyed",
       "summary_zh": "据路透社报道，周三泛欧STOXX 600指数涨0.2%报663.63点，受医疗保健与化工板块领涨及油价回落逾1%提振，旅游休闲板块涨0.4%。市场静待格林威治时间19:00公布的美联储12月会议纪要（CME FedWatch定价1月加息25个基点概率达85%），意大利参议院周二通过2027年预算案并将财政赤字目标上调至GDP的3.4%。",
@@ -731,6 +733,32 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T08:18:00Z",
+      "published_at_bjt": "2026-12-30 16:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
+      "title_en": "European shares set for best month since April; Fed minutes eyed",
+      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "Federal Reserve",
+        "CME FedWatch",
+        "Reckitt",
+        "Italy",
+        "Cuba",
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T08:11:23Z",
@@ -1594,73 +1622,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T18:10:00Z",
-      "published_at_bjt": "2026-12-30 02:10",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "谷歌披露黑客窃取Gemini 4两款模型代码，股价跌1.48%、硅谷AI安全警报骤升",
-      "title_en": "Google says hacker stole code of two Gemini AI models in data breach",
-      "summary_zh": "据路透社报道，Alphabet旗下谷歌周二披露，一名黑客利用“涉及员工凭证”的漏洞闯入其云端测试环境，在周四与周五窃取了Gemini 4 Hydrogen和Gemini 4 Carbon两款AI模型的代码副本，成为硅谷大型科技公司首批公开的前沿AI技术失窃案，消息打压Alphabet股价跌1.48%、标普500跌0.43%、纳指跌0.57%。谷歌称目前无证据显示客户、用户或训练数据受损，也未确认核心模型权重是否外泄，但就在两天前法国AI公司Mistral刚披露测试环境发生安全事件，前沿AI实验室正全面加码反情报与安全投入。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/google-attacker-stole-code-two-gemini-ai-models-testing/",
-      "tickers": [
-        "GOOGL",
-        "MSFT",
-        "NVDA",
-        "CRWD",
-        "PANW"
-      ],
-      "entities": [
-        "Google",
-        "Alphabet",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Carbon",
-        "Mistral",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T17:08:00Z",
-      "published_at_bjt": "2026-12-30 01:08",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "路透深度：黄仁勋风波下英伟达AI垄断松动，谷歌TPU明年晶圆代工量拟追平英伟达",
-      "title_en": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-      "summary_zh": "据路透社报道，受黄仁勋短暂辞职复职及国会审查风波冲击，云巨头正加快多元化算力布局：谷歌正将自研TPU芯片向外销售，其在晶圆代工厂的明年排产规模预计将大致追平英伟达；微软亦明确表示不愿受制于单一供应商并推进自研芯片。尽管业内称英伟达与Coherent光互连协议及英特尔、迈威尔合作不太可能松动，且英伟达上季营收仍达1158亿美元（同比大增103%，下财年指引增75%），但AI算力市场竞争格局已出现实质性松动。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/nvidias-grip-ai-market-loosens-huangs-troubles-persist/",
-      "tickers": [
-        "NVDA",
-        "GOOGL",
-        "MSFT",
-        "AMD",
-        "AVGO",
-        "TSM",
-        "COHR",
-        "MRVL",
-        "INTC"
-      ],
-      "entities": [
-        "Nvidia",
-        "Jensen Huang",
-        "Google TPU",
-        "Microsoft",
-        "AMD",
-        "TSMC",
-        "Coherent",
-        "Marvell",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
