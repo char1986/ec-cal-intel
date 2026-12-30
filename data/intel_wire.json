@@ -1,24 +1,55 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T16:28:04Z",
-  "updated_at_bjt": "2026-12-31 00:28",
+  "updated_at_utc": "2026-12-30T16:35:40Z",
+  "updated_at_bjt": "2026-12-31 00:35",
   "window_hours": 48,
-  "total_items": 105,
+  "total_items": 107,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:59(drop:0)",
+    "agent_wires": "ok:agent:60(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:4",
     "nextgov_all": "ok:6",
+    "cnbc_markets": "ok:0",
     "eia_energy": "ok:2",
     "cnbc_tech": "ok:13",
-    "cnbc_markets": "ok:0",
     "ecb_press": "ok:0",
+    "dcd_rss": "ok:4",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:13,new:0,fail:0",
-    "mix": "agent:85,official_rss:20"
+    "mix": "agent:87,official_rss:20"
   },
   "items": [
+    {
+      "id": "a68c14fa47fb",
+      "published_at_utc": "2026-12-30T15:37:00Z",
+      "published_at_bjt": "2026-12-30 23:37",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "美股年末倒数第二个交易日转跌：标普500与纳斯达克100均跌0.4%，等待美联储纪要",
+      "title_en": "Stocks Fall Into Year-End With Fed Minutes Ahead: Markets Wrap",
+      "translated": true,
+      "summary_zh": "美股在年末倒数第二个交易日走低，标普500指数与纳斯达克100指数均跌0.4%，美国10年期国债收益率持平于5.06%，美元走强并料创2024年以来最佳年度表现，交易员预计美联储下月加息25个基点的概率近90%、年中前可能再加息两次。个股方面，NRG Energy因签署15年期购电协议涨2%，Palantir一度涨3.7%并料创收盘纪录，布伦特原油则跌逾2%，高估值科技股与AI交易在今晚美联储12月会议纪要公布前面临压力。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/stocks-fall-into-year-end-with-fed-minutes-ahead:-markets-wrap/92612489",
+      "tickers": [
+        "NRG",
+        "PLTR"
+      ],
+      "entities": [
+        "S&P 500",
+        "Nasdaq 100",
+        "Federal Reserve",
+        "NRG Energy",
+        "Palantir Technologies",
+        "Brent crude"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "9c8ce372a534",
       "published_at_utc": "2026-12-30T15:37:00Z",
@@ -89,6 +120,32 @@
         "API",
         "US Energy Information Administration",
         "WTI"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c1a5d7a07c19",
+      "published_at_utc": "2026-12-30T15:30:00Z",
+      "published_at_bjt": "2026-12-30 23:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "EIA",
+      "tier": 100,
+      "title_zh": "美国原油库存意外增加496万桶至4.283亿桶，为8月初以来最大单周增幅",
+      "title_en": "U.S. crude oil inventories rise 4.96 million barrels in week ended December 25",
+      "translated": true,
+      "summary_zh": "美国能源信息署（EIA）周三公布，截至12月25日当周美国商业原油库存增加496万桶至4.283亿桶，为8月初以来最大单周增幅，而Reuters调查的分析师此前预计减少约52.5万桶；汽油库存减少46.3万桶，馏分油库存则增加438.3万桶。同期美国战略石油储备减少约370万桶至2.557亿桶，为1982年有周度记录以来最低，库存累积叠加2027年供应过剩预期，令油价跌逾2%并盖过中东航运风险溢价。",
+      "summary_en": "",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "tickers": [],
+      "entities": [
+        "Energy Information Administration",
+        "Brent crude",
+        "WTI crude",
+        "Strategic Petroleum Reserve"
       ],
       "also_reported_by": []
     },
