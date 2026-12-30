@@ -1,24 +1,91 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T04:50:45Z",
-  "updated_at_bjt": "2026-12-30 12:50",
+  "updated_at_utc": "2026-12-30T06:05:45Z",
+  "updated_at_bjt": "2026-12-30 14:05",
   "window_hours": 48,
-  "total_items": 95,
+  "total_items": 94,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:50(drop:0)",
     "fed_press": "ok:0",
     "nextgov_all": "ok:5",
-    "dcd_rss": "ok:3",
     "eia_energy": "ok:1",
+    "dcd_rss": "ok:3",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:12",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:78,official_rss:17"
+    "mix": "agent:77,official_rss:17"
   },
   "items": [
+    {
+      "id": "7f2837d6bc0d",
+      "published_at_utc": "2026-12-30T04:58:00Z",
+      "published_at_bjt": "2026-12-30 12:58",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "亚股年末最后交易日涨跌互现：恒生指数涨0.9%、KOSPI跌1.7%，日元升0.3%至162.30",
+      "title_en": "Stocks Fluctuate as 2026 Nears End, Yen Advances: Markets Wrap",
+      "translated": true,
+      "summary_zh": "亚洲股市周三在多地年内最后一个交易日涨跌互现，MSCI亚太指数基本持平，恒生指数涨0.9%、日本东证指数涨0.7%，韩国KOSPI则跌1.7%并料创26年来最差季度，SK海力士跌4%、三星电子料创2000年以来最差季度。日元升值0.3%至162.30兑1美元，离岸人民币升0.1%至6.6636，美国10年期国债收益率持稳于5.06%，WTI原油跌1.3%至每桶77.92美元，市场等待美联储12月会议纪要，利率互换市场预计其下月加息25个基点的概率近90%。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489",
+      "tickers": [
+        "SKHY"
+      ],
+      "entities": [
+        "MSCI Asia Pacific",
+        "Hang Seng Index",
+        "Kospi",
+        "Topix",
+        "SK Hynix",
+        "Samsung Electronics",
+        "Japanese yen",
+        "offshore yuan",
+        "Federal Reserve",
+        "WTI crude",
+        "S&P 500"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "ce1004989ea3",
+      "published_at_utc": "2026-12-30T04:34:00Z",
+      "published_at_bjt": "2026-12-30 12:34",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "国台办警告美对华芯片法案将冲击台湾半导体供应链并称或采取反制",
+      "title_en": "China blames Taiwan for betraying its own interests over US chip bill",
+      "translated": true,
+      "summary_zh": "据路透社报道，中国国台办发言人朱凤莲周三就美国收紧对华先进芯片出口管制法案表态称，该法案同样将冲击台湾半导体供应链，指责台湾方面损害自身利益并警告中方可能采取反制措施。台湾方面则驳斥相关说法，重申与美国的合作是关键威慑力量，台海与半导体供应链地缘博弈再度升温。",
+      "summary_en": "",
+      "url": "https://www.koreatimes.co.kr/world/20261230/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "AMD",
+        "EWT"
+      ],
+      "entities": [
+        "Taiwan Affairs Office",
+        "Zhu Fenglian",
+        "Taiwan",
+        "TSMC",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "36b2950ddd08",
       "published_at_utc": "2026-12-30T03:52:00Z",
@@ -35,7 +102,7 @@
       "translated": true,
       "summary_zh": "据The Information及路透社报道，甲骨文（Oracle）已安排向博通（Broadcom）借款最高157亿美元（近160亿美元），用于采购OpenAI与博通联合设计、今年6月发布的首款自研AI推理芯片Jalapeño，且采购总额可能超过该贷款规模；交易结构为甲骨文持有芯片所有权并回租给OpenAI。本月早些时候甲骨文与博通曾分别披露等额157亿美元的设备融资协议（当时均未点名对方），此举标志着AI自研芯片首次落地超大规模供应商融资循环。",
       "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/oracle-borrowing-up-16-billion-buy-openais-jalape-o-chips/",
+      "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
       "tickers": [
         "ORCL",
         "AVGO",
@@ -50,7 +117,9 @@
         "The Information",
         "Reuters"
       ],
-      "also_reported_by": []
+      "also_reported_by": [
+        "Reuters"
+      ]
     },
     {
       "id": "308cce04584a",
@@ -187,7 +256,12 @@
       "summary_zh": "美元周三守在22个月高位附近，美元指数DXY基本持平于106.78、全年涨幅接近9%，为十多年来最大年度涨幅，交易员预计美联储明年1月加息25个基点的概率为83.8%、明年累计加息56个基点，美国10年期国债收益率约5.06%。日元报162.745兑1美元、接近五个月低点及7月美日联合干预前水平，干预猜测升温；离岸人民币则升至6.6656兑1美元的三周高点，中国人民银行将官方中间价设在2022年7月以来最强水平。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
-      "tickers": [],
+      "tickers": [
+        "CNH=X",
+        "DX-Y.NYB",
+        "USDJPY=X",
+        "^TNX"
+      ],
       "entities": [
         "DXY",
         "Federal Reserve",
@@ -195,7 +269,11 @@
         "People's Bank of China",
         "offshore yuan",
         "euro",
-        "Bank of Japan"
+        "Bank of Japan",
+        "PBOC",
+        "Nomura",
+        "China Securities",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -2844,104 +2922,6 @@
         "MSCI Asia-Pacific",
         "KOSPI",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "de9e068f58d1",
-      "published_at_utc": "2026-12-28T05:53:00Z",
-      "published_at_bjt": "2026-12-28 13:53",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普发帖批芯片法案时称“台湾是中国的一部分”，触动台积电与台海政策敏感神经",
-      "title_en": "Trump calls Taiwan part of China in social media post",
-      "translated": true,
-      "summary_zh": "据路透社报道，美国总统特朗普周日在Truth Social发文批评《2026年出口管制现代化法案》（其称不签署但满10天后将自动生效）时，写道“记住，几乎所有芯片都是在中国（台湾！）制造的”，此番表述似乎偏离美国自1979年以来不对台湾主权作正式立场的传统政策。此外特朗普还曾警告共和党议员称限制对华芯片出口可能招致台海风险，叠加白宫与中美台官方尚未即时置评，直接加剧台积电、英伟达及半导体供应链地缘不确定性。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
-      "tickers": [
-        "TSM",
-        "2330.TW",
-        "NVDA",
-        "AVGO",
-        "AMD",
-        "EWT"
-      ],
-      "entities": [
-        "Donald Trump",
-        "TSMC",
-        "Taiwan",
-        "China",
-        "United States",
-        "Reuters",
-        "Export Controls Modernization Act of 2026"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "2658da25e61d",
-      "published_at_utc": "2026-12-28T05:21:00Z",
-      "published_at_bjt": "2026-12-28 13:21",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Focus Taiwan",
-      "tier": 60,
-      "title_zh": "台湾外事部门驳斥特朗普涉台言论，称错误说法不利美台AI供应链合作",
-      "title_en": "Taiwan pushes back against Trump's reported claim that it is part of China",
-      "translated": true,
-      "summary_zh": "台湾外事部门周一发表声明，重申台湾不是中华人民共和国的一部分，称“台湾就是台湾，‘台湾制造’就是台湾制造”，并指有关台湾主权的错误说法无助于台湾与美国共同确保全球AI供应链领导地位。此前特朗普在给共和党议员的信息及Truth Social帖文中称几乎所有芯片都在“中国（台湾）”制造，并警告限制对华芯片出口的法案将使中国攻击台湾成为“不可避免”，台北的公开驳斥使芯片出口管制争议进一步升级为美台供应链与台海地位之争。",
-      "summary_en": "",
-      "url": "https://focustaiwan.tw/politics/202612280007",
-      "tickers": [
-        "TSM"
-      ],
-      "entities": [
-        "Taiwan Ministry of Foreign Affairs",
-        "Donald Trump",
-        "China",
-        "TSMC",
-        "AI supply chain"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "98241f5ea938",
-      "published_at_utc": "2026-12-28T05:15:00Z",
-      "published_at_bjt": "2026-12-28 13:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "CNA / Reuters",
-      "tier": 80,
-      "title_zh": "Megaspeed案金额细节披露：涉转移576台总值1.618亿美元英伟达芯片戴尔服务器",
-      "title_en": "Singapore charges Megaspeed over alleged transfer of $161.8 million Nvidia servers",
-      "translated": true,
-      "summary_zh": "据新加坡亚洲新闻台（CNA）披露的起诉书细节，Megaspeed面临两项违反新加坡《严重犯罪利益没收法》的指控，涉2024年协助将576台总价值1.618亿美元的含英伟达芯片服务器转移至Superphi公司。其中首项指控涉及Aperia International向Superphi出售512台总值1.428亿美元的戴尔H800服务器，进一步加剧市场对戴尔及英伟达东南亚分销渠道合规审计与订单波动的关注。",
-      "summary_en": "",
-      "url": "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-alleged-transfer-of-161-8-million-nvidia-servers-101798432314583.html",
-      "tickers": [
-        "NVDA",
-        "DELL",
-        "SMH",
-        "TSM"
-      ],
-      "entities": [
-        "Megaspeed",
-        "Dell",
-        "Nvidia",
-        "Superphi",
-        "Aperia International",
-        "Singapore"
       ],
       "also_reported_by": []
     }
