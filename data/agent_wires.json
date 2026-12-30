@@ -1,14 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T04:35:08Z",
-  "updated_at_bjt": "2026-12-30 12:35",
-  "total_items": 51,
+  "updated_at_utc": "2026-12-30T04:50:06Z",
+  "updated_at_bjt": "2026-12-30 12:50",
+  "total_items": 50,
   "buckets": {
+    "wire_gemini_2": "ok:23/23",
     "wire_muse_2": "ok:24/24",
-    "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:24/24"
+    "wire_muse_1": "ok:3/3"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T03:52:00Z",
+      "published_at_bjt": "2026-12-30 11:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 5,
+      "source": "Reuters / The Information",
+      "title_zh": "重磅！甲骨文向博通举债157亿美元采购OpenAI自研Jalapeño推理芯片",
+      "title_en": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+      "summary_zh": "据The Information及路透社报道，甲骨文（Oracle）已安排向博通（Broadcom）借款最高157亿美元（近160亿美元），用于采购OpenAI与博通联合设计、今年6月发布的首款自研AI推理芯片Jalapeño，且采购总额可能超过该贷款规模；交易结构为甲骨文持有芯片所有权并回租给OpenAI。本月早些时候甲骨文与博通曾分别披露等额157亿美元的设备融资协议（当时均未点名对方），此举标志着AI自研芯片首次落地超大规模供应商融资循环。",
+      "summary_en": "",
+      "url": "https://www.globalbankingandfinance.com/oracle-borrowing-up-16-billion-buy-openais-jalape-o-chips/",
+      "tickers": [
+        "ORCL",
+        "AVGO",
+        "NVDA",
+        "MSFT"
+      ],
+      "entities": [
+        "Oracle",
+        "Broadcom",
+        "OpenAI",
+        "Jalapeño",
+        "The Information",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-30T03:47:00Z",
       "published_at_bjt": "2026-12-30 11:47",
@@ -1352,64 +1381,6 @@
       "entities": [
         "South Korea",
         "National Assembly",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T03:33:00Z",
-      "published_at_bjt": "2026-12-29 11:33",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "五角大楼将长鑫存储（CXMT）移出涉军名单，美光与SK海力士美股承压跌2%-4%",
-      "title_en": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-      "summary_zh": "据路透社报道，美国国防部周一在联邦公报发布公告，依据华盛顿特区联邦巡回上诉法院8月18日涉及禾赛科技的程序性裁决，将中国最大存储芯片制造商长鑫存储（CXMT）从涉军企业名单移除（但保留日后重新列入权利）。受此消息影响，美光科技与SK海力士美股周一跌2%至4%，长鑫存储上海股价周二涨1.1%（该公司7月IPO募资86亿美元，此前据《华尔街日报》报道苹果曾测试其iPhone与MacBook存储芯片）。",
-      "summary_en": "",
-      "url": "https://www.jpost.com/international/article-919630",
-      "tickers": [
-        "MU",
-        "000660.KS",
-        "005930.KS",
-        "AAPL"
-      ],
-      "entities": [
-        "CXMT",
-        "US Department of Defense",
-        "Micron",
-        "SK Hynix",
-        "Apple",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T03:28:00Z",
-      "published_at_bjt": "2026-12-29 11:28",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "特朗普涉台言论引发台北警惕美政策转向，台行政院长强调打造“非红供应链”",
-      "title_en": "Trump's Taiwan remarks raise concerns over US policy shift",
-      "summary_zh": "据路透社台北报道，美国总统特朗普周日在批评对华AI芯片限制法案时将台湾描述为中国一部分，引发台北方面高度警惕美国对台政策或出现转向，国民党周二要求赖清德政府就此作出具体交代。作为全球最大晶圆代工厂台积电（TSMC）所在地，台行政院长卓荣泰呼吁构建“非红”民主供应链，民进党高层亦反驳称美国会通过严厉芯片出口管制恰恰表明两岸并非一体。",
-      "summary_en": "",
-      "url": "https://whbl.com/2026/12/28/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift/",
-      "tickers": [
-        "TSM",
-        "NVDA",
-        "EWT",
-        "AVGO"
-      ],
-      "entities": [
-        "Donald Trump",
-        "TSMC",
-        "Cho Jung-tai",
-        "Lai Ching-te",
-        "Taiwan",
         "Reuters"
       ],
       "origin": "agent",
