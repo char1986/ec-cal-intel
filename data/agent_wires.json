@@ -1,14 +1,84 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T06:05:06Z",
-  "updated_at_bjt": "2026-12-30 14:05",
+  "updated_at_utc": "2026-12-30T07:35:05Z",
+  "updated_at_bjt": "2026-12-30 15:35",
   "total_items": 50,
   "buckets": {
     "wire_muse_2": "ok:25/25",
-    "wire_gemini_2": "ok:22/22",
-    "wire_muse_1": "ok:3/3"
+    "wire_muse_1": "ok:3/3",
+    "wire_gemini_2": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T07:00:00Z",
+      "published_at_bjt": "2026-12-30 15:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "英国12月房价同比跌0.1%为2024年1月以来首次年度下跌，单月跌0.4%",
+      "title_en": "UK house prices fell in annual terms during December, Nationwide says",
+      "summary_zh": "抵押贷款机构Nationwide周三表示，英国房价12月同比下跌0.1%，为2024年1月以来首次出现年度下跌，12月单月跌幅为0.4%。Reuters调查的经济学家此前预计12月房价同比微涨0.2%、环比跌0.2%，实际数据弱于预期，显示高利率环境下英国住房需求进一步降温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/uk/uk-house-prices-fell-annual-terms-during-december-nationwide-says-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "Nationwide Building Society",
+        "United Kingdom"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T06:56:00Z",
+      "published_at_bjt": "2026-12-30 14:56",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "亚股年末最后交易日转涨：MSCI亚太指数涨0.3%、恒生指数涨约1%，日元午后急升0.4%至162.05",
+      "title_en": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
+      "summary_zh": "MSCI亚太指数周三在多地年内最后一个交易日涨0.3%，恒生指数领涨约1%，韩国KOSPI则跌1.2%并录得26年来最大季度跌幅，三星电子跌2.8%、SK海力士跌2.9%；标普500期货涨0.2%、纳斯达克100期货涨0.4%。日元午后突然走强，一度升值0.4%至162.05兑1美元，美国10年期国债收益率持稳于5.06%附近，布伦特原油跌1.2%至每桶88.25美元，市场等待美联储12月会议纪要，利率互换市场预计其下月加息25个基点的概率近90%。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end%2c-yen-advances%3a-markets-wrap/92612489",
+      "tickers": [],
+      "entities": [
+        "MSCI Asia Pacific",
+        "Hang Seng Index",
+        "Kospi",
+        "Samsung Electronics",
+        "SK Hynix",
+        "Japanese yen",
+        "Federal Reserve",
+        "Brent crude",
+        "S&P 500",
+        "Nasdaq 100"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T06:49:00Z",
+      "published_at_bjt": "2026-12-30 14:49",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "印度央行要求银行模拟逾24种AI驱动网络攻击与欺诈场景，测试后10天内须提交结果",
+      "title_en": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "summary_zh": "据三名知情人士透露，印度储备银行上周以书面通知要求各银行模拟逾24种网络攻击与欺诈场景，包括客户银行凭证与一次性密码系统被攻破，以及IMPS即时转账与RTGS大额转账等关键支付基础设施受袭，银行须在测试完成后10天内向央行提交结果，此举将自愿性的红队演练升级为强制性压力测试。印度受监管机构今年已报告384起网络事件、为去年的两倍多，损失总额达41.9亿卢比，仅本月就有五家印度银行报告遭袭，AI工具令黑客攻击能力提升正迫使各国监管机构收紧金融业网络防御要求。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "Reserve Bank of India",
+        "IMPS",
+        "RTGS",
+        "Indian Computer Emergency Response Team"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-30T04:58:00Z",
       "published_at_bjt": "2026-12-30 12:58",
@@ -1322,74 +1392,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T07:11:00Z",
-      "published_at_bjt": "2026-12-29 15:11",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Focus Taiwan",
-      "title_zh": "中研院上调台湾2026年GDP增长预测至13.62%，AI需求为主要驱动力",
-      "title_en": "Academia Sinica raises Taiwan's 2026 GDP growth forecast to 13.62%",
-      "summary_zh": "台湾中央研究院经济研究所周二将台湾2026年GDP增长预测上调至13.62%，较7月预测的10.16%高3.46个百分点，也超过台湾“中央银行”13.50%的预测，理由是AI与高性能计算需求强劲，并预计2027年增长7.16%。该所称台湾今年前三季度经济已增长14.36%、第四季度预计增长11.66%，同时警告AI需求持续增长未必带来硬件投资同步增加，投资者仍在检验AI支出能否产生回报。",
-      "summary_en": "",
-      "url": "https://focustaiwan.tw/business/202612290010",
-      "tickers": [],
-      "entities": [
-        "Academia Sinica",
-        "Taiwan",
-        "Central Bank of Taiwan",
-        "Lin Chang-ching"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T06:59:00Z",
-      "published_at_bjt": "2026-12-29 14:59",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "韩国国会批准扩大清海部队任务范围至阿曼以南水域，更靠近霍尔木兹海峡",
-      "title_en": "South Korean parliament approves expanded naval mission near Hormuz",
-      "summary_zh": "韩国国会周二以215票赞成、14票反对、5票弃权批准延长清海部队部署，并将其行动范围扩大至阿曼以南、更靠近霍尔木兹海峡的水域，此举是在特朗普数月施压首尔为美以对伊战争作出贡献之后作出的。该部队将在驱逐舰和直升机之外新增海上巡逻机与无人扫雷设备，人员上限395人，任务期延至2027年12月31日，2027年费用约405亿韩元（约3025万美元），韩方称扫雷行动仅在敌对行动结束等条件允许且获东道国批准时进行。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/",
-      "tickers": [],
-      "entities": [
-        "South Korea",
-        "Cheonghae unit",
-        "Strait of Hormuz",
-        "Oman",
-        "Donald Trump",
-        "Iran",
-        "Kim Byung-joo"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T06:27:00Z",
-      "published_at_bjt": "2026-12-29 14:27",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "中国国有买家隔夜购入逾70万吨美国大豆，未受AI芯片法案担忧影响",
-      "title_en": "Chinese state buyers snap up US soybeans despite concerns about AI chip bill",
-      "summary_zh": "三名贸易商周二表示，中国国有买家隔夜趁价格下跌购入多达11船、逾70万吨美国大豆，船期安排在明年1月至4月，尽管市场担忧新的AI芯片出口限制可能令北京减少购买美国农产品。交易商估计在此次交易前，中国距完成2026/27年度购买2500万吨美国大豆的承诺还差250万至300万吨，芝加哥大豆期货周一因芯片法案可能抑制中国需求而下跌1.78%、周二小幅反弹。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-2026-12-29/",
-      "tickers": [],
-      "entities": [
-        "China",
-        "Donald Trump",
-        "Chicago soybean futures"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
