@@ -1,14 +1,99 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T04:50:06Z",
-  "updated_at_bjt": "2026-12-30 12:50",
+  "updated_at_utc": "2026-12-30T06:05:06Z",
+  "updated_at_bjt": "2026-12-30 14:05",
   "total_items": 50,
   "buckets": {
-    "wire_gemini_2": "ok:23/23",
-    "wire_muse_2": "ok:24/24",
+    "wire_muse_2": "ok:25/25",
+    "wire_gemini_2": "ok:22/22",
     "wire_muse_1": "ok:3/3"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T04:58:00Z",
+      "published_at_bjt": "2026-12-30 12:58",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "亚股年末最后交易日涨跌互现：恒生指数涨0.9%、KOSPI跌1.7%，日元升0.3%至162.30",
+      "title_en": "Stocks Fluctuate as 2026 Nears End, Yen Advances: Markets Wrap",
+      "summary_zh": "亚洲股市周三在多地年内最后一个交易日涨跌互现，MSCI亚太指数基本持平，恒生指数涨0.9%、日本东证指数涨0.7%，韩国KOSPI则跌1.7%并料创26年来最差季度，SK海力士跌4%、三星电子料创2000年以来最差季度。日元升值0.3%至162.30兑1美元，离岸人民币升0.1%至6.6636，美国10年期国债收益率持稳于5.06%，WTI原油跌1.3%至每桶77.92美元，市场等待美联储12月会议纪要，利率互换市场预计其下月加息25个基点的概率近90%。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489",
+      "tickers": [],
+      "entities": [
+        "MSCI Asia Pacific",
+        "Hang Seng Index",
+        "Kospi",
+        "Topix",
+        "SK Hynix",
+        "Samsung Electronics",
+        "Japanese yen",
+        "offshore yuan",
+        "Federal Reserve",
+        "WTI crude",
+        "S&P 500"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T04:34:00Z",
+      "published_at_bjt": "2026-12-30 12:34",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "国台办警告美对华芯片法案将冲击台湾半导体供应链并称或采取反制",
+      "title_en": "China blames Taiwan for betraying its own interests over US chip bill",
+      "summary_zh": "据路透社报道，中国国台办发言人朱凤莲周三就美国收紧对华先进芯片出口管制法案表态称，该法案同样将冲击台湾半导体供应链，指责台湾方面损害自身利益并警告中方可能采取反制措施。台湾方面则驳斥相关说法，重申与美国的合作是关键威慑力量，台海与半导体供应链地缘博弈再度升温。",
+      "summary_en": "",
+      "url": "https://www.koreatimes.co.kr/world/20261230/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "AMD",
+        "EWT"
+      ],
+      "entities": [
+        "Taiwan Affairs Office",
+        "Zhu Fenglian",
+        "Taiwan",
+        "TSMC",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T03:54:00Z",
+      "published_at_bjt": "2026-12-30 11:54",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "央行中间价创2022年7月来最强，离岸人民币升破6.67至三周新高",
+      "title_en": "Dollar perched near 22-month high ahead of Fed minutes",
+      "summary_zh": "据路透社报道，中国人民银行周三将人民币兑美元中间价上调至2022年7月以来最强水平，推动离岸人民币升至6.6656的三周高位。同期美元指数仍持稳于106.78（年内料涨近9%），日元在162.745附近徘徊并逼近联合干预敏感区，市场静待美联储12月会议纪要及10年期美债5.06%高位走势。",
+      "summary_en": "",
+      "url": "https://www.globalbankingandfinance.com/dollar-perched-near-22-month-high-ahead-fed-minutes/",
+      "tickers": [
+        "CNH=X",
+        "DX-Y.NYB",
+        "USDJPY=X",
+        "^TNX"
+      ],
+      "entities": [
+        "PBOC",
+        "Federal Reserve",
+        "Nomura",
+        "China Securities",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-30T03:52:00Z",
       "published_at_bjt": "2026-12-30 11:52",
@@ -58,6 +143,32 @@
         "Taiex",
         "eToro",
         "Josh Gilbert"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T02:52:00Z",
+      "published_at_bjt": "2026-12-30 10:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "Oracle拟向Broadcom借入最高157亿美元购买OpenAI自研Jalapeño芯片，或回租给OpenAI",
+      "title_en": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+      "summary_zh": "据The Information援引知情人士报道，Oracle已安排向Broadcom借入最高157亿美元，用于购买OpenAI自研的数据中心芯片Jalapeño，Oracle可能直接持有芯片并回租给OpenAI，芯片采购总额可能超过贷款金额，这是OpenAI首个此类融资安排。Reuters表示暂无法核实该报道，Oracle、Broadcom与OpenAI均未立即回应置评请求；Oracle本月早些时候已在文件中披露一笔最高157亿美元的贷款协议但未点名供应商，Jalapeño为OpenAI与Broadcom共同设计的AI推理芯片，循环信贷规模进一步扩大。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+      "tickers": [
+        "ORCL",
+        "AVGO"
+      ],
+      "entities": [
+        "Oracle",
+        "Broadcom",
+        "OpenAI",
+        "Jalapeño",
+        "The Information"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
@@ -1279,112 +1390,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T05:49:00Z",
-      "published_at_bjt": "2026-12-29 13:49",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "一艘载有17名印度海员货轮遭无人机袭击致1死并改航阿联酋",
-      "title_en": "Drone attack kills Indian seafarer on Antigua and Barbuda-flagged vessel",
-      "summary_zh": "据路透社孟买报道，印度航运部长索诺瓦尔表示，悬挂安提瓜和巴布达国旗的货轮“Ocean Freedom”号周一遭无人机袭击，导致1名印度海员死亡，船上共载有17名印度海员。该船遇袭后已改航阿联酋，官方未披露遇袭具体坐标，但中东水域航运安全风险持续推高油轮保险与绕航成本。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/drone-attack-kills-indian-seafarer-on-antigua-and-barbuda-flagged-vessel",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "ZIM",
-        "STNG"
-      ],
-      "entities": [
-        "Sarbananda Sonowal",
-        "Ocean Freedom",
-        "UAE",
-        "India",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T05:39:00Z",
-      "published_at_bjt": "2026-12-29 13:39",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "路透调查：受AI芯片出口繁荣推动，韩国12月出口同比料飙升87.9%",
-      "title_en": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
-      "summary_zh": "据路透社首尔报道，周二发布的最新经济学家调查显示，受全球AI算力基础设施对存储芯片需求持续井喷带动，韩国12月出口额预计同比飙升87.9%。作为全球半导体与AI周期核心晴雨表，韩国出口数据将于1月1日正式公布，进一步印证SK海力士与三星电子高带宽存储（HBM）出货动能强劲。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/south-korea-december-exports-seen-rising-879-as-chip-boom-endures-reuters-poll-5105743",
-      "tickers": [
-        "000660.KS",
-        "005930.KS",
-        "MU",
-        "EWY",
-        "NVDA"
-      ],
-      "entities": [
-        "South Korea",
-        "SK Hynix",
-        "Samsung Electronics",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T05:10:00Z",
-      "published_at_bjt": "2026-12-29 13:10",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "亚洲科技股午间扩大涨幅：半导体指数涨2.1%创一周最大涨幅，纳指期货转涨0.2%",
-      "title_en": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
-      "summary_zh": "亚洲股市周二午间涨幅扩大，MSCI亚太指数涨0.9%，由台湾和韩国市场领涨，区域半导体相关股票指数涨2.1%、创一周来最大涨幅，SK海力士、爱德万测试和联发科均走高，纳斯达克100指数期货抹去早盘跌幅、转涨0.2%。美国10年期国债收益率上升4个基点至5.06%，彭博美元指数跌0.1%，投资者暂时看淡美国收紧对华先进芯片出口限制与打击古巴带来的地缘紧张，焦点转向周三公布的美联储12月会议纪要。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/stocks-advance-on-tech%3b-treasuries-and-dollar-slip%3a-markets-wrap/92608019",
-      "tickers": [],
-      "entities": [
-        "MSCI Asia Pacific",
-        "SK Hynix",
-        "Advantest",
-        "MediaTek",
-        "Nasdaq 100",
-        "Federal Reserve",
-        "Cuba"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T05:06:00Z",
-      "published_at_bjt": "2026-12-29 13:06",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "韩国总统府公布2027年个税减免计划：上调最低两档起征门槛并提高餐补免税额",
-      "title_en": "South Korea plans income tax relief to address cost-of-living pressure",
-      "summary_zh": "据路透社首尔报道，韩国总统府周二宣布计划上调最低两档个人所得税税率门槛并提高餐补免税上限，同时下调年收入逾1.2亿韩元（约8.96万美元）群体的扣除额度，以缓解生活成本压力。该方案需经国会批准并于2027年生效，背景下韩国2027年工薪个税预算收入已从2023年的59.1万亿韩元升至102.4万亿韩元。",
-      "summary_en": "",
-      "url": "https://www.thestar.com.my/news/world/2026/12/29/south-korea-plans-income-tax-relief-to-address-cost-of-living-pressure",
-      "tickers": [
-        "EWY",
-        "KRW=X",
-        "^KS11"
-      ],
-      "entities": [
-        "South Korea",
-        "National Assembly",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
