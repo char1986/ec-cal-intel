@@ -1,24 +1,101 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T06:05:45Z",
-  "updated_at_bjt": "2026-12-30 14:05",
+  "updated_at_utc": "2026-12-30T07:35:40Z",
+  "updated_at_bjt": "2026-12-30 15:35",
   "window_hours": 48,
-  "total_items": 94,
+  "total_items": 95,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:50(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:5",
-    "eia_energy": "ok:1",
     "dcd_rss": "ok:3",
+    "eia_energy": "ok:1",
+    "cnbc_tech": "ok:14",
     "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:12",
+    "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:77,official_rss:17"
+    "translation": "cached:11,new:1,fail:0",
+    "mix": "agent:77,official_rss:18"
   },
   "items": [
+    {
+      "id": "c40bd18d632e",
+      "published_at_utc": "2026-12-30T07:00:00Z",
+      "published_at_bjt": "2026-12-30 15:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "英国12月房价同比跌0.1%为2024年1月以来首次年度下跌，单月跌0.4%",
+      "title_en": "UK house prices fell in annual terms during December, Nationwide says",
+      "translated": true,
+      "summary_zh": "抵押贷款机构Nationwide周三表示，英国房价12月同比下跌0.1%，为2024年1月以来首次出现年度下跌，12月单月跌幅为0.4%。Reuters调查的经济学家此前预计12月房价同比微涨0.2%、环比跌0.2%，实际数据弱于预期，显示高利率环境下英国住房需求进一步降温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/uk/uk-house-prices-fell-annual-terms-during-december-nationwide-says-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "Nationwide Building Society",
+        "United Kingdom"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "bf9d13ab1d4e",
+      "published_at_utc": "2026-12-30T06:49:00Z",
+      "published_at_bjt": "2026-12-30 14:49",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "印度央行要求银行模拟逾24种AI驱动网络攻击与欺诈场景，测试后10天内须提交结果",
+      "title_en": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "translated": true,
+      "summary_zh": "据三名知情人士透露，印度储备银行上周以书面通知要求各银行模拟逾24种网络攻击与欺诈场景，包括客户银行凭证与一次性密码系统被攻破，以及IMPS即时转账与RTGS大额转账等关键支付基础设施受袭，银行须在测试完成后10天内向央行提交结果，此举将自愿性的红队演练升级为强制性压力测试。印度受监管机构今年已报告384起网络事件、为去年的两倍多，损失总额达41.9亿卢比，仅本月就有五家印度银行报告遭袭，AI工具令黑客攻击能力提升正迫使各国监管机构收紧金融业网络防御要求。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "Reserve Bank of India",
+        "IMPS",
+        "RTGS",
+        "Indian Computer Emergency Response Team"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "7d42b8514393",
+      "published_at_utc": "2026-12-30T06:23:11Z",
+      "published_at_bjt": "2026-12-30 14:23",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "报告称，甲骨文准备从博通公司斥资 157 亿美元购买 OpenAI 芯片",
+      "title_en": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "ORCL"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "7f2837d6bc0d",
       "published_at_utc": "2026-12-30T04:58:00Z",
@@ -50,7 +127,9 @@
         "offshore yuan",
         "Federal Reserve",
         "WTI crude",
-        "S&P 500"
+        "S&P 500",
+        "Brent crude",
+        "Nasdaq 100"
       ],
       "also_reported_by": []
     },
@@ -117,9 +196,7 @@
         "The Information",
         "Reuters"
       ],
-      "also_reported_by": [
-        "Reuters"
-      ]
+      "also_reported_by": []
     },
     {
       "id": "308cce04584a",
@@ -2851,77 +2928,6 @@
         "Nvidia",
         "Singapore Police Force",
         "H800"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "5129350681c6",
-      "published_at_utc": "2026-12-28T07:19:00Z",
-      "published_at_bjt": "2026-12-28 15:19",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普称美军精确打击哈瓦那，摧毁古巴军事设施与海军造船厂",
-      "title_en": "Trump says US military launched precision strike against Cuba",
-      "translated": true,
-      "summary_zh": "特朗普周一在Truth Social发文称，美军与美国南方司令部已对古巴发动精确打击，摧毁哈瓦那港的军事设施与海军造船厂，并称已消除其进攻性无人机与导弹计划的全部进攻性武器，行动“完全成功”。特朗普警告若古巴对美国采取任何进攻行动，将遭到“威力大得多、严厉得多”的打击，此次行动是其长期威胁古巴共产党领导层、并对该岛实施经济与石油封锁后的重大升级，地缘与能源供应风险骤然升温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GC=F",
-        "XLE",
-        "VIX"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Cuba",
-        "Havana",
-        "US Southern Command",
-        "Pete Hegseth",
-        "Iran",
-        "United States",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "9022b1ea8741",
-      "published_at_utc": "2026-12-28T07:07:00Z",
-      "published_at_bjt": "2026-12-28 15:07",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "亚太股市午后跌幅扩大：KOSPI跌2%，日元贬至162.39创五个月新低再触干预警戒",
-      "title_en": "Stocks falter on chip worries; yen hits five-month low",
-      "translated": true,
-      "summary_zh": "据路透社新加坡报道，受美国对华AI芯片法案引发的贸易与估值担忧拖累，周一亚太股市普遍走弱，韩国KOSPI跌2%、恒指跌1%、日经跌0.7%、台湾加权指数跌0.4%，MSCI亚太指数跌0.7%（12月料跌超3%，连跌四个月）。避险买盘推动美元指数升0.2%至106.36，日元跌至162.39兑1美元（创7月底美日联合干预以来五个月新低），比特币跌逾2%至48579.18美元，布伦特报90.45美元（全年料涨49%，创2021年来最大年涨幅）。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
-      "tickers": [
-        "USDJPY=X",
-        "DX-Y.NYB",
-        "KOSPI",
-        "^HSI",
-        "^N225",
-        "BTC-USD",
-        "BZ=F"
-      ],
-      "entities": [
-        "Bank of Japan",
-        "Federal Reserve",
-        "MSCI Asia-Pacific",
-        "KOSPI",
-        "Reuters"
       ],
       "also_reported_by": []
     }
