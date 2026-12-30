@@ -1,14 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T12:35:07Z",
-  "updated_at_bjt": "2026-12-30 20:35",
-  "total_items": 51,
+  "updated_at_utc": "2026-12-30T13:35:06Z",
+  "updated_at_bjt": "2026-12-30 21:35",
+  "total_items": 55,
   "buckets": {
-    "wire_muse_1": "ok:3/3",
-    "wire_muse_2": "ok:27/27",
-    "wire_gemini_2": "ok:21/21"
+    "wire_muse_2": "ok:28/28",
+    "wire_gemini_2": "ok:24/24",
+    "wire_muse_1": "ok:3/3"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T12:00:00Z",
+      "published_at_bjt": "2026-12-30 20:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "PR Newswire",
+      "title_zh": "Sharon AI签下9.2亿美元GPU算力合同，客户须预付2.3亿美元",
+      "title_en": "Sharon AI Signs US$920 Million GPU Contract for 10.6 MW Over 4.75 Years",
+      "summary_zh": "Sharon AI周三宣布与一家美国AI原生公司签下4.75年期、约10.6兆瓦GPU算力协议，合同总价值约9.2亿美元、年均约1.93亿美元，折合每兆瓦每年1820万美元且单价高于此前同等容量合同，客户须预付25%即约2.3亿美元，公司拟用以偿还该GPU集群的优先债务。公司称新签及修订协议合计新增逾25亿美元合同总价值、以替代因美国商务部BIS临时最终规则而终止的合同，但其合同总价值仍从11月16日的96亿美元降至12月30日的89亿美元，显示出口管制对海外算力合同的冲击尚未完全对冲。",
+      "summary_en": "",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261230cn27748/sharon-ai-signs-us920-million-gpu-contract-for-106-mw-over-475-years",
+      "tickers": [
+        "SHAZ"
+      ],
+      "entities": [
+        "Sharon AI",
+        "Bureau of Industry and Security",
+        "NVIDIA"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T12:00:00Z",
+      "published_at_bjt": "2026-12-30 20:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "PR Newswire",
+      "title_zh": "Sharon AI完成3.3亿美元战略融资，由Oaktree锚定、发行价溢价约25%",
+      "title_en": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
+      "summary_zh": "Sharon AI周三宣布已签署3.3亿美元战略融资的证券购买协议，融资获超额认购并由Oaktree旗下基金锚定，发行价为每单位38.14美元、较12月29日收盘价溢价约25%，预计2027年1月初交割，资金将用于订购Albury科技园首期80兆瓦的网络与长周期算力设备。其中1亿美元将用于认购土地、电力与厂房开发商Stark Focus Group（拟更名为Barry AI）的可转换优先票据，首期80兆瓦数据中心预计2027年下半年投入服务，公司预计2027年可供出售的GPU容量约184兆瓦。",
+      "summary_en": "",
+      "url": "https://www.tradingview.com/news/prnewswire:9b21f38ed2274:0-sharon-ai-announces-oversubscribed-us-330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/",
+      "tickers": [
+        "SHAZ"
+      ],
+      "entities": [
+        "Sharon AI",
+        "Oaktree Capital Management",
+        "Stark Focus Group",
+        "Barry AI",
+        "Albury Technology Park"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T11:57:00Z",
+      "published_at_bjt": "2026-12-30 19:57",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "特斯拉有望终结三年交付下滑：预期Q4交付47.9万辆增14.6%，首批Cybercab已售出",
+      "title_en": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines",
+      "summary_zh": "据路透社报道，Visible Alpha一致预期显示特斯拉本周六公布的Q4交付量约47.9万辆（同比增14.6%），推动2026年全年交付约180万辆（同比增9.8%），为三年来首次年度正增长；欧洲市场反弹对冲了中国销量下滑及美国取消7500美元税收抵免的影响。此外，特斯拉上周已向外部客户交付首辆无方向盘Cybercab（定价29990美元），且受监管FSD已获欧盟成员国支持并于12月4日在中国部分车型启动推送。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/30/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines/",
+      "tickers": [
+        "TSLA"
+      ],
+      "entities": [
+        "Tesla",
+        "Elon Musk",
+        "Cybercab",
+        "Visible Alpha",
+        "Cox Automotive",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-30T11:36:00Z",
       "published_at_bjt": "2026-12-30 19:36",
@@ -59,6 +133,69 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T11:15:00Z",
+      "published_at_bjt": "2026-12-30 19:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美股盘前期指分化静待美联储纪要，网安股大涨近4%、芯片股小幅反弹",
+      "title_en": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
+      "summary_zh": "据路透社报道，美股周三盘前道指期货微跌0.07%、标普500期货持平（+0.01%）、纳指100期货涨0.3%（+83.25点）；谷歌因Gemini模型代码失窃盘前跌0.5%，但网安股CrowdStrike与Palo Alto Networks各涨3.7%、Fortinet涨3.8%。芯片股方面，博通盘前涨1.1%、AMD涨0.7%、英特尔涨0.6%、英伟达涨0.2%；费城半导体指数今年以来仍累涨36%，显著跑赢标普500的8%涨幅，市场静待美联储纪要。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/30/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/",
+      "tickers": [
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "CRWD",
+        "PANW",
+        "FTNT",
+        "AVGO",
+        "AMD",
+        "INTC",
+        "NVDA",
+        "GOOGL"
+      ],
+      "entities": [
+        "Wall Street",
+        "Google",
+        "CrowdStrike",
+        "Palo Alto Networks",
+        "Fortinet",
+        "Federal Reserve",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T10:59:00Z",
+      "published_at_bjt": "2026-12-30 18:59",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "Stellantis以8.12亿美元将美国印第安纳电池合资工厂49%股权售予三星SDI",
+      "title_en": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
+      "summary_zh": "据路透社报道，Stellantis周三同意以约8.12亿美元（1.08万亿韩元）现金将其持有的美国印第安纳州StarPlus Energy合资电池工厂49%股权出售给三星SDI，交易需获美国能源部批准并预计2027年完成。交易完成后三星SDI将实现100%控股，并将其作为其在北美的第二座全资电池制造基地（同时布局固定式储能电池业务）。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/stellantis-sell-us-battery-jv-stake-samsung-sdi-812-million",
+      "tickers": [
+        "STLA",
+        "006400.KS"
+      ],
+      "entities": [
+        "Stellantis",
+        "Samsung SDI",
+        "StarPlus Energy",
+        "US Department of Energy",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-30T10:46:00Z",
@@ -1398,27 +1535,6 @@
         "Nicholas Godec",
         "Chicago",
         "Seattle"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T13:13:00Z",
-      "published_at_bjt": "2026-12-29 21:13",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "中国以旧换新补贴延至2027年，但智能手机、家电与燃油车被移出清单",
-      "title_en": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
-      "summary_zh": "中国将消费品以旧换新补贴计划延长至2027年，新清单涵盖新能源汽车、清洁机器人、节水马桶与淋浴设备及厨房燃气灶具，但移除了今年符合补贴的冰箱、电视、电脑等家电以及智能手机、平板和2.0升及以下排量燃油乘用车。设备更新补贴亦延续至2027年并继续以超长期特别国债资金支持、金额未披露；今年该计划获2500亿元人民币（约374.7亿美元）资金、截至12月22日带动销售额逾2.4万亿元，而11月零售销售同比仅增0.5%，智能手机与家电需求的政策支撑将被撤走。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/retail-consumer/china-renews-consumer-goods-trade-in-scheme-leaves-out-smartphones-petrol-cars-2026-12-29/",
-      "tickers": [],
-      "entities": [
-        "China",
-        "National Development and Reform Commission",
-        "Ministry of Finance"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
