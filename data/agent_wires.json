@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T07:35:05Z",
-  "updated_at_bjt": "2026-12-30 15:35",
-  "total_items": 50,
+  "updated_at_utc": "2026-12-30T07:50:06Z",
+  "updated_at_bjt": "2026-12-30 15:50",
+  "total_items": 51,
   "buckets": {
+    "wire_gemini_2": "ok:23/23",
     "wire_muse_2": "ok:25/25",
-    "wire_muse_1": "ok:3/3",
-    "wire_gemini_2": "ok:22/22"
+    "wire_muse_1": "ok:3/3"
   },
   "items": [
     {
@@ -78,6 +78,65 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T06:46:00Z",
+      "published_at_bjt": "2026-12-30 14:46",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "路透独家：AI网络威胁激增，印度央行强制银行演练逾24种网攻场景并限10日汇报",
+      "title_en": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "summary_zh": "据路透社孟买独家报道，印度央行（RBI）上周下发机密指令，要求银行模拟逾24种涵盖客户凭证盗取、一次性密码及IMPS/RTGS核心支付系统的AI网络攻击与欺诈场景，并在测试完成后10日内提交结果。今年以来印度受监管机构共报告384起网络事件（同比翻倍余）、损失达41.9亿卢比，仅本月已有5家银行遇袭（一家小银行失窃逾9亿卢比约合962万美元），新加坡金管局与英国央行亦同步收紧AI网安压力测试。",
+      "summary_en": "",
+      "url": "https://whbl.com/2026/12/30/exclusive-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say/",
+      "tickers": [
+        "INDA",
+        "HDB",
+        "IBN",
+        "CRWD",
+        "PANW"
+      ],
+      "entities": [
+        "Reserve Bank of India",
+        "CERT-In",
+        "MAS",
+        "Bank of England",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T05:25:00Z",
+      "published_at_bjt": "2026-12-30 13:25",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "UKMTO证实不明投射物击中沙特阿美吉赞炼厂油轮，红海40万桶/日枢纽面临威胁",
+      "title_en": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）周三证实，一枚不明投射物击中停靠在沙特阿美红海吉赞（Jazan）炼厂（日加工能力40万桶）的一艘油轮，目前船员安全、暂未发现环境影响；沙特民防部门稍早发布警告后数分钟解除险情。此次袭船标志着航运风险已从霍尔木兹海峡扩散至红海曼德海峡这一替代外运通道，进一步推高地区航运保险费率与绕航成本。",
+      "summary_en": "",
+      "url": "https://www.gdnonline.com/Details/1417220/Saudi-Arabia-lifts-Jazan-alert-UKMTO-says-tanker-hit-at-refinery",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "2222.SR",
+        "STNG",
+        "FRO",
+        "XLE"
+      ],
+      "entities": [
+        "UKMTO",
+        "Saudi Aramco",
+        "Jazan Refinery",
+        "Red Sea",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-30T04:58:00Z",
@@ -1366,32 +1425,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T07:16:00Z",
-      "published_at_bjt": "2026-12-29 15:16",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "韩国国会批准扩大霍尔木兹海峡附近海军护航任务",
-      "title_en": "South Korean parliament approves expanded naval mission near Hormuz",
-      "summary_zh": "据路透社报道，在近期霍尔木兹海峡油轮接连遇袭、海湾能源通道风险急剧升温背景下，韩国国会周二批准扩大在霍尔木兹海峡附近的海军护航任务部署。此举反映亚洲主要原油与LNG进口国正加快强化关键能源航道护卫能力，亦令中东航运与地缘博弈继续支撑高油价预期。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/29/south-korean-parliament-approves-expanded-naval-mission-near-hormuz/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "EWY",
-        "XLE"
-      ],
-      "entities": [
-        "South Korea",
-        "Strait of Hormuz",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
