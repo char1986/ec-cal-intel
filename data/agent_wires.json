@@ -1,14 +1,67 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T15:35:10Z",
-  "updated_at_bjt": "2026-12-30 23:35",
-  "total_items": 58,
+  "updated_at_utc": "2026-12-30T16:20:06Z",
+  "updated_at_bjt": "2026-12-31 00:20",
+  "total_items": 59,
   "buckets": {
+    "wire_gemini_2": "ok:25/25",
     "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:30/30",
-    "wire_gemini_2": "ok:24/24"
+    "wire_muse_2": "ok:30/30"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T15:30:00Z",
+      "published_at_bjt": "2026-12-30 23:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "EIA / Reuters",
+      "title_zh": "EIA官方证实美国商业原油库存骤增496万桶，WTI跌2.6%至76.89美元/桶",
+      "title_en": "US crude stocks rise 5 million barrels as oil falls 2.6% to $76.89",
+      "summary_zh": "美国能源信息署（EIA）周三公布官方数据显示，截至12月25日当周美国商业原油库存意外增加496万桶（约500万桶）至4.283亿桶，与市场此前预期的减少52.5万桶大幅背离，但低于周二API公布的850万桶增幅。受库存超预期累积打压，WTI原油期货跌幅扩大至2.6%报76.89美元/桶，市场对2027年全球原油供应过剩的担忧盖过中东及古巴地缘扰动。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
+      "tickers": [
+        "CL=F",
+        "BZ=F",
+        "USO",
+        "XLE"
+      ],
+      "entities": [
+        "EIA",
+        "API",
+        "US Energy Information Administration",
+        "WTI"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "MNI / TradingView",
+      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
+      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
+      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
+      "summary_en": "",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
+      "tickers": [
+        "^GSPC",
+        "^DJI",
+        "DX-Y.NYB",
+        "^TNX"
+      ],
+      "entities": [
+        "Chicago PMI",
+        "MNI",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-30T14:45:00Z",
       "published_at_bjt": "2026-12-30 22:45",
@@ -564,32 +617,6 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
-      "title_en": "European shares set for best month since April; Fed minutes eyed",
-      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "STOXX 600",
-        "Federal Reserve",
-        "CME FedWatch",
-        "Reckitt",
-        "Italy",
-        "Cuba",
-        "Houthis",
-        "Saudi Arabia"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T08:18:00Z",
-      "published_at_bjt": "2026-12-30 16:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "欧股迈向4月来最佳月度表现；市场聚焦美联储纪要及1月加息85%定价",
       "title_en": "European shares set for best month since April; Fed minutes eyed",
       "summary_zh": "据路透社报道，周三泛欧STOXX 600指数涨0.2%报663.63点，受医疗保健与化工板块领涨及油价回落逾1%提振，旅游休闲板块涨0.4%。市场静待格林威治时间19:00公布的美联储12月会议纪要（CME FedWatch定价1月加息25个基点概率达85%），意大利参议院周二通过2027年预算案并将财政赤字目标上调至GDP的3.4%。",
@@ -609,6 +636,32 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T08:18:00Z",
+      "published_at_bjt": "2026-12-30 16:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
+      "title_en": "European shares set for best month since April; Fed minutes eyed",
+      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "Federal Reserve",
+        "CME FedWatch",
+        "Reckitt",
+        "Italy",
+        "Cuba",
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T08:11:23Z",
@@ -1535,34 +1588,6 @@
         "TSMC",
         "Coherent",
         "Marvell",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T16:01:00Z",
-      "published_at_bjt": "2026-12-30 00:01",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "路透独家：面对伊拉克政府压力，伊朗加大对伊拉克什叶派民兵武装武器与资金输送",
-      "title_en": "Exclusive-Iran boosts arms and cash to Iraqi militia ally facing government pressure",
-      "summary_zh": "据路透社迪拜独家报道，为反制伊拉克亲美总理试图整合解散民兵旅的举措，伊朗已加大对伊拉克盟友“真主旅”（Kataib Hezbollah）的武器与现金供应。美国财长贝森特此前亦承诺持续打击伊朗地区代理势力及其资金链，海湾安全与原油供应风险同步升温。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/exclusive-iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "Iran",
-        "Kataib Hezbollah",
-        "Iraq",
-        "Scott Bessent",
         "Reuters"
       ],
       "origin": "agent",
