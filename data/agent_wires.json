@@ -1,14 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T22:35:06Z",
-  "updated_at_bjt": "2026-12-31 06:35",
+  "updated_at_utc": "2026-12-30T23:20:06Z",
+  "updated_at_bjt": "2026-12-31 07:20",
   "total_items": 63,
   "buckets": {
+    "wire_gemini_2": "ok:24/24",
     "wire_muse_1": "ok:7/7",
-    "wire_muse_2": "ok:32/32",
-    "wire_gemini_2": "ok:24/24"
+    "wire_muse_2": "ok:32/32"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T21:15:00Z",
+      "published_at_bjt": "2026-12-31 05:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美股周三收盘重挫：道指跌493点失守5万关口，AI网安担忧升温推升CRWD涨3.4%",
+      "title_en": "Stocks drop as AI uncertainty mounts",
+      "summary_zh": "据路透社报道，美联储放鹰纪要叠加AI模型安全与行业前景担忧打压风险偏好，美股周三全线收跌：道指跌493.43点（-0.98%）报49962.51点，标普500跌61.96点（-0.84%）报7331.44点，纳指跌206.51点（-0.83%）报24729.82点。资金大举涌入网络安全板块，CrowdStrike收涨3.4%、Palo Alto Networks涨3%。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
+      "tickers": [
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "CRWD",
+        "PANW"
+      ],
+      "entities": [
+        "Wall Street",
+        "CrowdStrike",
+        "Palo Alto Networks",
+        "Federal Reserve",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-30T20:44:00Z",
       "published_at_bjt": "2026-12-31 04:44",
@@ -101,6 +130,34 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T19:36:00Z",
+      "published_at_bjt": "2026-12-31 03:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "路透独家：Anthropic披露同期成功拦截类似谷歌Gemini案的黑客入侵企图",
+      "title_en": "Exclusive: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "summary_zh": "据路透社援引知情人士独家报道，Anthropic在谷歌披露Gemini 4 Hydrogen及Carbon模型代码失窃同期，亦检测到并成功阻断类似入侵企图。知情人士称Anthropic未发现源代码、客户及员工数据、模型或权重受损，凸显全球头部AI实验室正面临严峻间谍与网络攻击威胁。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai",
+      "tickers": [
+        "GOOGL",
+        "CRWD",
+        "PANW",
+        "FTNT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Google",
+        "Mistral",
+        "Alphabet",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-30T19:00:00Z",
@@ -276,6 +333,32 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "MNI / TradingView",
+      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
+      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
+      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
+      "summary_en": "",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
+      "tickers": [
+        "^GSPC",
+        "^DJI",
+        "DX-Y.NYB",
+        "^TNX"
+      ],
+      "entities": [
+        "Chicago PMI",
+        "MNI",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "WSJ",
       "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
       "title_en": "Chicago Business Activity Rose at Slower Pace in December",
@@ -311,32 +394,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "MNI / TradingView",
-      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
-      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
-      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
-      "summary_en": "",
-      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
-      "tickers": [
-        "^GSPC",
-        "^DJI",
-        "DX-Y.NYB",
-        "^TNX"
-      ],
-      "entities": [
-        "Chicago PMI",
-        "MNI",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -384,6 +441,32 @@
       "entities": [
         "Wall Street",
         "Federal Reserve",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:30:00Z",
+      "published_at_bjt": "2026-12-30 22:30",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters / Business Wire",
+      "title_zh": "NRG Energy签署15年期1GW AI超算供电大单，拟斥资32亿美元建德州燃气电站",
+      "title_en": "NRG Energy to Build $3.2 Billion Texas Plant Under 15-Year AI Hyperscaler Deal",
+      "summary_zh": "据路透社报道，美国电力巨头NRG Energy周三宣布与一家未具名投资级全球云与AI超大规模厂商签署15年期购电协议（PPA），为德州新增约1GW数据中心负荷供电，并支撑新建耗资32亿美元、总装机1.2GW的配套燃气电站（预计年调整后EBITDA约5亿美元）。公司同时披露正就另外2.4GW潜在项目推进谈判，并重申2026—2027年30亿美元回购计划（含即将启动的10亿美元加速回购）。",
+      "summary_en": "",
+      "url": "https://energynow.com/2026/12/nrg-energy-to-build-3-2-billion-texas-plant-under-15-year-ai-hyperscaler-deal/",
+      "tickers": [
+        "NRG",
+        "VST",
+        "CEG",
+        "GEV"
+      ],
+      "entities": [
+        "NRG Energy",
+        "ERCOT",
         "Reuters"
       ],
       "origin": "agent",
@@ -851,32 +934,6 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
-      "title_en": "European shares set for best month since April; Fed minutes eyed",
-      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "STOXX 600",
-        "Federal Reserve",
-        "CME FedWatch",
-        "Reckitt",
-        "Italy",
-        "Cuba",
-        "Houthis",
-        "Saudi Arabia"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T08:18:00Z",
-      "published_at_bjt": "2026-12-30 16:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "欧股迈向4月来最佳月度表现；市场聚焦美联储纪要及1月加息85%定价",
       "title_en": "European shares set for best month since April; Fed minutes eyed",
       "summary_zh": "据路透社报道，周三泛欧STOXX 600指数涨0.2%报663.63点，受医疗保健与化工板块领涨及油价回落逾1%提振，旅游休闲板块涨0.4%。市场静待格林威治时间19:00公布的美联储12月会议纪要（CME FedWatch定价1月加息25个基点概率达85%），意大利参议院周二通过2027年预算案并将财政赤字目标上调至GDP的3.4%。",
@@ -896,6 +953,32 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T08:18:00Z",
+      "published_at_bjt": "2026-12-30 16:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
+      "title_en": "European shares set for best month since April; Fed minutes eyed",
+      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "Federal Reserve",
+        "CME FedWatch",
+        "Reckitt",
+        "Italy",
+        "Cuba",
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T08:11:23Z",
@@ -1545,33 +1628,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-29T22:45:00Z",
-      "published_at_bjt": "2026-12-30 06:45",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美联邦法官紧急叫停Kalshi、Coinbase及Bitnomial个股永续合约，限CFTC七日内执行",
-      "title_en": "US judge blocks Kalshi, Coinbase stock perpetuals",
-      "summary_zh": "据路透社报道，纽约曼哈顿联邦法官斯科菲尔德周二颁布临时禁令，叫停美国商品期货交易委员会（CFTC）此前对Kalshi、Coinbase及Bitnomial推出单只股票永续合约的批准，并限期CFTC在7日内执行。法官指出仅Kalshi一家11月永续合约成交量即近110亿美元，高杠杆强平风险可能冲击底层美股稳定性，而CFTC在未作解释的情况下转变立场并仓促放行属不合理行政行为。",
-      "summary_en": "",
-      "url": "https://ca.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5031107",
-      "tickers": [
-        "COIN",
-        "CME",
-        "ICE"
-      ],
-      "entities": [
-        "CFTC",
-        "Kalshi",
-        "Coinbase",
-        "Bitnomial",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-29T22:20:00Z",
       "published_at_bjt": "2026-12-30 06:20",
       "track": "ai_compute",
@@ -1604,74 +1660,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T21:16:00Z",
-      "published_at_bjt": "2026-12-30 05:16",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "美众议院将于明年2月9日传唤马斯克、奥特曼、阿莫代伊、皮查伊及扎克伯格作证",
-      "title_en": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
-      "summary_zh": "据路透社报道，即将出任美国众议院能源与商业委员会主席的民主党议员弗兰克·帕隆周二宣布，将于2027年2月9日举行新一届国会首批重磅AI听证会，传唤马斯克（xAI）、奥特曼（OpenAI）、阿莫代伊（Anthropic）、皮查伊（Alphabet）及扎克伯格（Meta）出席作证。随着民主党在11月中期选举凭借强监管诉求大胜，华盛顿正从特朗普政府的宽松路线转向实质性联邦护栏立法审查。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/29/us-house-panel-sets-february-hearing-with-leading-ai-executives/",
-      "tickers": [
-        "GOOGL",
-        "META",
-        "TSLA",
-        "NVDA",
-        "MSFT"
-      ],
-      "entities": [
-        "Elon Musk",
-        "Sam Altman",
-        "Dario Amodei",
-        "Sundar Pichai",
-        "Mark Zuckerberg",
-        "House Energy and Commerce Committee",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T21:15:00Z",
-      "published_at_bjt": "2026-12-30 05:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美股周二收跌：纳指跌0.61%、10年期美债冲上5.105%，美光跌4.5%、谷歌跌1.6%",
-      "title_en": "Equities end lower as AI worries, rising yields stir caution",
-      "summary_zh": "据路透社纽约报道，受谷歌Gemini 4模型代码失窃及10年期美债收益率飙升至5.105%（12月4日以来新高）拖累，周二美股道指跌25.98点（-0.05%）报50455.94点，标普500跌25.57点（-0.34%）报7393.40点，纳指跌154.30点（-0.61%）报24936.33点。科技巨头普遍承压，Alphabet跌1.6%领跌道指，美光跌4.5%、博通跌1.5%、英伟达跌1.2%、微软跌0.4%；量子计算股IonQ获纳入标普中盘400指数大涨8.4%，能源板块涨逾1%。",
-      "summary_en": "",
-      "url": "https://whtc.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/",
-      "tickers": [
-        "^DJI",
-        "^GSPC",
-        "^IXIC",
-        "^TNX",
-        "GOOGL",
-        "MU",
-        "AVGO",
-        "NVDA",
-        "MSFT",
-        "IONQ"
-      ],
-      "entities": [
-        "Wall Street",
-        "US Treasury",
-        "Alphabet",
-        "Micron",
-        "Broadcom",
-        "Nvidia",
-        "IonQ",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
