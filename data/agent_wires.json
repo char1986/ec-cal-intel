@@ -1,14 +1,107 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T20:20:06Z",
-  "updated_at_bjt": "2026-12-31 04:20",
-  "total_items": 60,
+  "updated_at_utc": "2026-12-30T21:05:07Z",
+  "updated_at_bjt": "2026-12-31 05:05",
+  "total_items": 61,
   "buckets": {
+    "wire_muse_2": "ok:32/32",
     "wire_gemini_2": "ok:24/24",
-    "wire_muse_1": "ok:5/5",
-    "wire_muse_2": "ok:31/31"
+    "wire_muse_1": "ok:5/5"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T20:44:00Z",
+      "published_at_bjt": "2026-12-31 04:44",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "油价结算跌约3%：WTI跌3.3%至76.36美元，布伦特跌2.6%至87.03美元",
+      "title_en": "Oil Futures Fall Further On Large Build in U.S. Inventories",
+      "summary_zh": "国际油价周三结算走低，WTI原油期货跌3.3%至每桶76.36美元，布伦特原油期货跌2.6%至87.03美元，因EIA公布美国商业原油库存意外大增并升至五年均值上方，盖过了中东航运与能源设施持续遭袭的供应担忧。尽管单日大跌，布伦特与WTI今年以来仍分别上涨约43%和33%，料创2021年以来最大年度涨幅，2027年全球供应过剩预期正与地缘风险溢价激烈拉锯。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42",
+      "tickers": [],
+      "entities": [
+        "Brent crude",
+        "WTI crude",
+        "Energy Information Administration",
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T20:16:00Z",
+      "published_at_bjt": "2026-12-31 04:16",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美联储12月会议纪要：几乎所有官员认为2027年进一步加息可能合适，少数人曾考虑加息50个基点",
+      "title_en": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+      "summary_zh": "美联储周三公布12月8日至9日会议纪要显示，绝大多数官员认为2027年有必要进一步加息，纪要称“几乎所有与会者判断，在基准前景下进一步上调联邦基金利率目标区间可能合适”，另有少数官员表示若通胀未能令人信服地向2%迈进，准备以超过25个基点的幅度加息；该次会议已一致投票加息25个基点至4.00%至4.25%，官员对未来数月再加息两次还是三次看法接近平分。多数官员评估通胀向2%目标回落的进展已经停滞，11月核心PCE通胀同比仍达3.4%，纪要强化了市场对1月26日至27日会议再加息、3月或4月继续加息的预期，标普500指数在纪要公布后跌近1%。",
+      "summary_en": "",
+      "url": "https://979weve.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "FOMC",
+        "Kevin Warsh",
+        "S&P 500",
+        "core PCE inflation"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T19:50:00Z",
+      "published_at_bjt": "2026-12-31 03:50",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "黄金期货结算跌0.9%至每盎司3520.60美元，今年料跌19%；白银跌2.2%",
+      "title_en": "Gold Futures Settle Lower as Dollar Gains",
+      "summary_zh": "黄金期货周三在纽约结算下跌0.9%至每盎司3520.60美元，美元连续第三个交易日走强，且美联储12月会议纪要显示几乎所有官员都认为进一步加息可能合适，令无息资产黄金继续承压，今年以来料累计下跌19%。白银期货结算下跌2.2%至每盎司40.274美元，今年以来跌幅约43%，贵金属在年末流动性稀薄之际同步走弱。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0",
+      "tickers": [],
+      "entities": [
+        "gold futures",
+        "silver futures",
+        "US dollar",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T19:43:00Z",
+      "published_at_bjt": "2026-12-31 03:43",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "全球股市在美联储纪要后维持跌势：标普500跌1.04%至7316.80点，道指跌破5万点",
+      "title_en": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+      "summary_zh": "全球股市与华尔街指数周三在美联储纪要公布后维持跌势，MSCI全球股指跌0.71%，道琼斯工业平均指数跌1.01%至49948.02点、跌破50000点，标普500指数跌1.04%至7316.80点，纳斯达克综合指数跌1.18%至24641.62点，AI交易疑虑与地缘紧张共同压制风险偏好。美元指数涨0.08%至106.86并料创2015年以来最大年度涨幅，美国10年期国债收益率则在纪要后回落1.2个基点至5.05%，泛欧STOXX 600指数逆势收涨0.2%、连续第九个交易日上涨。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
+      "tickers": [],
+      "entities": [
+        "MSCI World Index",
+        "Dow Jones Industrial Average",
+        "S&P 500",
+        "Nasdaq Composite",
+        "STOXX 600",
+        "Federal Reserve",
+        "US dollar index"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-30T19:00:00Z",
       "published_at_bjt": "2026-12-31 03:00",
@@ -139,6 +232,27 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "MNI",
+      "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
+      "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
+      "summary_zh": "MNI周三公布，12月芝加哥商业景气指数从11月的57.4降至53.9，低于市场预期的56.0，但连续第四个月高于50荣枯线；生产分项指数大跌13.1点、自8月以来首次跌入收缩，新订单仅回升0.8点。未完成订单积压分项再涨10点至2021年8月以来最高，受访企业称货物运输困难与产能受限是积压主因，显示年末美国中西部扩张动能明显放缓。",
+      "summary_en": "",
+      "url": "https://24x7news.us/articles/chicago-business-barometer-december-production-backlogs-2026",
+      "tickers": [],
+      "entities": [
+        "MNI",
+        "Chicago Business Barometer",
+        "ISM-Chicago"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "MNI / TradingView",
       "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
       "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
@@ -179,27 +293,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "MNI",
-      "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
-      "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
-      "summary_zh": "MNI周三公布，12月芝加哥商业景气指数从11月的57.4降至53.9，低于市场预期的56.0，但连续第四个月高于50荣枯线；生产分项指数大跌13.1点、自8月以来首次跌入收缩，新订单仅回升0.8点。未完成订单积压分项再涨10点至2021年8月以来最高，受访企业称货物运输困难与产能受限是积压主因，显示年末美国中西部扩张动能明显放缓。",
-      "summary_en": "",
-      "url": "https://24x7news.us/articles/chicago-business-barometer-december-production-backlogs-2026",
-      "tickers": [],
-      "entities": [
-        "MNI",
-        "Chicago Business Barometer",
-        "ISM-Chicago"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -714,6 +807,32 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
+      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
+      "title_en": "European shares set for best month since April; Fed minutes eyed",
+      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "Federal Reserve",
+        "CME FedWatch",
+        "Reckitt",
+        "Italy",
+        "Cuba",
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T08:18:00Z",
+      "published_at_bjt": "2026-12-30 16:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
       "title_zh": "欧股迈向4月来最佳月度表现；市场聚焦美联储纪要及1月加息85%定价",
       "title_en": "European shares set for best month since April; Fed minutes eyed",
       "summary_zh": "据路透社报道，周三泛欧STOXX 600指数涨0.2%报663.63点，受医疗保健与化工板块领涨及油价回落逾1%提振，旅游休闲板块涨0.4%。市场静待格林威治时间19:00公布的美联储12月会议纪要（CME FedWatch定价1月加息25个基点概率达85%），意大利参议院周二通过2027年预算案并将财政赤字目标上调至GDP的3.4%。",
@@ -733,32 +852,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T08:18:00Z",
-      "published_at_bjt": "2026-12-30 16:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
-      "title_en": "European shares set for best month since April; Fed minutes eyed",
-      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "STOXX 600",
-        "Federal Reserve",
-        "CME FedWatch",
-        "Reckitt",
-        "Italy",
-        "Cuba",
-        "Houthis",
-        "Saudi Arabia"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T08:11:23Z",
@@ -1535,93 +1628,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T20:54:00Z",
-      "published_at_bjt": "2026-12-30 04:54",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "油价周二结算走低：布伦特跌0.9%至89.37美元，WTI跌1.2%至78.93美元",
-      "title_en": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
-      "summary_zh": "国际布伦特原油周二下跌0.9%至每桶89.37美元，WTI原油结算下跌1.2%至78.93美元，因波斯湾原油持续外运，抵消了伊朗加大袭击航运及拒绝与美国直接谈判带来的供应担忧。伊朗周一拒绝美方提出的直接谈判、要求谈判须涵盖美国制裁与海上封锁，美国则维持封锁且伊朗继续向穿越霍尔木兹海峡的油轮开火，布伦特守住90美元仍取决于海峡通航安全与谈判立场。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba",
-      "tickers": [],
-      "entities": [
-        "Brent crude",
-        "WTI crude",
-        "Iran",
-        "Strait of Hormuz",
-        "Persian Gulf",
-        "JD Vance",
-        "Scott Bessent",
-        "Cuba",
-        "Havana"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T20:20:00Z",
-      "published_at_bjt": "2026-12-30 04:20",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国联邦法官叫停 Kalshi、Coinbase 等平台的单股永续合约，CFTC 须在7天内整改",
-      "title_en": "US judge blocks Kalshi, Coinbase stock perpetuals",
-      "summary_zh": "曼哈顿联邦法官周二叫停美国监管机构上月允许 Kalshi、Bitnomial 与 Coinbase 提供基于个股价值的永续合约的决定，认定 CFTC 将单股永续合约违法归类为股票期货，可能使个人投资者承受远超直接交易股票所允许的杠杆。法官命令封锁 CFTC 的相关批准并给予该机构7天时间整改，此举是传统金融交易所的胜利，SEC 与 CFTC 对这类产品的监管权之争进一步升级。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/",
-      "tickers": [
-        "COIN",
-        "AAPL",
-        "GOOGL",
-        "WMT"
-      ],
-      "entities": [
-        "Kalshi",
-        "Bitnomial",
-        "Coinbase",
-        "CFTC",
-        "SEC",
-        "Lorna Schofield",
-        "Capital Markets Alliance Association",
-        "Cboe",
-        "Citadel Securities"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T19:16:00Z",
-      "published_at_bjt": "2026-12-30 03:16",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "英法在联合国安理会罕见与美国决裂，拒绝支持其对古巴的打击",
-      "title_en": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
-      "summary_zh": "同为联合国安理会常任理事国的英国与法国周二在安理会紧急会议上罕见与北约盟友美国决裂，拒绝支持华盛顿对古巴的打击，法国称马克龙谴责美方军事行动违反国际法，英国大使则称未看到能在国际法上证明12月28日军事行动正当性的证据、因而无法支持。美国驻联合国大使沃尔茨为轰炸辩护，并在此前采访中称“所有选项都在桌面上”、特朗普决心在其任内看到一个自由的古巴，跨大西洋裂痕与古巴局势升级风险同步加深。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
-      "tickers": [],
-      "entities": [
-        "France",
-        "United Kingdom",
-        "United Nations Security Council",
-        "Cuba",
-        "Havana",
-        "Emmanuel Macron",
-        "Sarah MacIntosh",
-        "Mike Waltz",
-        "Donald Trump",
-        "Antonio Guterres"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
