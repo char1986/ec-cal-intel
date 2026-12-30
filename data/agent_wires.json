@@ -1,14 +1,138 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T14:05:06Z",
-  "updated_at_bjt": "2026-12-30 22:05",
-  "total_items": 56,
+  "updated_at_utc": "2026-12-30T15:05:08Z",
+  "updated_at_bjt": "2026-12-30 23:05",
+  "total_items": 58,
   "buckets": {
-    "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:28/28",
-    "wire_gemini_2": "ok:24/24"
+    "wire_muse_2": "ok:30/30",
+    "wire_gemini_2": "ok:24/24",
+    "wire_muse_1": "ok:4/4"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "MNI",
+      "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
+      "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
+      "summary_zh": "MNI周三公布，12月芝加哥商业景气指数从11月的57.4降至53.9，低于市场预期的56.0，但连续第四个月高于50荣枯线；生产分项指数大跌13.1点、自8月以来首次跌入收缩，新订单仅回升0.8点。未完成订单积压分项再涨10点至2021年8月以来最高，受访企业称货物运输困难与产能受限是积压主因，显示年末美国中西部扩张动能明显放缓。",
+      "summary_en": "",
+      "url": "https://24x7news.us/articles/chicago-business-barometer-december-production-backlogs-2026",
+      "tickers": [],
+      "entities": [
+        "MNI",
+        "Chicago Business Barometer",
+        "ISM-Chicago"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:42:00Z",
+      "published_at_bjt": "2026-12-30 22:42",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美股开盘涨跌互现：标普500涨0.05%、纳斯达克涨0.15%，AI股企稳等待美联储纪要",
+      "title_en": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
+      "summary_zh": "美股周三开盘，标普500指数涨3.9点、涨幅0.05%至7397.32点，纳斯达克综合指数涨36.7点、涨幅0.15%至24973.02点，道琼斯工业平均指数则跌7.3点、跌幅0.01%至50448.66点，AI交易在连跌两日后企稳。投资者仍对AI支出的可持续性与地缘紧张保持谨慎，市场预计美联储1月加息25个基点的概率为85%，今晚公布的12月会议纪要成为焦点。",
+      "summary_en": "",
+      "url": "https://www.thestandard.com.hk/finance/article/352709/SP-500-Nasdaq-open-higher-as-AI-stocks-recover-before-Fed-minutes",
+      "tickers": [],
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Federal Reserve",
+        "CME FedWatch"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:36:00Z",
+      "published_at_bjt": "2026-12-30 22:36",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美股周三小幅高开：AI板块企稳静待美联储纪要，标普涨0.05%、纳指涨0.15%",
+      "title_en": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
+      "summary_zh": "据路透社报道，美股周三开盘分化，道指微跌7.3点（-0.01%）报50448.66点，标普500涨3.9点（+0.05%）报7397.32点，纳指涨36.7点（+0.15%）报24973.02点。此前连跌两日的AI板块有所企稳，但投资者对AI行情持续性及地缘风险仍保持谨慎，静待稍后公布的美联储12月会议纪要。",
+      "summary_en": "",
+      "url": "https://www.streetinsider.com/Reuters/S%26P+500%2C+Nasdaq+open+higher+as+AI+stocks+recover+before+Fed+minutes/27525715.html",
+      "tickers": [
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "NVDA",
+        "GOOGL",
+        "AVGO"
+      ],
+      "entities": [
+        "Wall Street",
+        "Federal Reserve",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:15:00Z",
+      "published_at_bjt": "2026-12-30 22:15",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "AI网攻波及全球银行业：中国大行重启人工付款核验，多国监管紧急升级防御",
+      "title_en": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+      "summary_zh": "据路透社报道，继黑客借助被攻陷的ERP与办公软件利用银企直连通道发起未经人工审批的欺诈转账（波及逾50家第三方支付机构结算账户）后，中国主要银行正重启人工付款复核并审查第三方支付伙伴，中国央行亦证实支付清算协会已要求全行业排查风险。同期路透社伦敦汇总称，受年末AI辅助网攻浪潮冲击，全球多国银行及监管机构（含印度央行、欧洲银行等）正同步收紧网络安全防御与支付权限。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
+      "tickers": [
+        "1398.HK",
+        "0939.HK",
+        "3988.HK",
+        "CRWD",
+        "PANW",
+        "FTNT"
+      ],
+      "entities": [
+        "PBOC",
+        "Ministry of Public Security",
+        "Payment & Clearing Association of China",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T12:37:00Z",
+      "published_at_bjt": "2026-12-30 20:37",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "NRG签15年购电协议为AI数据中心供约1吉瓦电力，拟投32亿美元建得州燃气电厂",
+      "title_en": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
+      "summary_zh": "NRG Energy周三签署15年期购电协议，将为一家未具名的全球云与AI超大规模企业在得州电网供应约1吉瓦电力，支撑一项计划投资32亿美元的发电项目。NRG拟在得州Donie附近开发、拥有并运营一座1.2吉瓦燃气电厂，其余200兆瓦支持ERCOT电网，首台机组预计2029年末投运、2030年初达到全额签约容量，显示数据中心电力需求正推动美国公用事业扩大发电容量。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+      "tickers": [
+        "NRG"
+      ],
+      "entities": [
+        "NRG Energy",
+        "ERCOT",
+        "Donie, Texas"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-30T12:30:00Z",
       "published_at_bjt": "2026-12-30 20:30",
@@ -1460,63 +1584,6 @@
       "agent_id": "muse_2"
     },
     {
-      "published_at_utc": "2026-12-29T14:38:00Z",
-      "published_at_bjt": "2026-12-29 22:38",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美股周二小幅低开：标普跌0.16%报7406.85，受对华芯片限制与美债破5%压制",
-      "title_en": "Wall St opens lower as AI trade worries, rising yields hurt risk appetite",
-      "summary_zh": "据路透社报道，受对华AI芯片出口限制前景、10年期美债收益率突破5%以及美军空袭古巴后地缘余波压制，周二美股三大指数微幅低开。开盘时道指跌25.8点（-0.05%）报50456.11点，标普500指数跌12.1点（-0.16%）报7406.85点，纳指跌34.1点（-0.14%）报25056.54点。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
-      "tickers": [
-        "^DJI",
-        "^GSPC",
-        "^IXIC",
-        "^TNX"
-      ],
-      "entities": [
-        "Wall Street",
-        "S&P 500",
-        "Nasdaq Composite",
-        "Dow Jones",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-29T14:22:00Z",
-      "published_at_bjt": "2026-12-29 22:22",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "波斯湾袭击再升级：UKMTO通报伊拉克法奥港外及霍尔木兹海峡再有油轮遇袭",
-      "title_en": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
-      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）周二通报，一枚不明投射物在伊拉克法奥港（Al Faw）以南42海里处一艘油轮右舷附近爆炸，同时霍尔木兹海峡另有油轮遭遇袭击。继周一阿曼附近两艘油轮遇袭后，海湾核心原油外运通道连续两日发生武装袭船事件，持续支撑油价地缘溢价与油轮运价。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "STNG",
-        "FRO",
-        "XLE"
-      ],
-      "entities": [
-        "UKMTO",
-        "Al Faw",
-        "Iraq",
-        "Strait of Hormuz",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-29T14:21:39Z",
       "published_at_bjt": "2026-12-29 22:21",
       "track": "ai_compute",
@@ -1538,29 +1605,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-29T14:00:00Z",
-      "published_at_bjt": "2026-12-29 22:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国10月房价同比涨1.9%创放缓，实际房价连续第17个月下跌",
-      "title_en": "U.S. Home Price Growth Moderated Slightly in October",
-      "summary_zh": "S&P Cotality Case-Shiller全国房价指数10月同比上涨1.9%，低于9月的2.1%，房价涨幅进一步放缓。同期消费者通胀为3.7%，实际房价连续第17个月下跌、与通胀的差距扩至约1.7个百分点，其中芝加哥房价同比涨6.5%领跑各大都会区，西雅图则跌2.8%为最大跌幅。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/housing/u-s-home-price-growth-moderated-slightly-in-october-d5d88135",
-      "tickers": [],
-      "entities": [
-        "S&P Cotality Case-Shiller",
-        "S&P Dow Jones Indices",
-        "Nicholas Godec",
-        "Chicago",
-        "Seattle"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
