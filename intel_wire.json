@@ -1,24 +1,86 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T08:29:48Z",
-  "updated_at_bjt": "2026-12-30 16:29",
+  "updated_at_utc": "2026-12-30T08:50:40Z",
+  "updated_at_bjt": "2026-12-30 16:50",
   "window_hours": 48,
-  "total_items": 92,
+  "total_items": 93,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:51(drop:0)",
+    "agent_wires": "ok:agent:50(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:3",
     "eia_energy": "ok:1",
-    "nextgov_all": "ok:5",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:14",
+    "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
+    "dcd_rss": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:1,fail:0",
-    "mix": "agent:74,official_rss:18"
+    "translation": "cached:12,new:0,fail:0",
+    "mix": "agent:75,official_rss:18"
   },
   "items": [
+    {
+      "id": "9bef169b98bb",
+      "published_at_utc": "2026-12-30T08:18:00Z",
+      "published_at_bjt": "2026-12-30 16:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "欧股迈向4月来最佳月度表现；市场聚焦美联储纪要及1月加息85%定价",
+      "title_en": "European shares set for best month since April; Fed minutes eyed",
+      "translated": true,
+      "summary_zh": "据路透社报道，周三泛欧STOXX 600指数涨0.2%报663.63点，受医疗保健与化工板块领涨及油价回落逾1%提振，旅游休闲板块涨0.4%。市场静待格林威治时间19:00公布的美联储12月会议纪要（CME FedWatch定价1月加息25个基点概率达85%），意大利参议院周二通过2027年预算案并将财政赤字目标上调至GDP的3.4%。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/30/european-shares-set-for-best-month-since-april-fed-minutes-eyed/",
+      "tickers": [
+        "^STOXX",
+        "RKT.L"
+      ],
+      "entities": [
+        "STOXX 600",
+        "Federal Reserve",
+        "CME FedWatch",
+        "Italy Senate",
+        "Reckitt",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "18cf8e1ded1f",
+      "published_at_utc": "2026-12-30T08:11:00Z",
+      "published_at_bjt": "2026-12-30 16:11",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "SK海力士公告：计划两年内向ASML采购65.3亿欧元（约69.4亿美元）DUV光刻机",
+      "title_en": "South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion",
+      "translated": true,
+      "summary_zh": "据路透社首尔报道，韩国存储芯片巨头SK海力士周三发布监管公告称，计划在未来两年内向荷兰ASML采购价值65.3亿欧元（约合69.4亿美元）的深紫外（DUV）光刻设备。此举凸显AI数据中心驱动高带宽与先进存储扩产需求强劲，直接利好ASML订单能见度及半导体设备供应链。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2026/12/30/south-koreas-sk-hynix-to-acquire-duv-scanners-from-asml-for-6-9-billion/",
+      "tickers": [
+        "000660.KS",
+        "ASML",
+        "MU",
+        "005930.KS",
+        "SKHY"
+      ],
+      "entities": [
+        "SK Hynix",
+        "ASML",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "a62d9597af77",
       "published_at_utc": "2026-12-30T08:00:49Z",
@@ -2816,32 +2878,6 @@
         "DeepSeek",
         "China UnionPay",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "637380ba8337",
-      "published_at_utc": "2026-12-28T08:36:00Z",
-      "published_at_bjt": "2026-12-28 16:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Prysmian以2.25亿欧元收购TKH光纤业务，强化数据中心超大规模客户供应",
-      "title_en": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
-      "translated": true,
-      "summary_zh": "意大利电缆制造商Prysmian周一宣布以2.25亿欧元（约2.4066亿美元）收购荷兰TKH Group的光纤业务，交易预计2027年上半年完成，被收购业务预计2026年录得1.26亿欧元营收与3300万欧元EBITDA。Prysmian称该交易将强化其向数据中心超大规模客户供货的能力，延续其今年包括收购美国电气产品制造商Atkore在内、押注AI驱动基础设施需求的一系列并购。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-2026-12-28/",
-      "tickers": [],
-      "entities": [
-        "Prysmian",
-        "TKH Group",
-        "Atkore",
-        "data centre hyperscalers"
       ],
       "also_reported_by": []
     }
