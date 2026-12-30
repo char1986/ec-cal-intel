@@ -1,24 +1,111 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T09:05:46Z",
-  "updated_at_bjt": "2026-12-30 17:05",
+  "updated_at_utc": "2026-12-30T10:35:39Z",
+  "updated_at_bjt": "2026-12-30 18:35",
   "window_hours": 48,
-  "total_items": 93,
+  "total_items": 95,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:50(drop:0)",
+    "agent_wires": "ok:agent:52(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:3",
-    "eia_energy": "ok:1",
     "cnbc_tech": "ok:14",
-    "nextgov_all": "ok:5",
     "cnbc_markets": "ok:0",
+    "nextgov_all": "ok:5",
+    "eia_energy": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:75,official_rss:18"
+    "mix": "agent:77,official_rss:18"
   },
   "items": [
+    {
+      "id": "bd2134518363",
+      "published_at_utc": "2026-12-30T10:07:00Z",
+      "published_at_bjt": "2026-12-30 18:07",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "美债收益率与美元持稳等待美联储纪要：10年期收益率约5.08%，纳指期货涨0.2%",
+      "title_en": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
+      "translated": true,
+      "summary_zh": "美国10年期国债收益率徘徊在5.08%附近、美元基本持平并料创2024年以来最佳年度表现，纳斯达克100期货涨0.2%、标普500期货持平，欧洲STOXX 600涨0.3%，布伦特原油则跌1.6%至每桶87.92美元。交易员预计美联储下月加息25个基点的概率近90%、4月可能再加息且年中前或第三次加息，今晚公布的12月会议纪要将决定高估值科技股与AI交易面临的压力方向。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489",
+      "tickers": [],
+      "entities": [
+        "Federal Reserve",
+        "STOXX 600",
+        "Nasdaq 100",
+        "S&P 500",
+        "Brent crude",
+        "Spanish inflation",
+        "euro",
+        "Japanese yen"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "09b5b705b5cf",
+      "published_at_utc": "2026-12-30T09:37:00Z",
+      "published_at_bjt": "2026-12-30 17:37",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "SK海力士拟向ASML采购65.3亿欧元DUV光刻设备，约合69.4亿美元",
+      "title_en": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+      "translated": true,
+      "summary_zh": "SK海力士周三披露，计划在未来两年向ASML采购价值65.3亿欧元（约合69.4亿美元）的深紫外（DUV）光刻设备以支撑存储芯片生产，最后一批预计2028年底前交付，金额包含设备、安装与改造费用并将随机器交付分期支付。该订单相当于SK海力士2025年末总资产的5.3%，显示其在AI存储需求前景受质疑之际仍大举锁定中长期产能，SK海力士股价周三收跌2.85%至112.4万韩元。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762",
+      "tickers": [
+        "ASML",
+        "SKHY"
+      ],
+      "entities": [
+        "SK Hynix",
+        "ASML Holding",
+        "DUV lithography"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "4455f3a14349",
+      "published_at_utc": "2026-12-30T08:38:00Z",
+      "published_at_bjt": "2026-12-30 16:38",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "印尼称NVDA芯片仅供国内数据中心、不转出口，回应美国转运担忧",
+      "title_en": "Indonesia says it does not re-export Nvidia chips",
+      "translated": true,
+      "summary_zh": "印尼首席经济部长Airlangga Hartarto周三表示，印尼数据中心使用的NVDA芯片仅满足国内运营需求、不向其他国家转出口或转售，并称美国政府对可能的芯片转运表示担忧，印尼正准备出台加强数字生态与高性能计算硬件治理的法规。此前新加坡云计算公司Megaspeed的印尼子公司已被特朗普政府列入贸易黑名单，印尼现有数据中心总容量800兆瓦、另有1.3吉瓦在建，其表态意在保住AI数据中心外资流入。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/indonesia-says-it-does-not-re-export-nvidia-chips-2026-12-30/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "Indonesia",
+        "Airlangga Hartarto",
+        "Nvidia",
+        "Megaspeed",
+        "Pax Silica"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "2a8c711b62ca",
       "published_at_utc": "2026-12-30T08:35:00Z",
@@ -2842,43 +2929,6 @@
       "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "35564aa53988",
-      "published_at_utc": "2026-12-28T09:57:00Z",
-      "published_at_bjt": "2026-12-28 17:57",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "克里姆林宫称美国打击古巴是“无端侵略”，或损害美俄关系",
-      "title_en": "Kremlin calls US strike on Cuba an 'unprovoked act of aggression' that may hurt US-Russia ties",
-      "translated": true,
-      "summary_zh": "克里姆林宫周一将美国对古巴的打击称为“无端侵略行为”，外交政策助理乌沙科夫表示俄方以最坚决的方式谴责此次行动，并称这一敌对行动可能在某种程度上影响美俄关系，俄方仍在研究已发生的情况。古巴与莫斯科长期保持友好关系，古巴外长今年2月曾在莫斯科会见普京与拉夫罗夫，俄罗斯其后向古巴运送了一批人道主义石油援助，俄方表态使古巴局势的外溢风险进一步上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/americas/kremlin-calls-us-strike-cuba-an-unprovoked-act-aggression-that-may-hurt-us-2026-12-28/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GC=F",
-        "XLE"
-      ],
-      "entities": [
-        "Kremlin",
-        "Yuri Ushakov",
-        "Cuba",
-        "Havana",
-        "Donald Trump",
-        "Bruno Rodriguez",
-        "Sergei Lavrov",
-        "Russia",
-        "United States",
-        "Reuters"
-      ],
       "also_reported_by": []
     }
   ]
