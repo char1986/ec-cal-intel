@@ -1,24 +1,47 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T07:50:37Z",
-  "updated_at_bjt": "2026-12-30 15:50",
+  "updated_at_utc": "2026-12-30T08:29:48Z",
+  "updated_at_bjt": "2026-12-30 16:29",
   "window_hours": 48,
-  "total_items": 94,
+  "total_items": 92,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
-    "cnbc_tech": "ok:14",
+    "dcd_rss": "ok:3",
     "eia_energy": "ok:1",
     "nextgov_all": "ok:5",
     "cnbc_markets": "ok:0",
+    "cnbc_tech": "ok:14",
     "ecb_press": "ok:0",
-    "dcd_rss": "ok:3",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:76,official_rss:18"
+    "translation": "cached:11,new:1,fail:0",
+    "mix": "agent:74,official_rss:18"
   },
   "items": [
+    {
+      "id": "a62d9597af77",
+      "published_at_utc": "2026-12-30T08:00:49Z",
+      "published_at_bjt": "2026-12-30 16:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Data Center Dynamics",
+      "tier": 60,
+      "title_zh": "德克萨斯州国会议员对 SpaceX 相关天然气工厂的许可程序提出质疑",
+      "title_en": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Environmental groups voice concern over turbines' portable status",
+      "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+      "tickers": [
+        "SPCX"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "c40bd18d632e",
       "published_at_utc": "2026-12-30T07:00:00Z",
@@ -44,7 +67,7 @@
       "also_reported_by": []
     },
     {
-      "id": "d261b320c47e",
+      "id": "bf9d13ab1d4e",
       "published_at_utc": "2026-12-30T06:46:00Z",
       "published_at_bjt": "2026-12-30 14:46",
       "track": "policy_regulation",
@@ -2820,96 +2843,6 @@
         "Atkore",
         "data centre hyperscalers"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "1e5e99e3a895",
-      "published_at_utc": "2026-12-28T08:26:00Z",
-      "published_at_bjt": "2026-12-28 16:26",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "欧股开盘科技板块受芯片法案拖累跌0.6%，ASML重挫1.7%领跌斯托克600",
-      "title_en": "European shares muted as energy gains offset tech losses",
-      "translated": true,
-      "summary_zh": "据路透社报道，周一圣诞长假后欧股恢复交易，泛欧斯托克600指数微涨0.09%报659.18点；科技指数下跌0.6%，光刻机巨头ASML大跌1.7%成为最大拖累，反映市场担忧美国《2026年出口管制现代化法案》自动生效加剧对华芯片设备限制。能源板块涨0.4%提供支撑，此外意大利电缆巨头普睿司曼宣布以2.25亿欧元（2.4066亿美元）全现金收购TKH集团光纤业务，预计2027年上半年交割。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/28/european-shares-muted-as-energy-gains-offset-tech-losses/",
-      "tickers": [
-        "ASML",
-        "^STOXX",
-        "PRY.MI",
-        "XLE",
-        "NVDA"
-      ],
-      "entities": [
-        "ASML Holding",
-        "Prysmian",
-        "TKH Group",
-        "STOXX 600",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "8ea251456493",
-      "published_at_utc": "2026-12-28T08:06:00Z",
-      "published_at_bjt": "2026-12-28 16:06",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普宣布美军打击古巴首都哈瓦那军事目标，伊朗谴责并加剧美欧地缘避险",
-      "title_en": "Trump says US hit military targets in Cuba",
-      "translated": true,
-      "summary_zh": "据路透社报道，美国总统特朗普周一宣布美军打击了古巴首都哈瓦那的军事设施并摧毁了进攻性武器；CBS援引消息人士称行动于古巴时间凌晨3时（0700 GMT）开始，命中4座仓库单元且暂无后续打击计划，但白宫未予置评、古巴尚未回应。伊朗随即谴责此次袭击，在美国多州选民因伊朗战争推高油价而反对海外冲突及美国会即将易主背景下，此举进一步推升原油与避险资产波动风险。",
-      "summary_en": "",
-      "url": "https://www.thedailystar.net/news/world/news/trump-says-us-hit-military-targets-cuba-4371736",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GC=F",
-        "XLE",
-        "VIX"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Cuba",
-        "Havana",
-        "Iran",
-        "United States",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "15f14d804701",
-      "published_at_utc": "2026-12-28T08:01:07Z",
-      "published_at_bjt": "2026-12-28 16:01",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "谷歌 DeepMind 推出两种机器学习模型来缓解电网运营商的电力拥堵",
-      "title_en": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Yet to be deployed in live grid operations",
-      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
-      "tickers": [
-        "GOOG"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
