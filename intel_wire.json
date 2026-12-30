@@ -1,24 +1,57 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T04:35:43Z",
-  "updated_at_bjt": "2026-12-30 12:35",
+  "updated_at_utc": "2026-12-30T04:50:45Z",
+  "updated_at_bjt": "2026-12-30 12:50",
   "window_hours": 48,
-  "total_items": 94,
+  "total_items": 95,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:51(drop:0)",
+    "agent_wires": "ok:agent:50(drop:0)",
     "fed_press": "ok:0",
+    "nextgov_all": "ok:5",
     "dcd_rss": "ok:3",
+    "eia_energy": "ok:1",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:12",
-    "eia_energy": "ok:1",
-    "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:1,fail:0",
-    "mix": "agent:77,official_rss:17"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:78,official_rss:17"
   },
   "items": [
+    {
+      "id": "36b2950ddd08",
+      "published_at_utc": "2026-12-30T03:52:00Z",
+      "published_at_bjt": "2026-12-30 11:52",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters / The Information",
+      "tier": 80,
+      "title_zh": "重磅！甲骨文向博通举债157亿美元采购OpenAI自研Jalapeño推理芯片",
+      "title_en": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+      "translated": true,
+      "summary_zh": "据The Information及路透社报道，甲骨文（Oracle）已安排向博通（Broadcom）借款最高157亿美元（近160亿美元），用于采购OpenAI与博通联合设计、今年6月发布的首款自研AI推理芯片Jalapeño，且采购总额可能超过该贷款规模；交易结构为甲骨文持有芯片所有权并回租给OpenAI。本月早些时候甲骨文与博通曾分别披露等额157亿美元的设备融资协议（当时均未点名对方），此举标志着AI自研芯片首次落地超大规模供应商融资循环。",
+      "summary_en": "",
+      "url": "https://www.globalbankingandfinance.com/oracle-borrowing-up-16-billion-buy-openais-jalape-o-chips/",
+      "tickers": [
+        "ORCL",
+        "AVGO",
+        "NVDA",
+        "MSFT"
+      ],
+      "entities": [
+        "Oracle",
+        "Broadcom",
+        "OpenAI",
+        "Jalapeño",
+        "The Information",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "308cce04584a",
       "published_at_utc": "2026-12-30T03:47:00Z",
@@ -1622,7 +1655,7 @@
       "also_reported_by": []
     },
     {
-      "id": "7ed6d384cde3",
+      "id": "9bd610661104",
       "published_at_utc": "2026-12-29T03:33:00Z",
       "published_at_bjt": "2026-12-29 11:33",
       "track": "ai_compute",
