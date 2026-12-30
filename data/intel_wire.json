@@ -1,24 +1,118 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T14:06:41Z",
-  "updated_at_bjt": "2026-12-30 22:06",
+  "updated_at_utc": "2026-12-30T15:05:40Z",
+  "updated_at_bjt": "2026-12-30 23:05",
   "window_hours": 48,
-  "total_items": 101,
+  "total_items": 103,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:56(drop:0)",
+    "agent_wires": "ok:agent:58(drop:0)",
     "fed_press": "ok:0",
+    "nextgov_all": "ok:6",
     "dcd_rss": "ok:3",
     "eia_energy": "ok:2",
+    "cnbc_tech": "ok:13",
     "cnbc_markets": "ok:0",
-    "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
-    "cnbc_tech": "ok:14",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:1,fail:0",
-    "mix": "agent:82,official_rss:19"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:85,official_rss:18"
   },
   "items": [
+    {
+      "id": "8f2f6c879654",
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "MNI",
+      "tier": 40,
+      "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
+      "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
+      "translated": true,
+      "summary_zh": "MNI周三公布，12月芝加哥商业景气指数从11月的57.4降至53.9，低于市场预期的56.0，但连续第四个月高于50荣枯线；生产分项指数大跌13.1点、自8月以来首次跌入收缩，新订单仅回升0.8点。未完成订单积压分项再涨10点至2021年8月以来最高，受访企业称货物运输困难与产能受限是积压主因，显示年末美国中西部扩张动能明显放缓。",
+      "summary_en": "",
+      "url": "https://24x7news.us/articles/chicago-business-barometer-december-production-backlogs-2026",
+      "tickers": [],
+      "entities": [
+        "MNI",
+        "Chicago Business Barometer",
+        "ISM-Chicago"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f2387092269e",
+      "published_at_utc": "2026-12-30T14:42:00Z",
+      "published_at_bjt": "2026-12-30 22:42",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股开盘涨跌互现：标普500涨0.05%、纳斯达克涨0.15%，AI股企稳等待美联储纪要",
+      "title_en": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
+      "translated": true,
+      "summary_zh": "美股周三开盘，标普500指数涨3.9点、涨幅0.05%至7397.32点，纳斯达克综合指数涨36.7点、涨幅0.15%至24973.02点，道琼斯工业平均指数则跌7.3点、跌幅0.01%至50448.66点，AI交易在连跌两日后企稳。投资者仍对AI支出的可持续性与地缘紧张保持谨慎，市场预计美联储1月加息25个基点的概率为85%，今晚公布的12月会议纪要成为焦点。",
+      "summary_en": "",
+      "url": "https://www.thestandard.com.hk/finance/article/352709/SP-500-Nasdaq-open-higher-as-AI-stocks-recover-before-Fed-minutes",
+      "tickers": [
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "NVDA",
+        "GOOGL",
+        "AVGO"
+      ],
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Federal Reserve",
+        "CME FedWatch",
+        "Wall Street",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "cc32b4188755",
+      "published_at_utc": "2026-12-30T14:15:00Z",
+      "published_at_bjt": "2026-12-30 22:15",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "AI网攻波及全球银行业：中国大行重启人工付款核验，多国监管紧急升级防御",
+      "title_en": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+      "translated": true,
+      "summary_zh": "据路透社报道，继黑客借助被攻陷的ERP与办公软件利用银企直连通道发起未经人工审批的欺诈转账（波及逾50家第三方支付机构结算账户）后，中国主要银行正重启人工付款复核并审查第三方支付伙伴，中国央行亦证实支付清算协会已要求全行业排查风险。同期路透社伦敦汇总称，受年末AI辅助网攻浪潮冲击，全球多国银行及监管机构（含印度央行、欧洲银行等）正同步收紧网络安全防御与支付权限。",
+      "summary_en": "",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
+      "tickers": [
+        "1398.HK",
+        "0939.HK",
+        "3988.HK",
+        "CRWD",
+        "PANW",
+        "FTNT"
+      ],
+      "entities": [
+        "PBOC",
+        "Ministry of Public Security",
+        "Payment & Clearing Association of China",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "ef9539f2652b",
       "published_at_utc": "2026-12-30T14:00:00Z",
@@ -38,6 +132,33 @@
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "c695f4d11b21",
+      "published_at_utc": "2026-12-30T12:37:00Z",
+      "published_at_bjt": "2026-12-30 20:37",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "NRG签15年购电协议为AI数据中心供约1吉瓦电力，拟投32亿美元建得州燃气电厂",
+      "title_en": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
+      "translated": true,
+      "summary_zh": "NRG Energy周三签署15年期购电协议，将为一家未具名的全球云与AI超大规模企业在得州电网供应约1吉瓦电力，支撑一项计划投资32亿美元的发电项目。NRG拟在得州Donie附近开发、拥有并运营一座1.2吉瓦燃气电厂，其余200兆瓦支持ERCOT电网，首台机组预计2029年末投运、2030年初达到全额签约容量，显示数据中心电力需求正推动美国公用事业扩大发电容量。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+      "tickers": [
+        "NRG"
+      ],
+      "entities": [
+        "NRG Energy",
+        "ERCOT",
+        "Donie, Texas"
+      ],
       "also_reported_by": []
     },
     {
@@ -1714,7 +1835,7 @@
       "also_reported_by": []
     },
     {
-      "id": "d85a683fda7c",
+      "id": "df644cc59fb4",
       "published_at_utc": "2026-12-29T14:22:00Z",
       "published_at_bjt": "2026-12-29 22:22",
       "track": "energy_geo",
@@ -3038,61 +3159,6 @@
         "Bruno Rodriguez",
         "Miguel Diaz-Canel"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "6a48821a1aeb",
-      "published_at_utc": "2026-12-28T14:51:00Z",
-      "published_at_bjt": "2026-12-28 22:51",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "欧盟1月1日全面禁运俄LNG在即，俄副总理称250亿至300亿方气源将转向中土越",
-      "title_en": "Russia to redirect LNG supplies away from Europe as EU ban looms",
-      "translated": true,
-      "summary_zh": "据路透社莫斯科报道，随着欧盟针对俄罗斯液化天然气（LNG）的进口禁令将于2027年1月1日正式生效，俄副总理诺瓦克周一称此举为“能源自杀”，预计欧洲每年将失去250亿至300亿立方米俄LNG供应。俄罗斯已完成替代安排并将从2027年起把原供欧气源转往其他市场，最大LNG生产商诺瓦泰克（Novatek）已宣布与土耳其、中国及越南买家达成承购协议。",
-      "summary_en": "",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
-      "tickers": [
-        "UNG",
-        "TTF=F",
-        "BZ=F",
-        "LNG"
-      ],
-      "entities": [
-        "Alexander Novak",
-        "Novatek",
-        "European Union",
-        "Russia",
-        "China",
-        "Turkey",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d076a56fc1bc",
-      "published_at_utc": "2026-12-28T14:21:13Z",
-      "published_at_bjt": "2026-12-28 22:21",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "特朗普表示，他将让出口管制法案在没有他签字的情况下成为法律",
-      "title_en": "Trump says he will let export control bill become law without his signature",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
