@@ -1,24 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T15:35:50Z",
-  "updated_at_bjt": "2026-12-30 23:35",
+  "updated_at_utc": "2026-12-30T16:20:48Z",
+  "updated_at_bjt": "2026-12-31 00:20",
   "window_hours": 48,
-  "total_items": 103,
+  "total_items": 105,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:58(drop:0)",
+    "agent_wires": "ok:agent:59(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:2",
     "cnbc_tech": "ok:13",
-    "cnbc_markets": "ok:0",
-    "nextgov_all": "ok:6",
     "ecb_press": "ok:0",
+    "nextgov_all": "ok:6",
+    "cnbc_markets": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:1,fail:0",
-    "mix": "agent:84,official_rss:19"
+    "translation": "cached:12,new:1,fail:0",
+    "mix": "agent:85,official_rss:20"
   },
   "items": [
+    {
+      "id": "9c8ce372a534",
+      "published_at_utc": "2026-12-30T15:37:00Z",
+      "published_at_bjt": "2026-12-30 23:37",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "Nextgov",
+      "tier": 60,
+      "title_zh": "网络专家预计 AI 威胁将在 2026 年出现——以下是他们对新的一年的预期",
+      "title_en": "Cyber experts saw AI threats coming in 2026 — here’s what they expect in the new year",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Contributors to last year’s forecast revisit their predictions on the risks of automated defenses and the rush to upgrade to post-quantum encryption standards.",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-experts-saw-ai-threats-coming-2026-heres-what-they-expect-new-year/418024/",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
     {
       "id": "4b44534b6be5",
       "published_at_utc": "2026-12-30T15:30:45Z",
@@ -38,6 +59,37 @@
       "url": "https://www.datacenterdynamics.com/en/opinions/the-ai-boom-is-creating-a-new-opportunity-in-urban-mining/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "1eacd79d3932",
+      "published_at_utc": "2026-12-30T15:30:00Z",
+      "published_at_bjt": "2026-12-30 23:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "EIA / Reuters",
+      "tier": 100,
+      "title_zh": "EIA官方证实美国商业原油库存骤增496万桶，WTI跌2.6%至76.89美元/桶",
+      "title_en": "US crude stocks rise 5 million barrels as oil falls 2.6% to $76.89",
+      "translated": true,
+      "summary_zh": "美国能源信息署（EIA）周三公布官方数据显示，截至12月25日当周美国商业原油库存意外增加496万桶（约500万桶）至4.283亿桶，与市场此前预期的减少52.5万桶大幅背离，但低于周二API公布的850万桶增幅。受库存超预期累积打压，WTI原油期货跌幅扩大至2.6%报76.89美元/桶，市场对2027年全球原油供应过剩的担忧盖过中东及古巴地缘扰动。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
+      "tickers": [
+        "CL=F",
+        "BZ=F",
+        "USO",
+        "XLE"
+      ],
+      "entities": [
+        "EIA",
+        "API",
+        "US Energy Information Administration",
+        "WTI"
+      ],
       "also_reported_by": []
     },
     {
@@ -87,6 +139,36 @@
         "MNI",
         "Chicago Business Barometer",
         "ISM-Chicago"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "23605c2557f2",
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "MNI / TradingView",
+      "tier": 40,
+      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
+      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
+      "translated": true,
+      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
+      "summary_en": "",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
+      "tickers": [
+        "^GSPC",
+        "^DJI",
+        "DX-Y.NYB",
+        "^TNX"
+      ],
+      "entities": [
+        "Chicago PMI",
+        "MNI",
+        "Federal Reserve"
       ],
       "also_reported_by": []
     },
@@ -3116,42 +3198,6 @@
         "Dario Amodei",
         "Sam Altman",
         "GPT-5.6 Sol",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "bbefddef6587",
-      "published_at_utc": "2026-12-28T16:00:00Z",
-      "published_at_bjt": "2026-12-29 00:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美股低开纳指跌0.62%、标普跌0.48%，稀土股续涨而COIN跌4.5%",
-      "title_en": "Wall St drops on China bill jitters, Cuba strikes; chipmakers fall",
-      "translated": true,
-      "summary_zh": "据路透社报道，受对华AI芯片限制法案与美军空袭古巴拖累，周一美股三大指数开盘齐跌：道指跌83.2点（-0.16%）报50455.94点，标普500指数跌35.9点（-0.48%）报7395点，纳斯达克综合指数跌155.3点（-0.62%）报25031.82点。板块分化显著，稀土股延续涨势（CRML涨4.7%、USAR涨7.4%），而加密货币随比特币回调走弱（Coinbase跌4.5%、Robinhood跌2.7%），纳斯达克下跌家数与上涨家数比达2.17:1。",
-      "summary_en": "",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-drops-china-bill-jitters-cuba-strikes-chipmakers-fall",
-      "tickers": [
-        "^IXIC",
-        "^GSPC",
-        "^DJI",
-        "COIN",
-        "HOOD",
-        "CRML",
-        "USAR"
-      ],
-      "entities": [
-        "Wall Street",
-        "Coinbase",
-        "Robinhood",
-        "Critical Metals",
-        "USA Rare Earth",
         "Reuters"
       ],
       "also_reported_by": []
