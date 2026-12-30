@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-30T22:35:41Z",
-  "updated_at_bjt": "2026-12-31 06:35",
+  "updated_at_utc": "2026-12-30T23:20:41Z",
+  "updated_at_bjt": "2026-12-31 07:20",
   "window_hours": 48,
-  "total_items": 110,
+  "total_items": 111,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:63(drop:0)",
@@ -16,7 +16,7 @@
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:89,official_rss:21"
+    "mix": "agent:90,official_rss:21"
   },
   "items": [
     {
@@ -38,6 +38,39 @@
       "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "5467ed3874fe",
+      "published_at_utc": "2026-12-30T21:15:00Z",
+      "published_at_bjt": "2026-12-31 05:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美股周三收盘重挫：道指跌493点失守5万关口，AI网安担忧升温推升CRWD涨3.4%",
+      "title_en": "Stocks drop as AI uncertainty mounts",
+      "translated": true,
+      "summary_zh": "据路透社报道，美联储放鹰纪要叠加AI模型安全与行业前景担忧打压风险偏好，美股周三全线收跌：道指跌493.43点（-0.98%）报49962.51点，标普500跌61.96点（-0.84%）报7331.44点，纳指跌206.51点（-0.83%）报24729.82点。资金大举涌入网络安全板块，CrowdStrike收涨3.4%、Palo Alto Networks涨3%。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
+      "tickers": [
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "CRWD",
+        "PANW"
+      ],
+      "entities": [
+        "Wall Street",
+        "CrowdStrike",
+        "Palo Alto Networks",
+        "Federal Reserve",
+        "Reuters"
+      ],
       "also_reported_by": []
     },
     {
@@ -150,6 +183,40 @@
       "also_reported_by": []
     },
     {
+      "id": "b95b75478d8a",
+      "published_at_utc": "2026-12-30T19:36:00Z",
+      "published_at_bjt": "2026-12-31 03:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透独家：Anthropic披露同期成功拦截类似谷歌Gemini案的黑客入侵企图",
+      "title_en": "Exclusive: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "translated": true,
+      "summary_zh": "据路透社援引知情人士独家报道，Anthropic在谷歌披露Gemini 4 Hydrogen及Carbon模型代码失窃同期，亦检测到并成功阻断类似入侵企图。知情人士称Anthropic未发现源代码、客户及员工数据、模型或权重受损，凸显全球头部AI实验室正面临严峻间谍与网络攻击威胁。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "tickers": [
+        "GOOGL",
+        "CRWD",
+        "PANW",
+        "FTNT",
+        "ANT",
+        "GOOG"
+      ],
+      "entities": [
+        "Anthropic",
+        "Google",
+        "Mistral",
+        "Alphabet",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "52425f7e7b29",
       "published_at_utc": "2026-12-30T19:00:00Z",
       "published_at_bjt": "2026-12-31 03:00",
@@ -182,35 +249,6 @@
       "also_reported_by": [
         "Federal Reserve"
       ]
-    },
-    {
-      "id": "6dcaf52aff63",
-      "published_at_utc": "2026-12-30T18:36:33Z",
-      "published_at_bjt": "2026-12-31 02:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Anthropic在Google AI代码被盗同期挫败黑客入侵企图，称无迹象显示数据被窃",
-      "title_en": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "translated": true,
-      "summary_zh": "知情人士周三向Reuters表示，Anthropic检测并挫败了与Google周二披露的入侵手法类似的系统入侵企图，且没有迹象显示任何内容被窃，源代码、客户与员工数据、模型及模型权重均未受影响。此前Google称攻击者在12月24日至25日窃取了其新发布AI模型Gemini 4 Hydrogen与Gemini 4 Carbon的软件代码，前沿AI实验室的模型知识产权安全风险骤升，相关AI股的网络安全支出与监管审查压力同步加大。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
-      "tickers": [
-        "ANT",
-        "GOOGL",
-        "GOOG"
-      ],
-      "entities": [
-        "Anthropic",
-        "Google",
-        "Alphabet"
-      ],
-      "also_reported_by": []
     },
     {
       "id": "dfab0a595383",
@@ -547,6 +585,36 @@
         "Federal Reserve",
         "CME FedWatch",
         "Wall Street",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f0d984505a6b",
+      "published_at_utc": "2026-12-30T14:30:00Z",
+      "published_at_bjt": "2026-12-30 22:30",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters / Business Wire",
+      "tier": 80,
+      "title_zh": "NRG Energy签署15年期1GW AI超算供电大单，拟斥资32亿美元建德州燃气电站",
+      "title_en": "NRG Energy to Build $3.2 Billion Texas Plant Under 15-Year AI Hyperscaler Deal",
+      "translated": true,
+      "summary_zh": "据路透社报道，美国电力巨头NRG Energy周三宣布与一家未具名投资级全球云与AI超大规模厂商签署15年期购电协议（PPA），为德州新增约1GW数据中心负荷供电，并支撑新建耗资32亿美元、总装机1.2GW的配套燃气电站（预计年调整后EBITDA约5亿美元）。公司同时披露正就另外2.4GW潜在项目推进谈判，并重申2026—2027年30亿美元回购计划（含即将启动的10亿美元加速回购）。",
+      "summary_en": "",
+      "url": "https://energynow.com/2026/12/nrg-energy-to-build-3-2-billion-texas-plant-under-15-year-ai-hyperscaler-deal/",
+      "tickers": [
+        "NRG",
+        "VST",
+        "CEG",
+        "GEV"
+      ],
+      "entities": [
+        "NRG Energy",
+        "ERCOT",
         "Reuters"
       ],
       "also_reported_by": []
@@ -3284,42 +3352,6 @@
         "IRGC",
         "Strait of Hormuz",
         "Iran"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "e432d6b4b037",
-      "published_at_utc": "2026-12-28T22:46:00Z",
-      "published_at_bjt": "2026-12-29 06:46",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美股收跌但芯片股探底回升：标普跌0.16%、纳指跌0.37%，成交147.6亿股",
-      "title_en": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
-      "translated": true,
-      "summary_zh": "据路透社纽约报道，周一美股在清淡交投中小幅收跌：标普500指数跌11.96点（-0.16%）报7418.97点，纳斯达克综合指数跌93.37点（-0.37%）报25093.78点，道指跌56.85点（-0.11%）报50482.30点，全市场成交147.6亿股（低于20日均值187.5亿股）。芯片股盘中探底回升，但费城半导体指数年内涨幅已从6月中旬106%大幅收窄至约37%，且标普500年内11个行业中有7个跑赢大盘，显示资金正从高风险成长向价值与能源轮动。",
-      "summary_en": "",
-      "url": "https://www.channelnewsasia.com/business/us-markets-nasdaq-sp-500-cuba-attack-6740301",
-      "tickers": [
-        "^GSPC",
-        "^IXIC",
-        "^DJI",
-        "^SOX",
-        "COIN",
-        "MSTR",
-        "HOOD",
-        "RCL"
-      ],
-      "entities": [
-        "S&P 500",
-        "Nasdaq Composite",
-        "Philadelphia Semiconductor Index",
-        "Carson Group",
-        "Reuters"
       ],
       "also_reported_by": []
     }
