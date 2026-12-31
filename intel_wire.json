@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T06:20:44Z",
-  "updated_at_bjt": "2026-12-31 14:20",
+  "updated_at_utc": "2026-12-31T06:35:38Z",
+  "updated_at_bjt": "2026-12-31 14:35",
   "window_hours": 48,
   "total_items": 117,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:70(drop:0)",
+    "agent_wires": "ok:agent:71(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
-    "nextgov_all": "ok:6",
-    "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:13",
     "eia_energy": "ok:2",
+    "cnbc_tech": "ok:13",
+    "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:12,new:0,fail:0",
@@ -165,6 +165,43 @@
         "SS WealthStreet",
         "Donald Trump",
         "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "74eaf3fab189",
+      "published_at_utc": "2026-12-31T04:35:12Z",
+      "published_at_bjt": "2026-12-31 12:35",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普据报正认真权衡对伊朗发动新一轮大规模打击，油价涨近4%",
+      "title_en": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+      "translated": true,
+      "summary_zh": "《纽约时报》援引美国与以色列官员称，特朗普正认真权衡恢复对伊朗的大规模军事打击，五角大楼已备有多套方案，但尚未作出最终决定，行动规模与时机亦未明确。消息叠加胡塞武装袭击沙特后，布伦特原油期货在04:20 GMT涨3.11美元、涨幅3.7%至87.43美元/桶，WTI涨2.92美元、涨幅3.8%至79.28美元/桶，霍尔木兹海峡航运中断风险再度推高油价地缘溢价。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Iran",
+        "Houthis",
+        "Saudi Arabia",
+        "Strait of Hormuz",
+        "Riyadh",
+        "Reuters",
+        "Brent crude",
+        "WTI crude",
+        "Saudi Aramco"
       ],
       "also_reported_by": []
     },
@@ -385,7 +422,7 @@
       "translated": true,
       "summary_zh": "据路透社报道，也门胡塞武装周四对沙特首都利雅得发动新一轮袭击并触发警报，推动国际油价在周三EIA库存激增引发的大跌后迅速反弹逾2%。截至01:15 GMT，布伦特原油期货上涨2.01美元（+2.4%）至86.33美元/桶，中东能源供应风险再度盖过库存压力。",
       "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+      "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-after-fresh-houthi-strikes-riyadh",
       "tickers": [
         "BZ=F",
         "CL=F",
@@ -396,10 +433,7 @@
         "Houthis",
         "Riyadh",
         "Saudi Arabia",
-        "Reuters",
-        "Brent crude",
-        "WTI crude",
-        "Saudi Aramco"
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -3526,31 +3560,6 @@
         "Taiwan",
         "Central Bank of Taiwan",
         "Lin Chang-ching"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "143b07404772",
-      "published_at_utc": "2026-12-29T06:27:00Z",
-      "published_at_bjt": "2026-12-29 14:27",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国国有买家隔夜购入逾70万吨美国大豆，未受AI芯片法案担忧影响",
-      "title_en": "Chinese state buyers snap up US soybeans despite concerns about AI chip bill",
-      "translated": true,
-      "summary_zh": "三名贸易商周二表示，中国国有买家隔夜趁价格下跌购入多达11船、逾70万吨美国大豆，船期安排在明年1月至4月，尽管市场担忧新的AI芯片出口限制可能令北京减少购买美国农产品。交易商估计在此次交易前，中国距完成2026/27年度购买2500万吨美国大豆的承诺还差250万至300万吨，芝加哥大豆期货周一因芯片法案可能抑制中国需求而下跌1.78%、周二小幅反弹。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-2026-12-29/",
-      "tickers": [],
-      "entities": [
-        "China",
-        "Donald Trump",
-        "Chicago soybean futures"
       ],
       "also_reported_by": []
     }
