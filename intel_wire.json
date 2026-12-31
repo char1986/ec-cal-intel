@@ -1,24 +1,55 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T22:35:35Z",
-  "updated_at_bjt": "2027-01-01 06:35",
+  "updated_at_utc": "2026-12-31T23:50:42Z",
+  "updated_at_bjt": "2027-01-01 07:50",
   "window_hours": 48,
-  "total_items": 116,
+  "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:68(drop:0)",
+    "agent_wires": "ok:agent:70(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
-    "nextgov_all": "ok:5",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
-    "ecb_press": "ok:0",
     "cnbc_tech": "ok:11",
+    "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:5",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:2",
-    "translation": "cached:10,new:1,fail:0",
-    "mix": "agent:99,official_rss:17"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:101,official_rss:17"
   },
   "items": [
+    {
+      "id": "d85a683fda7c",
+      "published_at_utc": "2026-12-31T23:04:00Z",
+      "published_at_bjt": "2027-01-01 07:04",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters / NBC",
+      "tier": 80,
+      "title_zh": "特朗普称接获以色列情报简报：古巴无人机或瞄准其佛州庄园",
+      "title_en": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+      "translated": true,
+      "summary_zh": "据NBC及路透社周四报道，美国总统特朗普表示自己曾接获以色列情报简报，称古巴无人机可能针对其佛罗里达州海湖庄园发动袭击。该披露为白宫此前对哈瓦那海军船厂发动空袭提供了最新背景，但与美国情报机构此前“未发现古巴研发导弹”的评估形成反差。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Israel",
+        "Cuba",
+        "NBC",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "70952c9e1b37",
       "published_at_utc": "2026-12-31T22:30:31Z",
@@ -39,6 +70,53 @@
       "tickers": [],
       "entities": [],
       "also_reported_by": []
+    },
+    {
+      "id": "c0d7dfc26f4b",
+      "published_at_utc": "2026-12-31T21:15:00Z",
+      "published_at_bjt": "2027-01-01 05:15",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters / Investing.com",
+      "tier": 80,
+      "title_zh": "2026美股收官四连跌：道指跌0.88%，标普500报7265.61点全年涨6%终结两连双位数",
+      "title_en": "US stocks stumble to end 2026, down for fourth straight day",
+      "translated": true,
+      "summary_zh": "据路透社报道，美股在2026年最后一个交易日收跌并录得四连阴，道指下跌0.88%收于49520.78点，标普500收报7265.61点，全年累计上涨约6%，在连续两年录得双位数涨幅后明显放缓。美元指数收于107.45，恐慌指数VIX报17.69；航空及邮轮股受油价暴涨重创，捷蓝航空午后一度大跌9.7%。",
+      "summary_en": "",
+      "url": "https://www.investing.com/currencies/xbr-usd-news",
+      "tickers": [
+        "^GSPC",
+        "^DJI",
+        "^IXIC",
+        "DX-Y.NYB",
+        "VIX",
+        "JBLU",
+        "^TNX",
+        "QQQ",
+        "TLT",
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO",
+        "UAL",
+        "DAL"
+      ],
+      "entities": [
+        "S&P 500",
+        "Dow Jones",
+        "Wall Street",
+        "Reuters",
+        "Federal Reserve",
+        "Donald Trump",
+        "Iran"
+      ],
+      "also_reported_by": [
+        "Reuters"
+      ]
     },
     {
       "id": "8cc8cdb0e1dc",
