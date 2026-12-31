@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T04:35:06Z",
-  "updated_at_bjt": "2026-12-31 12:35",
-  "total_items": 67,
+  "updated_at_utc": "2026-12-31T05:05:06Z",
+  "updated_at_bjt": "2026-12-31 13:05",
+  "total_items": 68,
   "buckets": {
+    "wire_muse_1": "ok:7/7",
     "wire_gemini_2": "ok:28/28",
-    "wire_muse_2": "ok:33/33",
-    "wire_muse_1": "ok:6/6"
+    "wire_muse_2": "ok:33/33"
   },
   "items": [
     {
@@ -137,6 +137,26 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T02:42:47Z",
+      "published_at_bjt": "2026-12-31 10:42",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "White House",
+      "title_zh": "特朗普签署公告：2027年起对精炼铜进口征收15%关税，2028年升至30%",
+      "title_en": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+      "summary_zh": "白宫宣布，特朗普依据《1962年贸易扩张法》第232条签署公告，自2027年1月1日起对包括铜合金在内的精炼铜进口征收15%从价关税，2028年1月1日起税率升至30%。商务部还将在未来数周提出将更多铜衍生品纳入关税范围，此举将直接抬高美国电网与AI基础设施建设的铜材进口成本，并利好本土铜冶炼产能扩张。",
+      "summary_en": "",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "U.S. Department of Commerce"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-31T02:42:00Z",
@@ -853,6 +873,27 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
+      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
+      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
+      "tickers": [],
+      "entities": [
+        "MNI Indicators",
+        "ISM-Chicago",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "MNI / TradingView",
       "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
       "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
@@ -893,27 +934,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
