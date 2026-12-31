@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T13:35:43Z",
-  "updated_at_bjt": "2026-12-31 21:35",
+  "updated_at_utc": "2026-12-31T14:05:38Z",
+  "updated_at_bjt": "2026-12-31 22:05",
   "window_hours": 48,
-  "total_items": 120,
+  "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:74(drop:0)",
+    "agent_wires": "ok:agent:73(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:2",
+    "eia_energy": "ok:1",
     "dcd_rss": "ok:4",
     "cnbc_tech": "ok:13",
     "cnbc_markets": "ok:1",
     "nextgov_all": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:102,official_rss:18"
+    "translation": "cached:10,new:0,fail:0",
+    "mix": "agent:101,official_rss:17"
   },
   "items": [
     {
@@ -47,7 +47,7 @@
       "also_reported_by": []
     },
     {
-      "id": "ad98fc08a822",
+      "id": "ab398e797d5e",
       "published_at_utc": "2026-12-31T12:25:00Z",
       "published_at_bjt": "2026-12-31 20:25",
       "track": "macro_cb",
@@ -3671,54 +3671,6 @@
         "Khasab",
         "Oman"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "fddab88be87b",
-      "published_at_utc": "2026-12-29T14:00:00Z",
-      "published_at_bjt": "2026-12-29 22:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "WSJ",
-      "tier": 80,
-      "title_zh": "美国10月房价同比涨1.9%创放缓，实际房价连续第17个月下跌",
-      "title_en": "U.S. Home Price Growth Moderated Slightly in October",
-      "translated": true,
-      "summary_zh": "S&P Cotality Case-Shiller全国房价指数10月同比上涨1.9%，低于9月的2.1%，房价涨幅进一步放缓。同期消费者通胀为3.7%，实际房价连续第17个月下跌、与通胀的差距扩至约1.7个百分点，其中芝加哥房价同比涨6.5%领跑各大都会区，西雅图则跌2.8%为最大跌幅。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/housing/u-s-home-price-growth-moderated-slightly-in-october-d5d88135",
-      "tickers": [],
-      "entities": [
-        "S&P Cotality Case-Shiller",
-        "S&P Dow Jones Indices",
-        "Nicholas Godec",
-        "Chicago",
-        "Seattle"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "088ebc0dc86a",
-      "published_at_utc": "2026-12-29T14:00:00Z",
-      "published_at_bjt": "2026-12-29 22:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "EIA",
-      "tier": 100,
-      "title_zh": "2026年第三季度美国对墨西哥的天然气管道出口创历史新高",
-      "title_en": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
