@@ -1,14 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T00:35:08Z",
-  "updated_at_bjt": "2026-12-31 08:35",
+  "updated_at_utc": "2026-12-31T01:35:06Z",
+  "updated_at_bjt": "2026-12-31 09:35",
   "total_items": 62,
   "buckets": {
-    "wire_muse_1": "ok:6/6",
     "wire_muse_2": "ok:32/32",
+    "wire_muse_1": "ok:6/6",
     "wire_gemini_2": "ok:24/24"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-31T00:26:56Z",
+      "published_at_bjt": "2026-12-31 08:26",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美国航司敦促特朗普不要对巴西飞机征收10%关税，美国航空称到2030年成本逾1.2亿美元",
+      "title_en": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
+      "summary_zh": "美国航空业周三向美国贸易代表办公室提交文件，敦促特朗普政府不要对进口巴西飞机征收10%关税，称此举将推高支线客机成本并可能中断Embraer E175的交付，美国航司持有该机型163架确定订单中的155架。美国航空在单独文件中表示，10%关税到2030年将令其承担逾1.2亿美元成本、每年逾3000万美元，Embraer则称其2000多架商用飞机每年在美国运送约1亿名乘客、约占美国航空客运总量的10%，关税决定将直接影响美国支线航空的运力与票价。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-airlines-urge-trump-not-impose-10-tariffs-imports-brazilian-airplanes-2026-12-31/",
+      "tickers": [
+        "AAL",
+        "DAL",
+        "UAL",
+        "ALK"
+      ],
+      "entities": [
+        "Airlines for America",
+        "Regional Airline Association",
+        "US Trade Representative",
+        "Embraer",
+        "American Airlines",
+        "Delta Air Lines",
+        "United Airlines",
+        "Alaska Airlines",
+        "Donald Trump"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-30T23:53:00Z",
       "published_at_bjt": "2026-12-31 07:53",
@@ -388,27 +420,6 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
       "source": "MNI",
       "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
       "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
@@ -423,6 +434,27 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
+      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
+      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
+      "tickers": [],
+      "entities": [
+        "MNI Indicators",
+        "ISM-Chicago",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T14:45:00Z",
@@ -1566,40 +1598,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T00:49:00Z",
-      "published_at_bjt": "2026-12-30 08:49",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "亚股走低：MSCI亚太指数跌0.2%，SK海力士与三星电子均跌逾2%",
-      "title_en": "Asian Equities Decline, Treasuries Hold Losses: Markets Wrap",
-      "summary_zh": "亚洲股市周三下跌，MSCI亚太指数跌0.2%、为四个交易日中第三次下跌，韩国KOSPI为区域内最大跌幅市场，芯片权重股SK海力士与三星电子均跌逾2%，跟随美股半导体股走弱；日本东证指数则涨0.5%，澳大利亚S&P/ASX 200指数跌0.4%，恒生指数期货跌0.3%。美国可能收紧对AI模型开发者的监管、叠加限制芯片出口中国的立法，继续令今年推动股市上涨的AI交易承压，美国10年期国债收益率持稳于5.06%，WTI原油跌0.3%至每桶78.70美元，利率互换市场预计美联储下月加息25个基点的概率近90%。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/asian-equities-decline,-treasuries-hold-losses:-markets-wrap/92612489",
-      "tickers": [],
-      "entities": [
-        "MSCI Asia Pacific",
-        "Kospi",
-        "SK Hynix",
-        "Samsung Electronics",
-        "Topix",
-        "S&P/ASX 200",
-        "Hang Seng Index futures",
-        "Alphabet",
-        "Google",
-        "Gemini",
-        "OpenAI",
-        "Anthropic",
-        "Meta",
-        "SpaceX",
-        "Federal Reserve",
-        "WTI crude"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T00:00:00Z",
