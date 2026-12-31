@@ -1,24 +1,48 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T14:05:38Z",
-  "updated_at_bjt": "2026-12-31 22:05",
+  "updated_at_utc": "2026-12-31T15:05:37Z",
+  "updated_at_bjt": "2026-12-31 23:05",
   "window_hours": 48,
-  "total_items": 118,
+  "total_items": 117,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:73(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
     "dcd_rss": "ok:4",
+    "eia_energy": "ok:1",
     "cnbc_tech": "ok:13",
     "cnbc_markets": "ok:1",
     "nextgov_all": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:10,new:0,fail:0",
-    "mix": "agent:101,official_rss:17"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:100,official_rss:17"
   },
   "items": [
+    {
+      "id": "f5a5c3c1da7c",
+      "published_at_utc": "2026-12-31T14:09:24Z",
+      "published_at_bjt": "2026-12-31 22:09",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国初请失业金人数升至18.8万仍低于预期，续请人数降至163.7万创2023年2月以来最低",
+      "title_en": "US weekly jobless claims edged up last week",
+      "translated": true,
+      "summary_zh": "美国劳工部周四公布，截至12月26日当周初请失业金人数经季节调整增加6000人至18.8万，低于Reuters调查预期的19万、前一周修正值为18.2万，申请量仍接近1969年以来低位，但约18个美国多州的失业保险系统遭网络攻击后被迫停止或缩减受理与处理新申请，经济学家预计积压清理后初请人数将上升。截至12月19日当周续请失业金人数减少1000人至163.7万、为2023年2月以来最低，11月失业率为4.0%，劳动力市场表面韧性继续为美联储维持加息倾向提供依据。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "US Labor Department",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "91970c76581c",
       "published_at_utc": "2026-12-31T12:35:00Z",
@@ -266,7 +290,9 @@
         "Glencore",
         "Anglo American",
         "Nissan Motor",
-        "Renault"
+        "Renault",
+        "WTI crude",
+        "gold"
       ],
       "also_reported_by": []
     },
@@ -3100,6 +3126,31 @@
       "also_reported_by": []
     },
     {
+      "id": "5bb498c09f8a",
+      "published_at_utc": "2026-12-29T22:24:58Z",
+      "published_at_bjt": "2026-12-30 06:24",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "在隐私强烈反对后，Anthropic 结束了桌面上的克劳德数据收集测试",
+      "title_en": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "tickers": [
+        "ANT"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "e7c7cd796fac",
       "published_at_utc": "2026-12-29T22:20:00Z",
       "published_at_bjt": "2026-12-30 06:20",
@@ -3519,6 +3570,29 @@
       "also_reported_by": []
     },
     {
+      "id": "04860cc2677f",
+      "published_at_utc": "2026-12-29T16:00:00Z",
+      "published_at_bjt": "2026-12-30 00:00",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 4,
+      "source": "SEC EDGAR",
+      "tier": 100,
+      "title_zh": "[SEC 8-K] GOOG（谷歌）提交重大事项公告（Item 1.05）",
+      "title_en": "GOOG (Alphabet) files SEC Form 8-K (Items 1.05)",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Official SEC EDGAR 8-K filing dated 2026-12-29 for Alphabet (GOOG).",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "tickers": [
+        "GOOG"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "df9e638d6302",
       "published_at_utc": "2026-12-29T15:18:00Z",
       "published_at_bjt": "2026-12-29 23:18",
@@ -3555,121 +3629,6 @@
         "Alphabet",
         "Meta",
         "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "5bb498c09f8a",
-      "published_at_utc": "2026-12-29T14:59:31Z",
-      "published_at_bjt": "2026-12-29 22:59",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "在隐私强烈反对后，Anthropic 结束了桌面上的克劳德数据收集测试",
-      "title_en": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
-      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "04860cc2677f",
-      "published_at_utc": "2026-12-29T14:50:46Z",
-      "published_at_bjt": "2026-12-29 22:50",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "SEC EDGAR",
-      "tier": 100,
-      "title_zh": "[SEC 8-K] GOOG（谷歌）提交重大事项公告（Item 1.05）",
-      "title_en": "GOOG (Alphabet) files SEC Form 8-K (Items 1.05)",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Official SEC EDGAR 8-K filing dated 2026-12-29 for Alphabet (GOOG).",
-      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
-      "tickers": [
-        "GOOG"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "07aeeaf200a8",
-      "published_at_utc": "2026-12-29T14:38:00Z",
-      "published_at_bjt": "2026-12-29 22:38",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美股周二小幅低开：标普跌0.16%报7406.85，受对华芯片限制与美债破5%压制",
-      "title_en": "Wall St opens lower as AI trade worries, rising yields hurt risk appetite",
-      "translated": true,
-      "summary_zh": "据路透社报道，受对华AI芯片出口限制前景、10年期美债收益率突破5%以及美军空袭古巴后地缘余波压制，周二美股三大指数微幅低开。开盘时道指跌25.8点（-0.05%）报50456.11点，标普500指数跌12.1点（-0.16%）报7406.85点，纳指跌34.1点（-0.14%）报25056.54点。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
-      "tickers": [
-        "^DJI",
-        "^GSPC",
-        "^IXIC",
-        "^TNX"
-      ],
-      "entities": [
-        "Wall Street",
-        "S&P 500",
-        "Nasdaq Composite",
-        "Dow Jones",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "df644cc59fb4",
-      "published_at_utc": "2026-12-29T14:22:00Z",
-      "published_at_bjt": "2026-12-29 22:22",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "波斯湾袭击再升级：UKMTO通报伊拉克法奥港外及霍尔木兹海峡再有油轮遇袭",
-      "title_en": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
-      "translated": true,
-      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）周二通报，一枚不明投射物在伊拉克法奥港（Al Faw）以南42海里处一艘油轮右舷附近爆炸，同时霍尔木兹海峡另有油轮遭遇袭击。继周一阿曼附近两艘油轮遇袭后，海湾核心原油外运通道连续两日发生武装袭船事件，持续支撑油价地缘溢价与油轮运价。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "STNG",
-        "FRO",
-        "XLE"
-      ],
-      "entities": [
-        "UKMTO",
-        "Al Faw",
-        "Iraq",
-        "Strait of Hormuz",
-        "Reuters",
-        "Khasab",
-        "Oman"
       ],
       "also_reported_by": []
     }
