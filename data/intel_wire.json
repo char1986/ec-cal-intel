@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T15:20:56Z",
-  "updated_at_bjt": "2026-12-31 23:20",
+  "updated_at_utc": "2026-12-31T15:35:38Z",
+  "updated_at_bjt": "2026-12-31 23:35",
   "window_hours": 48,
-  "total_items": 117,
+  "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:71(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
-    "nextgov_all": "ok:6",
-    "cnbc_markets": "ok:1",
-    "ecb_press": "ok:0",
-    "cnbc_tech": "ok:13",
     "dcd_rss": "ok:4",
+    "eia_energy": "ok:1",
+    "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:13",
+    "nextgov_all": "ok:6",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:100,official_rss:17"
+    "mix": "agent:101,official_rss:17"
   },
   "items": [
     {
@@ -183,6 +183,31 @@
         "Federal Reserve",
         "TreasuryONE",
         "Investec"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "9eee0df2d368",
+      "published_at_utc": "2026-12-31T11:37:39Z",
+      "published_at_bjt": "2026-12-31 19:37",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Xcel Energy与未具名超大规模云厂商签20年AI数据中心供电协议，增量投资约80亿美元",
+      "title_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+      "translated": true,
+      "summary_zh": "Xcel Energy在监管文件中披露，已与一家未具名超大规模云厂商签署20年电力服务协议，为其AI数据中心配套约4,400兆瓦新增发电容量，其中3,000兆瓦为公司自有资源、1,400兆瓦通过购电协议锁定，增量资本投资约80亿美元。公司计划2027年就该协议及配套发电资源寻求监管批准，协议凸显AI数据中心用电需求正驱动美国公用事业大额扩容，但实际落地仍取决于审批进度。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+      "tickers": [
+        "XEL"
+      ],
+      "entities": [
+        "Xcel Energy"
       ],
       "also_reported_by": []
     },
