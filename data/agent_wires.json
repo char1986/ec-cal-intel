@@ -1,14 +1,40 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T06:05:06Z",
-  "updated_at_bjt": "2026-12-31 14:05",
+  "updated_at_utc": "2026-12-31T06:20:06Z",
+  "updated_at_bjt": "2026-12-31 14:20",
   "total_items": 70,
   "buckets": {
+    "wire_gemini_2": "ok:28/28",
     "wire_muse_2": "ok:35/35",
-    "wire_muse_1": "ok:7/7",
-    "wire_gemini_2": "ok:28/28"
+    "wire_muse_1": "ok:7/7"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-31T05:33:00Z",
+      "published_at_bjt": "2026-12-31 13:33",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "路透：美国情报评估未发现古巴正研发特朗普所称导弹",
+      "title_en": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "summary_zh": "据路透社援引知情人士报道，美国情报机构的评估并未支持总统特朗普本周关于古巴正在研发相关导弹的说法。在美军刚对哈瓦那军事设施发动空袭、白宫高级幕僚又在海湖庄园商讨伊朗与古巴下一步行动之际，该披露引发外界对美方行动依据及加勒比海航运风险升级的进一步审视。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Cuba",
+        "US Intelligence",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-31T05:32:00Z",
       "published_at_bjt": "2026-12-31 13:32",
@@ -81,6 +107,36 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T04:36:00Z",
+      "published_at_bjt": "2026-12-31 12:36",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "路透2026大宗商品收官：布油涨43%领跑、铜价周四飙升逾8%，黄金较1月高点重挫37%",
+      "title_en": "WRAPUP 1-Oil top gainer among commodities in 2026, precious metals take a beating",
+      "summary_zh": "据路透社2026年收官综述，受伊朗战争扰乱霍尔木兹海峡供应驱动，布伦特与WTI原油全年分别涨约43%与37%，创2021年以来最大年度涨幅；而特朗普宣布精炼铜关税后，铜价周四收官日飙升逾8%。利率上升叠加美元指数全年涨近9%（2015年以来最强），拖累黄金自1月5594.82美元/盎司纪录高点回落约37%（2013年以来最差），白银与钯金暴跌约43%；厄尔尼诺则推升天然橡胶涨逾41%、棉花涨30%、大豆涨20%。",
+      "summary_en": "",
+      "url": "https://www.lse.co.uk/news/wrapup-1-oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating-1vwm7xpqtso4euk.html",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "HG=F",
+        "GC=F",
+        "SI=F",
+        "DX-Y.NYB"
+      ],
+      "entities": [
+        "IEA",
+        "Saxo Bank",
+        "SS WealthStreet",
+        "Donald Trump",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-31T03:30:00Z",
@@ -946,6 +1002,32 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "MNI / TradingView",
+      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
+      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
+      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
+      "summary_en": "",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
+      "tickers": [
+        "^GSPC",
+        "^DJI",
+        "DX-Y.NYB",
+        "^TNX"
+      ],
+      "entities": [
+        "Chicago PMI",
+        "MNI",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "MNI",
       "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
       "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
@@ -981,32 +1063,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "MNI / TradingView",
-      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
-      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
-      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
-      "summary_en": "",
-      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
-      "tickers": [
-        "^GSPC",
-        "^DJI",
-        "DX-Y.NYB",
-        "^TNX"
-      ],
-      "entities": [
-        "Chicago PMI",
-        "MNI",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -1547,32 +1603,6 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
-      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
-      "title_en": "European shares set for best month since April; Fed minutes eyed",
-      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "STOXX 600",
-        "Federal Reserve",
-        "CME FedWatch",
-        "Reckitt",
-        "Italy",
-        "Cuba",
-        "Houthis",
-        "Saudi Arabia"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T08:18:00Z",
-      "published_at_bjt": "2026-12-30 16:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
       "title_zh": "欧股迈向4月来最佳月度表现；市场聚焦美联储纪要及1月加息85%定价",
       "title_en": "European shares set for best month since April; Fed minutes eyed",
       "summary_zh": "据路透社报道，周三泛欧STOXX 600指数涨0.2%报663.63点，受医疗保健与化工板块领涨及油价回落逾1%提振，旅游休闲板块涨0.4%。市场静待格林威治时间19:00公布的美联储12月会议纪要（CME FedWatch定价1月加息25个基点概率达85%），意大利参议院周二通过2027年预算案并将财政赤字目标上调至GDP的3.4%。",
@@ -1592,6 +1622,32 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T08:18:00Z",
+      "published_at_bjt": "2026-12-30 16:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
+      "title_en": "European shares set for best month since April; Fed minutes eyed",
+      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "Federal Reserve",
+        "CME FedWatch",
+        "Reckitt",
+        "Italy",
+        "Cuba",
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T08:11:23Z",
@@ -1735,64 +1791,6 @@
         "CERT-In",
         "MAS",
         "Bank of England",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T05:25:00Z",
-      "published_at_bjt": "2026-12-30 13:25",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "UKMTO证实不明投射物击中沙特阿美吉赞炼厂油轮，红海40万桶/日枢纽面临威胁",
-      "title_en": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
-      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）周三证实，一枚不明投射物击中停靠在沙特阿美红海吉赞（Jazan）炼厂（日加工能力40万桶）的一艘油轮，目前船员安全、暂未发现环境影响；沙特民防部门稍早发布警告后数分钟解除险情。此次袭船标志着航运风险已从霍尔木兹海峡扩散至红海曼德海峡这一替代外运通道，进一步推高地区航运保险费率与绕航成本。",
-      "summary_en": "",
-      "url": "https://www.gdnonline.com/Details/1417220/Saudi-Arabia-lifts-Jazan-alert-UKMTO-says-tanker-hit-at-refinery",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "2222.SR",
-        "STNG",
-        "FRO",
-        "XLE"
-      ],
-      "entities": [
-        "UKMTO",
-        "Saudi Aramco",
-        "Jazan Refinery",
-        "Red Sea",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T04:34:00Z",
-      "published_at_bjt": "2026-12-30 12:34",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "国台办警告美对华芯片法案将冲击台湾半导体供应链并称或采取反制",
-      "title_en": "China blames Taiwan for betraying its own interests over US chip bill",
-      "summary_zh": "据路透社报道，中国国台办发言人朱凤莲周三就美国收紧对华先进芯片出口管制法案表态称，该法案同样将冲击台湾半导体供应链，指责台湾方面损害自身利益并警告中方可能采取反制措施。台湾方面则驳斥相关说法，重申与美国的合作是关键威慑力量，台海与半导体供应链地缘博弈再度升温。",
-      "summary_en": "",
-      "url": "https://www.koreatimes.co.kr/world/20261230/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
-      "tickers": [
-        "TSM",
-        "NVDA",
-        "AMD",
-        "EWT"
-      ],
-      "entities": [
-        "Taiwan Affairs Office",
-        "Zhu Fenglian",
-        "Taiwan",
-        "TSMC",
         "Reuters"
       ],
       "origin": "agent",
