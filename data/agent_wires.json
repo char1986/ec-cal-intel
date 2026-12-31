@@ -1,14 +1,45 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T10:20:08Z",
-  "updated_at_bjt": "2026-12-31 18:20",
-  "total_items": 74,
+  "updated_at_utc": "2026-12-31T10:35:06Z",
+  "updated_at_bjt": "2026-12-31 18:35",
+  "total_items": 73,
   "buckets": {
+    "wire_muse_2": "ok:34/34",
     "wire_gemini_2": "ok:31/31",
-    "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:35/35"
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-31T10:07:00Z",
+      "published_at_bjt": "2026-12-31 18:07",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Bloomberg",
+      "title_zh": "油价涨幅扩大至5.6%拖累股债：布伦特报89.01美元，美股期货跌0.3%、10年期美债收益率升至5.14%",
+      "title_en": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
+      "summary_zh": "布伦特原油涨5.6%至每桶89.01美元，因《纽约时报》报道特朗普正考虑恢复对伊朗的大规模军事打击、但尚未作出最终决定，美国宣布对精炼铜征收15%关税后纽约铜价一度涨18%，现货黄金涨1.1%至每盎司3564.40美元。标普500与纳斯达克100指数期货各跌0.3%，标普500料连续第四个交易日下跌但全年仍涨7.1%，美国10年期国债收益率升7个基点至5.14%、料自2001年以来首次以5%以上水平收官，欧洲股指跌0.2%但全年涨12%，基础资源与能源为欧洲仅有的上涨板块。",
+      "summary_en": "",
+      "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Iran",
+        "Brent crude",
+        "copper",
+        "S&P 500",
+        "Nasdaq 100",
+        "STOXX 600",
+        "Federal Reserve",
+        "Antofagasta",
+        "Glencore",
+        "Anglo American",
+        "Nissan Motor",
+        "Renault"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-31T09:51:00Z",
       "published_at_bjt": "2026-12-31 17:51",
@@ -64,6 +95,29 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T09:03:00Z",
+      "published_at_bjt": "2026-12-31 17:03",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Bloomberg",
+      "title_zh": "日产考虑出售股票融资应对逾30亿美元债券到期，雷诺股价一度跌3%",
+      "title_en": "Nissan Weighs Equity Raise as Debt Wall Looms, Lenders Balk",
+      "summary_zh": "据Bloomberg看到的文件，日产董事长Akiyoshi Koji本月表示偏好股权融资方案，因进入债务市场和取得银行贷款已变得更加困难且各家银行正审查与日产的合作关系，公司未来不到一年有逾30亿美元债券到期，其中3月逾2亿美元、9月约32亿美元，其债务评级较投资级低三档。日产称目前没有即时融资担忧、尚未就潜在股权融资作出最终决定，但其股价今年已跌30%、为2008年以来最差年度表现，汽车业务财年上半年烧钱近4930亿日元，最大股东雷诺在巴黎的股价周四一度跌3%。",
+      "summary_en": "",
+      "url": "https://www.theedgesingapore.com/news/motoring-news/nissan-weighs-equity-raise-debt-wall-looms-lenders-balk",
+      "tickers": [],
+      "entities": [
+        "Nissan Motor",
+        "Renault",
+        "Akiyoshi Koji",
+        "Ivan Espinosa",
+        "Standard & Poor's"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-31T08:51:54Z",
@@ -1398,6 +1452,27 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "MNI",
+      "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
+      "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
+      "summary_zh": "MNI周三公布，12月芝加哥商业景气指数从11月的57.4降至53.9，低于市场预期的56.0，但连续第四个月高于50荣枯线；生产分项指数大跌13.1点、自8月以来首次跌入收缩，新订单仅回升0.8点。未完成订单积压分项再涨10点至2021年8月以来最高，受访企业称货物运输困难与产能受限是积压主因，显示年末美国中西部扩张动能明显放缓。",
+      "summary_en": "",
+      "url": "https://24x7news.us/articles/chicago-business-barometer-december-production-backlogs-2026",
+      "tickers": [],
+      "entities": [
+        "MNI",
+        "Chicago Business Barometer",
+        "ISM-Chicago"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "MNI / TradingView",
       "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
       "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
@@ -1438,27 +1513,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "MNI",
-      "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
-      "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
-      "summary_zh": "MNI周三公布，12月芝加哥商业景气指数从11月的57.4降至53.9，低于市场预期的56.0，但连续第四个月高于50荣枯线；生产分项指数大跌13.1点、自8月以来首次跌入收缩，新订单仅回升0.8点。未完成订单积压分项再涨10点至2021年8月以来最高，受访企业称货物运输困难与产能受限是积压主因，显示年末美国中西部扩张动能明显放缓。",
-      "summary_en": "",
-      "url": "https://24x7news.us/articles/chicago-business-barometer-december-production-backlogs-2026",
-      "tickers": [],
-      "entities": [
-        "MNI",
-        "Chicago Business Barometer",
-        "ISM-Chicago"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -1834,79 +1888,6 @@
         "Nvidia",
         "Federal Reserve",
         "CME FedWatch"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T10:17:00Z",
-      "published_at_bjt": "2026-12-30 18:17",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "FTSE 100指数涨0.23%料创8月以来最佳月度表现，银行股涨0.8%领涨",
-      "title_en": "FTSE 100 set for best month since August on bank gains",
-      "summary_zh": "伦敦FTSE 100指数截至格林尼治时间10:17上涨0.23%，料连续第八个交易日上涨并创8月以来最佳月度表现，银行股涨0.8%领涨，国内导向的FTSE 250指数则跌0.23%。市场预计美联储2027年至少加息两次、每次25个基点，英国央行到2027年底也料至少加息两次、基准利率升至约4.5%，Reckitt则因支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔而涨约2%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/ftse-100-set-best-month-since-august-bank-gains-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "FTSE 100",
-        "FTSE 250",
-        "Federal Reserve",
-        "Bank of England",
-        "Reckitt",
-        "Nationwide Building Society"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T10:07:00Z",
-      "published_at_bjt": "2026-12-30 18:07",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "美债收益率与美元持稳等待美联储纪要：10年期收益率约5.08%，纳指期货涨0.2%",
-      "title_en": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
-      "summary_zh": "美国10年期国债收益率徘徊在5.08%附近、美元基本持平并料创2024年以来最佳年度表现，纳斯达克100期货涨0.2%、标普500期货持平，欧洲STOXX 600涨0.3%，布伦特原油则跌1.6%至每桶87.92美元。交易员预计美联储下月加息25个基点的概率近90%、4月可能再加息且年中前或第三次加息，今晚公布的12月会议纪要将决定高估值科技股与AI交易面临的压力方向。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "STOXX 600",
-        "Nasdaq 100",
-        "S&P 500",
-        "Brent crude",
-        "Spanish inflation",
-        "euro",
-        "Japanese yen"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T09:37:00Z",
-      "published_at_bjt": "2026-12-30 17:37",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "WSJ",
-      "title_zh": "SK海力士拟向ASML采购65.3亿欧元DUV光刻设备，约合69.4亿美元",
-      "title_en": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
-      "summary_zh": "SK海力士周三披露，计划在未来两年向ASML采购价值65.3亿欧元（约合69.4亿美元）的深紫外（DUV）光刻设备以支撑存储芯片生产，最后一批预计2028年底前交付，金额包含设备、安装与改造费用并将随机器交付分期支付。该订单相当于SK海力士2025年末总资产的5.3%，显示其在AI存储需求前景受质疑之际仍大举锁定中长期产能，SK海力士股价周三收跌2.85%至112.4万韩元。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762",
-      "tickers": [
-        "ASML"
-      ],
-      "entities": [
-        "SK Hynix",
-        "ASML Holding",
-        "DUV lithography"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
