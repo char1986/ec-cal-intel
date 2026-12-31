@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T09:05:38Z",
-  "updated_at_bjt": "2026-12-31 17:05",
+  "updated_at_utc": "2026-12-31T09:20:44Z",
+  "updated_at_bjt": "2026-12-31 17:20",
   "window_hours": 48,
   "total_items": 116,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:72(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:6",
-    "dcd_rss": "ok:4",
-    "cnbc_markets": "ok:1",
     "eia_energy": "ok:2",
+    "dcd_rss": "ok:4",
+    "nextgov_all": "ok:6",
+    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:13",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
@@ -53,24 +53,34 @@
       "also_reported_by": []
     },
     {
-      "id": "c2a2a7b9957c",
-      "published_at_utc": "2026-12-31T08:15:00Z",
-      "published_at_bjt": "2026-12-31 16:15",
+      "id": "84f75de30899",
+      "published_at_utc": "2026-12-31T08:27:00Z",
+      "published_at_bjt": "2026-12-31 16:27",
       "track": "macro_cb",
       "track_label": "宏观央行",
       "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
+      "agent_id": "gemini_2",
+      "importance": 4,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "欧洲股市年末最后交易日基本持平：STOXX 600跌0.1%至662.29点，能源股涨0.6%、基础资源股涨0.9%",
+      "title_zh": "欧股跨年半日交易开盘清淡，铜价飙升9%带动基础资源板块领涨0.9%",
       "title_en": "European stocks muted in year-end trade; set for yearly gain",
       "translated": true,
-      "summary_zh": "截至格林尼治时间08:04，泛欧STOXX 600指数在2026年最后一个交易日跌0.1%至662.29点，但全年仍涨约12%、料连续第四年上涨，并有望连续第二年跑赢标普500指数。油价因特朗普考虑对伊朗发动新袭击的报道涨逾1%，能源股涨0.6%、对能源价格敏感的旅游休闲股跌0.7%领跌，基础资源股则因铜价在美国宣布15%精炼铜关税后跳涨9%而涨0.9%，伦敦、巴黎、阿姆斯特丹与马德里为半日交易，德国、意大利、瑞士与北欧市场休市。",
+      "summary_zh": "据路透社报道，在伦敦、巴黎、阿姆斯特丹及马德里股市跨年半日交易（德国、意大利、瑞士及北欧休市）中，欧股整体波动平淡并有望录得年度上涨。受特朗普宣布自2027年1月1日起对精炼铜加征15%关税（次年升至30%）刺激，铜价飙升9%，带动基础资源板块逆势领涨0.9%。",
       "summary_en": "",
       "url": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/",
-      "tickers": [],
+      "tickers": [
+        "^FTSE",
+        "^FCHI",
+        "HG=F",
+        "GLEN.L",
+        "RIO"
+      ],
       "entities": [
+        "European Stocks",
+        "London",
+        "Paris",
+        "Reuters",
         "STOXX 600",
         "S&P 500",
         "Donald Trump",
@@ -98,7 +108,10 @@
       "summary_en": "",
       "url": "https://www.reuters.com/world/us/what-do-trumps-new-copper-tariffs-cover-who-supplies-us-2026-12-31/",
       "tickers": [
-        "FCX"
+        "FCX",
+        "HG=F",
+        "RIO",
+        "SCCO"
       ],
       "entities": [
         "Donald Trump",
@@ -107,7 +120,8 @@
         "Rio Tinto",
         "Chile",
         "Democratic Republic of Congo",
-        "CRU"
+        "CRU",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -2084,7 +2098,7 @@
       "also_reported_by": []
     },
     {
-      "id": "18cf8e1ded1f",
+      "id": "b70ad5b64a40",
       "published_at_utc": "2026-12-30T08:11:00Z",
       "published_at_bjt": "2026-12-30 16:11",
       "track": "ai_compute",
