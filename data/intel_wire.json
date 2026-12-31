@@ -1,24 +1,57 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T06:35:38Z",
-  "updated_at_bjt": "2026-12-31 14:35",
+  "updated_at_utc": "2026-12-31T07:05:39Z",
+  "updated_at_bjt": "2026-12-31 15:05",
   "window_hours": 48,
-  "total_items": 117,
+  "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:71(drop:0)",
+    "agent_wires": "ok:agent:72(drop:0)",
     "fed_press": "ok:0",
+    "nextgov_all": "ok:6",
     "dcd_rss": "ok:4",
+    "cnbc_markets": "ok:1",
     "eia_energy": "ok:2",
     "cnbc_tech": "ok:13",
-    "cnbc_markets": "ok:1",
-    "nextgov_all": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:98,official_rss:19"
+    "mix": "agent:99,official_rss:19"
   },
   "items": [
+    {
+      "id": "5450ec7a6650",
+      "published_at_utc": "2026-12-31T06:14:00Z",
+      "published_at_bjt": "2026-12-31 14:14",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "市场急剧消化美国15%精炼铜关税：智利、秘鲁、加拿大出口首当其冲",
+      "title_en": "Reaction to US imposing import tariffs on refined copper",
+      "translated": true,
+      "summary_zh": "据路透社报道，特朗普突然宣布1月1日起对精炼铜征收15%关税令大宗商品交易员措手不及，因此前纽约与伦敦铜价差趋于平静令市场一度对精炼铜免税产生侥幸心理。分析师指出，除非迅速争取到国别豁免，智利、秘鲁与加拿大等大型阴极铜出口国将首当其冲，而澳洲因主要向亚洲冶炼厂出口铜精矿所受直接冲击相对有限。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
+      "tickers": [
+        "HG=F",
+        "FCX",
+        "SCCO",
+        "BHP",
+        "RIO"
+      ],
+      "entities": [
+        "Chile",
+        "Peru",
+        "Canada",
+        "Australia",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "9996a21b9b71",
       "published_at_utc": "2026-12-31T05:33:00Z",
@@ -206,6 +239,37 @@
       "also_reported_by": []
     },
     {
+      "id": "20ccc864dac3",
+      "published_at_utc": "2026-12-31T04:00:00Z",
+      "published_at_bjt": "2026-12-31 12:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国国家队出手稳市：中国国新与中国诚通承诺加大A股增持力度",
+      "title_en": "China state investment firms pledge to help stabilise stock market",
+      "translated": true,
+      "summary_zh": "据路透社上海报道，中国国新（CRHC）与中国诚通控股集团两家主要国有资本运营公司周四双双承诺加大股票增持力度，以响应北京本周早些时候要求央企助力稳定国内股市的号召。该表态发生在2026年最后一个交易日、沪深300全年面临约15%跌幅的背景下，直接提振市场对政策托底资金入场的预期。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/china-state-investment-firms-pledge-help-stabilise-stock-market-2026-12-31/",
+      "tickers": [
+        "FXI",
+        "ASHR",
+        "KWEB",
+        "000300.SS"
+      ],
+      "entities": [
+        "China Reform Holdings Corp",
+        "China Chengtong Holdings Group",
+        "Reuters",
+        "People's Bank of China relending facility"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "d00965619033",
       "published_at_utc": "2026-12-31T03:30:00Z",
       "published_at_bjt": "2026-12-31 11:30",
@@ -378,31 +442,6 @@
         "US Commerce Department",
         "refined copper",
         "Section 232"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "8a93023f4342",
-      "published_at_utc": "2026-12-31T02:35:00Z",
-      "published_at_bjt": "2026-12-31 10:35",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国国新与中国诚通承诺加大增持：中国国新子公司自2025年4月已增持700亿元，诚通已用逾600亿元央行再贷款",
-      "title_en": "China state investment firms pledge to help stabilise stock market",
-      "translated": true,
-      "summary_zh": "中国国新与中国诚通两家国有投资公司周三晚间发表声明，承诺在北京本周敦促国有企业帮助稳定国内股市后加大股票增持力度，其中中国国新称其子公司自2025年4月以来已利用自有资金与借款增持700亿元人民币（约合105亿美元），并将继续积极增持、加大对上市国有科技企业的支持。中国诚通则表示已使用逾600亿元人民币的央行再贷款工具增持股票，并承诺更大力度使用该工具、提高权益资产配置并加大对上市科技企业的支持，两家机构合计已披露的增持规模逾1300亿元人民币。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/china-state-investment-firms-pledge-help-stabilise-stock-market-2026-12-31/",
-      "tickers": [],
-      "entities": [
-        "China Reform Holdings Corp",
-        "China Chengtong Holdings Group",
-        "People's Bank of China relending facility"
       ],
       "also_reported_by": []
     },
