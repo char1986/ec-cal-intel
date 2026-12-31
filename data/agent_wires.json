@@ -1,14 +1,65 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T03:35:07Z",
-  "updated_at_bjt": "2026-12-31 11:35",
-  "total_items": 64,
+  "updated_at_utc": "2026-12-31T04:35:06Z",
+  "updated_at_bjt": "2026-12-31 12:35",
+  "total_items": 67,
   "buckets": {
-    "wire_muse_1": "ok:6/6",
     "wire_gemini_2": "ok:28/28",
-    "wire_muse_2": "ok:30/30"
+    "wire_muse_2": "ok:33/33",
+    "wire_muse_1": "ok:6/6"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-31T03:30:00Z",
+      "published_at_bjt": "2026-12-31 11:30",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普宣布1月1日起对精炼铜进口加征15%关税，2028年将翻倍至30%",
+      "title_en": "Trump imposes 15% tariff on refined copper imports from January 1",
+      "summary_zh": "据路透社报道，美国总统特朗普周三晚间签署公告，宣布以国家安全为由自2027年1月1日起对进口精炼铜征收15%关税，并自2028年1月1日起上调至30%。该项措施源自白宫2025年2月启动的铜进口国安调查，消息公布后国际铜价应声飙升，预计将显著推高美国电网扩建、AI数据中心及新能源制造的原材料成本。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+      "tickers": [
+        "HG=F",
+        "FCX",
+        "SCCO",
+        "COPX"
+      ],
+      "entities": [
+        "Donald Trump",
+        "White House",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T03:22:00Z",
+      "published_at_bjt": "2026-12-31 11:22",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "中国财政部宣布延续暂停对加拿大菜籽粕与豌豆等100%关税至2028年底",
+      "title_en": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+      "summary_zh": "据路透社北京报道，中国财政部周四宣布，自2027年1月1日至2028年12月31日继续暂停执行对部分加拿大农产品及海鲜进口的关税，其中包括对菜籽粕和豌豆加征的100%关税。该举措为期两年，有助于缓和中加农产品贸易摩擦并稳定国内饲料与食品原料供应成本。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2026/12/30/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/",
+      "tickers": [
+        "WEAT",
+        "CORN",
+        "SOYB"
+      ],
+      "entities": [
+        "Ministry of Finance of China",
+        "Canada",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-31T03:18:00Z",
       "published_at_bjt": "2026-12-31 11:18",
@@ -34,6 +85,102 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T03:16:00Z",
+      "published_at_bjt": "2026-12-31 11:16",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "全球股市年末最后交易日走低：MSCI亚太指数跌0.4%、台湾股市跌逾1%，美元指数106.97料全年涨近9%",
+      "title_en": "Stocks dip, dollar stands tall as AI worries loom over 2027",
+      "summary_zh": "全球股市在2026年最后一个交易日走低，MSCI亚太指数周四跌0.4%但全年料涨约7%、连续第四年上涨，台湾股市周四跌逾1%但全年涨逾33%仍为主要市场最佳，中国沪深300指数料全年跌15%、恒生指数料跌12%，纳斯达克期货跌0.1%、欧洲期货跌0.2%。美元指数报106.97、全年料涨近9%创2015年以来最大年度涨幅，日元报162.30兑1美元、全年料跌近4%，交易员预计美联储2027年至少加息两次且1月加息概率为85%，布伦特原油涨近3%至每桶86.34美元、全年料涨约43%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
+      "tickers": [
+        "NVDA"
+      ],
+      "entities": [
+        "MSCI Asia-Pacific Index",
+        "Taiwan benchmark index",
+        "CSI300",
+        "Hang Seng Index",
+        "US dollar index",
+        "Japanese yen",
+        "Federal Reserve",
+        "Brent crude",
+        "Nvidia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T02:53:00Z",
+      "published_at_bjt": "2026-12-31 10:53",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "人民币料创2020年以来最佳年度表现：在岸人民币6.6646全年涨4.94%，中间价6.6988为2022年7月以来最强",
+      "title_en": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
+      "summary_zh": "中国人民银行周四将人民币中间价设在6.6988兑1美元、为2022年7月11日以来最强水平，但较Reuters估算的6.6659弱329个基点；截至格林尼治时间02:53，在岸人民币跌0.04%至6.6646、离岸人民币报6.6647，在岸人民币全年涨幅达4.94%、料创2020年以来最大年度升幅。基于周四中间价计算的CFETS人民币汇率指数升至106.76、为2022年3月14日以来最高且全年涨约9%，中美10年期国债收益率差则扩大至353个基点、逼近9月361个基点的纪录高位，出口强劲与外汇结汇流入继续支撑人民币。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/chinas-yuan-poised-best-year-since-2020-exports-fx-inflows-fuel-gains-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "People's Bank of China",
+        "onshore yuan",
+        "offshore yuan",
+        "CFETS yuan basket index",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T02:42:00Z",
+      "published_at_bjt": "2026-12-31 10:42",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "特朗普签署公告对精炼铜征收15%进口关税，2027年1月1日生效、2028年升至30%",
+      "title_en": "Trump signs proclamation imposing 15% import duty on refined copper from January 1",
+      "summary_zh": "美国总统特朗普周三签署公告，决定自2027年1月1日起对精炼铜进口征收15%关税，并自2028年1月1日起将税率升至30%，白宫称此举旨在应对精炼铜进口构成的国家安全威胁并提振美国国内精炼产能。特朗普同时表示有必要与贸易伙伴谈判以调整铜制品进口，美国商务部还将在未来数周提出将更多铜衍生产品纳入关税范围的方案，关税成本将直接传导至电网、数据中心与制造业用铜环节。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "White House",
+        "US Commerce Department",
+        "refined copper",
+        "Section 232"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T02:35:00Z",
+      "published_at_bjt": "2026-12-31 10:35",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "中国国新与中国诚通承诺加大增持：中国国新子公司自2025年4月已增持700亿元，诚通已用逾600亿元央行再贷款",
+      "title_en": "China state investment firms pledge to help stabilise stock market",
+      "summary_zh": "中国国新与中国诚通两家国有投资公司周三晚间发表声明，承诺在北京本周敦促国有企业帮助稳定国内股市后加大股票增持力度，其中中国国新称其子公司自2025年4月以来已利用自有资金与借款增持700亿元人民币（约合105亿美元），并将继续积极增持、加大对上市国有科技企业的支持。中国诚通则表示已使用逾600亿元人民币的央行再贷款工具增持股票，并承诺更大力度使用该工具、提高权益资产配置并加大对上市科技企业的支持，两家机构合计已披露的增持规模逾1300亿元人民币。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/china-state-investment-firms-pledge-help-stabilise-stock-market-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "China Reform Holdings Corp",
+        "China Chengtong Holdings Group",
+        "People's Bank of China relending facility"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-31T02:28:00Z",
@@ -706,27 +853,6 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
       "source": "MNI / TradingView",
       "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
       "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
@@ -767,6 +893,27 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
+      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
+      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
+      "tickers": [],
+      "entities": [
+        "MNI Indicators",
+        "ISM-Chicago",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -1586,87 +1733,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T03:54:00Z",
-      "published_at_bjt": "2026-12-30 11:54",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "央行中间价创2022年7月来最强，离岸人民币升破6.67至三周新高",
-      "title_en": "Dollar perched near 22-month high ahead of Fed minutes",
-      "summary_zh": "据路透社报道，中国人民银行周三将人民币兑美元中间价上调至2022年7月以来最强水平，推动离岸人民币升至6.6656的三周高位。同期美元指数仍持稳于106.78（年内料涨近9%），日元在162.745附近徘徊并逼近联合干预敏感区，市场静待美联储12月会议纪要及10年期美债5.06%高位走势。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/dollar-perched-near-22-month-high-ahead-fed-minutes/",
-      "tickers": [
-        "CNH=X",
-        "DX-Y.NYB",
-        "USDJPY=X",
-        "^TNX"
-      ],
-      "entities": [
-        "PBOC",
-        "Federal Reserve",
-        "Nomura",
-        "China Securities",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T03:52:00Z",
-      "published_at_bjt": "2026-12-30 11:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters / The Information",
-      "title_zh": "重磅！甲骨文向博通举债157亿美元采购OpenAI自研Jalapeño推理芯片",
-      "title_en": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
-      "summary_zh": "据The Information及路透社报道，甲骨文（Oracle）已安排向博通（Broadcom）借款最高157亿美元（近160亿美元），用于采购OpenAI与博通联合设计、今年6月发布的首款自研AI推理芯片Jalapeño，且采购总额可能超过该贷款规模；交易结构为甲骨文持有芯片所有权并回租给OpenAI。本月早些时候甲骨文与博通曾分别披露等额157亿美元的设备融资协议（当时均未点名对方），此举标志着AI自研芯片首次落地超大规模供应商融资循环。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/oracle-borrowing-up-16-billion-buy-openais-jalape-o-chips/",
-      "tickers": [
-        "ORCL",
-        "AVGO",
-        "NVDA",
-        "MSFT"
-      ],
-      "entities": [
-        "Oracle",
-        "Broadcom",
-        "OpenAI",
-        "Jalapeño",
-        "The Information",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T03:47:00Z",
-      "published_at_bjt": "2026-12-30 11:47",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "三星电子股价本季跌34%创2000年以来最差季度，KOSPI本季跌25%创26年最差",
-      "title_en": "Samsung shares poised for worst quarter in 26 years on AI doubts",
-      "summary_zh": "三星电子周三在首尔年内最后一个交易日跌逾2%，本季累计跌幅达34%、料创2000年以来最差季度，SK海力士跌逾3%、料创2008年以来最大季度跌幅，因AI情绪恶化令存储芯片利润前景蒙阴。韩国KOSPI本季以来跌25%、料创26年最差季度并为全球主要股指中表现最弱者，尽管该指数今年仍涨逾20%，分析师已开始下调三星与SK海力士2027年和2028年盈利预期，理由是芯片价格下跌、产能增加及AI建设放缓。",
-      "summary_en": "",
-      "url": "https://www.theedgesingapore.com/news/tech/samsung-shares-poised-worst-quarter-26-years-ai-doubts",
-      "tickers": [],
-      "entities": [
-        "Samsung Electronics",
-        "SK Hynix",
-        "Kospi",
-        "Taiex",
-        "eToro",
-        "Josh Gilbert"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
