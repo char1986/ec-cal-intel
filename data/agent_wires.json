@@ -1,14 +1,90 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T12:35:05Z",
-  "updated_at_bjt": "2026-12-31 20:35",
+  "updated_at_utc": "2026-12-31T13:35:07Z",
+  "updated_at_bjt": "2026-12-31 21:35",
   "total_items": 74,
   "buckets": {
-    "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:35/35",
-    "wire_gemini_2": "ok:31/31"
+    "wire_muse_2": "ok:34/34",
+    "wire_gemini_2": "ok:32/32",
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-31T12:35:00Z",
+      "published_at_bjt": "2026-12-31 20:35",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "印度国债创2022年以来最差年度表现：10年期收益率全年升71个基点至7.3040%，5年期升89个基点",
+      "title_en": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+      "summary_zh": "印度政府债券以四年来最差的年度表现结束2026年，基准6.94% 2036年国债收益率收于7.3040%、连续第二个季度上升，10年期收益率全年飙升71个基点、为2022年以来首次且最大升幅，5年期收益率则跳升89个基点。布伦特原油2026年涨47%至每桶约90美元、美国10年期国债收益率全年升近100个基点，印度央行在第四季度累计加息75个基点以抑制通胀，银行体系流动性缺口截至12月30日约为2.6万亿卢比（约合278.1亿美元）。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/asia/india-bonds-indian-bonds-suffer-worst-year-since-2022-oil-shock-rate-hikes-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "Reserve Bank of India",
+        "Brent crude",
+        "Federal Reserve",
+        "HSBC Mutual Fund",
+        "Kotak Life Insurance"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T12:25:00Z",
+      "published_at_bjt": "2026-12-31 20:25",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美股迎2022年以来最弱年份：标普500或创1957年以来首次“9—12月四连跌”，布油飙升6%破89美元",
+      "title_en": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+      "summary_zh": "据路透社报道，在2026年最后一个交易日，受AI交易动荡、美联储重启加息周期及伊朗打击风险升级拖累，美股三大股指期货小幅走低，全年涨幅料创四年新低。标普500指数甚至有望录得自1957年创立以来首次9月、10月、11月及12月连续四个月下跌；同期布伦特原油涨幅扩大至6%并突破89美元/桶。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "BZ=F",
+        "HG=F"
+      ],
+      "entities": [
+        "S&P 500",
+        "Wall Street",
+        "Donald Trump",
+        "Iran",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T11:46:00Z",
+      "published_at_bjt": "2026-12-31 19:46",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "南非兰特创五年来最大年度跌幅：全年对美元贬值近9%，一度跌破18.00关口",
+      "title_en": "South African rand ends year on sour note with worst annual loss in five years",
+      "summary_zh": "南非兰特以对美元贬值近9%结束2026年，为2021年以来最大年度跌幅，近期美国对古巴的军事打击后兰特进一步走弱、今年首次跌破18.00兑1美元关口，格林尼治时间11:21在清淡的假日交易中徘徊于该水平附近。南非央行今年5月与9月各加息25个基点至7.25%仍未能阻止兰特贬值，约翰内斯堡证交所Top-40指数料全年跌逾5%，南非基准2035年国债收益率周四升7.5个基点至8.61%，而美元则徘徊于22个月高位附近、料创十余年来最大年度涨幅。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/africa/south-african-rand-ends-year-sour-note-with-worst-annual-loss-five-years-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "South African rand",
+        "South African Reserve Bank",
+        "Johannesburg Stock Exchange",
+        "Federal Reserve",
+        "TreasuryONE",
+        "Investec"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-31T11:30:00Z",
       "published_at_bjt": "2026-12-31 19:30",
@@ -46,6 +122,33 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T11:25:00Z",
+      "published_at_bjt": "2026-12-31 19:25",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "铜油双双狂飙迎接2027：布油全年涨45%逼近90美元，欧洲STOXX 600全年收涨近12%",
+      "title_en": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+      "summary_zh": "据路透社跨年市场综述，美国被曝权衡重启对伊朗打击叠加特朗普宣布精炼铜关税，推动周四油价大涨逾5%逼近90美元/桶，布伦特原油全年累计涨幅扩大至45%。欧洲STOXX 600指数周四微跌0.1%，但受益于能源与银行股走强全年仍涨近12%；比特币虽在亚洲盘反弹逾4%破50973美元，全年仍料重挫42%，创2022年以来最大年跌幅。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/oil-and-copper-jump-trump-imposes-new-tariffs-and-speculation-grows-over-iran",
+      "tickers": [
+        "BZ=F",
+        "HG=F",
+        "^STOXX",
+        "BTC-USD"
+      ],
+      "entities": [
+        "STOXX 600",
+        "Brent Crude",
+        "Bitcoin",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-31T11:14:00Z",
@@ -1631,27 +1734,6 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
       "source": "MNI",
       "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
       "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
@@ -1692,6 +1774,27 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
+      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
+      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
+      "tickers": [],
+      "entities": [
+        "MNI Indicators",
+        "ISM-Chicago",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -1800,29 +1903,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-30T12:37:00Z",
-      "published_at_bjt": "2026-12-30 20:37",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "NRG签15年购电协议为AI数据中心供约1吉瓦电力，拟投32亿美元建得州燃气电厂",
-      "title_en": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
-      "summary_zh": "NRG Energy周三签署15年期购电协议，将为一家未具名的全球云与AI超大规模企业在得州电网供应约1吉瓦电力，支撑一项计划投资32亿美元的发电项目。NRG拟在得州Donie附近开发、拥有并运营一座1.2吉瓦燃气电厂，其余200兆瓦支持ERCOT电网，首台机组预计2029年末投运、2030年初达到全额签约容量，显示数据中心电力需求正推动美国公用事业扩大发电容量。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
-      "tickers": [
-        "NRG"
-      ],
-      "entities": [
-        "NRG Energy",
-        "ERCOT",
-        "Donie, Texas"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-30T12:30:00Z",
       "published_at_bjt": "2026-12-30 20:30",
       "track": "ai_compute",
@@ -1844,80 +1924,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T12:00:00Z",
-      "published_at_bjt": "2026-12-30 20:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "PR Newswire",
-      "title_zh": "Sharon AI签下9.2亿美元GPU算力合同，客户须预付2.3亿美元",
-      "title_en": "Sharon AI Signs US$920 Million GPU Contract for 10.6 MW Over 4.75 Years",
-      "summary_zh": "Sharon AI周三宣布与一家美国AI原生公司签下4.75年期、约10.6兆瓦GPU算力协议，合同总价值约9.2亿美元、年均约1.93亿美元，折合每兆瓦每年1820万美元且单价高于此前同等容量合同，客户须预付25%即约2.3亿美元，公司拟用以偿还该GPU集群的优先债务。公司称新签及修订协议合计新增逾25亿美元合同总价值、以替代因美国商务部BIS临时最终规则而终止的合同，但其合同总价值仍从11月16日的96亿美元降至12月30日的89亿美元，显示出口管制对海外算力合同的冲击尚未完全对冲。",
-      "summary_en": "",
-      "url": "https://www.morningstar.com/news/pr-newswire/20261230cn27748/sharon-ai-signs-us920-million-gpu-contract-for-106-mw-over-475-years",
-      "tickers": [
-        "SHAZ"
-      ],
-      "entities": [
-        "Sharon AI",
-        "Bureau of Industry and Security",
-        "NVIDIA"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T12:00:00Z",
-      "published_at_bjt": "2026-12-30 20:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "PR Newswire",
-      "title_zh": "Sharon AI完成3.3亿美元战略融资，由Oaktree锚定、发行价溢价约25%",
-      "title_en": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
-      "summary_zh": "Sharon AI周三宣布已签署3.3亿美元战略融资的证券购买协议，融资获超额认购并由Oaktree旗下基金锚定，发行价为每单位38.14美元、较12月29日收盘价溢价约25%，预计2027年1月初交割，资金将用于订购Albury科技园首期80兆瓦的网络与长周期算力设备。其中1亿美元将用于认购土地、电力与厂房开发商Stark Focus Group（拟更名为Barry AI）的可转换优先票据，首期80兆瓦数据中心预计2027年下半年投入服务，公司预计2027年可供出售的GPU容量约184兆瓦。",
-      "summary_en": "",
-      "url": "https://www.tradingview.com/news/prnewswire:9b21f38ed2274:0-sharon-ai-announces-oversubscribed-us-330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/",
-      "tickers": [
-        "SHAZ"
-      ],
-      "entities": [
-        "Sharon AI",
-        "Oaktree Capital Management",
-        "Stark Focus Group",
-        "Barry AI",
-        "Albury Technology Park"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T11:57:00Z",
-      "published_at_bjt": "2026-12-30 19:57",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "特斯拉有望终结三年交付下滑：预期Q4交付47.9万辆增14.6%，首批Cybercab已售出",
-      "title_en": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines",
-      "summary_zh": "据路透社报道，Visible Alpha一致预期显示特斯拉本周六公布的Q4交付量约47.9万辆（同比增14.6%），推动2026年全年交付约180万辆（同比增9.8%），为三年来首次年度正增长；欧洲市场反弹对冲了中国销量下滑及美国取消7500美元税收抵免的影响。此外，特斯拉上周已向外部客户交付首辆无方向盘Cybercab（定价29990美元），且受监管FSD已获欧盟成员国支持并于12月4日在中国部分车型启动推送。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/30/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines/",
-      "tickers": [
-        "TSLA"
-      ],
-      "entities": [
-        "Tesla",
-        "Elon Musk",
-        "Cybercab",
-        "Visible Alpha",
-        "Cox Automotive",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
