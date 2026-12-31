@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T13:35:07Z",
-  "updated_at_bjt": "2026-12-31 21:35",
-  "total_items": 74,
+  "updated_at_utc": "2026-12-31T14:05:06Z",
+  "updated_at_bjt": "2026-12-31 22:05",
+  "total_items": 73,
   "buckets": {
+    "wire_muse_1": "ok:7/7",
     "wire_muse_2": "ok:34/34",
-    "wire_gemini_2": "ok:32/32",
-    "wire_muse_1": "ok:8/8"
+    "wire_gemini_2": "ok:32/32"
   },
   "items": [
     {
@@ -1734,6 +1734,27 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
+      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
+      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
+      "tickers": [],
+      "entities": [
+        "MNI Indicators",
+        "ISM-Chicago",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "MNI",
       "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
       "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
@@ -1774,27 +1795,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -1901,29 +1901,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T12:30:00Z",
-      "published_at_bjt": "2026-12-30 20:30",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "NRG Energy",
-      "title_zh": "NRG与未具名AI超大规模云商签15年1GW购电协议，拟投32亿美元建德州燃气电厂",
-      "title_en": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas",
-      "summary_zh": "NRG Energy周三宣布与一家投资级全球云与AI超大规模企业签署长期购电协议，为约1GW新增数据中心负荷供电，协议自商业运营起覆盖15年预期收益，客户未具名。NRG将在德州Donie附近开发、拥有并运营1.2GW联合循环燃气电厂，总投资约32亿美元、余下200MW供ERCOT电网，预计首台机组2029年末投运、2030年初达全额合同容量，全面运营后年调整后EBITDA约5亿美元。",
-      "summary_en": "",
-      "url": "https://www.nrg.com/en/about/newsroom/2026/46251",
-      "tickers": [
-        "NRG"
-      ],
-      "entities": [
-        "NRG Energy",
-        "ERCOT",
-        "GE Vernova"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
