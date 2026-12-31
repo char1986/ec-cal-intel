@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T18:30:22Z",
-  "updated_at_bjt": "2027-01-01 02:30",
+  "updated_at_utc": "2026-12-31T20:20:37Z",
+  "updated_at_bjt": "2027-01-01 04:20",
   "window_hours": 48,
-  "total_items": 120,
+  "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:70(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:6",
-    "cnbc_tech": "ok:14",
-    "nextgov_all": "ok:7",
+    "nextgov_all": "ok:6",
     "eia_energy": "ok:1",
+    "dcd_rss": "ok:6",
     "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:14",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:14,new:1,fail:0",
-    "mix": "agent:100,official_rss:20"
+    "translation": "cached:14,new:0,fail:0",
+    "mix": "agent:99,official_rss:19"
   },
   "items": [
     {
@@ -84,6 +84,36 @@
         "SPCX"
       ],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "607398a73ed0",
+      "published_at_utc": "2026-12-31T16:15:00Z",
+      "published_at_bjt": "2027-01-01 00:15",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "研究人员警告：黑客正加紧武器化近期曝光的苹果iOS系统漏洞",
+      "title_en": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "translated": true,
+      "summary_zh": "据路透社报道，网络安全研究人员指出黑客组织正迅速开发针对苹果近期曝光iOS漏洞的攻击利用工具，令全球庞大iPhone装机群体的终端安全与补丁推送承压。该事件叠加年末银行与交易所遭遇的AI驱动网络攻击浪潮，进一步强化了市场对网络安全板块的防御性配置需求。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/31/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities-researchers-say/",
+      "tickers": [
+        "AAPL",
+        "CRWD",
+        "PANW",
+        "FTNT"
+      ],
+      "entities": [
+        "Apple",
+        "iOS",
+        "Reuters"
+      ],
       "also_reported_by": []
     },
     {
@@ -264,7 +294,8 @@
         "SCCO",
         "^SOX",
         "FTNT",
-        "GOOG"
+        "GOOG",
+        "MSFT"
       ],
       "entities": [
         "S&P 500",
@@ -283,7 +314,10 @@
         "Apple",
         "Tesla",
         "Alphabet",
-        "Fortinet"
+        "Fortinet",
+        "Microsoft",
+        "Freeport-McMoRan",
+        "Southern Copper"
       ],
       "also_reported_by": []
     },
@@ -3551,98 +3585,6 @@
         "Scott Bessent",
         "Cuba",
         "Havana"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "823e66593ae8",
-      "published_at_utc": "2026-12-29T20:20:00Z",
-      "published_at_bjt": "2026-12-30 04:20",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美国联邦法官叫停 Kalshi、Coinbase 等平台的单股永续合约，CFTC 须在7天内整改",
-      "title_en": "US judge blocks Kalshi, Coinbase stock perpetuals",
-      "translated": true,
-      "summary_zh": "曼哈顿联邦法官周二叫停美国监管机构上月允许 Kalshi、Bitnomial 与 Coinbase 提供基于个股价值的永续合约的决定，认定 CFTC 将单股永续合约违法归类为股票期货，可能使个人投资者承受远超直接交易股票所允许的杠杆。法官命令封锁 CFTC 的相关批准并给予该机构7天时间整改，此举是传统金融交易所的胜利，SEC 与 CFTC 对这类产品的监管权之争进一步升级。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/",
-      "tickers": [
-        "COIN",
-        "AAPL",
-        "GOOGL",
-        "WMT",
-        "CME",
-        "ICE"
-      ],
-      "entities": [
-        "Kalshi",
-        "Bitnomial",
-        "Coinbase",
-        "CFTC",
-        "SEC",
-        "Lorna Schofield",
-        "Capital Markets Alliance Association",
-        "Cboe",
-        "Citadel Securities",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "02dfbbfd1a7b",
-      "published_at_utc": "2026-12-29T20:16:00Z",
-      "published_at_bjt": "2026-12-30 04:16",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Nextgov",
-      "tier": 60,
-      "title_zh": "2027 年预测：AI 进行速成节食，联邦数字工作者获得徽章，太空变成建筑工地",
-      "title_en": "Predictions 2027: AI goes on a crash diet, federal digital workers get badges and space becomes a construction site",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "From curbing the appetite of power-hungry artificial intelligence to building structures in orbit, federal technology research offers some intriguing clues about what might happen in the coming year.",
-      "url": "https://www.nextgov.com/digital-government/2026/12/predictions-2027-ai-goes-crash-diet-federal-digital-workers-get-badges-and-space-becomes-construction-site/418005/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "e2e85b740286",
-      "published_at_utc": "2026-12-29T19:16:00Z",
-      "published_at_bjt": "2026-12-30 03:16",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "英法在联合国安理会罕见与美国决裂，拒绝支持其对古巴的打击",
-      "title_en": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
-      "translated": true,
-      "summary_zh": "同为联合国安理会常任理事国的英国与法国周二在安理会紧急会议上罕见与北约盟友美国决裂，拒绝支持华盛顿对古巴的打击，法国称马克龙谴责美方军事行动违反国际法，英国大使则称未看到能在国际法上证明12月28日军事行动正当性的证据、因而无法支持。美国驻联合国大使沃尔茨为轰炸辩护，并在此前采访中称“所有选项都在桌面上”、特朗普决心在其任内看到一个自由的古巴，跨大西洋裂痕与古巴局势升级风险同步加深。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
-      "tickers": [],
-      "entities": [
-        "France",
-        "United Kingdom",
-        "United Nations Security Council",
-        "Cuba",
-        "Havana",
-        "Emmanuel Macron",
-        "Sarah MacIntosh",
-        "Mike Waltz",
-        "Donald Trump",
-        "Antonio Guterres"
       ],
       "also_reported_by": []
     },
