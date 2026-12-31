@@ -1,14 +1,167 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T11:05:06Z",
-  "updated_at_bjt": "2026-12-31 19:05",
-  "total_items": 73,
+  "updated_at_utc": "2026-12-31T12:05:06Z",
+  "updated_at_bjt": "2026-12-31 20:05",
+  "total_items": 74,
   "buckets": {
-    "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:34/34",
-    "wire_gemini_2": "ok:31/31"
+    "wire_muse_2": "ok:35/35",
+    "wire_gemini_2": "ok:31/31",
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-31T11:30:00Z",
+      "published_at_bjt": "2026-12-31 19:30",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美股年末最后交易日期货走低：标普500期货跌0.37%、纳斯达克100期货跌0.38%，MU盘前跌1.4%、AMD跌1%",
+      "title_en": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+      "summary_zh": "美东时间周四06:03，道指期货跌229点、跌幅0.46%，标普500期货跌27点、跌幅0.37%，纳斯达克100期货跌105.75点、跌幅0.38%，主要指数料录得四年来最小年度涨幅，标普500更料自1957年推出以来首次连续四个月下跌。芯片股盘前走弱，MU跌1.4%、AMD跌1%、NVDA跌0.7%，而布伦特原油期货因特朗普考虑对伊朗发动新袭击的报道涨6%至每桶89美元上方，铜矿股则因15%精炼铜关税逆势大涨。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "AMD",
+        "AAPL",
+        "TSLA",
+        "GOOGL",
+        "FCX",
+        "SCCO"
+      ],
+      "entities": [
+        "S&P 500",
+        "Nasdaq 100",
+        "Dow Jones Industrial Average",
+        "Nvidia",
+        "Micron Technology",
+        "Advanced Micro Devices",
+        "Brent crude",
+        "Donald Trump",
+        "Iran",
+        "Federal Reserve",
+        "Philadelphia SE Semiconductor index"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T11:14:00Z",
+      "published_at_bjt": "2026-12-31 19:14",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "路透调查：供给回升推动2027年油市转向日均250万桶过剩，布油均价预期降至82.33美元",
+      "title_en": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
+      "summary_zh": "据路透社12月对29位经济学家与分析师的调查，随着中东出口恢复及美国增产推动2027年原油市场转向日均约250万桶过剩，市场预计2027年布伦特原油均价为82.33美元/桶（低于11月预期的84.05美元），WTI均价为76.90美元/桶（前值78.54美元）。汇丰预计海湾地区原油总出口将由当前约1550万桶/日升至2027年春季的1800万桶/日，而阿联酋退出OPEC+亦令产油国联盟减产调控难度加大。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2026/12/31/oil-prices-seen-easing-in-2027-as-supply-set-to-grow-reuters-poll/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
+      "entities": [
+        "OPEC+",
+        "HSBC",
+        "IEA",
+        "UniCredit",
+        "UAE",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T11:14:00Z",
+      "published_at_bjt": "2026-12-31 19:14",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "Reuters调查下调2027年油价预期：布伦特均价料为每桶82.33美元，油市料转为日均250万桶过剩",
+      "title_en": "Oil prices seen easing in 2027 as supply set to grow",
+      "summary_zh": "Reuters对29名经济学家与分析师的12月调查显示，2027年布伦特原油均价料为每桶82.33美元，低于11月调查的84.05美元，WTI均价料为76.90美元、低于此前预期的78.54美元，因中东海湾出口已恢复至接近战前水平。分析师预计油市明年将转为日均约250万桶的供应过剩，HSBC预计海湾出口将从目前约1550万桶/日升至2027年春季的1800万桶/日、其后约2000万桶/日，而布伦特与WTI今年以来仍分别上涨约48%和39%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/oil-prices-seen-easing-2027-supply-set-grow-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "Brent crude",
+        "WTI crude",
+        "OPEC+",
+        "HSBC",
+        "UniCredit",
+        "Strait of Hormuz",
+        "International Energy Agency"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T10:55:00Z",
+      "published_at_bjt": "2026-12-31 18:55",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "伊朗称霍尔木兹海峡有7艘油轮触碰水雷起火",
+      "title_en": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+      "summary_zh": "据路透社周四报道，伊朗方面宣称已有7艘油轮在霍尔木兹海峡触碰水雷后起火。此前伊朗刚宣称过去两晚有13艘船只在海峡附近触雷且外长警告美方新打击将威胁全中东，波斯湾核心油气运输航道安全风险骤然升至高点。",
+      "summary_en": "",
+      "url": "https://kelo.com/2026/12/31/factbox-what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "FRO",
+        "STNG",
+        "XLE"
+      ],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T10:53:00Z",
+      "published_at_bjt": "2026-12-31 18:53",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "铜矿股盘前大涨：FCX涨近13%、Hudbay涨12%，LME铜价涨2.6%至每吨12321美元",
+      "title_en": "Copper miners rise as Trump announces tariffs on refined copper imports",
+      "summary_zh": "美国宣布自2027年1月1日起对精炼铜进口征收15%关税、一年后升至30%后，铜矿股周四盘前大涨，FCX涨近13%、Hudbay涨12%、Ero Copper涨9.8%、SCCO涨6.7%，Rio Tinto与BHP在美上市股份则分别涨2.6%和4.8%。截至格林尼治时间10:00，LME基准铜价涨2.6%至每吨12321美元、盘中一度涨9%，铜价由此扭转今年料首次年度下跌的走势、转为料全年涨逾3%，关税将激励铜留在美国境内并收紧美国以外供应。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/",
+      "tickers": [
+        "FCX",
+        "SCCO",
+        "RIO",
+        "BHP",
+        "HBM",
+        "ERO",
+        "TECK"
+      ],
+      "entities": [
+        "Donald Trump",
+        "London Metal Exchange",
+        "Freeport-McMoRan",
+        "Southern Copper",
+        "Rio Tinto",
+        "BHP Group",
+        "Hudbay Minerals",
+        "Saxo Bank"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-31T10:07:00Z",
       "published_at_bjt": "2026-12-31 18:07",
@@ -118,6 +271,32 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T08:55:00Z",
+      "published_at_bjt": "2026-12-31 16:55",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "荷兰银行ASN Bank因收到网络威胁警报限制部分金融服务",
+      "title_en": "Dutch lender ASN Bank limits services after cyber threat warning",
+      "summary_zh": "据路透社报道，荷兰贷方ASN Bank在接到网络威胁警告后于周四主动限制部分服务，成为年末全球金融机构应对AI驱动网络攻击浪潮的最新案例。美联储12月会议纪要日前亦专门警告网络安全事件可能加剧下行风险并呼吁强化支付系统监测。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2026/12/31/oil-prices-seen-easing-in-2027-as-supply-set-to-grow-reuters-poll/",
+      "tickers": [
+        "CRWD",
+        "PANW",
+        "FTNT",
+        "ING"
+      ],
+      "entities": [
+        "ASN Bank",
+        "Netherlands",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-31T08:51:54Z",
@@ -1452,27 +1631,6 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
       "source": "MNI",
       "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
       "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
@@ -1513,6 +1671,27 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
+      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
+      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
+      "tickers": [],
+      "entities": [
+        "MNI Indicators",
+        "ISM-Chicago",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -1739,158 +1918,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T11:36:00Z",
-      "published_at_bjt": "2026-12-30 19:36",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "油价欧盘扩大跌逾2.3%：布油跌破88报87.36、WTI报77.13，全年仍料大涨43%与34%",
-      "title_en": "Oil falls more than 2% on rising US inventories",
-      "summary_zh": "据路透社伦敦报道，受API原油库存意外激增850万桶（市场预期减少52.5万桶）压制，周三欧盘布伦特原油跌2.01美元（-2.3%）报87.36美元/桶，WTI跌1.80美元（-2.3%）报77.13美元/桶。尽管面临胡塞武装袭击沙特与美军空袭古巴等地缘扰动，MUFG指出2027年全球供应过剩预期正加大油价下行压力；但全年布油与WTI仍有望分别大涨约43%与34%，创2021年来最大年度涨幅。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/oil-falls-more-2-rising-us-inventories",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "API",
-        "EIA",
-        "MUFG",
-        "KCM Trade",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T11:29:00Z",
-      "published_at_bjt": "2026-12-30 19:29",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "英镑跌至2025年3月以来最低1.27115美元，英国央行2月加息概率达78%",
-      "title_en": "Sterling slips as dollar firms ahead of Fed minutes",
-      "summary_zh": "英镑周三对走强的美元下跌0.14%至1.27115美元，为2025年3月以来最低水平，并料录得2022年以来最差年度表现，交易员等待美联储12月会议纪要公布。英国央行12月17日出人意料地将利率维持在4%，但交易员预计其2月4日下次会议加息25个基点的概率为78%，英国11月通胀率则意外持稳于3.6%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/uk/sterling-slips-dollar-firms-ahead-fed-minutes-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "Sterling",
-        "US dollar",
-        "Federal Reserve",
-        "Bank of England",
-        "Nationwide Building Society"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T11:15:00Z",
-      "published_at_bjt": "2026-12-30 19:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美股盘前期指分化静待美联储纪要，网安股大涨近4%、芯片股小幅反弹",
-      "title_en": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-      "summary_zh": "据路透社报道，美股周三盘前道指期货微跌0.07%、标普500期货持平（+0.01%）、纳指100期货涨0.3%（+83.25点）；谷歌因Gemini模型代码失窃盘前跌0.5%，但网安股CrowdStrike与Palo Alto Networks各涨3.7%、Fortinet涨3.8%。芯片股方面，博通盘前涨1.1%、AMD涨0.7%、英特尔涨0.6%、英伟达涨0.2%；费城半导体指数今年以来仍累涨36%，显著跑赢标普500的8%涨幅，市场静待美联储纪要。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/30/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/",
-      "tickers": [
-        "^DJI",
-        "^GSPC",
-        "^IXIC",
-        "CRWD",
-        "PANW",
-        "FTNT",
-        "AVGO",
-        "AMD",
-        "INTC",
-        "NVDA",
-        "GOOGL"
-      ],
-      "entities": [
-        "Wall Street",
-        "Google",
-        "CrowdStrike",
-        "Palo Alto Networks",
-        "Fortinet",
-        "Federal Reserve",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T10:59:00Z",
-      "published_at_bjt": "2026-12-30 18:59",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "Stellantis以8.12亿美元将美国印第安纳电池合资工厂49%股权售予三星SDI",
-      "title_en": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
-      "summary_zh": "据路透社报道，Stellantis周三同意以约8.12亿美元（1.08万亿韩元）现金将其持有的美国印第安纳州StarPlus Energy合资电池工厂49%股权出售给三星SDI，交易需获美国能源部批准并预计2027年完成。交易完成后三星SDI将实现100%控股，并将其作为其在北美的第二座全资电池制造基地（同时布局固定式储能电池业务）。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/stellantis-sell-us-battery-jv-stake-samsung-sdi-812-million",
-      "tickers": [
-        "STLA",
-        "006400.KS"
-      ],
-      "entities": [
-        "Stellantis",
-        "Samsung SDI",
-        "StarPlus Energy",
-        "US Department of Energy",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T10:46:00Z",
-      "published_at_bjt": "2026-12-30 18:46",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美股期货涨跌互现：纳斯达克100期货涨0.3%，网络安全股盘前涨逾3.7%、AVGO涨1.1%",
-      "title_en": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-      "summary_zh": "美东时间周三05:46，道指期货跌35点、跌幅0.07%，标普500期货涨0.5点、涨幅0.01%，纳斯达克100期货涨83.25点、涨幅0.3%，科技股在连跌两日后趋稳；Alphabet因Gemini模型代码被窃盘前跌0.5%，CrowdStrike与Palo Alto Networks各涨3.7%、Fortinet涨3.8%。盘前AVGO涨1.1%、AMD涨0.7%、Intel涨0.6%、NVDA涨0.2%，市场预计美联储1月加息25个基点的概率为85%，今晚公布的12月会议纪要成为焦点。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
-      "tickers": [
-        "GOOGL",
-        "CRWD",
-        "PANW",
-        "FTNT",
-        "AVGO",
-        "AMD",
-        "NVDA"
-      ],
-      "entities": [
-        "Alphabet",
-        "Google",
-        "Gemini",
-        "CrowdStrike",
-        "Palo Alto Networks",
-        "Fortinet",
-        "Broadcom",
-        "Advanced Micro Devices",
-        "Intel",
-        "Nvidia",
-        "Federal Reserve",
-        "CME FedWatch"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
