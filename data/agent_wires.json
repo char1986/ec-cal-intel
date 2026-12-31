@@ -1,14 +1,44 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T15:05:06Z",
-  "updated_at_bjt": "2026-12-31 23:05",
-  "total_items": 73,
+  "updated_at_utc": "2026-12-31T15:20:14Z",
+  "updated_at_bjt": "2026-12-31 23:20",
+  "total_items": 71,
   "buckets": {
+    "wire_gemini_2": "ok:30/30",
     "wire_muse_2": "ok:34/34",
-    "wire_muse_1": "ok:7/7",
-    "wire_gemini_2": "ok:32/32"
+    "wire_muse_1": "ok:7/7"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-31T14:35:00Z",
+      "published_at_bjt": "2026-12-31 22:35",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters / Investing.com",
+      "title_zh": "2026收官日美股低开：铜价暴涨近10%、布油破89美元，10年期美债收益率飙至5.188%",
+      "title_en": "Wall Street opens slightly lower on final day of 2026 as oil prices, yields surge",
+      "summary_zh": "2026年最后一个交易日美股低开，道指跌0.64%、标普500跌0.59%、纳指100跌0.70%，恐慌指数VIX跳涨7.49%至18.08。受伊朗局势及精炼铜关税冲击，布油涨6.05%至89.42美元/桶、铜期货暴涨9.97%（自由港麦克莫兰FCX大涨13.65%），通胀忧虑推升10年期美债收益率飙涨13.2个基点至5.188%。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778",
+      "tickers": [
+        "^GSPC",
+        "^DJI",
+        "^IXIC",
+        "HG=F",
+        "FCX",
+        "BZ=F",
+        "^TNX"
+      ],
+      "entities": [
+        "Freeport-McMoRan",
+        "US Treasury",
+        "Wall Street",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-31T14:35:00Z",
       "published_at_bjt": "2026-12-31 22:35",
@@ -55,6 +85,30 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T14:09:00Z",
+      "published_at_bjt": "2026-12-31 22:09",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国上周初请失业金18.8万人略低于预期，但约18个州系统遭网攻扭曲数据",
+      "title_en": "US weekly jobless claims edged up last week",
+      "summary_zh": "据美国劳工部及路透社报道，截至12月26日当周美国初请失业金人数增加6000人至18.8万人（预期19万、前值18.2万），续请人数降至163.7万人创2023年2月以来新低。不过美国多州（约18个州）失业保险系统遭网络攻击导致受理受阻，经济学家预计系统恢复后积压申请将推高初请数据。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778",
+      "tickers": [
+        "^TNX",
+        "DX-Y.NYB",
+        "SPY"
+      ],
+      "entities": [
+        "US Labor Department",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-31T12:35:00Z",
@@ -1795,115 +1849,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "MNI / TradingView",
-      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
-      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
-      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
-      "summary_en": "",
-      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
-      "tickers": [
-        "^GSPC",
-        "^DJI",
-        "DX-Y.NYB",
-        "^TNX"
-      ],
-      "entities": [
-        "Chicago PMI",
-        "MNI",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:36:00Z",
-      "published_at_bjt": "2026-12-30 22:36",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美股周三小幅高开：AI板块企稳静待美联储纪要，标普涨0.05%、纳指涨0.15%",
-      "title_en": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
-      "summary_zh": "据路透社报道，美股周三开盘分化，道指微跌7.3点（-0.01%）报50448.66点，标普500涨3.9点（+0.05%）报7397.32点，纳指涨36.7点（+0.15%）报24973.02点。此前连跌两日的AI板块有所企稳，但投资者对AI行情持续性及地缘风险仍保持谨慎，静待稍后公布的美联储12月会议纪要。",
-      "summary_en": "",
-      "url": "https://www.streetinsider.com/Reuters/S%26P+500%2C+Nasdaq+open+higher+as+AI+stocks+recover+before+Fed+minutes/27525715.html",
-      "tickers": [
-        "^DJI",
-        "^GSPC",
-        "^IXIC",
-        "NVDA",
-        "GOOGL",
-        "AVGO"
-      ],
-      "entities": [
-        "Wall Street",
-        "Federal Reserve",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:30:00Z",
-      "published_at_bjt": "2026-12-30 22:30",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters / Business Wire",
-      "title_zh": "NRG Energy签署15年期1GW AI超算供电大单，拟斥资32亿美元建德州燃气电站",
-      "title_en": "NRG Energy to Build $3.2 Billion Texas Plant Under 15-Year AI Hyperscaler Deal",
-      "summary_zh": "据路透社报道，美国电力巨头NRG Energy周三宣布与一家未具名投资级全球云与AI超大规模厂商签署15年期购电协议（PPA），为德州新增约1GW数据中心负荷供电，并支撑新建耗资32亿美元、总装机1.2GW的配套燃气电站（预计年调整后EBITDA约5亿美元）。公司同时披露正就另外2.4GW潜在项目推进谈判，并重申2026—2027年30亿美元回购计划（含即将启动的10亿美元加速回购）。",
-      "summary_en": "",
-      "url": "https://energynow.com/2026/12/nrg-energy-to-build-3-2-billion-texas-plant-under-15-year-ai-hyperscaler-deal/",
-      "tickers": [
-        "NRG",
-        "VST",
-        "CEG",
-        "GEV"
-      ],
-      "entities": [
-        "NRG Energy",
-        "ERCOT",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:15:00Z",
-      "published_at_bjt": "2026-12-30 22:15",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "AI网攻波及全球银行业：中国大行重启人工付款核验，多国监管紧急升级防御",
-      "title_en": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-      "summary_zh": "据路透社报道，继黑客借助被攻陷的ERP与办公软件利用银企直连通道发起未经人工审批的欺诈转账（波及逾50家第三方支付机构结算账户）后，中国主要银行正重启人工付款复核并审查第三方支付伙伴，中国央行亦证实支付清算协会已要求全行业排查风险。同期路透社伦敦汇总称，受年末AI辅助网攻浪潮冲击，全球多国银行及监管机构（含印度央行、欧洲银行等）正同步收紧网络安全防御与支付权限。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
-      "tickers": [
-        "1398.HK",
-        "0939.HK",
-        "3988.HK",
-        "CRWD",
-        "PANW",
-        "FTNT"
-      ],
-      "entities": [
-        "PBOC",
-        "Ministry of Public Security",
-        "Payment & Clearing Association of China",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
