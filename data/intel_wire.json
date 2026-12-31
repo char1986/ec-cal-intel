@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T09:20:44Z",
-  "updated_at_bjt": "2026-12-31 17:20",
+  "updated_at_utc": "2026-12-31T09:35:45Z",
+  "updated_at_bjt": "2026-12-31 17:35",
   "window_hours": 48,
-  "total_items": 116,
+  "total_items": 115,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:72(drop:0)",
@@ -16,9 +16,35 @@
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:98,official_rss:18"
+    "mix": "agent:97,official_rss:18"
   },
   "items": [
+    {
+      "id": "192c9d375803",
+      "published_at_utc": "2026-12-31T08:51:54Z",
+      "published_at_bjt": "2026-12-31 16:51",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊朗外长警告美国新一轮打击将危及整个中东，称伊军已严阵以待",
+      "title_en": "Iran says new US attack would threaten the whole region",
+      "translated": true,
+      "summary_zh": "伊朗外长阿拉格齐周四在电视记者会上表示，美国若对伊朗发动新一轮打击将破坏结束战争的努力并危及整个中东地区，伊朗武装力量已做好应对任何新侵略的准备。此前《纽约时报》报道特朗普正认真考虑恢复对伊朗的大规模军事打击、但尚未作最终决定，该报道已推动油价周四上涨逾4%，霍尔木兹海峡运输与能源供应风险溢价进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "Abbas Araqchi",
+        "Donald Trump",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "b68398ecdddf",
       "published_at_utc": "2026-12-31T08:35:00Z",
@@ -3489,71 +3515,6 @@
         "NHTSA",
         "Cybertruck",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a0a94cab1540",
-      "published_at_utc": "2026-12-29T09:33:00Z",
-      "published_at_bjt": "2026-12-29 17:33",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "布油升至90.89美元、WTI涨1.16%至80.81美元，俄夜袭致乌克兰9州局部停电",
-      "title_en": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-      "translated": true,
-      "summary_zh": "据路透社报道，霍尔木兹海峡油轮遇袭持续推升供应溢价，周二欧盘布伦特原油涨0.8%（+0.74美元）报90.89美元/桶，WTI原油涨1.16%（+0.93美元）报80.81美元/桶，叠加美国战略石油储备降至2.557亿桶（1982年来新低）。与此同时，俄军夜间空袭乌克兰导致扎波罗热至少3人死亡及9个地区局部断电，欧洲能源与避险神经持续紧绷。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO",
-        "TTF=F"
-      ],
-      "entities": [
-        "Strait of Hormuz",
-        "Ukraine",
-        "Russia",
-        "Zaporizhzhia",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b854d86ba459",
-      "published_at_utc": "2026-12-29T09:22:00Z",
-      "published_at_bjt": "2026-12-29 17:22",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "WSJ",
-      "tier": 80,
-      "title_zh": "美欧债收益率走高：美国10年期国债收益率升至5.095%，创近四周高位",
-      "title_en": "Treasury and European Yields Rise on Improved Risk Sentiment, Higher Oil Prices",
-      "translated": true,
-      "summary_zh": "美国10年期国债收益率周二欧洲早盘上升5个基点至5.091%、随后进一步升至近四周高位5.095%，德国10年期国债收益率升至3.316%的近四周高位，法国10年期国债收益率升至4.768%的一个月高位，英国10年期国债收益率上升6个基点至5.106%，美元指数DXY则跌0.1%至106.342。风险偏好改善源于市场乐观认为美国周一对哈瓦那海军船厂的打击不会升级为更广泛冲突，而伊朗拒绝与美国直接谈判推高油价、加剧通胀担忧，避险国债需求随之减弱，年末流动性清淡也可能放大债市波动。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
-      "tickers": [],
-      "entities": [
-        "US Treasury",
-        "Tradeweb",
-        "German Bunds",
-        "French OATs",
-        "UK gilts",
-        "DXY",
-        "Cuba",
-        "Havana",
-        "Iran",
-        "Federal Reserve"
       ],
       "also_reported_by": []
     }
