@@ -1,24 +1,54 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T06:05:40Z",
-  "updated_at_bjt": "2026-12-31 14:05",
+  "updated_at_utc": "2026-12-31T06:20:44Z",
+  "updated_at_bjt": "2026-12-31 14:20",
   "window_hours": 48,
-  "total_items": 115,
+  "total_items": 117,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:70(drop:0)",
-    "eia_energy": "ok:2",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:6",
     "dcd_rss": "ok:4",
+    "nextgov_all": "ok:6",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:13",
+    "eia_energy": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:96,official_rss:19"
+    "mix": "agent:98,official_rss:19"
   },
   "items": [
+    {
+      "id": "9996a21b9b71",
+      "published_at_utc": "2026-12-31T05:33:00Z",
+      "published_at_bjt": "2026-12-31 13:33",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透：美国情报评估未发现古巴正研发特朗普所称导弹",
+      "title_en": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "translated": true,
+      "summary_zh": "据路透社援引知情人士报道，美国情报机构的评估并未支持总统特朗普本周关于古巴正在研发相关导弹的说法。在美军刚对哈瓦那军事设施发动空袭、白宫高级幕僚又在海湖庄园商讨伊朗与古巴下一步行动之际，该披露引发外界对美方行动依据及加勒比海航运风险升级的进一步审视。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Cuba",
+        "US Intelligence",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "0747b9edb7ca",
       "published_at_utc": "2026-12-31T05:32:00Z",
@@ -101,6 +131,40 @@
         "SMBC",
         "Nomura",
         "Nifty Bank index"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c6a379915454",
+      "published_at_utc": "2026-12-31T04:36:00Z",
+      "published_at_bjt": "2026-12-31 12:36",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "路透2026大宗商品收官：布油涨43%领跑、铜价周四飙升逾8%，黄金较1月高点重挫37%",
+      "title_en": "WRAPUP 1-Oil top gainer among commodities in 2026, precious metals take a beating",
+      "translated": true,
+      "summary_zh": "据路透社2026年收官综述，受伊朗战争扰乱霍尔木兹海峡供应驱动，布伦特与WTI原油全年分别涨约43%与37%，创2021年以来最大年度涨幅；而特朗普宣布精炼铜关税后，铜价周四收官日飙升逾8%。利率上升叠加美元指数全年涨近9%（2015年以来最强），拖累黄金自1月5594.82美元/盎司纪录高点回落约37%（2013年以来最差），白银与钯金暴跌约43%；厄尔尼诺则推升天然橡胶涨逾41%、棉花涨30%、大豆涨20%。",
+      "summary_en": "",
+      "url": "https://www.lse.co.uk/news/wrapup-1-oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating-1vwm7xpqtso4euk.html",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "HG=F",
+        "GC=F",
+        "SI=F",
+        "DX-Y.NYB"
+      ],
+      "entities": [
+        "IEA",
+        "Saxo Bank",
+        "SS WealthStreet",
+        "Donald Trump",
+        "Reuters"
       ],
       "also_reported_by": []
     },
