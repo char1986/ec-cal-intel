@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T09:35:45Z",
-  "updated_at_bjt": "2026-12-31 17:35",
+  "updated_at_utc": "2026-12-31T10:20:47Z",
+  "updated_at_bjt": "2026-12-31 18:20",
   "window_hours": 48,
   "total_items": 115,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:72(drop:0)",
+    "agent_wires": "ok:agent:74(drop:0)",
     "fed_press": "ok:0",
     "eia_energy": "ok:2",
-    "dcd_rss": "ok:4",
     "nextgov_all": "ok:6",
+    "dcd_rss": "ok:4",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:13",
     "ecb_press": "ok:0",
@@ -20,28 +20,69 @@
   },
   "items": [
     {
-      "id": "192c9d375803",
-      "published_at_utc": "2026-12-31T08:51:54Z",
-      "published_at_bjt": "2026-12-31 16:51",
+      "id": "39db2e75c4eb",
+      "published_at_utc": "2026-12-31T09:51:00Z",
+      "published_at_bjt": "2026-12-31 17:51",
       "track": "energy_geo",
       "track_label": "能源地缘",
       "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
+      "agent_id": "gemini_2",
+      "importance": 5,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "伊朗外长警告美国新一轮打击将危及整个中东，称伊军已严阵以待",
+      "title_zh": "伊朗外长警告：美方任何新一轮打击都将威胁整个中东地区",
       "title_en": "Iran says new US attack would threaten the whole region",
       "translated": true,
-      "summary_zh": "伊朗外长阿拉格齐周四在电视记者会上表示，美国若对伊朗发动新一轮打击将破坏结束战争的努力并危及整个中东地区，伊朗武装力量已做好应对任何新侵略的准备。此前《纽约时报》报道特朗普正认真考虑恢复对伊朗的大规模军事打击、但尚未作最终决定，该报道已推动油价周四上涨逾4%，霍尔木兹海峡运输与能源供应风险溢价进一步上升。",
+      "summary_zh": "据路透社迪拜报道，伊朗外长阿拉格齐周四警告称，伊朗武装力量已准备好应对任何新的侵略，美方若发动新一轮军事打击将威胁整个中东地区稳定。他同时担忧“破坏者”正试图干扰地区国家间对话，令美以对伊战事再度升级风险骤增。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
-      "tickers": [],
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD",
+        "LMT",
+        "RTX"
+      ],
       "entities": [
+        "Abbas Araghchi",
+        "Iran",
+        "United States",
+        "Reuters",
         "Abbas Araqchi",
         "Donald Trump",
-        "Iran",
         "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b16de424fd13",
+      "published_at_utc": "2026-12-31T09:30:00Z",
+      "published_at_bjt": "2026-12-31 17:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "AFP / Arab News",
+      "tier": 40,
+      "title_zh": "伊朗称过去两晚有13艘船只在霍尔木兹海峡附近触雷",
+      "title_en": "Iran says 13 ships hit mines near Hormuz over past two nights",
+      "translated": true,
+      "summary_zh": "据法新社及《阿拉伯新闻报》周四报道，伊朗方面宣称过去两晚共有13艘船只在霍尔木兹海峡附近触碰水雷。该水道承担全球约五分之一的原油及天然气海运量，水雷威胁升级正进一步推升波斯湾航运保费与原油地缘溢价。",
+      "summary_en": "",
+      "url": "https://www.arabnews.com/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "FRO",
+        "STNG",
+        "XLE"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Iran",
+        "AFP",
+        "Arab News"
       ],
       "also_reported_by": []
     },
@@ -409,7 +450,9 @@
         "BZ=F",
         "CL=F",
         "XLE",
-        "USO"
+        "USO",
+        "CVX",
+        "XOM"
       ],
       "entities": [
         "Donald Trump",
@@ -421,7 +464,8 @@
         "Reuters",
         "Brent crude",
         "WTI crude",
-        "Saudi Aramco"
+        "Saudi Aramco",
+        "Pentagon"
       ],
       "also_reported_by": []
     },
@@ -3487,34 +3531,6 @@
         "Advanced Micro Devices",
         "Cuba",
         "China"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "4980421113da",
-      "published_at_utc": "2026-12-29T10:02:00Z",
-      "published_at_bjt": "2026-12-29 18:02",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美监管机构升级特斯拉电子门把手调查至370万辆，覆盖Model S/X/3/Y及Cybertruck",
-      "title_en": "US expands Tesla door handle probe to 3.7 million vehicles",
-      "translated": true,
-      "summary_zh": "据路透社报道，在接获多起乘员被困车内投诉后，美国汽车安全监管机构已将特斯拉电子门把手缺陷调查升级为“工程分析”阶段，并将覆盖范围扩大至约370万辆车，涵盖Model S、X、3、Y及Cybertruck全系车型。若监管部门最终认定存在安全缺陷，可能触发针对上述数百万辆特斯拉汽车的大规模召回要求。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
-      "tickers": [
-        "TSLA"
-      ],
-      "entities": [
-        "Tesla",
-        "NHTSA",
-        "Cybertruck",
-        "Reuters"
       ],
       "also_reported_by": []
     }
