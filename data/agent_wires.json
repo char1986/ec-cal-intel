@@ -1,14 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T06:35:06Z",
-  "updated_at_bjt": "2026-12-31 14:35",
-  "total_items": 71,
+  "updated_at_utc": "2026-12-31T07:05:05Z",
+  "updated_at_bjt": "2026-12-31 15:05",
+  "total_items": 72,
   "buckets": {
+    "wire_gemini_2": "ok:29/29",
     "wire_muse_1": "ok:8/8",
-    "wire_gemini_2": "ok:28/28",
     "wire_muse_2": "ok:35/35"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-31T06:14:00Z",
+      "published_at_bjt": "2026-12-31 14:14",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "市场急剧消化美国15%精炼铜关税：智利、秘鲁、加拿大出口首当其冲",
+      "title_en": "Reaction to US imposing import tariffs on refined copper",
+      "summary_zh": "据路透社报道，特朗普突然宣布1月1日起对精炼铜征收15%关税令大宗商品交易员措手不及，因此前纽约与伦敦铜价差趋于平静令市场一度对精炼铜免税产生侥幸心理。分析师指出，除非迅速争取到国别豁免，智利、秘鲁与加拿大等大型阴极铜出口国将首当其冲，而澳洲因主要向亚洲冶炼厂出口铜精矿所受直接冲击相对有限。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
+      "tickers": [
+        "HG=F",
+        "FCX",
+        "SCCO",
+        "BHP",
+        "RIO"
+      ],
+      "entities": [
+        "Chile",
+        "Peru",
+        "Canada",
+        "Australia",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-31T05:33:00Z",
       "published_at_bjt": "2026-12-31 13:33",
@@ -160,6 +189,32 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-31T04:00:00Z",
+      "published_at_bjt": "2026-12-31 12:00",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "中国国家队出手稳市：中国国新与中国诚通承诺加大A股增持力度",
+      "title_en": "China state investment firms pledge to help stabilise stock market",
+      "summary_zh": "据路透社上海报道，中国国新（CRHC）与中国诚通控股集团两家主要国有资本运营公司周四双双承诺加大股票增持力度，以响应北京本周早些时候要求央企助力稳定国内股市的号召。该表态发生在2026年最后一个交易日、沪深300全年面临约15%跌幅的背景下，直接提振市场对政策托底资金入场的预期。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/china-state-investment-firms-pledge-to-help-stabilise-stock-market-5108424",
+      "tickers": [
+        "FXI",
+        "ASHR",
+        "KWEB",
+        "000300.SS"
+      ],
+      "entities": [
+        "China Reform Holdings Corp",
+        "China Chengtong Holdings Group",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-31T03:30:00Z",
@@ -1025,27 +1080,6 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
       "source": "MNI / TradingView",
       "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
       "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
@@ -1065,6 +1099,27 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
+      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
+      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
+      "tickers": [],
+      "entities": [
+        "MNI Indicators",
+        "ISM-Chicago",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T14:45:00Z",
@@ -1789,35 +1844,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T06:46:00Z",
-      "published_at_bjt": "2026-12-30 14:46",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "路透独家：AI网络威胁激增，印度央行强制银行演练逾24种网攻场景并限10日汇报",
-      "title_en": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-      "summary_zh": "据路透社孟买独家报道，印度央行（RBI）上周下发机密指令，要求银行模拟逾24种涵盖客户凭证盗取、一次性密码及IMPS/RTGS核心支付系统的AI网络攻击与欺诈场景，并在测试完成后10日内提交结果。今年以来印度受监管机构共报告384起网络事件（同比翻倍余）、损失达41.9亿卢比，仅本月已有5家银行遇袭（一家小银行失窃逾9亿卢比约合962万美元），新加坡金管局与英国央行亦同步收紧AI网安压力测试。",
-      "summary_en": "",
-      "url": "https://whbl.com/2026/12/30/exclusive-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say/",
-      "tickers": [
-        "INDA",
-        "HDB",
-        "IBN",
-        "CRWD",
-        "PANW"
-      ],
-      "entities": [
-        "Reserve Bank of India",
-        "CERT-In",
-        "MAS",
-        "Bank of England",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
