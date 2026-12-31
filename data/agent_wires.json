@@ -1,14 +1,60 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T07:05:05Z",
-  "updated_at_bjt": "2026-12-31 15:05",
-  "total_items": 72,
+  "updated_at_utc": "2026-12-31T07:35:06Z",
+  "updated_at_bjt": "2026-12-31 15:35",
+  "total_items": 71,
   "buckets": {
+    "wire_muse_2": "ok:34/34",
     "wire_gemini_2": "ok:29/29",
-    "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:35/35"
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2026-12-31T06:53:00Z",
+      "published_at_bjt": "2026-12-31 14:53",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "黄金料创2013年以来最大年度跌幅：现货金涨1.3%至每盎司3571.76美元，全年仍跌17%",
+      "title_en": "Gold heads for worst year since 2013 as rate hikes dim its shine",
+      "summary_zh": "截至格林尼治时间05:17，现货黄金涨1.3%至每盎司3571.76美元，2月交割的美国黄金期货涨1.4%至3583.90美元，但金价今年以来仍累计下跌17%、较1月纪录高位5594.82美元低约36%，料创2013年以来最大年度跌幅。美联储今年已两次加息至4.00%至4.25%，12月8日至9日会议纪要显示官员认为2027年有必要进一步加息，市场预计1月加息概率为85%，现货白银则涨3.9%至42.04美元、同样料创2013年以来最差年度表现。",
+      "summary_en": "",
+      "url": "https://www.businessday.co.za/markets/2026-12-31-gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine/",
+      "tickers": [],
+      "entities": [
+        "gold",
+        "silver",
+        "Federal Reserve",
+        "CME FedWatch",
+        "US dollar"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T06:30:00Z",
+      "published_at_bjt": "2026-12-31 14:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "伊朗称七艘油轮在霍尔木兹海峡触雷起火，Reuters称尚无法独立核实",
+      "title_en": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+      "summary_zh": "伊朗国家媒体周四引述该国军方称，自周三23:30以来已有七艘油轮在霍尔木兹海峡触及水雷后起火，Reuters表示尚无法独立核实这一说法。美军周一称已摧毁一艘涉嫌试图在海峡布雷的伊朗海上无人艇，而美国中央司令部本月早些时候曾驳斥伊朗革命卫队关于五艘油轮触雷的说法、称主要航道今年早些时候已清除水雷，霍尔木兹航运与能源供应风险因此再度急剧升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz",
+        "US military",
+        "US Central Command",
+        "oil tankers"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2026-12-31T06:14:00Z",
       "published_at_bjt": "2026-12-31 14:14",
@@ -1080,6 +1126,27 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "MNI",
+      "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
+      "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
+      "summary_zh": "MNI周三公布，12月芝加哥商业景气指数从11月的57.4降至53.9，低于市场预期的56.0，但连续第四个月高于50荣枯线；生产分项指数大跌13.1点、自8月以来首次跌入收缩，新订单仅回升0.8点。未完成订单积压分项再涨10点至2021年8月以来最高，受访企业称货物运输困难与产能受限是积压主因，显示年末美国中西部扩张动能明显放缓。",
+      "summary_en": "",
+      "url": "https://24x7news.us/articles/chicago-business-barometer-december-production-backlogs-2026",
+      "tickers": [],
+      "entities": [
+        "MNI",
+        "Chicago Business Barometer",
+        "ISM-Chicago"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "MNI / TradingView",
       "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
       "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
@@ -1120,27 +1187,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "MNI",
-      "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
-      "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
-      "summary_zh": "MNI周三公布，12月芝加哥商业景气指数从11月的57.4降至53.9，低于市场预期的56.0，但连续第四个月高于50荣枯线；生产分项指数大跌13.1点、自8月以来首次跌入收缩，新订单仅回升0.8点。未完成订单积压分项再涨10点至2021年8月以来最高，受访企业称货物运输困难与产能受限是积压主因，显示年末美国中西部扩张动能明显放缓。",
-      "summary_en": "",
-      "url": "https://24x7news.us/articles/chicago-business-barometer-december-production-backlogs-2026",
-      "tickers": [],
-      "entities": [
-        "MNI",
-        "Chicago Business Barometer",
-        "ISM-Chicago"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -1681,6 +1727,32 @@
       "track_label": "宏观央行",
       "importance": 3,
       "source": "Reuters",
+      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
+      "title_en": "European shares set for best month since April; Fed minutes eyed",
+      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "tickers": [],
+      "entities": [
+        "STOXX 600",
+        "Federal Reserve",
+        "CME FedWatch",
+        "Reckitt",
+        "Italy",
+        "Cuba",
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-30T08:18:00Z",
+      "published_at_bjt": "2026-12-30 16:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
       "title_zh": "欧股迈向4月来最佳月度表现；市场聚焦美联储纪要及1月加息85%定价",
       "title_en": "European shares set for best month since April; Fed minutes eyed",
       "summary_zh": "据路透社报道，周三泛欧STOXX 600指数涨0.2%报663.63点，受医疗保健与化工板块领涨及油价回落逾1%提振，旅游休闲板块涨0.4%。市场静待格林威治时间19:00公布的美联储12月会议纪要（CME FedWatch定价1月加息25个基点概率达85%），意大利参议院周二通过2027年预算案并将财政赤字目标上调至GDP的3.4%。",
@@ -1700,32 +1772,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T08:18:00Z",
-      "published_at_bjt": "2026-12-30 16:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
-      "title_en": "European shares set for best month since April; Fed minutes eyed",
-      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "STOXX 600",
-        "Federal Reserve",
-        "CME FedWatch",
-        "Reckitt",
-        "Italy",
-        "Cuba",
-        "Houthis",
-        "Saudi Arabia"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-30T08:11:23Z",
@@ -1774,76 +1820,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T07:00:00Z",
-      "published_at_bjt": "2026-12-30 15:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "英国12月房价同比跌0.1%为2024年1月以来首次年度下跌，单月跌0.4%",
-      "title_en": "UK house prices fell in annual terms during December, Nationwide says",
-      "summary_zh": "抵押贷款机构Nationwide周三表示，英国房价12月同比下跌0.1%，为2024年1月以来首次出现年度下跌，12月单月跌幅为0.4%。Reuters调查的经济学家此前预计12月房价同比微涨0.2%、环比跌0.2%，实际数据弱于预期，显示高利率环境下英国住房需求进一步降温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/uk/uk-house-prices-fell-annual-terms-during-december-nationwide-says-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "Nationwide Building Society",
-        "United Kingdom"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T06:56:00Z",
-      "published_at_bjt": "2026-12-30 14:56",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "亚股年末最后交易日转涨：MSCI亚太指数涨0.3%、恒生指数涨约1%，日元午后急升0.4%至162.05",
-      "title_en": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
-      "summary_zh": "MSCI亚太指数周三在多地年内最后一个交易日涨0.3%，恒生指数领涨约1%，韩国KOSPI则跌1.2%并录得26年来最大季度跌幅，三星电子跌2.8%、SK海力士跌2.9%；标普500期货涨0.2%、纳斯达克100期货涨0.4%。日元午后突然走强，一度升值0.4%至162.05兑1美元，美国10年期国债收益率持稳于5.06%附近，布伦特原油跌1.2%至每桶88.25美元，市场等待美联储12月会议纪要，利率互换市场预计其下月加息25个基点的概率近90%。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end%2c-yen-advances%3a-markets-wrap/92612489",
-      "tickers": [],
-      "entities": [
-        "MSCI Asia Pacific",
-        "Hang Seng Index",
-        "Kospi",
-        "Samsung Electronics",
-        "SK Hynix",
-        "Japanese yen",
-        "Federal Reserve",
-        "Brent crude",
-        "S&P 500",
-        "Nasdaq 100"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T06:49:00Z",
-      "published_at_bjt": "2026-12-30 14:49",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "印度央行要求银行模拟逾24种AI驱动网络攻击与欺诈场景，测试后10天内须提交结果",
-      "title_en": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-      "summary_zh": "据三名知情人士透露，印度储备银行上周以书面通知要求各银行模拟逾24种网络攻击与欺诈场景，包括客户银行凭证与一次性密码系统被攻破，以及IMPS即时转账与RTGS大额转账等关键支付基础设施受袭，银行须在测试完成后10天内向央行提交结果，此举将自愿性的红队演练升级为强制性压力测试。印度受监管机构今年已报告384起网络事件、为去年的两倍多，损失总额达41.9亿卢比，仅本月就有五家印度银行报告遭袭，AI工具令黑客攻击能力提升正迫使各国监管机构收紧金融业网络防御要求。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "Reserve Bank of India",
-        "IMPS",
-        "RTGS",
-        "Indian Computer Emergency Response Team"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
