@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T02:57:13Z",
-  "updated_at_bjt": "2026-12-31 10:57",
+  "updated_at_utc": "2026-12-31T03:05:37Z",
+  "updated_at_bjt": "2026-12-31 11:05",
   "window_hours": 48,
-  "total_items": 111,
+  "total_items": 114,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:65(drop:0)",
+    "agent_wires": "ok:agent:63(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
-    "eia_energy": "ok:2",
     "nextgov_all": "ok:6",
-    "cnbc_tech": "ok:14",
     "cnbc_markets": "ok:1",
+    "eia_energy": "ok:2",
+    "cnbc_tech": "ok:14",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:13,new:0,fail:0",
-    "mix": "agent:90,official_rss:21"
+    "mix": "agent:93,official_rss:21"
   },
   "items": [
     {
@@ -79,6 +79,59 @@
       "also_reported_by": []
     },
     {
+      "id": "97b2563d114e",
+      "published_at_utc": "2026-12-31T01:30:00Z",
+      "published_at_bjt": "2026-12-31 09:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国12月官方制造业PMI为49.5连续第三个月收缩，非制造业PMI回升至50.0",
+      "title_en": "China's factory sector extends contraction in December, PMI shows",
+      "translated": true,
+      "summary_zh": "中国国家统计局周四公布，12月官方制造业PMI为49.5，略高于11月的49.4并与Reuters调查预估中值一致，但连续第三个月低于50荣枯线，消费需求疲软继续拖累制造业并压制企业信心。非制造业PMI则从11月的49.7回升至50.0、结束连续两个月收缩，综合PMI为50.4，显示服务业改善仅部分对冲了工厂部门的持续疲弱。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "China National Bureau of Statistics",
+        "China manufacturing PMI",
+        "China non-manufacturing PMI"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "74eaf3fab189",
+      "published_at_utc": "2026-12-31T01:15:00Z",
+      "published_at_bjt": "2026-12-31 09:15",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "胡塞武装袭击利雅得后油价涨逾2%：布伦特涨2.4%至86.33美元，WTI涨2.4%至78.18美元",
+      "title_en": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+      "translated": true,
+      "summary_zh": "胡塞武装周四对沙特首都利雅得发动新一轮袭击、沙特当局一度发布潜在危险警报后，截至格林尼治时间01:15布伦特原油期货涨2.01美元、涨幅2.4%，至每桶86.33美元，WTI原油期货涨1.82美元、涨幅2.4%，至每桶78.18美元，两大基准周三均结算下跌约3%。沙特当局在胡塞武装要求疏散利雅得Al Majdoul Tower后发出警报、约10分钟后宣布危险解除，而胡塞武装称周三晚些时候袭击了沙特境内四处地点，此前英国海事机构报告一艘油轮在沙特阿美红海沿岸炼油厂遭不明投射物击中，能源供应风险再度升温。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "Brent crude",
+        "WTI crude",
+        "Houthis",
+        "Saudi Arabia",
+        "Riyadh",
+        "Saudi Aramco"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "7f70bd9517c3",
       "published_at_utc": "2026-12-31T01:11:00Z",
       "published_at_bjt": "2026-12-31 09:11",
@@ -105,6 +158,37 @@
         "Ukraine",
         "Kursk",
         "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "4792bbef4981",
+      "published_at_utc": "2026-12-31T01:09:00Z",
+      "published_at_bjt": "2026-12-31 09:09",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Bloomberg",
+      "tier": 80,
+      "title_zh": "美国芯片限制1月2日成法，中国料先以小步报复、保留更大反制措施",
+      "title_en": "China set to start with measured retaliation over U.S. chip curbs",
+      "translated": true,
+      "summary_zh": "据中国政府研究人员与顾问表示，限制中国获取先进AI半导体与芯片制造设备的美国措施将于1月2日成为法律，北京料先采取小步报复、同时保留更大反制措施，复旦大学美国研究中心主任吴心波称法案1月成法时中国将向美方发出早期警告、若特朗普政府开始实施法律则会有更实质的回应。AI Overwatch、Chip Security与Match法案的部分关键条款设有合规窗口而可能数月后才生效，其中芯片追踪机制最长可延后一年实施，Match法案的150天盟友协商期限叠加潜在90天国家安全豁免更可能令关键限制延至2027年下半年，中方被提及的报复选项包括调整美国农产品采购、收紧针对药品的贸易救济以及限制钇等关键材料出口。",
+      "summary_en": "",
+      "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
+      "tickers": [
+        "NVDA",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Wu Xinbo",
+        "AI Overwatch Act",
+        "Chip Security Act",
+        "Match Act",
+        "rare earths"
       ],
       "also_reported_by": []
     },
