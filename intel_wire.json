@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T04:35:44Z",
-  "updated_at_bjt": "2026-12-31 12:35",
+  "updated_at_utc": "2026-12-31T05:05:41Z",
+  "updated_at_bjt": "2026-12-31 13:05",
   "window_hours": 48,
   "total_items": 116,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:67(drop:0)",
+    "agent_wires": "ok:agent:68(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:4",
     "eia_energy": "ok:2",
-    "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:14",
     "nextgov_all": "ok:6",
+    "dcd_rss": "ok:4",
+    "cnbc_tech": "ok:13",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:13,new:0,fail:0",
-    "mix": "agent:96,official_rss:20"
+    "translation": "cached:12,new:0,fail:0",
+    "mix": "agent:97,official_rss:19"
   },
   "items": [
     {
@@ -141,6 +141,30 @@
         "offshore yuan",
         "CFETS yuan basket index",
         "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f10dce3bb62e",
+      "published_at_utc": "2026-12-31T02:42:47Z",
+      "published_at_bjt": "2026-12-31 10:42",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "White House",
+      "tier": 40,
+      "title_zh": "特朗普签署公告：2027年起对精炼铜进口征收15%关税，2028年升至30%",
+      "title_en": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+      "translated": true,
+      "summary_zh": "白宫宣布，特朗普依据《1962年贸易扩张法》第232条签署公告，自2027年1月1日起对包括铜合金在内的精炼铜进口征收15%从价关税，2028年1月1日起税率升至30%。商务部还将在未来数周提出将更多铜衍生品纳入关税范围，此举将直接抬高美国电网与AI基础设施建设的铜材进口成本，并利好本土铜冶炼产能扩张。",
+      "summary_en": "",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "U.S. Department of Commerce"
       ],
       "also_reported_by": []
     },
@@ -3504,27 +3528,6 @@
         "National Assembly",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "08806d65fd75",
-      "published_at_utc": "2026-12-29T04:42:42Z",
-      "published_at_bjt": "2026-12-29 12:42",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "美国更严格的芯片限制令华盛顿和北京的贸易休战面临考验",
-      "title_en": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
-      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
