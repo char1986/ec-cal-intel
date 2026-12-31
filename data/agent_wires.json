@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T15:20:14Z",
-  "updated_at_bjt": "2026-12-31 23:20",
+  "updated_at_utc": "2026-12-31T15:35:06Z",
+  "updated_at_bjt": "2026-12-31 23:35",
   "total_items": 71,
   "buckets": {
+    "wire_muse_1": "ok:7/7",
     "wire_gemini_2": "ok:30/30",
-    "wire_muse_2": "ok:34/34",
-    "wire_muse_1": "ok:7/7"
+    "wire_muse_2": "ok:34/34"
   },
   "items": [
     {
@@ -185,6 +185,27 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T11:37:39Z",
+      "published_at_bjt": "2026-12-31 19:37",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "Xcel Energy与未具名超大规模云厂商签20年AI数据中心供电协议，增量投资约80亿美元",
+      "title_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+      "summary_zh": "Xcel Energy在监管文件中披露，已与一家未具名超大规模云厂商签署20年电力服务协议，为其AI数据中心配套约4,400兆瓦新增发电容量，其中3,000兆瓦为公司自有资源、1,400兆瓦通过购电协议锁定，增量资本投资约80亿美元。公司计划2027年就该协议及配套发电资源寻求监管批准，协议凸显AI数据中心用电需求正驱动美国公用事业大额扩容，但实际落地仍取决于审批进度。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+      "tickers": [
+        "XEL"
+      ],
+      "entities": [
+        "Xcel Energy"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-31T11:30:00Z",
@@ -1828,27 +1849,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
