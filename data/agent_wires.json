@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T16:35:06Z",
-  "updated_at_bjt": "2027-01-01 00:35",
-  "total_items": 71,
+  "updated_at_utc": "2026-12-31T18:05:06Z",
+  "updated_at_bjt": "2027-01-01 02:05",
+  "total_items": 70,
   "buckets": {
+    "wire_muse_1": "ok:6/6",
     "wire_muse_2": "ok:34/34",
-    "wire_gemini_2": "ok:30/30",
-    "wire_muse_1": "ok:7/7"
+    "wire_gemini_2": "ok:30/30"
   },
   "items": [
     {
@@ -1828,26 +1828,6 @@
         "Anthropic",
         "Google",
         "Alphabet"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T16:13:00Z",
-      "published_at_bjt": "2026-12-31 00:13",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "WSJ",
-      "title_zh": "美国原油库存意外大增500万桶，油价跌逾2%",
-      "title_en": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
-      "summary_zh": "EIA数据显示，截至12月25日当周美国商业原油库存增加500万桶至4.283亿桶，高于五年均值约1%，而WSJ调查预期为减少90万桶，馏分油库存亦增440万桶、汽油库存减少46.3万桶。库存意外累积压过中东航运风险，布伦特与WTI原油期货盘中均跌逾2%，能源股与油服板块面临供应过剩压力。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78",
-      "tickers": [],
-      "entities": [
-        "EIA",
-        "OPEC+"
       ],
       "origin": "agent",
       "agent_id": "muse_1"
