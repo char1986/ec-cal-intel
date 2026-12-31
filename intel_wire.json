@@ -1,24 +1,79 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T15:35:38Z",
-  "updated_at_bjt": "2026-12-31 23:35",
+  "updated_at_utc": "2026-12-31T16:35:36Z",
+  "updated_at_bjt": "2027-01-01 00:35",
   "window_hours": 48,
   "total_items": 118,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:71(drop:0)",
     "fed_press": "ok:0",
+    "nextgov_all": "ok:6",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:1",
+    "cnbc_tech": "ok:12",
     "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:13",
-    "nextgov_all": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:101,official_rss:17"
+    "mix": "agent:102,official_rss:16"
   },
   "items": [
+    {
+      "id": "dbedc4e4567e",
+      "published_at_utc": "2026-12-31T15:40:00Z",
+      "published_at_bjt": "2026-12-31 23:40",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "美国10年期国债收益率升至5.18%创10月中旬以来最高，2年期收益率峰值达4.94%",
+      "title_en": "Treasury Yields Climb as Threat of Iran Strikes Stokes Inflation Fears",
+      "translated": true,
+      "summary_zh": "WSJ报道，美债收益率周四上午随油价一同跳升，因特朗普正考虑对伊朗发动新一轮打击，基准10年期收益率升0.11个百分点至5.18%、为10月中旬以来最高，与利率预期联动的2年期收益率升至4.94%的峰值、同样为10月以来最高。2年期收益率今年已累计上升1.5个百分点、为2022年以来最大年度升幅，期货市场目前预计美联储明年还将加息2至3次，油价驱动的通胀压力正直接抬高美国政府与家庭的借贷成本。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/treasury-yields-climb-as-threat-of-iran-strikes-stokes-inflation-fears-4L6DyEIizvj0aZM8q8Qg",
+      "tickers": [],
+      "entities": [
+        "US Treasury yields",
+        "Donald Trump",
+        "Iran",
+        "Federal Reserve"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "1629527e9369",
+      "published_at_utc": "2026-12-31T15:04:00Z",
+      "published_at_bjt": "2026-12-31 23:04",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美元指数升至107.10料创2015年以来最佳年度表现，全年涨9%、欧元跌9.9%",
+      "title_en": "Dollar heads for best year since 2015",
+      "translated": true,
+      "summary_zh": "Reuters报道，美元周四料创十余年来最佳年度表现，美元指数最新涨0.11%至107.10、全年料涨9%，欧元跌0.15%至1.0582美元、全年料跌9.9%，两者均为2015年以来最大年度变动，美元兑日元则升0.14%至162.67、全年涨3.9%。偏鹰的美联储、流入AI投资的资本与避险需求共同支撑美元，美联储12月会议纪要显示绝大多数官员认为2027年有必要进一步加息，而油价周四因特朗普考虑对伊朗发动新袭击的报道上涨6%，进一步强化了紧缩预期。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "US dollar index",
+        "euro",
+        "Japanese yen",
+        "Federal Reserve",
+        "Donald Trump",
+        "Iran",
+        "bitcoin"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "bdd1475edcad",
       "published_at_utc": "2026-12-31T14:35:00Z",
@@ -139,7 +194,10 @@
         "TSLA",
         "GOOGL",
         "FCX",
-        "SCCO"
+        "SCCO",
+        "^SOX",
+        "FTNT",
+        "GOOG"
       ],
       "entities": [
         "S&P 500",
@@ -154,7 +212,11 @@
         "Advanced Micro Devices",
         "Brent crude",
         "Federal Reserve",
-        "Philadelphia SE Semiconductor index"
+        "Philadelphia SE Semiconductor index",
+        "Apple",
+        "Tesla",
+        "Alphabet",
+        "Fortinet"
       ],
       "also_reported_by": []
     },
@@ -3253,6 +3315,27 @@
       "also_reported_by": []
     },
     {
+      "id": "cc979384c3f4",
+      "published_at_utc": "2026-12-29T21:53:43Z",
+      "published_at_bjt": "2026-12-30 05:53",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "众议院民主党人要求马斯克、阿莫代、奥尔特曼、扎克伯格在二月份作证",
+      "title_en": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "d8b8056b0c91",
       "published_at_utc": "2026-12-29T21:42:00Z",
       "published_at_bjt": "2026-12-30 05:42",
@@ -3549,86 +3632,6 @@
         "TSMC",
         "Coherent",
         "Marvell",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a99446999aae",
-      "published_at_utc": "2026-12-29T16:16:00Z",
-      "published_at_bjt": "2026-12-30 00:16",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "网络股票因 Alphabet 的 AI 漏洞而上涨——此外，我们对 Anthropic、SpaceX 的下一步行动",
-      "title_en": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-      "tickers": [
-        "ANT",
-        "GOOG",
-        "SPCX"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "cc979384c3f4",
-      "published_at_utc": "2026-12-29T16:12:58Z",
-      "published_at_bjt": "2026-12-30 00:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "众议院民主党人要求马斯克、阿莫代、奥尔特曼、扎克伯格在二月份作证",
-      "title_en": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "1eb71bcf92b5",
-      "published_at_utc": "2026-12-29T16:01:00Z",
-      "published_at_bjt": "2026-12-30 00:01",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透独家：面对伊拉克政府压力，伊朗加大对伊拉克什叶派民兵武装武器与资金输送",
-      "title_en": "Exclusive-Iran boosts arms and cash to Iraqi militia ally facing government pressure",
-      "translated": true,
-      "summary_zh": "据路透社迪拜独家报道，为反制伊拉克亲美总理试图整合解散民兵旅的举措，伊朗已加大对伊拉克盟友“真主旅”（Kataib Hezbollah）的武器与现金供应。美国财长贝森特此前亦承诺持续打击伊朗地区代理势力及其资金链，海湾安全与原油供应风险同步升温。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/exclusive-iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "Iran",
-        "Kataib Hezbollah",
-        "Iraq",
-        "Scott Bessent",
         "Reuters"
       ],
       "also_reported_by": []
