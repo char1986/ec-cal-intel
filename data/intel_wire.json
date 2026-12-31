@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T18:05:42Z",
-  "updated_at_bjt": "2027-01-01 02:05",
+  "updated_at_utc": "2026-12-31T18:30:22Z",
+  "updated_at_bjt": "2027-01-01 02:30",
   "window_hours": 48,
   "total_items": 120,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:70(drop:0)",
-    "fed_press": "err:HTTPError",
+    "fed_press": "ok:0",
     "dcd_rss": "ok:6",
-    "cnbc_markets": "ok:1",
-    "eia_energy": "ok:1",
-    "nextgov_all": "ok:7",
     "cnbc_tech": "ok:14",
+    "nextgov_all": "ok:7",
+    "eia_energy": "ok:1",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:3,fail:0",
-    "mix": "agent:101,official_rss:19"
+    "translation": "cached:14,new:1,fail:0",
+    "mix": "agent:100,official_rss:20"
   },
   "items": [
     {
@@ -3501,6 +3501,29 @@
       "also_reported_by": []
     },
     {
+      "id": "c60e6ba6748f",
+      "published_at_utc": "2026-12-29T21:08:46Z",
+      "published_at_bjt": "2026-12-30 05:08",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "谷歌称攻击者在网络漏洞中窃取了 Gemini AI 模型的代码",
+      "title_en": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "tickers": [
+        "GOOG"
+      ],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "0f20d3f1e411",
       "published_at_utc": "2026-12-29T20:54:00Z",
       "published_at_bjt": "2026-12-30 04:54",
@@ -3622,44 +3645,6 @@
         "Antonio Guterres"
       ],
       "also_reported_by": []
-    },
-    {
-      "id": "f685382b7589",
-      "published_at_utc": "2026-12-29T18:10:00Z",
-      "published_at_bjt": "2026-12-30 02:10",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "谷歌披露黑客窃取Gemini 4两款模型代码，股价跌1.48%、硅谷AI安全警报骤升",
-      "title_en": "Google says hacker stole code of two Gemini AI models in data breach",
-      "translated": true,
-      "summary_zh": "据路透社报道，Alphabet旗下谷歌周二披露，一名黑客利用“涉及员工凭证”的漏洞闯入其云端测试环境，在周四与周五窃取了Gemini 4 Hydrogen和Gemini 4 Carbon两款AI模型的代码副本，成为硅谷大型科技公司首批公开的前沿AI技术失窃案，消息打压Alphabet股价跌1.48%、标普500跌0.43%、纳指跌0.57%。谷歌称目前无证据显示客户、用户或训练数据受损，也未确认核心模型权重是否外泄，但就在两天前法国AI公司Mistral刚披露测试环境发生安全事件，前沿AI实验室正全面加码反情报与安全投入。",
-      "summary_en": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-      "tickers": [
-        "GOOGL",
-        "MSFT",
-        "NVDA",
-        "CRWD",
-        "PANW",
-        "GOOG"
-      ],
-      "entities": [
-        "Google",
-        "Alphabet",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Carbon",
-        "Mistral",
-        "Reuters",
-        "Gemini"
-      ],
-      "also_reported_by": [
-        "CNBC"
-      ]
     },
     {
       "id": "04860cc2677f",
