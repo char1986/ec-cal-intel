@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T21:05:10Z",
-  "updated_at_bjt": "2027-01-01 05:05",
-  "total_items": 70,
+  "updated_at_utc": "2026-12-31T22:35:06Z",
+  "updated_at_bjt": "2027-01-01 06:35",
+  "total_items": 68,
   "buckets": {
+    "wire_muse_1": "ok:4/4",
     "wire_muse_2": "ok:34/34",
-    "wire_gemini_2": "ok:30/30",
-    "wire_muse_1": "ok:6/6"
+    "wire_gemini_2": "ok:30/30"
   },
   "items": [
     {
@@ -1793,50 +1793,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T19:00:00Z",
-      "published_at_bjt": "2026-12-31 03:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Federal Reserve",
-      "title_zh": "美联储12月会议纪要：几乎所有官员认为进一步加息可能适宜，少数曾考虑加息50个基点",
-      "title_en": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "summary_zh": "美联储周三公布12月8日至9日会议纪要，显示官员以12比0一致通过加息25个基点至4.00%至4.25%，且几乎所有与会者判断在其基准展望下进一步加息可能适宜，少数官员曾认为加息50个基点有可取之处、或若通胀未见令人信服地向2%进展则单次加息超过25个基点可能变得适宜。多数官员评估通胀向2%目标回落的进展已经停滞、几乎所有人认为通胀风险偏高且倾向上行，纪要强化了2027年1月26日至27日下次会议再加息的市场预期，美债收益率与美元高位运行对高估值科技股构成压力。",
-      "summary_en": "",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "FOMC"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-30T18:36:33Z",
-      "published_at_bjt": "2026-12-31 02:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Anthropic在Google AI代码被盗同期挫败黑客入侵企图，称无迹象显示数据被窃",
-      "title_en": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "summary_zh": "知情人士周三向Reuters表示，Anthropic检测并挫败了与Google周二披露的入侵手法类似的系统入侵企图，且没有迹象显示任何内容被窃，源代码、客户与员工数据、模型及模型权重均未受影响。此前Google称攻击者在12月24日至25日窃取了其新发布AI模型Gemini 4 Hydrogen与Gemini 4 Carbon的软件代码，前沿AI实验室的模型知识产权安全风险骤升，相关AI股的网络安全支出与监管审查压力同步加大。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
-      "tickers": [
-        "ANT",
-        "GOOGL"
-      ],
-      "entities": [
-        "Anthropic",
-        "Google",
-        "Alphabet"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
