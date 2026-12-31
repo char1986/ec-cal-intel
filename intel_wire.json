@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T00:05:41Z",
-  "updated_at_bjt": "2026-12-31 08:05",
+  "updated_at_utc": "2026-12-31T00:36:00Z",
+  "updated_at_bjt": "2026-12-31 08:36",
   "window_hours": 48,
   "total_items": 110,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:63(drop:0)",
-    "fed_press": "ok:0",
-    "nextgov_all": "ok:7",
-    "eia_energy": "ok:2",
+    "agent_wires": "ok:agent:62(drop:0)",
     "dcd_rss": "ok:4",
+    "fed_press": "ok:0",
+    "eia_energy": "ok:2",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:13",
+    "nextgov_all": "ok:7",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:12,new:0,fail:0",
+    "translation": "cached:13,new:0,fail:0",
     "mix": "agent:89,official_rss:21"
   },
   "items": [
@@ -3139,6 +3139,27 @@
       "also_reported_by": []
     },
     {
+      "id": "01e9366733f2",
+      "published_at_utc": "2026-12-29T03:44:43Z",
+      "published_at_bjt": "2026-12-29 11:44",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "伊朗战争考验了加密货币。迪拜和比特币的表现如下",
+      "title_en": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "tickers": [],
+      "entities": [],
+      "also_reported_by": []
+    },
+    {
       "id": "9bd610661104",
       "published_at_utc": "2026-12-29T03:33:00Z",
       "published_at_bjt": "2026-12-29 11:33",
@@ -3315,27 +3336,6 @@
         "MSCI",
         "Reuters"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "01e9366733f2",
-      "published_at_utc": "2026-12-29T00:21:14Z",
-      "published_at_bjt": "2026-12-29 08:21",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "伊朗战争考验了加密货币。迪拜和比特币的表现如下",
-      "title_en": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
