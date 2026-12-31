@@ -1,24 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T03:05:37Z",
-  "updated_at_bjt": "2026-12-31 11:05",
+  "updated_at_utc": "2026-12-31T03:35:45Z",
+  "updated_at_bjt": "2026-12-31 11:35",
   "window_hours": 48,
   "total_items": 114,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:63(drop:0)",
+    "agent_wires": "ok:agent:64(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "nextgov_all": "ok:6",
-    "cnbc_markets": "ok:1",
     "eia_energy": "ok:2",
     "cnbc_tech": "ok:14",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:13,new:0,fail:0",
     "mix": "agent:93,official_rss:21"
   },
   "items": [
+    {
+      "id": "1617a02cc101",
+      "published_at_utc": "2026-12-31T03:18:00Z",
+      "published_at_bjt": "2026-12-31 11:18",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "亚太股市跨年收跌0.4%、美元维持强势，美联储鹰派纪要与AI担忧压制2027年预期",
+      "title_en": "Stocks dip, dollar stands tall as AI worries loom over 2027",
+      "translated": true,
+      "summary_zh": "据路透社报道，美联储12月会议纪要释放继续加息信号后，周四亚太股市MSCI指数下跌0.4%，美元指数维持强势。回顾2026年，受美以对伊战争自2月底爆发推高能源与通胀影响，全球主要央行重启加息周期，布伦特原油全年涨幅仍达约43%，创2021年以来最大年度涨幅。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+      "tickers": [
+        "DX-Y.NYB",
+        "BZ=F",
+        "GLD",
+        "AAXJ"
+      ],
+      "entities": [
+        "MSCI Asia-Pacific",
+        "Federal Reserve",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "23f0ee655a58",
+      "published_at_utc": "2026-12-31T02:28:00Z",
+      "published_at_bjt": "2026-12-31 10:28",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "胡塞武装再次袭击沙特首都利雅得，布伦特原油反弹急涨2.4%报86.33美元/桶",
+      "title_en": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+      "translated": true,
+      "summary_zh": "据路透社报道，也门胡塞武装周四对沙特首都利雅得发动新一轮袭击并触发警报，推动国际油价在周三EIA库存激增引发的大跌后迅速反弹逾2%。截至01:15 GMT，布伦特原油期货上涨2.01美元（+2.4%）至86.33美元/桶，中东能源供应风险再度盖过库存压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "USO"
+      ],
+      "entities": [
+        "Houthis",
+        "Riyadh",
+        "Saudi Arabia",
+        "Reuters",
+        "Brent crude",
+        "WTI crude",
+        "Saudi Aramco"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "b2d9e0050f11",
       "published_at_utc": "2026-12-31T01:40:00Z",
@@ -100,34 +164,6 @@
         "China National Bureau of Statistics",
         "China manufacturing PMI",
         "China non-manufacturing PMI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "74eaf3fab189",
-      "published_at_utc": "2026-12-31T01:15:00Z",
-      "published_at_bjt": "2026-12-31 09:15",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "胡塞武装袭击利雅得后油价涨逾2%：布伦特涨2.4%至86.33美元，WTI涨2.4%至78.18美元",
-      "title_en": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-      "translated": true,
-      "summary_zh": "胡塞武装周四对沙特首都利雅得发动新一轮袭击、沙特当局一度发布潜在危险警报后，截至格林尼治时间01:15布伦特原油期货涨2.01美元、涨幅2.4%，至每桶86.33美元，WTI原油期货涨1.82美元、涨幅2.4%，至每桶78.18美元，两大基准周三均结算下跌约3%。沙特当局在胡塞武装要求疏散利雅得Al Majdoul Tower后发出警报、约10分钟后宣布危险解除，而胡塞武装称周三晚些时候袭击了沙特境内四处地点，此前英国海事机构报告一艘油轮在沙特阿美红海沿岸炼油厂遭不明投射物击中，能源供应风险再度升温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-      "tickers": [],
-      "entities": [
-        "Brent crude",
-        "WTI crude",
-        "Houthis",
-        "Saudi Arabia",
-        "Riyadh",
-        "Saudi Aramco"
       ],
       "also_reported_by": []
     },
@@ -326,6 +362,38 @@
       "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "1538a6bc27e9",
+      "published_at_utc": "2026-12-30T21:54:00Z",
+      "published_at_bjt": "2026-12-31 05:54",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "马斯克回应SpaceX与特斯拉短暂切断Anthropic：“因数据归属争议由我切断，现已恢复”",
+      "title_en": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+      "translated": true,
+      "summary_zh": "据路透社报道，针对《纽约时报》称SpaceX工程师暗中用Anthropic旗下Claude训练Grok引发投诉一事，马斯克周三回应称系因“数据污染与归属权”争议由他主动短暂切断SpaceX及特斯拉对Anthropic模型的访问，但数日内已解决并恢复，特斯拉上周还与Anthropic签署长期使用协议。消息一度导致SpaceX股价跌逾3%、Anthropic涨约1%；双方还绑定一份截至2029年价值最高达1205亿美元的云算力大单。",
+      "summary_en": "",
+      "url": "https://live.euronext.com/en/financial-news/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute",
+      "tickers": [
+        "TSLA",
+        "SPCX",
+        "ANT"
+      ],
+      "entities": [
+        "Elon Musk",
+        "SpaceX",
+        "xAI",
+        "Tesla",
+        "Anthropic",
+        "Reuters"
+      ],
       "also_reported_by": []
     },
     {
@@ -1938,7 +2006,7 @@
       "also_reported_by": []
     },
     {
-      "id": "765708c3d354",
+      "id": "b251864a64d8",
       "published_at_utc": "2026-12-30T02:01:00Z",
       "published_at_bjt": "2026-12-30 10:01",
       "track": "energy_geo",
@@ -3382,81 +3450,6 @@
       "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "9bd610661104",
-      "published_at_utc": "2026-12-29T03:33:00Z",
-      "published_at_bjt": "2026-12-29 11:33",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "五角大楼将长鑫存储（CXMT）移出涉军名单，美光与SK海力士美股承压跌2%-4%",
-      "title_en": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-      "translated": true,
-      "summary_zh": "据路透社报道，美国国防部周一在联邦公报发布公告，依据华盛顿特区联邦巡回上诉法院8月18日涉及禾赛科技的程序性裁决，将中国最大存储芯片制造商长鑫存储（CXMT）从涉军企业名单移除（但保留日后重新列入权利）。受此消息影响，美光科技与SK海力士美股周一跌2%至4%，长鑫存储上海股价周二涨1.1%（该公司7月IPO募资86亿美元，此前据《华尔街日报》报道苹果曾测试其iPhone与MacBook存储芯片）。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
-      "tickers": [
-        "MU",
-        "000660.KS",
-        "005930.KS",
-        "AAPL",
-        "SKHY"
-      ],
-      "entities": [
-        "CXMT",
-        "US Department of Defense",
-        "Micron",
-        "SK Hynix",
-        "Apple",
-        "Reuters",
-        "ChangXin Memory Technologies",
-        "Pentagon",
-        "Federal Register",
-        "SK hynix",
-        "U.S. Department of Defense"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "47269395217c",
-      "published_at_utc": "2026-12-29T03:28:00Z",
-      "published_at_bjt": "2026-12-29 11:28",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普涉台言论引发台北警惕美政策转向，台行政院长强调打造“非红供应链”",
-      "title_en": "Trump's Taiwan remarks raise concerns over US policy shift",
-      "translated": true,
-      "summary_zh": "据路透社台北报道，美国总统特朗普周日在批评对华AI芯片限制法案时将台湾描述为中国一部分，引发台北方面高度警惕美国对台政策或出现转向，国民党周二要求赖清德政府就此作出具体交代。作为全球最大晶圆代工厂台积电（TSMC）所在地，台行政院长卓荣泰呼吁构建“非红”民主供应链，民进党高层亦反驳称美国会通过严厉芯片出口管制恰恰表明两岸并非一体。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/",
-      "tickers": [
-        "TSM",
-        "NVDA",
-        "EWT",
-        "AVGO"
-      ],
-      "entities": [
-        "Donald Trump",
-        "TSMC",
-        "Cho Jung-tai",
-        "Lai Ching-te",
-        "Taiwan",
-        "Reuters",
-        "China",
-        "KMT",
-        "Wang Ting-yu"
-      ],
       "also_reported_by": []
     }
   ]
