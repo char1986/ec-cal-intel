@@ -1,24 +1,113 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T01:35:42Z",
-  "updated_at_bjt": "2026-12-31 09:35",
+  "updated_at_utc": "2026-12-31T02:05:40Z",
+  "updated_at_bjt": "2026-12-31 10:05",
   "window_hours": 48,
-  "total_items": 109,
+  "total_items": 111,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:62(drop:0)",
+    "agent_wires": "ok:agent:65(drop:0)",
+    "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:2",
-    "nextgov_all": "ok:7",
+    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:14",
-    "fed_press": "ok:0",
-    "cnbc_markets": "ok:0",
+    "nextgov_all": "ok:7",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:13,new:0,fail:0",
-    "mix": "agent:88,official_rss:21"
+    "mix": "agent:90,official_rss:21"
   },
   "items": [
+    {
+      "id": "b2d9e0050f11",
+      "published_at_utc": "2026-12-31T01:40:00Z",
+      "published_at_bjt": "2026-12-31 09:40",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "澳洲零售巨头Woolworths披露年末网攻造成约6.47亿美元销售损失",
+      "title_en": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
+      "translated": true,
+      "summary_zh": "据路透社报道，澳大利亚最大连锁超市Woolworths周四披露，12月8日至30日期间发生的重大网络攻击泄露了该国约半数人口的个人记录，并导致其销售额损失约10亿澳元（6.472亿美元）。这是年末全球AI驱动网攻浪潮中首个披露明确巨额营收损失的大型实体企业案例。",
+      "summary_en": "",
+      "url": "https://wkzo.com/2026/12/30/australias-woolworths-says-recent-cyberattacks-hit-sales-by-647-million/",
+      "tickers": [
+        "WOW.AX",
+        "CRWD",
+        "PANW",
+        "FTNT"
+      ],
+      "entities": [
+        "Woolworths",
+        "Australia",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "7c482f7d1833",
+      "published_at_utc": "2026-12-31T01:30:00Z",
+      "published_at_bjt": "2026-12-31 09:30",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "NBS / FXStreet",
+      "tier": 40,
+      "title_zh": "中国12月官方制造业PMI微升至49.5，非制造业PMI重返扩张区间达50.5",
+      "title_en": "China's NBS Manufacturing PMI rises to 49.5 in December, Non-Manufacturing PMI improves to 50.5",
+      "translated": true,
+      "summary_zh": "中国国家统计局周四公布的数据显示，12月官方制造业PMI较11月的49.4微升至49.5，符合市场预期但仍处于50荣枯线下方。同期非制造业PMI由前值49.7大幅回升至50.5，重新站上扩张区间，显示消费以旧换新与贴息政策延期等稳内需措施对服务业形成支撑。",
+      "summary_en": "",
+      "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132",
+      "tickers": [
+        "FXI",
+        "KWEB",
+        "ASHR",
+        "CNH=X"
+      ],
+      "entities": [
+        "National Bureau of Statistics of China",
+        "NBS"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "7f70bd9517c3",
+      "published_at_utc": "2026-12-31T01:11:00Z",
+      "published_at_bjt": "2026-12-31 09:11",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "俄乌交换战俘后第二轮两天期新年休战正式生效，此前基辅大面积停电",
+      "title_en": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
+      "translated": true,
+      "summary_zh": "据路透社基辅报道，俄罗斯与乌克兰第二轮为期两天的假日停火协议于周四凌晨正式生效，此前一天双方刚完成战俘交换。在停火启动前数小时，俄军空袭导致基辅大部分地区断电，乌方无人机袭击俄罗斯库尔斯克边境地区亦造成18人死亡、40人受伤，短暂停火能否维持及后续1月和谈进展备受市场关注。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/russian-air-attack-strikes-buildings-in-kyiv-mayor-says",
+      "tickers": [
+        "NG=F",
+        "BZ=F",
+        "XLE"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Kursk",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "9fb723a15cea",
       "published_at_utc": "2026-12-31T00:26:56Z",
@@ -107,14 +196,30 @@
       "summary_zh": "据两名知情人士透露，美国总统特朗普的高级国家安全幕僚周三在佛罗里达州海湖庄园开会，讨论对伊朗的下一步行动，其中一名知情人士称议程包括潜在军事行动，另一名知情人士称古巴也可能在议程上，白宫未立即回应置评请求。特朗普此前多次警告可能在数周收紧对德黑兰经济压力后重启对伊朗的军事行动，并暗示伊朗可能向古巴供应了周一美军空袭所针对的无人机，中东能源供应与航运风险因此再度升温。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/",
-      "tickers": [],
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD",
+        "LMT",
+        "RTX",
+        "GOOGL",
+        "META",
+        "SNAP",
+        "GOOG"
+      ],
       "entities": [
         "Donald Trump",
         "Iran",
         "Cuba",
         "National Security Council",
         "Mar-a-Lago",
-        "White House"
+        "White House",
+        "Reuters",
+        "Google",
+        "Meta Platforms",
+        "TikTok",
+        "California",
+        "ByteDance"
       ],
       "also_reported_by": []
     },
@@ -3267,38 +3372,6 @@
         "China",
         "KMT",
         "Wang Ting-yu"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a0b98ef31c7d",
-      "published_at_utc": "2026-12-29T01:44:00Z",
-      "published_at_bjt": "2026-12-29 09:44",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "霍尔木兹两艘油轮遇袭且美SPR跌至2.557亿桶创1982年来新低，布油重返90.56美元",
-      "title_en": "Oil edges up as Hormuz attacks stoke supply concern",
-      "translated": true,
-      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）证实周一又有两艘油轮在阿曼附近穿越霍尔木兹海峡时遇袭，叠加美国能源部数据显示美国战略石油储备（SPR）上周降至2.557亿桶（创1982年有记录以来新低），推动周二亚盘布伦特原油涨0.5%至90.56美元/桶（周一收跌0.7%报90.15美元），WTI涨0.6%至80.33美元/桶。布油今年以来累计上涨逾48%，市场持续警惕伊朗拒绝在未解除封锁与制裁前谈判带来的供应中断风险。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/oil-edges-hormuz-attacks-stoke-supply-concern",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "UKMTO",
-        "US Department of Energy",
-        "Strategic Petroleum Reserve",
-        "Strait of Hormuz",
-        "Reuters"
       ],
       "also_reported_by": []
     }
