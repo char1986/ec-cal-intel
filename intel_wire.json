@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T07:35:41Z",
-  "updated_at_bjt": "2026-12-31 15:35",
+  "updated_at_utc": "2026-12-31T08:05:46Z",
+  "updated_at_bjt": "2026-12-31 16:05",
   "window_hours": 48,
-  "total_items": 118,
+  "total_items": 115,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:71(drop:0)",
     "fed_press": "ok:0",
     "eia_energy": "ok:2",
     "dcd_rss": "ok:4",
-    "nextgov_all": "ok:6",
     "cnbc_tech": "ok:13",
     "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:99,official_rss:19"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:97,official_rss:18"
   },
   "items": [
     {
@@ -3514,84 +3514,6 @@
         "Commerzbank",
         "UniCredit",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a491825910a2",
-      "published_at_utc": "2026-12-29T08:01:00Z",
-      "published_at_bjt": "2026-12-29 16:01",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "Cybastion 与 Endeavour Energy 就非洲电力和数据中心项目签署谅解备忘录",
-      "title_en": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
-      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
-      "tickers": [],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "381d237b306d",
-      "published_at_utc": "2026-12-29T08:00:00Z",
-      "published_at_bjt": "2026-12-29 16:00",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "韩国国情院：朝鲜2026年窃取虚拟资产达69.5亿美元创历史新高，含币安逾60亿劫案",
-      "title_en": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
-      "translated": true,
-      "summary_zh": "据路透社首尔报道，韩国国家情报院（NIS）周二报告披露，朝鲜2026年自海外机构窃取虚拟资产高达9.3万亿韩元（约69.5亿美元），创历年最高纪录，其中包括10月FBI归咎于朝鲜的币安交易所逾60亿美元失窃案。报告警告2026年已成为网络威胁“拐点”，国家级黑客组织正加速利用AI实施攻击并渗透制造业、国防企业及供应商网络。",
-      "summary_en": "",
-      "url": "https://whbl.com/2026/12/29/north-korea-stole-virtual-assets-worth-6-9-billion-in-2026-seoul-says/",
-      "tickers": [
-        "BTC-USD",
-        "ETH-USD",
-        "COIN"
-      ],
-      "entities": [
-        "National Intelligence Service",
-        "Binance",
-        "FBI",
-        "North Korea",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "94a7f6ea58ad",
-      "published_at_utc": "2026-12-29T07:52:00Z",
-      "published_at_bjt": "2026-12-29 15:52",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "意大利反垄断机构对电缆制造商罚款约2.18亿欧元，Prysmian因举报获完全豁免",
-      "title_en": "Italy's antitrust watchdog fines cable makers €218 million over price-fixing cartel",
-      "translated": true,
-      "summary_zh": "意大利反垄断机构周二表示，已对数家低压铜缆制造商合计罚款约2.18亿欧元（约2.326亿美元），因其协调价格与商业策略、违反欧盟竞争规则，其中8家企业被指长期结成限制竞争、保护利润的卡特尔。电缆制造商Prysmian因提供使监管机构得以揭露该卡特尔的信息而获完全罚款豁免，另有3家企业因提供补充证据获减罚，涉案企业协调价目表、折扣及针对铜成本波动的价格调整机制。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/litigation/italys-antitrust-watchdog-fines-cable-makers-218-million-over-price-fixing-2026-12-29/",
-      "tickers": [],
-      "entities": [
-        "Italy antitrust authority",
-        "Prysmian",
-        "IRCE",
-        "European Union"
       ],
       "also_reported_by": []
     }
