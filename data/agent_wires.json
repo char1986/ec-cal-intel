@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T00:05:06Z",
-  "updated_at_bjt": "2026-12-31 08:05",
-  "total_items": 63,
+  "updated_at_utc": "2026-12-31T00:35:08Z",
+  "updated_at_bjt": "2026-12-31 08:35",
+  "total_items": 62,
   "buckets": {
+    "wire_muse_1": "ok:6/6",
     "wire_muse_2": "ok:32/32",
-    "wire_gemini_2": "ok:24/24",
-    "wire_muse_1": "ok:7/7"
+    "wire_gemini_2": "ok:24/24"
   },
   "items": [
     {
@@ -388,6 +388,27 @@
       "track": "macro_cb",
       "track_label": "宏观央行",
       "importance": 3,
+      "source": "WSJ",
+      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
+      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
+      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
+      "tickers": [],
+      "entities": [
+        "MNI Indicators",
+        "ISM-Chicago",
+        "Federal Reserve"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2026-12-30T14:45:00Z",
+      "published_at_bjt": "2026-12-30 22:45",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
       "source": "MNI",
       "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
       "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
@@ -428,27 +449,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T14:42:00Z",
@@ -1600,30 +1600,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T00:12:18Z",
-      "published_at_bjt": "2026-12-30 08:12",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "Goodman与Digital Realty合资方不满NEXTDC拒绝其董事会席位及资产换股提议",
-      "title_en": "Goodman-Digital Realty venture disappointed by NEXTDC response to board, asset proposals",
-      "summary_zh": "Goodman Group与Digital Realty的合资方Ackland Investments周三公开表示，对澳洲数据中心运营商NEXTDC拒绝其索取2个董事会席位、并以Digital Realty澳新托管资产换取NEXTDC新股增持的提议感到失望，称对方董事会与管理层或已固守立场。NEXTDC周二称该方案会让Ackland在不支付收购溢价的情况下取得实际控制权，消息后Goodman与NEXTDC股价盘中一度分别跌1.4%和1.9%，亚太数据中心整合博弈升温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/transactional/goodman-digital-realty-venture-disappointed-by-nextdc-response-board-asset-2026-12-30/",
-      "tickers": [
-        "DLR"
-      ],
-      "entities": [
-        "Goodman Group",
-        "Digital Realty",
-        "NEXTDC",
-        "Ackland Investments"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2026-12-30T00:00:00Z",
