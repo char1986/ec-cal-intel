@@ -1,14 +1,41 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T12:35:06Z",
-  "updated_at_bjt": "2027-01-01 20:35",
+  "updated_at_utc": "2027-01-01T13:35:07Z",
+  "updated_at_bjt": "2027-01-01 21:35",
   "total_items": 39,
   "buckets": {
-    "wire_muse_1": "ok:0/0",
+    "wire_muse_2": "ok:16/16",
     "wire_gemini_2": "ok:23/23",
-    "wire_muse_2": "ok:16/16"
+    "wire_muse_1": "ok:0/0"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T11:53:00Z",
+      "published_at_bjt": "2027-01-01 19:53",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "第三方跨链协议Relay遭安全事件停摆，币安钱包紧急暂停相关跨链中继服务",
+      "title_en": "Binance Wallet suspends crypto relay services after security incident",
+      "summary_zh": "据路透社报道，币安旗下Binance Wallet周五宣布暂停第三方跨链协议Relay Protocol提供的服务，此前Relay因发生安全事件已关停全部受支持区块链上的业务以配合调查。币安称目前未发现其跨链桥用户蒙受资金损失，但Relay尚未公布恢复运营时间表。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+      "tickers": [
+        "BNB-USD",
+        "BTC-USD",
+        "ETH-USD",
+        "COIN"
+      ],
+      "entities": [
+        "Binance",
+        "Binance Wallet",
+        "Relay Protocol",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-01T11:10:00Z",
       "published_at_bjt": "2027-01-01 19:10",
@@ -39,6 +66,40 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T11:10:00Z",
+      "published_at_bjt": "2027-01-01 19:10",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "纽约州AI安全法RAISE Act生效：前沿开发者须在72小时内报告重大安全事件，Anthropic、Google、Meta、Microsoft、OpenAI与SpaceX已登记",
+      "title_en": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "summary_zh": "Reuters报道，纽约州《负责任AI安全与教育法》（RAISE Act）周五生效，在纽约运营的前沿AI开发者须在72小时内向州机构报告重大安全事件，并在发布全新或大幅变更模型时公布透明度报告；年总收入（含关联方）超过5亿美元的大型前沿开发者还须制定并公布AI安全框架、每季度提交灾难性风险评估并向DIGIT登记，Anthropic、Alphabet旗下Google、Meta、Microsoft、OpenAI和SpaceX均已登记。法律将“灾难性风险”定义为单起事件可能导致50人以上死亡或重伤、或造成10亿美元以上损失，州总检察长可对未按要求报告或作虚假陈述的大型前沿开发者提起民事诉讼，首次违规罚款最高100万美元、后续违规最高300万美元，DIGIT自2028年起将发布年度汇总报告。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "tickers": [
+        "ANT",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "SPCX"
+      ],
+      "entities": [
+        "Anthropic",
+        "Alphabet",
+        "Google",
+        "Meta",
+        "Microsoft",
+        "OpenAI",
+        "SpaceX",
+        "Kathy Hochul",
+        "RAISE Act",
+        "DIGIT"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2027-01-01T11:00:00Z",
@@ -1001,58 +1062,6 @@
       ],
       "entities": [
         "US Labor Department",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T12:35:00Z",
-      "published_at_bjt": "2026-12-31 20:35",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "印度国债创2022年以来最差年度表现：10年期收益率全年升71个基点至7.3040%，5年期升89个基点",
-      "title_en": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-      "summary_zh": "印度政府债券以四年来最差的年度表现结束2026年，基准6.94% 2036年国债收益率收于7.3040%、连续第二个季度上升，10年期收益率全年飙升71个基点、为2022年以来首次且最大升幅，5年期收益率则跳升89个基点。布伦特原油2026年涨47%至每桶约90美元、美国10年期国债收益率全年升近100个基点，印度央行在第四季度累计加息75个基点以抑制通胀，银行体系流动性缺口截至12月30日约为2.6万亿卢比（约合278.1亿美元）。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/asia/india-bonds-indian-bonds-suffer-worst-year-since-2022-oil-shock-rate-hikes-2026-12-31/",
-      "tickers": [],
-      "entities": [
-        "Reserve Bank of India",
-        "Brent crude",
-        "Federal Reserve",
-        "HSBC Mutual Fund",
-        "Kotak Life Insurance"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T12:25:00Z",
-      "published_at_bjt": "2026-12-31 20:25",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "美股迎2022年以来最弱年份：标普500或创1957年以来首次“9—12月四连跌”，布油飙升6%破89美元",
-      "title_en": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-      "summary_zh": "据路透社报道，在2026年最后一个交易日，受AI交易动荡、美联储重启加息周期及伊朗打击风险升级拖累，美股三大股指期货小幅走低，全年涨幅料创四年新低。标普500指数甚至有望录得自1957年创立以来首次9月、10月、11月及12月连续四个月下跌；同期布伦特原油涨幅扩大至6%并突破89美元/桶。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-      "tickers": [
-        "^GSPC",
-        "^IXIC",
-        "^DJI",
-        "BZ=F",
-        "HG=F"
-      ],
-      "entities": [
-        "S&P 500",
-        "Wall Street",
-        "Donald Trump",
-        "Iran",
         "Reuters"
       ],
       "origin": "agent",
