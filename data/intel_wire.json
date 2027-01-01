@@ -1,24 +1,56 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T22:35:31Z",
-  "updated_at_bjt": "2027-01-02 06:35",
+  "updated_at_utc": "2027-01-01T23:35:41Z",
+  "updated_at_bjt": "2027-01-02 07:35",
   "window_hours": 48,
-  "total_items": 76,
+  "total_items": 78,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:33(drop:0)",
+    "agent_wires": "ok:agent:30(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
+    "cnbc_tech": "ok:6",
+    "cnbc_markets": "ok:1",
     "nextgov_all": "ok:1",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:4,new:0,fail:0",
-    "mix": "agent:70,official_rss:6"
+    "mix": "agent:72,official_rss:6"
   },
   "items": [
+    {
+      "id": "ba0aa456b4e4",
+      "published_at_utc": "2027-01-01T21:53:00Z",
+      "published_at_bjt": "2027-01-02 05:53",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "48小时新年停火刚届满，基辅即拉响导弹警报后解除，北部和东部仍维持无人机警戒",
+      "title_en": "Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires",
+      "translated": true,
+      "summary_zh": "据路透社报道，在俄乌为期48小时的新年停火协议于周五格林威治时间21:00届满后数分钟内，乌克兰当局即在首都基辅等多地拉响导弹警报，随后在半小时内解除大部分地区警报。北部和东部多地仍维持无人机或导弹警戒，这是节日期间三轮临时停火中的第二轮，双方相互指责违约但未报告远程导弹袭击。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2027/01/01/authorities-issue-then-lift-missile-alerts-in-kyiv-after-new-year-ceasefire-expires/",
+      "tickers": [
+        "BZ=F",
+        "NG=F",
+        "GLD",
+        "LMT",
+        "RTX"
+      ],
+      "entities": [
+        "Ukraine",
+        "Russia",
+        "Kyiv",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "258782aa9adc",
       "published_at_utc": "2027-01-01T20:58:00Z",
@@ -78,6 +110,35 @@
         "Google",
         "Meta",
         "Financial Times",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "c4bc3a7c880a",
+      "published_at_utc": "2027-01-01T16:38:00Z",
+      "published_at_bjt": "2027-01-02 00:38",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "比亚迪2026年跻身巴西第四大车企，市占率翻倍至8.4%",
+      "title_en": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+      "translated": true,
+      "summary_zh": "据路透社报道，比亚迪2026年在巴西注册新车243,972辆，市场份额接近翻倍至8.4%并跃居当地第四大车企，旗下海豚Mini以66,985辆登顶零售榜首。该公司正申请将巴西工厂年产能翻倍至60万辆，在美国立法禁售中国汽车至2042年的背景下持续强化拉美本土化布局。",
+      "summary_en": "",
+      "url": "https://www.fidelity.com/news/article/company-news/202701011138RTRSNEWSCOMBINED_KBN3Y1213-OUSBS_1",
+      "tickers": [
+        "1211.HK",
+        "BYDDY",
+        "TSLA"
+      ],
+      "entities": [
+        "BYD",
+        "Brazil",
         "Reuters"
       ],
       "also_reported_by": []
@@ -143,6 +204,41 @@
         "China",
         "Russia",
         "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f6660f4425c8",
+      "published_at_utc": "2027-01-01T14:58:00Z",
+      "published_at_bjt": "2027-01-01 22:58",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Anthropic接连发生两起隐私事故，CTO宣布全面审计数据采集与第三方供应商合作",
+      "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "translated": true,
+      "summary_zh": "据路透社报道，Anthropic首席技术官Rahul Patil宣布将全面审计数据采集实践与供应商关系，此前该公司一周内披露两起隐私事件，涉及第三方反欺诈商Sift可能在2025年9月至2026年7月间收集Claude移动应用用户的定位数据。Anthropic已要求Sift删除相关数据，并承诺砍掉非必要数据采集、加大合规人员与基础设施投入。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+      "tickers": [
+        "ANT",
+        "AMZN",
+        "GOOGL",
+        "MSFT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Rahul Patil",
+        "Sift",
+        "Claude",
+        "Reuters",
+        "Google",
+        "Gemini",
+        "Mistral"
       ],
       "also_reported_by": []
     },
@@ -472,37 +568,6 @@
         "Donald Trump",
         "General Motors",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "99601efbbbf2",
-      "published_at_utc": "2027-01-01T03:14:00Z",
-      "published_at_bjt": "2027-01-01 11:14",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "Anthropic在披露过去一周两起隐私事件后将审计数据收集与供应商关系",
-      "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "translated": true,
-      "summary_zh": "Reuters报道，Anthropic首席技术官Rahul Patil周四表示，公司在披露过去一周发生的两起隐私事件后，将审计其数据收集做法与供应商关系，并在审查用户隐私做法和反欺诈系统时发现了错误，但未说明错误的具体性质。Anthropic还将公布一套隐私原则、报告供应商审查结果，消除不必要的数据收集并增加人员与基础设施投入；此前Google本周披露其两个Gemini模型的代码被窃，法国AI初创公司Mistral也报告了另一起安全事件，AI企业面临的网络安全与数据治理压力继续上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
-      "tickers": [
-        "ANT",
-        "GOOGL"
-      ],
-      "entities": [
-        "Anthropic",
-        "Rahul Patil",
-        "Claude",
-        "Google",
-        "Gemini",
-        "Mistral"
       ],
       "also_reported_by": []
     },
