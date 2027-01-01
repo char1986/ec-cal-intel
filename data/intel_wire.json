@@ -1,24 +1,55 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T12:35:37Z",
-  "updated_at_bjt": "2027-01-01 20:35",
+  "updated_at_utc": "2027-01-01T13:35:33Z",
+  "updated_at_bjt": "2027-01-01 21:35",
   "window_hours": 48,
-  "total_items": 98,
+  "total_items": 97,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:39(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:5",
-    "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:10",
     "nextgov_all": "ok:5",
+    "eia_energy": "ok:1",
+    "cnbc_tech": "ok:9",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:84,official_rss:14"
+    "translation": "cached:10,new:0,fail:0",
+    "mix": "agent:84,official_rss:13"
   },
   "items": [
+    {
+      "id": "f831d73a987c",
+      "published_at_utc": "2027-01-01T11:53:00Z",
+      "published_at_bjt": "2027-01-01 19:53",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "第三方跨链协议Relay遭安全事件停摆，币安钱包紧急暂停相关跨链中继服务",
+      "title_en": "Binance Wallet suspends crypto relay services after security incident",
+      "translated": true,
+      "summary_zh": "据路透社报道，币安旗下Binance Wallet周五宣布暂停第三方跨链协议Relay Protocol提供的服务，此前Relay因发生安全事件已关停全部受支持区块链上的业务以配合调查。币安称目前未发现其跨链桥用户蒙受资金损失，但Relay尚未公布恢复运营时间表。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+      "tickers": [
+        "BNB-USD",
+        "BTC-USD",
+        "ETH-USD",
+        "COIN"
+      ],
+      "entities": [
+        "Binance",
+        "Binance Wallet",
+        "Relay Protocol",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "abeaf7d0fd32",
       "published_at_utc": "2027-01-01T11:10:00Z",
@@ -35,13 +66,15 @@
       "translated": true,
       "summary_zh": "据路透社报道，美国纽约州《负责任AI安全与教育法》（RAISE Act）周五正式生效，要求年营收超5亿美元的前沿AI开发商在72小时内上报重大安全事故、发布安全框架并每季度提交灾难性风险（50人以上伤亡或超10亿美元损失）评估，首次违规最高罚100万美元、再犯最高300万美元。州长霍楚尔办公室确认，Anthropic、Alphabet旗下谷歌、Meta、微软、OpenAI及SpaceX已完成注册。",
       "summary_en": "",
-      "url": "https://wmbdradio.com/2027/01/01/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/",
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
       "tickers": [
         "GOOGL",
         "META",
         "MSFT",
         "NVDA",
-        "GOOG"
+        "GOOG",
+        "ANT",
+        "SPCX"
       ],
       "entities": [
         "Anthropic",
@@ -51,7 +84,10 @@
         "OpenAI",
         "SpaceX",
         "Kathy Hochul",
-        "Reuters"
+        "Reuters",
+        "Alphabet",
+        "RAISE Act",
+        "DIGIT"
       ],
       "also_reported_by": []
     },
@@ -2947,60 +2983,6 @@
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
       "tickers": [],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "7d42b8514393",
-      "published_at_utc": "2026-12-30T13:33:31Z",
-      "published_at_bjt": "2026-12-30 21:33",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "报告称，甲骨文准备从博通公司斥资 157 亿美元购买 OpenAI 芯片",
-      "title_en": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "ORCL"
-      ],
-      "entities": [
-        "OpenAI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c695f4d11b21",
-      "published_at_utc": "2026-12-30T12:37:00Z",
-      "published_at_bjt": "2026-12-30 20:37",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "NRG签15年购电协议为AI数据中心供约1吉瓦电力，拟投32亿美元建得州燃气电厂",
-      "title_en": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
-      "translated": true,
-      "summary_zh": "NRG Energy周三签署15年期购电协议，将为一家未具名的全球云与AI超大规模企业在得州电网供应约1吉瓦电力，支撑一项计划投资32亿美元的发电项目。NRG拟在得州Donie附近开发、拥有并运营一座1.2吉瓦燃气电厂，其余200兆瓦支持ERCOT电网，首台机组预计2029年末投运、2030年初达到全额签约容量，显示数据中心电力需求正推动美国公用事业扩大发电容量。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
-      "tickers": [
-        "NRG"
-      ],
-      "entities": [
-        "NRG Energy",
-        "ERCOT",
-        "Donie, Texas"
-      ],
       "also_reported_by": []
     }
   ]
