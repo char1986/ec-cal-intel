@@ -1,24 +1,55 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T07:50:40Z",
-  "updated_at_bjt": "2027-01-01 15:50",
+  "updated_at_utc": "2027-01-01T09:20:36Z",
+  "updated_at_bjt": "2027-01-01 17:20",
   "window_hours": 48,
-  "total_items": 111,
+  "total_items": 107,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:55(drop:0)",
+    "agent_wires": "ok:agent:53(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:7",
+    "dcd_rss": "ok:6",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:10",
+    "cnbc_markets": "ok:1",
     "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:13,new:0,fail:0",
-    "mix": "agent:95,official_rss:16"
+    "translation": "cached:12,new:0,fail:0",
+    "mix": "agent:92,official_rss:15"
   },
   "items": [
+    {
+      "id": "3a563adfe4d4",
+      "published_at_utc": "2027-01-01T08:32:00Z",
+      "published_at_bjt": "2027-01-01 16:32",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "乌克兰军方指责俄罗斯违反新年停火协议，已致6名平民死亡15人受伤",
+      "title_en": "Russia kills six in violation of ceasefire, Ukraine says",
+      "translated": true,
+      "summary_zh": "据路透社基辅报道，乌克兰武装部队总参谋部周五表示，自12月30日新年停火协议生效以来，俄军已造成6名平民死亡、15人受伤，指责莫斯科违反停火承诺。短期停火的脆弱性叠加美伊冲突风险，继续为2027年初欧洲能源供应与大宗商品市场提供地缘风险溢价。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+      "tickers": [
+        "BZ=F",
+        "NG=F",
+        "GLD",
+        "LMT",
+        "RTX"
+      ],
+      "entities": [
+        "Ukraine",
+        "Russia",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "5acb34a87924",
       "published_at_utc": "2027-01-01T07:20:00Z",
@@ -1219,7 +1250,7 @@
       "also_reported_by": []
     },
     {
-      "id": "84f75de30899",
+      "id": "c2a2a7b9957c",
       "published_at_utc": "2026-12-31T08:27:00Z",
       "published_at_bjt": "2026-12-31 16:27",
       "track": "macro_cb",
@@ -3225,158 +3256,6 @@
         "ASML Holding",
         "DUV lithography"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "4455f3a14349",
-      "published_at_utc": "2026-12-30T08:38:00Z",
-      "published_at_bjt": "2026-12-30 16:38",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "印尼称NVDA芯片仅供国内数据中心、不转出口，回应美国转运担忧",
-      "title_en": "Indonesia says it does not re-export Nvidia chips",
-      "translated": true,
-      "summary_zh": "印尼首席经济部长Airlangga Hartarto周三表示，印尼数据中心使用的NVDA芯片仅满足国内运营需求、不向其他国家转出口或转售，并称美国政府对可能的芯片转运表示担忧，印尼正准备出台加强数字生态与高性能计算硬件治理的法规。此前新加坡云计算公司Megaspeed的印尼子公司已被特朗普政府列入贸易黑名单，印尼现有数据中心总容量800兆瓦、另有1.3吉瓦在建，其表态意在保住AI数据中心外资流入。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/indonesia-says-it-does-not-re-export-nvidia-chips-2026-12-30/",
-      "tickers": [
-        "NVDA"
-      ],
-      "entities": [
-        "Indonesia",
-        "Airlangga Hartarto",
-        "Nvidia",
-        "Megaspeed",
-        "Pax Silica"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "2a8c711b62ca",
-      "published_at_utc": "2026-12-30T08:35:00Z",
-      "published_at_bjt": "2026-12-30 16:35",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "海湾股市多数走高无视航运风险：沙特指数涨0.6%，布伦特原油跌1.5%至88.05美元",
-      "title_en": "Gulf bourses gain as investors shrug off shipping risks in the region",
-      "translated": true,
-      "summary_zh": "海湾主要股市周三早盘多数走高，沙特基准指数涨0.6%，其中Al Rajhi Bank涨1.2%、Saudi Arabian Mining涨1.7%，迪拜指数涨0.3%、阿布扎比指数涨0.1%，卡塔尔指数则跌0.3%；布伦特原油期货截至格林尼治时间08:20下跌1.32美元、跌幅1.5%，至每桶88.05美元。英国海上贸易行动办公室（UKMTO）称，一枚不明投射物击中了沙特阿美吉赞炼油厂的一艘油轮，船员安全且未发现环境影响，沙特民防此前在吉赞发出短暂危险警告后宣布威胁消退，胡塞武装对沙特能源设施与红海港口的威胁仍在持续。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/gulf-bourses-gain-investors-shrug-off-shipping-risks-region-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "Saudi Arabia",
-        "TASI",
-        "Al Rajhi Bank",
-        "Saudi Arabian Mining",
-        "Brent crude",
-        "UKMTO",
-        "Saudi Aramco",
-        "Jazan",
-        "Houthis",
-        "Dubai",
-        "Abu Dhabi",
-        "Qatar"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "669510fcdce0",
-      "published_at_utc": "2026-12-30T08:18:00Z",
-      "published_at_bjt": "2026-12-30 16:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "欧洲股市走高料创4月以来最佳月度表现，STOXX 600涨0.2%至663.63点",
-      "title_en": "European shares set for best month since April; Fed minutes eyed",
-      "translated": true,
-      "summary_zh": "欧洲股市周三走高，泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，料创4月以来最大月度涨幅，医疗保健与化工股领涨，旅游休闲股涨0.4%，因油价跌逾1%且交易员未理会胡塞武装对沙特的新袭击及美国对古巴的打击。市场等待格林尼治时间19:00公布的美联储12月会议纪要，CME FedWatch显示市场预计美联储下月加息25个基点的概率为85%；个股方面，Reckitt涨约2%居STOXX 600涨幅榜首，因其将支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔，意大利参议院周二通过的2027年预算将财政赤字目标上调至GDP的3.4%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "tickers": [
-        "^STOXX",
-        "RKT.L"
-      ],
-      "entities": [
-        "STOXX 600",
-        "Federal Reserve",
-        "CME FedWatch",
-        "Reckitt",
-        "Italy",
-        "Cuba",
-        "Houthis",
-        "Saudi Arabia",
-        "Italy Senate",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b70ad5b64a40",
-      "published_at_utc": "2026-12-30T08:11:00Z",
-      "published_at_bjt": "2026-12-30 16:11",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "SK海力士公告：计划两年内向ASML采购65.3亿欧元（约69.4亿美元）DUV光刻机",
-      "title_en": "South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion",
-      "translated": true,
-      "summary_zh": "据路透社首尔报道，韩国存储芯片巨头SK海力士周三发布监管公告称，计划在未来两年内向荷兰ASML采购价值65.3亿欧元（约合69.4亿美元）的深紫外（DUV）光刻设备。此举凸显AI数据中心驱动高带宽与先进存储扩产需求强劲，直接利好ASML订单能见度及半导体设备供应链。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
-      "tickers": [
-        "000660.KS",
-        "ASML",
-        "MU",
-        "005930.KS",
-        "SKHY"
-      ],
-      "entities": [
-        "SK Hynix",
-        "ASML",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "a62d9597af77",
-      "published_at_utc": "2026-12-30T08:00:49Z",
-      "published_at_bjt": "2026-12-30 16:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "Data Center Dynamics",
-      "tier": 60,
-      "title_zh": "德克萨斯州国会议员对 SpaceX 相关天然气工厂的许可程序提出质疑",
-      "title_en": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Environmental groups voice concern over turbines' portable status",
-      "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
-      "tickers": [
-        "SPCX"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
