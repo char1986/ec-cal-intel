@@ -1,24 +1,55 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T03:35:41Z",
-  "updated_at_bjt": "2027-01-01 11:35",
+  "updated_at_utc": "2027-01-01T04:35:36Z",
+  "updated_at_bjt": "2027-01-01 12:35",
   "window_hours": 48,
-  "total_items": 115,
+  "total_items": 113,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:64(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
-    "eia_energy": "ok:1",
-    "nextgov_all": "ok:5",
     "cnbc_tech": "ok:11",
-    "ecb_press": "ok:0",
+    "eia_energy": "ok:1",
     "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:5",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:99,official_rss:16"
+    "mix": "agent:97,official_rss:16"
   },
   "items": [
+    {
+      "id": "99601efbbbf2",
+      "published_at_utc": "2027-01-01T03:14:00Z",
+      "published_at_bjt": "2027-01-01 11:14",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Anthropic在披露过去一周两起隐私事件后将审计数据收集与供应商关系",
+      "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "translated": true,
+      "summary_zh": "Reuters报道，Anthropic首席技术官Rahul Patil周四表示，公司在披露过去一周发生的两起隐私事件后，将审计其数据收集做法与供应商关系，并在审查用户隐私做法和反欺诈系统时发现了错误，但未说明错误的具体性质。Anthropic还将公布一套隐私原则、报告供应商审查结果，消除不必要的数据收集并增加人员与基础设施投入；此前Google本周披露其两个Gemini模型的代码被窃，法国AI初创公司Mistral也报告了另一起安全事件，AI企业面临的网络安全与数据治理压力继续上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+      "tickers": [
+        "ANT",
+        "GOOGL"
+      ],
+      "entities": [
+        "Anthropic",
+        "Rahul Patil",
+        "Claude",
+        "Google",
+        "Gemini",
+        "Mistral"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "0d7c1a2695ae",
       "published_at_utc": "2027-01-01T02:44:00Z",
@@ -3412,102 +3443,6 @@
         "S&P 500",
         "Brent crude",
         "Nasdaq 100"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ce1004989ea3",
-      "published_at_utc": "2026-12-30T04:34:00Z",
-      "published_at_bjt": "2026-12-30 12:34",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "国台办警告美对华芯片法案将冲击台湾半导体供应链并称或采取反制",
-      "title_en": "China blames Taiwan for betraying its own interests over US chip bill",
-      "translated": true,
-      "summary_zh": "据路透社报道，中国国台办发言人朱凤莲周三就美国收紧对华先进芯片出口管制法案表态称，该法案同样将冲击台湾半导体供应链，指责台湾方面损害自身利益并警告中方可能采取反制措施。台湾方面则驳斥相关说法，重申与美国的合作是关键威慑力量，台海与半导体供应链地缘博弈再度升温。",
-      "summary_en": "",
-      "url": "https://www.koreatimes.co.kr/world/20261230/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
-      "tickers": [
-        "TSM",
-        "NVDA",
-        "AMD",
-        "EWT"
-      ],
-      "entities": [
-        "Taiwan Affairs Office",
-        "Zhu Fenglian",
-        "Taiwan",
-        "TSMC",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "671f409b4261",
-      "published_at_utc": "2026-12-30T03:52:00Z",
-      "published_at_bjt": "2026-12-30 11:52",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters / The Information",
-      "tier": 80,
-      "title_zh": "重磅！甲骨文向博通举债157亿美元采购OpenAI自研Jalapeño推理芯片",
-      "title_en": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
-      "translated": true,
-      "summary_zh": "据The Information及路透社报道，甲骨文（Oracle）已安排向博通（Broadcom）借款最高157亿美元（近160亿美元），用于采购OpenAI与博通联合设计、今年6月发布的首款自研AI推理芯片Jalapeño，且采购总额可能超过该贷款规模；交易结构为甲骨文持有芯片所有权并回租给OpenAI。本月早些时候甲骨文与博通曾分别披露等额157亿美元的设备融资协议（当时均未点名对方），此举标志着AI自研芯片首次落地超大规模供应商融资循环。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
-      "tickers": [
-        "ORCL",
-        "AVGO",
-        "NVDA",
-        "MSFT"
-      ],
-      "entities": [
-        "Oracle",
-        "Broadcom",
-        "OpenAI",
-        "Jalapeño",
-        "The Information",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "308cce04584a",
-      "published_at_utc": "2026-12-30T03:47:00Z",
-      "published_at_bjt": "2026-12-30 11:47",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "三星电子股价本季跌34%创2000年以来最差季度，KOSPI本季跌25%创26年最差",
-      "title_en": "Samsung shares poised for worst quarter in 26 years on AI doubts",
-      "translated": true,
-      "summary_zh": "三星电子周三在首尔年内最后一个交易日跌逾2%，本季累计跌幅达34%、料创2000年以来最差季度，SK海力士跌逾3%、料创2008年以来最大季度跌幅，因AI情绪恶化令存储芯片利润前景蒙阴。韩国KOSPI本季以来跌25%、料创26年最差季度并为全球主要股指中表现最弱者，尽管该指数今年仍涨逾20%，分析师已开始下调三星与SK海力士2027年和2028年盈利预期，理由是芯片价格下跌、产能增加及AI建设放缓。",
-      "summary_en": "",
-      "url": "https://www.theedgesingapore.com/news/tech/samsung-shares-poised-worst-quarter-26-years-ai-doubts",
-      "tickers": [
-        "SKHY"
-      ],
-      "entities": [
-        "Samsung Electronics",
-        "SK Hynix",
-        "Kospi",
-        "Taiex",
-        "eToro",
-        "Josh Gilbert",
-        "Samsung"
       ],
       "also_reported_by": []
     }
