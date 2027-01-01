@@ -1,14 +1,42 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T22:35:06Z",
-  "updated_at_bjt": "2027-01-02 06:35",
-  "total_items": 33,
+  "updated_at_utc": "2027-01-01T23:35:11Z",
+  "updated_at_bjt": "2027-01-02 07:35",
+  "total_items": 30,
   "buckets": {
+    "wire_gemini_2": "ok:18/18",
     "wire_muse_1": "ok:2/2",
-    "wire_muse_2": "ok:10/10",
-    "wire_gemini_2": "ok:21/21"
+    "wire_muse_2": "ok:10/10"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T21:53:00Z",
+      "published_at_bjt": "2027-01-02 05:53",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "48小时新年停火刚届满，基辅即拉响导弹警报后解除，北部和东部仍维持无人机警戒",
+      "title_en": "Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires",
+      "summary_zh": "据路透社报道，在俄乌为期48小时的新年停火协议于周五格林威治时间21:00届满后数分钟内，乌克兰当局即在首都基辅等多地拉响导弹警报，随后在半小时内解除大部分地区警报。北部和东部多地仍维持无人机或导弹警戒，这是节日期间三轮临时停火中的第二轮，双方相互指责违约但未报告远程导弹袭击。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2027/01/01/authorities-issue-then-lift-missile-alerts-in-kyiv-after-new-year-ceasefire-expires/",
+      "tickers": [
+        "BZ=F",
+        "NG=F",
+        "GLD",
+        "LMT",
+        "RTX"
+      ],
+      "entities": [
+        "Ukraine",
+        "Russia",
+        "Kyiv",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-01T20:58:00Z",
       "published_at_bjt": "2027-01-02 04:58",
@@ -65,6 +93,31 @@
       "agent_id": "gemini_2"
     },
     {
+      "published_at_utc": "2027-01-01T16:38:00Z",
+      "published_at_bjt": "2027-01-02 00:38",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "比亚迪2026年跻身巴西第四大车企，市占率翻倍至8.4%",
+      "title_en": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+      "summary_zh": "据路透社报道，比亚迪2026年在巴西注册新车243,972辆，市场份额接近翻倍至8.4%并跃居当地第四大车企，旗下海豚Mini以66,985辆登顶零售榜首。该公司正申请将巴西工厂年产能翻倍至60万辆，在美国立法禁售中国汽车至2042年的背景下持续强化拉美本土化布局。",
+      "summary_en": "",
+      "url": "https://www.fidelity.com/news/article/company-news/202701011138RTRSNEWSCOMBINED_KBN3Y1213-OUSBS_1",
+      "tickers": [
+        "1211.HK",
+        "BYDDY",
+        "TSLA"
+      ],
+      "entities": [
+        "BYD",
+        "Brazil",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
       "published_at_utc": "2027-01-01T16:10:00Z",
       "published_at_bjt": "2027-01-02 00:10",
       "track": "energy_geo",
@@ -115,6 +168,34 @@
         "Cuba",
         "China",
         "Russia",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T14:58:00Z",
+      "published_at_bjt": "2027-01-01 22:58",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "Anthropic接连发生两起隐私事故，CTO宣布全面审计数据采集与第三方供应商合作",
+      "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "summary_zh": "据路透社报道，Anthropic首席技术官Rahul Patil宣布将全面审计数据采集实践与供应商关系，此前该公司一周内披露两起隐私事件，涉及第三方反欺诈商Sift可能在2025年9月至2026年7月间收集Claude移动应用用户的定位数据。Anthropic已要求Sift删除相关数据，并承诺砍掉非必要数据采集、加大合规人员与基础设施投入。",
+      "summary_en": "",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/",
+      "tickers": [
+        "ANT",
+        "AMZN",
+        "GOOGL",
+        "MSFT"
+      ],
+      "entities": [
+        "Anthropic",
+        "Rahul Patil",
+        "Sift",
+        "Claude",
         "Reuters"
       ],
       "origin": "agent",
@@ -702,60 +783,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-31T23:20:00Z",
-      "published_at_bjt": "2027-01-01 07:20",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国上调加拿大汽车关税，北美贸易战再度升级",
-      "title_en": "US raises tariff on Canadian autos, intensifying trade war",
-      "summary_zh": "据路透社报道，美国政府在新年伊始宣布上调对加拿大产汽车的进口关税，进一步加剧北美供应链摩擦与贸易战升级风险。该举措叠加特朗普此前刚刚签令对精炼铜征收15%进口关税，正令全球制造业成本与2027年通胀路径面临双重冲击。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/31/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital/",
-      "tickers": [
-        "GM",
-        "F",
-        "STLA",
-        "TSLA"
-      ],
-      "entities": [
-        "United States",
-        "Canada",
-        "Donald Trump",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T23:04:00Z",
-      "published_at_bjt": "2027-01-01 07:04",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters / NBC",
-      "title_zh": "特朗普称接获以色列情报简报：古巴无人机或瞄准其佛州庄园",
-      "title_en": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
-      "summary_zh": "据NBC及路透社周四报道，美国总统特朗普表示自己曾接获以色列情报简报，称古巴无人机可能针对其佛罗里达州海湖庄园发动袭击。该披露为白宫此前对哈瓦那海军船厂发动空袭提供了最新背景，但与美国情报机构此前“未发现古巴研发导弹”的评估形成反差。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GLD"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Israel",
-        "Cuba",
-        "NBC",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
       "published_at_utc": "2026-12-31T21:51:06Z",
       "published_at_bjt": "2027-01-01 05:51",
       "track": "ai_compute",
@@ -817,119 +844,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T21:36:00Z",
-      "published_at_bjt": "2027-01-01 05:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "2026美股科技终极榜单：英伟达全年跌27.7%（Q4暴跌41%），苹果涨24.1%、费半涨31.9%、Moderna狂飙764%",
-      "title_en": "US stocks final 2026 scorecard: S&P 500 +6.14%, Nvidia -27.7%, Apple +24.1%, Moderna +764%",
-      "summary_zh": "据路透社2026年最终收盘统计，标普500全年涨6.14%（7265.61点，创1957年以来首次9—12月四连跌）、纳指涨5.38%（24493.17点）、道指涨3.03%（49520.78点）。科技股分化剧烈：费城半导体指数SOX全年涨31.9%（但Q4回撤26%），苹果涨24.1%领跑七巨头，英伟达全年重挫27.7%（Q4暴跌41%），Moderna暴涨764%夺标普涨幅冠军，FICO跌64.6%垫底。",
-      "summary_en": "",
-      "url": "https://ca.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5033064",
-      "tickers": [
-        "NVDA",
-        "AAPL",
-        "^SOX",
-        "MRNA",
-        "FICO",
-        "MU",
-        "AMD"
-      ],
-      "entities": [
-        "Nvidia",
-        "Apple",
-        "Moderna",
-        "Fair Isaac",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T21:15:00Z",
-      "published_at_bjt": "2027-01-01 05:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 5,
-      "source": "Reuters / Investing.com",
-      "title_zh": "2026美股收官四连跌：道指跌0.88%，标普500报7265.61点全年涨6%终结两连双位数",
-      "title_en": "US stocks stumble to end 2026, down for fourth straight day",
-      "summary_zh": "据路透社报道，美股在2026年最后一个交易日收跌并录得四连阴，道指下跌0.88%收于49520.78点，标普500收报7265.61点，全年累计上涨约6%，在连续两年录得双位数涨幅后明显放缓。美元指数收于107.45，恐慌指数VIX报17.69；航空及邮轮股受油价暴涨重创，捷蓝航空午后一度大跌9.7%。",
-      "summary_en": "",
-      "url": "https://www.investing.com/currencies/xbr-usd-news",
-      "tickers": [
-        "^GSPC",
-        "^DJI",
-        "^IXIC",
-        "DX-Y.NYB",
-        "VIX",
-        "JBLU"
-      ],
-      "entities": [
-        "S&P 500",
-        "Dow Jones",
-        "Wall Street",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T21:10:00Z",
-      "published_at_bjt": "2027-01-01 05:10",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "特朗普权衡重启对伊朗打击，国际油价周四收官日暴涨7%",
-      "title_en": "Oil surges 7% as Trump weighs resuming Iran strikes",
-      "summary_zh": "据路透社休斯敦报道，在特朗普高级国安幕僚讨论对伊朗下一步行动及重启军事打击可能性后，国际油价周四全天涨幅扩大至7%。油价暴力飙升叠加霍尔木兹海峡水雷威胁，引发全球航空与航运板块剧烈抛售，并再度点燃市场对2027年通胀反弹的担忧。",
-      "summary_en": "",
-      "url": "https://www.investing.com/currencies/xbr-usd-news",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO",
-        "UAL",
-        "DAL"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Iran",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T20:15:00Z",
-      "published_at_bjt": "2027-01-01 04:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "通胀风险急剧升温：交易员押注美联储2027年6月前将再加息3次",
-      "title_en": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "summary_zh": "据路透社报道，在美联储12月鹰派会议纪要叠加国际油价单日暴涨7%及精炼铜关税落地后，利率市场交易员押注美联储将加快抗通胀步伐，预期2027年6月前将加息三次。激进紧缩预期推动美元指数升至107.45高位，并持续压制高估值AI科技股与长久期资产。",
-      "summary_en": "",
-      "url": "https://www.investing.com/currencies/xbr-usd-news",
-      "tickers": [
-        "^TNX",
-        "DX-Y.NYB",
-        "QQQ",
-        "TLT"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
