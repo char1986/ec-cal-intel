@@ -1,24 +1,62 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T03:05:37Z",
-  "updated_at_bjt": "2027-01-01 11:05",
+  "updated_at_utc": "2027-01-01T03:20:34Z",
+  "updated_at_bjt": "2027-01-01 11:20",
   "window_hours": 48,
-  "total_items": 114,
+  "total_items": 115,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:66(drop:0)",
-    "fed_press": "err:HTTPError",
+    "agent_wires": "ok:agent:65(drop:0)",
+    "fed_press": "ok:0",
     "dcd_rss": "ok:7",
     "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:11",
     "nextgov_all": "ok:5",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:98,official_rss:16"
+    "mix": "agent:99,official_rss:16"
   },
   "items": [
+    {
+      "id": "0d7c1a2695ae",
+      "published_at_utc": "2027-01-01T02:44:00Z",
+      "published_at_bjt": "2027-01-01 10:44",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "AI热潮引爆芯片需求：韩国12月出口同比翻倍、贸易顺差创纪录，全年创53年最佳表现",
+      "title_en": "South Korea exports post best year in more than half a century on AI boom",
+      "translated": true,
+      "summary_zh": "据路透社首尔报道，受全球AI资本开支推动半导体销售额创历史新高带动，韩国2026年12月出口同比翻倍以上且超预期，推动当月贸易顺差创历史新高。这一“全球贸易金丝雀”指标在2026年录得53年来最佳年度表现，直接印证SK海力士与三星HBM/存储芯片供应链的强劲景气度。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "MU",
+        "NVDA",
+        "TSM",
+        "EWY",
+        "SKHY"
+      ],
+      "entities": [
+        "SK Hynix",
+        "Samsung Electronics",
+        "South Korea",
+        "Reuters",
+        "South Korea trade ministry",
+        "semiconductors",
+        "AI infrastructure",
+        "HBM"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "ed6f8836cebb",
       "published_at_utc": "2027-01-01T02:30:00Z",
@@ -53,6 +91,39 @@
       "also_reported_by": []
     },
     {
+      "id": "9cb8ac4c14c8",
+      "published_at_utc": "2027-01-01T02:24:00Z",
+      "published_at_bjt": "2027-01-01 10:24",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普涉台表态后，赖清德新年致辞回应“台湾是台湾、中国是中国”",
+      "title_en": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+      "translated": true,
+      "summary_zh": "据路透社台北报道，台湾地区领导人赖清德在新年回应美国总统特朗普相关涉台言论时表示“台湾是台湾，中国是中国”。作为全球最大晶圆代工龙头台积电所在地，台海地缘政治言辞升温与半导体出口管制走向仍是2027年AI算力供应链的核心风险锚点。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/world-news/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-5109614",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "EWT"
+      ],
+      "entities": [
+        "Lai Ching-te",
+        "Donald Trump",
+        "TSMC",
+        "Taiwan",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "ea47ba513801",
       "published_at_utc": "2027-01-01T02:13:00Z",
       "published_at_bjt": "2027-01-01 10:13",
@@ -76,33 +147,6 @@
         "White House",
         "Strait of Hormuz",
         "Brent crude"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "2617314e9b0d",
-      "published_at_utc": "2027-01-01T01:06:00Z",
-      "published_at_bjt": "2027-01-01 09:06",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "韩国12月出口同比增103.3%至1413亿美元创纪录，半导体出口增258.5%至744.5亿美元",
-      "title_en": "South Korea exports post best year in more than half a century on AI boom",
-      "translated": true,
-      "summary_zh": "Reuters报道，韩国12月出口同比增长103.3%至1413亿美元、创单月纪录，远超Reuters调查预期的87.9%增幅，为1974年1月以来最大同比增幅，2026年全年出口增长68.2%至1.19万亿美元、为1973年以来最大年度增幅，韩国料成为仅次于中国、美国和德国的全球第四大出口国。半导体出口同比飙升258.5%至744.5亿美元创纪录、计算机出口因AI服务器需求激增421.9%，12月贸易顺差扩大至615.8亿美元创纪录，全年顺差达4048亿美元，AI基础设施投资与客户补库存需求继续直接支撑HBM等芯片产业链。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
-      "tickers": [],
-      "entities": [
-        "South Korea",
-        "South Korea trade ministry",
-        "semiconductors",
-        "AI infrastructure",
-        "HBM"
       ],
       "also_reported_by": []
     },
