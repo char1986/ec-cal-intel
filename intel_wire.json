@@ -1,24 +1,61 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T18:05:31Z",
-  "updated_at_bjt": "2027-01-02 02:05",
+  "updated_at_utc": "2027-01-01T20:05:36Z",
+  "updated_at_bjt": "2027-01-02 04:05",
   "window_hours": 48,
-  "total_items": 85,
+  "total_items": 82,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:35(drop:0)",
+    "agent_wires": "ok:agent:36(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:3",
     "dcd_rss": "ok:4",
-    "cnbc_markets": "ok:1",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:8",
+    "nextgov_all": "ok:2",
+    "cnbc_tech": "ok:7",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:7,new:0,fail:0",
-    "mix": "agent:76,official_rss:9"
+    "translation": "cached:6,new:0,fail:0",
+    "mix": "agent:74,official_rss:8"
   },
   "items": [
+    {
+      "id": "8b57ad3b6f29",
+      "published_at_utc": "2027-01-01T18:34:00Z",
+      "published_at_bjt": "2027-01-02 02:34",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "民主党周日接掌国会之际，候任众议长杰弗里斯呼吁暂停前沿AI研发并警示“AI泡沫”",
+      "title_en": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "translated": true,
+      "summary_zh": "据路透社转引英国《金融时报》报道，在美国民主党即将于周日（1月3日）接管国会之际，候任众议长哈基姆·杰弗里斯呼吁在确保安全性前放缓并暂停先进AI模型研发，并称其正密切关注市场“AI泡沫”风险。此外，奥特曼、阿莫代伊、马斯克、皮查伊与扎克伯格等五大科技巨头掌门人定于下月赴众议院能源与商业委员会作证。",
+      "summary_en": "",
+      "url": "https://whbl.com/2027/01/01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports/",
+      "tickers": [
+        "NVDA",
+        "MSFT",
+        "GOOGL",
+        "META",
+        "TSLA",
+        "AMD"
+      ],
+      "entities": [
+        "Hakeem Jeffries",
+        "OpenAI",
+        "Anthropic",
+        "SpaceX",
+        "Google",
+        "Meta",
+        "Financial Times",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "500ea8d59f7d",
       "published_at_utc": "2027-01-01T16:10:00Z",
@@ -45,6 +82,41 @@
         "Aramco",
         "Vision 2030",
         "National Debt Management Center"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "17dc19b2698d",
+      "published_at_utc": "2027-01-01T15:49:00Z",
+      "published_at_bjt": "2027-01-01 23:49",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美解密情报称古巴与尼加拉瓜依赖中国无人机部件，古巴证实16枚美军炸弹摧毁无人机厂房",
+      "title_en": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "translated": true,
+      "summary_zh": "据路透社华盛顿报道，由中情局局长拉特克利夫和国家情报总监克莱顿签署的一份解密备忘录称，古巴和尼加拉瓜高度依赖中国提供的无人机部件及俄罗斯的技术支持以强化对美防御。古巴官员周五首次向国际媒体开放被轰炸的格拉玛军工设施，证实16枚美军炸弹摧毁两栋厂房并强调相关无人机仅用于防御。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says/",
+      "tickers": [
+        "LMT",
+        "RTX",
+        "NOC",
+        "BZ=F",
+        "GLD"
+      ],
+      "entities": [
+        "John Ratcliffe",
+        "Jay Clayton",
+        "CIA",
+        "Cuba",
+        "China",
+        "Russia",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -2528,152 +2600,6 @@
         "S&P 500",
         "core PCE inflation"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7fd15bb48e34",
-      "published_at_utc": "2026-12-30T19:50:00Z",
-      "published_at_bjt": "2026-12-31 03:50",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "WSJ",
-      "tier": 80,
-      "title_zh": "黄金期货结算跌0.9%至每盎司3520.60美元，今年料跌19%；白银跌2.2%",
-      "title_en": "Gold Futures Settle Lower as Dollar Gains",
-      "translated": true,
-      "summary_zh": "黄金期货周三在纽约结算下跌0.9%至每盎司3520.60美元，美元连续第三个交易日走强，且美联储12月会议纪要显示几乎所有官员都认为进一步加息可能合适，令无息资产黄金继续承压，今年以来料累计下跌19%。白银期货结算下跌2.2%至每盎司40.274美元，今年以来跌幅约43%，贵金属在年末流动性稀薄之际同步走弱。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0",
-      "tickers": [],
-      "entities": [
-        "gold futures",
-        "silver futures",
-        "US dollar",
-        "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "c28dcf9662ea",
-      "published_at_utc": "2026-12-30T19:43:00Z",
-      "published_at_bjt": "2026-12-31 03:43",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "全球股市在美联储纪要后维持跌势：标普500跌1.04%至7316.80点，道指跌破5万点",
-      "title_en": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-      "translated": true,
-      "summary_zh": "全球股市与华尔街指数周三在美联储纪要公布后维持跌势，MSCI全球股指跌0.71%，道琼斯工业平均指数跌1.01%至49948.02点、跌破50000点，标普500指数跌1.04%至7316.80点，纳斯达克综合指数跌1.18%至24641.62点，AI交易疑虑与地缘紧张共同压制风险偏好。美元指数涨0.08%至106.86并料创2015年以来最大年度涨幅，美国10年期国债收益率则在纪要后回落1.2个基点至5.05%，泛欧STOXX 600指数逆势收涨0.2%、连续第九个交易日上涨。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
-      "tickers": [],
-      "entities": [
-        "MSCI World Index",
-        "Dow Jones Industrial Average",
-        "S&P 500",
-        "Nasdaq Composite",
-        "STOXX 600",
-        "Federal Reserve",
-        "US dollar index"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "6dcaf52aff63",
-      "published_at_utc": "2026-12-30T19:36:00Z",
-      "published_at_bjt": "2026-12-31 03:36",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透独家：Anthropic披露同期成功拦截类似谷歌Gemini案的黑客入侵企图",
-      "title_en": "Exclusive: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "translated": true,
-      "summary_zh": "据路透社援引知情人士独家报道，Anthropic在谷歌披露Gemini 4 Hydrogen及Carbon模型代码失窃同期，亦检测到并成功阻断类似入侵企图。知情人士称Anthropic未发现源代码、客户及员工数据、模型或权重受损，凸显全球头部AI实验室正面临严峻间谍与网络攻击威胁。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
-      "tickers": [
-        "GOOGL",
-        "CRWD",
-        "PANW",
-        "FTNT",
-        "ANT",
-        "GOOG"
-      ],
-      "entities": [
-        "Anthropic",
-        "Google",
-        "Mistral",
-        "Alphabet",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "52425f7e7b29",
-      "published_at_utc": "2026-12-30T19:00:00Z",
-      "published_at_bjt": "2026-12-31 03:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Federal Reserve / Nasdaq",
-      "tier": 100,
-      "title_zh": "美联储12月会议纪要放鹰：“几乎所有”委员支持继续加息，个别提及超25基点选项",
-      "title_en": "Fed Minutes Reveal 'Almost All' Participants Favor Further Rate Hikes",
-      "translated": true,
-      "summary_zh": "美联储周三公布的12月8—9日FOMC会议纪要显示，“几乎所有”与会委员认为进一步加息可能是合适的，个别委员甚至指出若通胀未向2%取得令人信服的进展，不排除加息幅度超过25个基点。纪要同时点名数据中心建设投资放缓或能源价格回落能否有效降温通胀仍存不确定性，并警告网络安全事件可能加剧下行风险、呼吁加强支付系统数据监测；目前CME定价1月26—27日会议再加息25基点概率达85%。",
-      "summary_en": "",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "tickers": [
-        "DX-Y.NYB",
-        "^TNX",
-        "^GSPC",
-        "^IXIC",
-        "GLD"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "FOMC",
-        "CME FedWatch",
-        "Nasdaq"
-      ],
-      "also_reported_by": [
-        "Federal Reserve"
-      ]
-    },
-    {
-      "id": "dfab0a595383",
-      "published_at_utc": "2026-12-30T18:24:15Z",
-      "published_at_bjt": "2026-12-31 02:24",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "谷歌表示，双子座黑客事件具有重大意义。并没有说明原因",
-      "title_en": "Google says the Gemini hack was material. It hasn’t said why",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "tickers": [
-        "GOOG"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
