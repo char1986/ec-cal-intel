@@ -1,14 +1,42 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T09:35:06Z",
-  "updated_at_bjt": "2027-01-01 17:35",
-  "total_items": 52,
+  "updated_at_utc": "2027-01-01T10:05:06Z",
+  "updated_at_bjt": "2027-01-01 18:05",
+  "total_items": 51,
   "buckets": {
+    "wire_gemini_2": "ok:23/23",
     "wire_muse_1": "ok:1/1",
-    "wire_gemini_2": "ok:24/24",
     "wire_muse_2": "ok:27/27"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T09:53:00Z",
+      "published_at_bjt": "2027-01-01 17:53",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "比亚迪2026年全球销量460万辆基本持平，海外出口暴增76.5%达180万辆",
+      "title_en": "BYD sells 4.6 million vehicles in 2026 as growth stays flat",
+      "summary_zh": "据路透社上海报道，比亚迪周五披露2026年全球汽车总销量为460万辆，与2025年基本持平，增速在海外竞争加剧与贸易摩擦升温下显著放缓。亮点在于乘用车及皮卡海外出口量逆势同比大增76.5%至180万辆，凸显其在美国封禁中国汽车至2042年的背景下加速全球化替代。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+      "tickers": [
+        "BYDDY",
+        "1211.HK",
+        "TSLA",
+        "NIO",
+        "LI",
+        "XPEV"
+      ],
+      "entities": [
+        "BYD",
+        "Tesla",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-01T08:32:00Z",
       "published_at_bjt": "2027-01-01 16:32",
@@ -1161,62 +1189,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T09:51:00Z",
-      "published_at_bjt": "2026-12-31 17:51",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "伊朗外长警告：美方任何新一轮打击都将威胁整个中东地区",
-      "title_en": "Iran says new US attack would threaten the whole region",
-      "summary_zh": "据路透社迪拜报道，伊朗外长阿拉格齐周四警告称，伊朗武装力量已准备好应对任何新的侵略，美方若发动新一轮军事打击将威胁整个中东地区稳定。他同时担忧“破坏者”正试图干扰地区国家间对话，令美以对伊战事再度升级风险骤增。",
-      "summary_en": "",
-      "url": "https://wkzo.com/2026/12/31/iran-says-new-us-attack-would-threaten-the-whole-region/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GLD",
-        "LMT",
-        "RTX"
-      ],
-      "entities": [
-        "Abbas Araghchi",
-        "Iran",
-        "United States",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T09:30:00Z",
-      "published_at_bjt": "2026-12-31 17:30",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "AFP / Arab News",
-      "title_zh": "伊朗称过去两晚有13艘船只在霍尔木兹海峡附近触雷",
-      "title_en": "Iran says 13 ships hit mines near Hormuz over past two nights",
-      "summary_zh": "据法新社及《阿拉伯新闻报》周四报道，伊朗方面宣称过去两晚共有13艘船只在霍尔木兹海峡附近触碰水雷。该水道承担全球约五分之一的原油及天然气海运量，水雷威胁升级正进一步推升波斯湾航运保费与原油地缘溢价。",
-      "summary_en": "",
-      "url": "https://www.arabnews.com/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "FRO",
-        "STNG",
-        "XLE"
-      ],
-      "entities": [
-        "Strait of Hormuz",
-        "Iran",
-        "AFP",
-        "Arab News"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-31T09:03:00Z",
