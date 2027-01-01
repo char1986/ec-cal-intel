@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T16:35:37Z",
-  "updated_at_bjt": "2027-01-02 00:35",
+  "updated_at_utc": "2027-01-01T17:05:34Z",
+  "updated_at_bjt": "2027-01-02 01:05",
   "window_hours": 48,
-  "total_items": 86,
+  "total_items": 85,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:35(drop:0)",
+    "agent_wires": "ok:agent:34(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "nextgov_all": "ok:3",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:9",
+    "cnbc_tech": "ok:8",
     "ecb_press": "ok:0",
+    "cnbc_markets": "ok:1",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:8,new:0,fail:0",
-    "mix": "agent:76,official_rss:10"
+    "translation": "cached:7,new:0,fail:0",
+    "mix": "agent:76,official_rss:9"
   },
   "items": [
     {
@@ -69,7 +69,10 @@
         "NVDA",
         "AMD",
         "AVGO",
-        "ASML"
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC"
       ],
       "entities": [
         "Donald Trump",
@@ -78,7 +81,9 @@
         "Advanced Micro Devices",
         "Broadcom",
         "ASML",
-        "China"
+        "China",
+        "AMD",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -2667,29 +2672,6 @@
       "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
       "tickers": [
         "GOOG"
-      ],
-      "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "f38c3b18429d",
-      "published_at_utc": "2026-12-30T16:43:50Z",
-      "published_at_bjt": "2026-12-31 00:43",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "帕洛阿尔托创下纪录，摆脱降级的影响——此外，GE Vernova 取得了巨大胜利",
-      "title_en": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
-      "tickers": [
-        "GEV"
       ],
       "entities": [],
       "also_reported_by": []
