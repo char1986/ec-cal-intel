@@ -1,14 +1,39 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T15:05:06Z",
-  "updated_at_bjt": "2027-01-01 23:05",
-  "total_items": 36,
+  "updated_at_utc": "2027-01-01T16:35:06Z",
+  "updated_at_bjt": "2027-01-02 00:35",
+  "total_items": 35,
   "buckets": {
-    "wire_muse_2": "ok:15/15",
-    "wire_gemini_2": "ok:21/21",
-    "wire_muse_1": "ok:0/0"
+    "wire_muse_2": "ok:14/14",
+    "wire_muse_1": "ok:0/0",
+    "wire_gemini_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T16:10:00Z",
+      "published_at_bjt": "2027-01-02 00:10",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "沙特批准2027年674.2亿美元借款计划，融资需求2530亿里亚尔以覆盖1910亿里亚尔预算赤字与到期债务本金",
+      "title_en": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+      "summary_zh": "Reuters引述沙特国家通讯社报道，沙特财政大臣已批准2027年借款计划，融资需求约2530亿里亚尔（674.2亿美元），用于覆盖约1910亿里亚尔的预计预算赤字及2027年到期债务约620亿里亚尔本金偿还，资金将通过国内外市场的债券、伊斯兰债券与贷款筹集。此前沙特2026年原借款计划融资需求约2170亿里亚尔、但前九个月已借款约2984亿里亚尔，财政部预计2026年实际GDP因石油产量下降收缩2.1%、2027年增长10.9%，而伊朗支持的胡塞武装袭击利雅得地标与机场、2027年军费预算增2.2%至2630亿里亚尔，凸显全球最大石油出口国在地缘冲突下的财政与Vision 2030转型压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/",
+      "tickers": [],
+      "entities": [
+        "Saudi Arabia",
+        "Mohammed al-Jadaan",
+        "Houthis",
+        "Iran",
+        "Aramco",
+        "Vision 2030",
+        "National Debt Management Center"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2027-01-01T14:38:00Z",
       "published_at_bjt": "2027-01-01 22:38",
@@ -919,28 +944,6 @@
       "agent_id": "gemini_2"
     },
     {
-      "published_at_utc": "2026-12-31T15:40:00Z",
-      "published_at_bjt": "2026-12-31 23:40",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "WSJ",
-      "title_zh": "美国10年期国债收益率升至5.18%创10月中旬以来最高，2年期收益率峰值达4.94%",
-      "title_en": "Treasury Yields Climb as Threat of Iran Strikes Stokes Inflation Fears",
-      "summary_zh": "WSJ报道，美债收益率周四上午随油价一同跳升，因特朗普正考虑对伊朗发动新一轮打击，基准10年期收益率升0.11个百分点至5.18%、为10月中旬以来最高，与利率预期联动的2年期收益率升至4.94%的峰值、同样为10月以来最高。2年期收益率今年已累计上升1.5个百分点、为2022年以来最大年度升幅，期货市场目前预计美联储明年还将加息2至3次，油价驱动的通胀压力正直接抬高美国政府与家庭的借贷成本。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/treasury-yields-climb-as-threat-of-iran-strikes-stokes-inflation-fears-4L6DyEIizvj0aZM8q8Qg",
-      "tickers": [],
-      "entities": [
-        "US Treasury yields",
-        "Donald Trump",
-        "Iran",
-        "Federal Reserve"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
       "published_at_utc": "2026-12-31T15:18:00Z",
       "published_at_bjt": "2026-12-31 23:18",
       "track": "ai_compute",
@@ -970,31 +973,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T15:04:00Z",
-      "published_at_bjt": "2026-12-31 23:04",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美元指数升至107.10料创2015年以来最佳年度表现，全年涨9%、欧元跌9.9%",
-      "title_en": "Dollar heads for best year since 2015",
-      "summary_zh": "Reuters报道，美元周四料创十余年来最佳年度表现，美元指数最新涨0.11%至107.10、全年料涨9%，欧元跌0.15%至1.0582美元、全年料跌9.9%，两者均为2015年以来最大年度变动，美元兑日元则升0.14%至162.67、全年涨3.9%。偏鹰的美联储、流入AI投资的资本与避险需求共同支撑美元，美联储12月会议纪要显示绝大多数官员认为2027年有必要进一步加息，而油价周四因特朗普考虑对伊朗发动新袭击的报道上涨6%，进一步强化了紧缩预期。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/",
-      "tickers": [],
-      "entities": [
-        "US dollar index",
-        "euro",
-        "Japanese yen",
-        "Federal Reserve",
-        "Donald Trump",
-        "Iran",
-        "bitcoin"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
