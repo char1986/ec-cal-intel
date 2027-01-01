@@ -1,14 +1,47 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T18:05:05Z",
-  "updated_at_bjt": "2027-01-02 02:05",
-  "total_items": 35,
+  "updated_at_utc": "2027-01-01T20:05:05Z",
+  "updated_at_bjt": "2027-01-02 04:05",
+  "total_items": 36,
   "buckets": {
+    "wire_gemini_2": "ok:21/21",
     "wire_muse_1": "ok:1/1",
-    "wire_gemini_2": "ok:20/20",
     "wire_muse_2": "ok:14/14"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T18:34:00Z",
+      "published_at_bjt": "2027-01-02 02:34",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "民主党周日接掌国会之际，候任众议长杰弗里斯呼吁暂停前沿AI研发并警示“AI泡沫”",
+      "title_en": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "summary_zh": "据路透社转引英国《金融时报》报道，在美国民主党即将于周日（1月3日）接管国会之际，候任众议长哈基姆·杰弗里斯呼吁在确保安全性前放缓并暂停先进AI模型研发，并称其正密切关注市场“AI泡沫”风险。此外，奥特曼、阿莫代伊、马斯克、皮查伊与扎克伯格等五大科技巨头掌门人定于下月赴众议院能源与商业委员会作证。",
+      "summary_en": "",
+      "url": "https://whbl.com/2027/01/01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports/",
+      "tickers": [
+        "NVDA",
+        "MSFT",
+        "GOOGL",
+        "META",
+        "TSLA",
+        "AMD"
+      ],
+      "entities": [
+        "Hakeem Jeffries",
+        "OpenAI",
+        "Anthropic",
+        "SpaceX",
+        "Google",
+        "Meta",
+        "Financial Times",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-01T16:10:00Z",
       "published_at_bjt": "2027-01-02 00:10",
@@ -33,6 +66,37 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T15:49:00Z",
+      "published_at_bjt": "2027-01-01 23:49",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美解密情报称古巴与尼加拉瓜依赖中国无人机部件，古巴证实16枚美军炸弹摧毁无人机厂房",
+      "title_en": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "summary_zh": "据路透社华盛顿报道，由中情局局长拉特克利夫和国家情报总监克莱顿签署的一份解密备忘录称，古巴和尼加拉瓜高度依赖中国提供的无人机部件及俄罗斯的技术支持以强化对美防御。古巴官员周五首次向国际媒体开放被轰炸的格拉玛军工设施，证实16枚美军炸弹摧毁两栋厂房并强调相关无人机仅用于防御。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says/",
+      "tickers": [
+        "LMT",
+        "RTX",
+        "NOC",
+        "BZ=F",
+        "GLD"
+      ],
+      "entities": [
+        "John Ratcliffe",
+        "Jay Clayton",
+        "CIA",
+        "Cuba",
+        "China",
+        "Russia",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2027-01-01T14:38:00Z",
@@ -941,38 +1005,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T17:15:00Z",
-      "published_at_bjt": "2027-01-01 01:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "2026收官日美股午后跌幅扩大至1%：科技板块重挫1.6%，自由港麦克莫兰大涨13%",
-      "title_en": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh",
-      "summary_zh": "据路透社盘中更新，2026年收官日美股三大股指跌幅扩大至约1%，纽交所下跌家数与上涨家数比例达3.63比1，标普500指数无一只个股创52周新高。标普500信息技术板块跌1.6%，微软跌1.5%、英伟达跌1.4%、苹果跌1.1%（全年仍涨23.7%领跑七巨头）；受精炼铜关税提振，自由港麦克莫兰暴涨13%、南方铜业涨5.4%。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
-      "tickers": [
-        "^GSPC",
-        "^IXIC",
-        "MSFT",
-        "NVDA",
-        "AAPL",
-        "FCX",
-        "SCCO"
-      ],
-      "entities": [
-        "Microsoft",
-        "Nvidia",
-        "Apple",
-        "Freeport-McMoRan",
-        "Southern Copper",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
