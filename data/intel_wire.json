@@ -1,24 +1,58 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T06:05:36Z",
-  "updated_at_bjt": "2027-01-01 14:05",
+  "updated_at_utc": "2027-01-01T06:35:35Z",
+  "updated_at_bjt": "2027-01-01 14:35",
   "window_hours": 48,
-  "total_items": 111,
+  "total_items": 112,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:55(drop:0)",
+    "agent_wires": "ok:agent:54(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
-    "nextgov_all": "ok:5",
-    "eia_energy": "ok:1",
     "cnbc_markets": "ok:1",
+    "eia_energy": "ok:1",
     "cnbc_tech": "ok:12",
+    "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:95,official_rss:16"
+    "translation": "cached:13,new:0,fail:0",
+    "mix": "agent:96,official_rss:16"
   },
   "items": [
+    {
+      "id": "76e7407099ae",
+      "published_at_utc": "2027-01-01T05:24:00Z",
+      "published_at_bjt": "2027-01-01 13:24",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "中国商务部誓言反制美国“禁售中国汽车至2042年”新法",
+      "title_en": "China vows countermeasures over US law banning Chinese cars",
+      "translated": true,
+      "summary_zh": "据路透社上海报道，中国商务部发言人周五表示“坚决反对”美国总统特朗普签署的《网联汽车安全法》（禁止中国汽车进入美国市场至少至2042年，且美商务部可无限期延长），并称将适时坚决采取反制措施维护国家利益。上月中国已就此法案召见通用汽车等支持立法的美国车企，美中汽车与贸易摩擦在2027年开年进一步升级。",
+      "summary_en": "",
+      "url": "https://www.globalbankingandfinance.com/china-vows-countermeasures-over-us-law-banning-chinese-cars/",
+      "tickers": [
+        "GM",
+        "F",
+        "TSLA",
+        "BYDDY",
+        "NIO",
+        "XPEV",
+        "LI"
+      ],
+      "entities": [
+        "China Commerce Ministry",
+        "Donald Trump",
+        "General Motors",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "99601efbbbf2",
       "published_at_utc": "2027-01-01T03:14:00Z",
@@ -2696,6 +2730,33 @@
       "also_reported_by": []
     },
     {
+      "id": "7d42b8514393",
+      "published_at_utc": "2026-12-30T13:33:31Z",
+      "published_at_bjt": "2026-12-30 21:33",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "official_rss",
+      "agent_id": "",
+      "importance": 3,
+      "source": "CNBC",
+      "tier": 60,
+      "title_zh": "报告称，甲骨文准备从博通公司斥资 157 亿美元购买 OpenAI 芯片",
+      "title_en": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "translated": true,
+      "summary_zh": "",
+      "summary_en": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "ORCL"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "also_reported_by": []
+    },
+    {
       "id": "c695f4d11b21",
       "published_at_utc": "2026-12-30T12:37:00Z",
       "published_at_bjt": "2026-12-30 20:37",
@@ -3345,33 +3406,6 @@
         "IMPS",
         "RTGS",
         "Indian Computer Emergency Response Team"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "7d42b8514393",
-      "published_at_utc": "2026-12-30T06:23:11Z",
-      "published_at_bjt": "2026-12-30 14:23",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "报告称，甲骨文准备从博通公司斥资 157 亿美元购买 OpenAI 芯片",
-      "title_en": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "ORCL"
-      ],
-      "entities": [
-        "OpenAI"
       ],
       "also_reported_by": []
     }
