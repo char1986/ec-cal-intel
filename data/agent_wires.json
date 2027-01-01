@@ -1,14 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T03:05:06Z",
-  "updated_at_bjt": "2027-01-01 11:05",
-  "total_items": 66,
+  "updated_at_utc": "2027-01-01T03:20:05Z",
+  "updated_at_bjt": "2027-01-01 11:20",
+  "total_items": 65,
   "buckets": {
+    "wire_gemini_2": "ok:31/31",
     "wire_muse_2": "ok:30/30",
-    "wire_muse_1": "ok:4/4",
-    "wire_gemini_2": "ok:32/32"
+    "wire_muse_1": "ok:4/4"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T02:44:00Z",
+      "published_at_bjt": "2027-01-01 10:44",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "AI热潮引爆芯片需求：韩国12月出口同比翻倍、贸易顺差创纪录，全年创53年最佳表现",
+      "title_en": "South Korea exports post best year in more than half a century on AI boom",
+      "summary_zh": "据路透社首尔报道，受全球AI资本开支推动半导体销售额创历史新高带动，韩国2026年12月出口同比翻倍以上且超预期，推动当月贸易顺差创历史新高。这一“全球贸易金丝雀”指标在2026年录得53年来最佳年度表现，直接印证SK海力士与三星HBM/存储芯片供应链的强劲景气度。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "MU",
+        "NVDA",
+        "TSM",
+        "EWY"
+      ],
+      "entities": [
+        "SK Hynix",
+        "Samsung Electronics",
+        "South Korea",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-01T02:30:00Z",
       "published_at_bjt": "2027-01-01 10:30",
@@ -37,6 +66,35 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T02:24:00Z",
+      "published_at_bjt": "2027-01-01 10:24",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "特朗普涉台表态后，赖清德新年致辞回应“台湾是台湾、中国是中国”",
+      "title_en": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+      "summary_zh": "据路透社台北报道，台湾地区领导人赖清德在新年回应美国总统特朗普相关涉台言论时表示“台湾是台湾，中国是中国”。作为全球最大晶圆代工龙头台积电所在地，台海地缘政治言辞升温与半导体出口管制走向仍是2027年AI算力供应链的核心风险锚点。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/world-news/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-5109614",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "EWT"
+      ],
+      "entities": [
+        "Lai Ching-te",
+        "Donald Trump",
+        "TSMC",
+        "Taiwan",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2027-01-01T02:13:00Z",
@@ -1669,84 +1727,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-31T02:28:00Z",
-      "published_at_bjt": "2026-12-31 10:28",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "胡塞武装再次袭击沙特首都利雅得，布伦特原油反弹急涨2.4%报86.33美元/桶",
-      "title_en": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-      "summary_zh": "据路透社报道，也门胡塞武装周四对沙特首都利雅得发动新一轮袭击并触发警报，推动国际油价在周三EIA库存激增引发的大跌后迅速反弹逾2%。截至01:15 GMT，布伦特原油期货上涨2.01美元（+2.4%）至86.33美元/桶，中东能源供应风险再度盖过库存压力。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-after-fresh-houthi-strikes-riyadh",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "Houthis",
-        "Riyadh",
-        "Saudi Arabia",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T01:40:00Z",
-      "published_at_bjt": "2026-12-31 09:40",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "澳洲零售巨头Woolworths披露年末网攻造成约6.47亿美元销售损失",
-      "title_en": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
-      "summary_zh": "据路透社报道，澳大利亚最大连锁超市Woolworths周四披露，12月8日至30日期间发生的重大网络攻击泄露了该国约半数人口的个人记录，并导致其销售额损失约10亿澳元（6.472亿美元）。这是年末全球AI驱动网攻浪潮中首个披露明确巨额营收损失的大型实体企业案例。",
-      "summary_en": "",
-      "url": "https://wkzo.com/2026/12/30/australias-woolworths-says-recent-cyberattacks-hit-sales-by-647-million/",
-      "tickers": [
-        "WOW.AX",
-        "CRWD",
-        "PANW",
-        "FTNT"
-      ],
-      "entities": [
-        "Woolworths",
-        "Australia",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T01:30:00Z",
-      "published_at_bjt": "2026-12-31 09:30",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "NBS / FXStreet",
-      "title_zh": "中国12月官方制造业PMI微升至49.5，非制造业PMI重返扩张区间达50.5",
-      "title_en": "China's NBS Manufacturing PMI rises to 49.5 in December, Non-Manufacturing PMI improves to 50.5",
-      "summary_zh": "中国国家统计局周四公布的数据显示，12月官方制造业PMI较11月的49.4微升至49.5，符合市场预期但仍处于50荣枯线下方。同期非制造业PMI由前值49.7大幅回升至50.5，重新站上扩张区间，显示消费以旧换新与贴息政策延期等稳内需措施对服务业形成支撑。",
-      "summary_en": "",
-      "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132",
-      "tickers": [
-        "FXI",
-        "KWEB",
-        "ASHR",
-        "CNH=X"
-      ],
-      "entities": [
-        "National Bureau of Statistics of China",
-        "NBS"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
