@@ -1,24 +1,54 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T06:35:35Z",
-  "updated_at_bjt": "2027-01-01 14:35",
+  "updated_at_utc": "2027-01-01T07:50:40Z",
+  "updated_at_bjt": "2027-01-01 15:50",
   "window_hours": 48,
-  "total_items": 112,
+  "total_items": 111,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:54(drop:0)",
+    "agent_wires": "ok:agent:55(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:7",
-    "cnbc_markets": "ok:1",
     "eia_energy": "ok:1",
-    "cnbc_tech": "ok:12",
+    "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:10",
     "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:13,new:0,fail:0",
-    "mix": "agent:96,official_rss:16"
+    "mix": "agent:95,official_rss:16"
   },
   "items": [
+    {
+      "id": "5acb34a87924",
+      "published_at_utc": "2027-01-01T07:20:00Z",
+      "published_at_bjt": "2027-01-01 15:20",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Investing.com",
+      "tier": 40,
+      "title_zh": "蔚来12月交付35581辆电动车，同比下滑26%",
+      "title_en": "NIO says Dec EV deliveries fall 26%",
+      "translated": true,
+      "summary_zh": "据蔚来周五公布数据，公司2026年12月共交付电动车35581辆，较上年同期的48135辆大幅下滑26%。在年末国内新能源补贴退坡预期与海外贸易壁垒双重挤压下，投资人将高度关注比亚迪及特斯拉即将披露的2026年四季度交付数据。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/latest-news",
+      "tickers": [
+        "NIO",
+        "TSLA",
+        "LI",
+        "XPEV"
+      ],
+      "entities": [
+        "NIO",
+        "Investing.com",
+        "Li Auto"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "76e7407099ae",
       "published_at_utc": "2027-01-01T05:24:00Z",
@@ -3347,66 +3377,6 @@
         "SPCX"
       ],
       "entities": [],
-      "also_reported_by": []
-    },
-    {
-      "id": "c40bd18d632e",
-      "published_at_utc": "2026-12-30T07:00:00Z",
-      "published_at_bjt": "2026-12-30 15:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "英国12月房价同比跌0.1%为2024年1月以来首次年度下跌，单月跌0.4%",
-      "title_en": "UK house prices fell in annual terms during December, Nationwide says",
-      "translated": true,
-      "summary_zh": "抵押贷款机构Nationwide周三表示，英国房价12月同比下跌0.1%，为2024年1月以来首次出现年度下跌，12月单月跌幅为0.4%。Reuters调查的经济学家此前预计12月房价同比微涨0.2%、环比跌0.2%，实际数据弱于预期，显示高利率环境下英国住房需求进一步降温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/uk/uk-house-prices-fell-annual-terms-during-december-nationwide-says-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "Nationwide Building Society",
-        "United Kingdom"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "bf9d13ab1d4e",
-      "published_at_utc": "2026-12-30T06:46:00Z",
-      "published_at_bjt": "2026-12-30 14:46",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "路透独家：AI网络威胁激增，印度央行强制银行演练逾24种网攻场景并限10日汇报",
-      "title_en": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-      "translated": true,
-      "summary_zh": "据路透社孟买独家报道，印度央行（RBI）上周下发机密指令，要求银行模拟逾24种涵盖客户凭证盗取、一次性密码及IMPS/RTGS核心支付系统的AI网络攻击与欺诈场景，并在测试完成后10日内提交结果。今年以来印度受监管机构共报告384起网络事件（同比翻倍余）、损失达41.9亿卢比，仅本月已有5家银行遇袭（一家小银行失窃逾9亿卢比约合962万美元），新加坡金管局与英国央行亦同步收紧AI网安压力测试。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
-      "tickers": [
-        "INDA",
-        "HDB",
-        "IBN",
-        "CRWD",
-        "PANW"
-      ],
-      "entities": [
-        "Reserve Bank of India",
-        "CERT-In",
-        "MAS",
-        "Bank of England",
-        "Reuters",
-        "IMPS",
-        "RTGS",
-        "Indian Computer Emergency Response Team"
-      ],
       "also_reported_by": []
     }
   ]
