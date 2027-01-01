@@ -1,14 +1,36 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T21:06:15Z",
-  "updated_at_bjt": "2027-01-02 05:06",
-  "total_items": 32,
+  "updated_at_utc": "2027-01-01T22:35:06Z",
+  "updated_at_bjt": "2027-01-02 06:35",
+  "total_items": 33,
   "buckets": {
+    "wire_muse_1": "ok:2/2",
     "wire_muse_2": "ok:10/10",
-    "wire_gemini_2": "ok:21/21",
-    "wire_muse_1": "ok:1/1"
+    "wire_gemini_2": "ok:21/21"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T20:58:00Z",
+      "published_at_bjt": "2027-01-02 04:58",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "CNBC",
+      "title_zh": "英国临时撤离驻伊朗使馆人员，布伦特原油已站上90美元",
+      "title_en": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "summary_zh": "英国外交部称因安全形势恶化，已临时撤离驻伊朗使馆人员，使馆改为远程运作，此时特朗普正权衡是否恢复对伊朗的大规模打击。布伦特原油周四已大涨7%并突破90美元/桶，截至12月29日当周霍尔木兹海峡原油出口为950万桶/日，仅为战前平均1350万桶/日的约70%，能源供应风险溢价仍在累积。",
+      "summary_en": "",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "UK Foreign Office",
+        "Donald Trump",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2027-01-01T18:34:00Z",
       "published_at_bjt": "2027-01-02 02:34",
