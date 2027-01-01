@@ -1,14 +1,116 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T00:05:07Z",
-  "updated_at_bjt": "2027-01-01 08:05",
-  "total_items": 69,
+  "updated_at_utc": "2027-01-01T01:35:06Z",
+  "updated_at_bjt": "2027-01-01 09:35",
+  "total_items": 68,
   "buckets": {
-    "wire_muse_2": "ok:33/33",
+    "wire_muse_2": "ok:32/32",
     "wire_gemini_2": "ok:32/32",
     "wire_muse_1": "ok:4/4"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T01:06:00Z",
+      "published_at_bjt": "2027-01-01 09:06",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "韩国12月出口同比增103.3%至1413亿美元创纪录，半导体出口增258.5%至744.5亿美元",
+      "title_en": "South Korea exports post best year in more than half a century on AI boom",
+      "summary_zh": "Reuters报道，韩国12月出口同比增长103.3%至1413亿美元、创单月纪录，远超Reuters调查预期的87.9%增幅，为1974年1月以来最大同比增幅，2026年全年出口增长68.2%至1.19万亿美元、为1973年以来最大年度增幅，韩国料成为仅次于中国、美国和德国的全球第四大出口国。半导体出口同比飙升258.5%至744.5亿美元创纪录、计算机出口因AI服务器需求激增421.9%，12月贸易顺差扩大至615.8亿美元创纪录，全年顺差达4048亿美元，AI基础设施投资与客户补库存需求继续直接支撑HBM等芯片产业链。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+      "tickers": [],
+      "entities": [
+        "South Korea",
+        "South Korea trade ministry",
+        "semiconductors",
+        "AI infrastructure",
+        "HBM"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T00:17:00Z",
+      "published_at_bjt": "2027-01-01 08:17",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "主权基金削减对美投资转向亚洲与AI：2026年对美投资降至1070亿美元，科技与AI投资达623亿美元",
+      "title_en": "Sovereign funds cut US investments as Asia and AI attract more capital",
+      "summary_zh": "Reuters引述Global SWF年度报告报道，全球国有投资基金2026年在美国投资1070亿美元、占其总部署资本的35%，较2025年创纪录的1320亿美元和48%占比大幅下降，而对包括香港在内的中国投资增至原来的四倍、达200亿美元，发达亚太市场吸引的资本同比增加42%。全球科技投资（包括AI）激增至623亿美元、占国有投资者部署资本的五分之一，主权财富基金资产首次突破17万亿美元，国有投资者2026年通过993笔交易共部署3080亿美元、为有纪录以来第二高年度总额，阿布扎比Mubadala以372亿美元投资重夺最大主权基金支出者位置。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
+      "tickers": [],
+      "entities": [
+        "Global SWF",
+        "Mubadala",
+        "Saudi Arabia Public Investment Fund",
+        "sovereign wealth funds",
+        "Donald Trump"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T00:02:00Z",
+      "published_at_bjt": "2027-01-01 08:02",
+      "track": "macro_cb",
+      "track_label": "宏观央行",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "全球主权财富基金资产破17万亿美元：2026年对美投资骤降，对华增至四倍、AI吸金623亿美元",
+      "title_en": "Sovereign funds cut US investments as Asia and AI attract more capital",
+      "summary_zh": "据路透社援引Global SWF年度报告报道，2026年全球主权财富基金资产规模首次突破17万亿美元（含养老金与央行在内的国有投资者总规模达65万亿美元），全年共部署3080亿美元。其中美国吸资份额由2025年的1320亿美元（48%）大幅回落至1070亿美元（35%），中国（含香港）投资额暴增至四倍达200亿美元，全球科技与AI投资飙升至623亿美元（占比五分之一），阿布扎比Mubadala以372亿美元重夺全球最大买方。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/31/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital/",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "MSFT",
+        "GOOGL",
+        "MCHI"
+      ],
+      "entities": [
+        "Global SWF",
+        "Mubadala",
+        "PIF",
+        "China",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T23:20:00Z",
+      "published_at_bjt": "2027-01-01 07:20",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国上调加拿大汽车关税，北美贸易战再度升级",
+      "title_en": "US raises tariff on Canadian autos, intensifying trade war",
+      "summary_zh": "据路透社报道，美国政府在新年伊始宣布上调对加拿大产汽车的进口关税，进一步加剧北美供应链摩擦与贸易战升级风险。该举措叠加特朗普此前刚刚签令对精炼铜征收15%进口关税，正令全球制造业成本与2027年通胀路径面临双重冲击。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2026/12/31/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital/",
+      "tickers": [
+        "GM",
+        "F",
+        "STLA",
+        "TSLA"
+      ],
+      "entities": [
+        "United States",
+        "Canada",
+        "Donald Trump",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2026-12-31T23:04:00Z",
       "published_at_bjt": "2027-01-01 07:04",
@@ -98,6 +200,37 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T21:36:00Z",
+      "published_at_bjt": "2027-01-01 05:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "2026美股科技终极榜单：英伟达全年跌27.7%（Q4暴跌41%），苹果涨24.1%、费半涨31.9%、Moderna狂飙764%",
+      "title_en": "US stocks final 2026 scorecard: S&P 500 +6.14%, Nvidia -27.7%, Apple +24.1%, Moderna +764%",
+      "summary_zh": "据路透社2026年最终收盘统计，标普500全年涨6.14%（7265.61点，创1957年以来首次9—12月四连跌）、纳指涨5.38%（24493.17点）、道指涨3.03%（49520.78点）。科技股分化剧烈：费城半导体指数SOX全年涨31.9%（但Q4回撤26%），苹果涨24.1%领跑七巨头，英伟达全年重挫27.7%（Q4暴跌41%），Moderna暴涨764%夺标普涨幅冠军，FICO跌64.6%垫底。",
+      "summary_en": "",
+      "url": "https://ca.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5033064",
+      "tickers": [
+        "NVDA",
+        "AAPL",
+        "^SOX",
+        "MRNA",
+        "FICO",
+        "MU",
+        "AMD"
+      ],
+      "entities": [
+        "Nvidia",
+        "Apple",
+        "Moderna",
+        "Fair Isaac",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-31T21:15:00Z",
@@ -1647,171 +1780,6 @@
         "China National Bureau of Statistics",
         "China manufacturing PMI",
         "China non-manufacturing PMI"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T01:15:00Z",
-      "published_at_bjt": "2026-12-31 09:15",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "胡塞武装袭击利雅得后油价涨逾2%：布伦特涨2.4%至86.33美元，WTI涨2.4%至78.18美元",
-      "title_en": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-      "summary_zh": "胡塞武装周四对沙特首都利雅得发动新一轮袭击、沙特当局一度发布潜在危险警报后，截至格林尼治时间01:15布伦特原油期货涨2.01美元、涨幅2.4%，至每桶86.33美元，WTI原油期货涨1.82美元、涨幅2.4%，至每桶78.18美元，两大基准周三均结算下跌约3%。沙特当局在胡塞武装要求疏散利雅得Al Majdoul Tower后发出警报、约10分钟后宣布危险解除，而胡塞武装称周三晚些时候袭击了沙特境内四处地点，此前英国海事机构报告一艘油轮在沙特阿美红海沿岸炼油厂遭不明投射物击中，能源供应风险再度升温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-      "tickers": [],
-      "entities": [
-        "Brent crude",
-        "WTI crude",
-        "Houthis",
-        "Saudi Arabia",
-        "Riyadh",
-        "Saudi Aramco"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T01:11:00Z",
-      "published_at_bjt": "2026-12-31 09:11",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "俄乌交换战俘后第二轮两天期新年休战正式生效，此前基辅大面积停电",
-      "title_en": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
-      "summary_zh": "据路透社基辅报道，俄罗斯与乌克兰第二轮为期两天的假日停火协议于周四凌晨正式生效，此前一天双方刚完成战俘交换。在停火启动前数小时，俄军空袭导致基辅大部分地区断电，乌方无人机袭击俄罗斯库尔斯克边境地区亦造成18人死亡、40人受伤，短暂停火能否维持及后续1月和谈进展备受市场关注。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/russian-air-attack-strikes-buildings-in-kyiv-mayor-says",
-      "tickers": [
-        "NG=F",
-        "BZ=F",
-        "XLE"
-      ],
-      "entities": [
-        "Russia",
-        "Ukraine",
-        "Kursk",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T01:10:00Z",
-      "published_at_bjt": "2026-12-31 09:10",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国联邦法官驳回谷歌、Meta及TikTok叫停加州未成年人社媒防沉迷法请求",
-      "title_en": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-      "summary_zh": "据路透社报道，美国联邦法官周三驳回了谷歌、Meta Platforms及TikTok要求阻止加州执行限制16岁以下青少年成瘾性社交推送新法的申请。该裁决意味着大型科技平台在美面临更严厉的州级算法与内容监管压力，短期或抬升合规成本并压制青少年用户参与度。",
-      "summary_en": "",
-      "url": "https://b975.com/more-blog/?sort=publish_date&categories=-1&ownerBlogID=2333&offset=-2225&items_per_page=10&items_per_more_page=10&el_class&length_of_article_summary=320&display_author_name=no&display_view=no&display_date=yes&layout=0&column_width=0&promo_position=default&target&back_url=/more-blog/&back_page_name=More%20Blog%20Posts",
-      "tickers": [
-        "GOOGL",
-        "META",
-        "SNAP"
-      ],
-      "entities": [
-        "Google",
-        "Meta Platforms",
-        "TikTok",
-        "California",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T01:09:00Z",
-      "published_at_bjt": "2026-12-31 09:09",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Bloomberg",
-      "title_zh": "美国芯片限制1月2日成法，中国料先以小步报复、保留更大反制措施",
-      "title_en": "China set to start with measured retaliation over U.S. chip curbs",
-      "summary_zh": "据中国政府研究人员与顾问表示，限制中国获取先进AI半导体与芯片制造设备的美国措施将于1月2日成为法律，北京料先采取小步报复、同时保留更大反制措施，复旦大学美国研究中心主任吴心波称法案1月成法时中国将向美方发出早期警告、若特朗普政府开始实施法律则会有更实质的回应。AI Overwatch、Chip Security与Match法案的部分关键条款设有合规窗口而可能数月后才生效，其中芯片追踪机制最长可延后一年实施，Match法案的150天盟友协商期限叠加潜在90天国家安全豁免更可能令关键限制延至2027年下半年，中方被提及的报复选项包括调整美国农产品采购、收紧针对药品的贸易救济以及限制钇等关键材料出口。",
-      "summary_en": "",
-      "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
-      "tickers": [
-        "NVDA",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Wu Xinbo",
-        "AI Overwatch Act",
-        "Chip Security Act",
-        "Match Act",
-        "rare earths"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T00:55:00Z",
-      "published_at_bjt": "2026-12-31 08:55",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "路透：特朗普核心国安幕僚在海湖庄园密会，商讨伊朗及古巴下一步行动",
-      "title_en": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
-      "summary_zh": "据路透社援引两名知情人士报道，美国总统特朗普高级国家安全幕僚周三齐聚佛罗里达州海湖庄园，磋商对伊朗的下一步行动并可能涉及古巴议题。此前美军刚对哈瓦那港口发动空袭且中东霍尔木兹海峡及红海航运风险未歇，华盛顿决策动向正成为影响全球原油与避险资产的核心变量。",
-      "summary_en": "",
-      "url": "https://b975.com/more-blog/?sort=publish_date&categories=-1&ownerBlogID=2333&offset=-2225&items_per_page=10&items_per_more_page=10&el_class&length_of_article_summary=320&display_author_name=no&display_view=no&display_date=yes&layout=0&column_width=0&promo_position=default&target&back_url=/more-blog/&back_page_name=More%20Blog%20Posts",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "GLD",
-        "LMT",
-        "RTX"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Mar-a-Lago",
-        "Iran",
-        "Cuba",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T00:26:56Z",
-      "published_at_bjt": "2026-12-31 08:26",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美国航司敦促特朗普不要对巴西飞机征收10%关税，美国航空称到2030年成本逾1.2亿美元",
-      "title_en": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
-      "summary_zh": "美国航空业周三向美国贸易代表办公室提交文件，敦促特朗普政府不要对进口巴西飞机征收10%关税，称此举将推高支线客机成本并可能中断Embraer E175的交付，美国航司持有该机型163架确定订单中的155架。美国航空在单独文件中表示，10%关税到2030年将令其承担逾1.2亿美元成本、每年逾3000万美元，Embraer则称其2000多架商用飞机每年在美国运送约1亿名乘客、约占美国航空客运总量的10%，关税决定将直接影响美国支线航空的运力与票价。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/aerospace-defense/us-airlines-urge-trump-not-impose-10-tariffs-imports-brazilian-airplanes-2026-12-31/",
-      "tickers": [
-        "AAL",
-        "DAL",
-        "UAL",
-        "ALK"
-      ],
-      "entities": [
-        "Airlines for America",
-        "Regional Airline Association",
-        "US Trade Representative",
-        "Embraer",
-        "American Airlines",
-        "Delta Air Lines",
-        "United Airlines",
-        "Alaska Airlines",
-        "Donald Trump"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
