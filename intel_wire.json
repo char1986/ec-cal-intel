@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T12:20:35Z",
-  "updated_at_bjt": "2027-01-01 20:20",
+  "updated_at_utc": "2027-01-01T12:35:37Z",
+  "updated_at_bjt": "2027-01-01 20:35",
   "window_hours": 48,
-  "total_items": 99,
+  "total_items": 98,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:40(drop:0)",
+    "agent_wires": "ok:agent:39(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:5",
     "eia_energy": "ok:1",
-    "nextgov_all": "ok:5",
     "cnbc_markets": "ok:1",
-    "ecb_press": "ok:0",
     "cnbc_tech": "ok:10",
+    "nextgov_all": "ok:5",
+    "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:85,official_rss:14"
+    "mix": "agent:84,official_rss:14"
   },
   "items": [
     {
@@ -3000,33 +3000,6 @@
         "NRG Energy",
         "ERCOT",
         "Donie, Texas"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ae94c8051166",
-      "published_at_utc": "2026-12-30T12:30:00Z",
-      "published_at_bjt": "2026-12-30 20:30",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 4,
-      "source": "NRG Energy",
-      "tier": 40,
-      "title_zh": "NRG与未具名AI超大规模云商签15年1GW购电协议，拟投32亿美元建德州燃气电厂",
-      "title_en": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas",
-      "translated": true,
-      "summary_zh": "NRG Energy周三宣布与一家投资级全球云与AI超大规模企业签署长期购电协议，为约1GW新增数据中心负荷供电，协议自商业运营起覆盖15年预期收益，客户未具名。NRG将在德州Donie附近开发、拥有并运营1.2GW联合循环燃气电厂，总投资约32亿美元、余下200MW供ERCOT电网，预计首台机组2029年末投运、2030年初达全额合同容量，全面运营后年调整后EBITDA约5亿美元。",
-      "summary_en": "",
-      "url": "https://www.nrg.com/en/about/newsroom/2026/46251",
-      "tickers": [
-        "NRG"
-      ],
-      "entities": [
-        "NRG Energy",
-        "ERCOT",
-        "GE Vernova"
       ],
       "also_reported_by": []
     }
