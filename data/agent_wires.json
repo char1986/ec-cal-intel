@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T13:35:07Z",
-  "updated_at_bjt": "2027-01-01 21:35",
-  "total_items": 39,
+  "updated_at_utc": "2027-01-01T14:50:06Z",
+  "updated_at_bjt": "2027-01-01 22:50",
+  "total_items": 37,
   "buckets": {
-    "wire_muse_2": "ok:16/16",
-    "wire_gemini_2": "ok:23/23",
-    "wire_muse_1": "ok:0/0"
+    "wire_gemini_2": "ok:21/21",
+    "wire_muse_1": "ok:0/0",
+    "wire_muse_2": "ok:16/16"
   },
   "items": [
     {
@@ -969,36 +969,6 @@
     {
       "published_at_utc": "2026-12-31T14:35:00Z",
       "published_at_bjt": "2026-12-31 22:35",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters / Investing.com",
-      "title_zh": "2026收官日美股低开：铜价暴涨近10%、布油破89美元，10年期美债收益率飙至5.188%",
-      "title_en": "Wall Street opens slightly lower on final day of 2026 as oil prices, yields surge",
-      "summary_zh": "2026年最后一个交易日美股低开，道指跌0.64%、标普500跌0.59%、纳指100跌0.70%，恐慌指数VIX跳涨7.49%至18.08。受伊朗局势及精炼铜关税冲击，布油涨6.05%至89.42美元/桶、铜期货暴涨9.97%（自由港麦克莫兰FCX大涨13.65%），通胀忧虑推升10年期美债收益率飙涨13.2个基点至5.188%。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778",
-      "tickers": [
-        "^GSPC",
-        "^DJI",
-        "^IXIC",
-        "HG=F",
-        "FCX",
-        "BZ=F",
-        "^TNX"
-      ],
-      "entities": [
-        "Freeport-McMoRan",
-        "US Treasury",
-        "Wall Street",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T14:35:00Z",
-      "published_at_bjt": "2026-12-31 22:35",
       "track": "energy_geo",
       "track_label": "能源地缘",
       "importance": 3,
@@ -1042,30 +1012,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T14:09:00Z",
-      "published_at_bjt": "2026-12-31 22:09",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国上周初请失业金18.8万人略低于预期，但约18个州系统遭网攻扭曲数据",
-      "title_en": "US weekly jobless claims edged up last week",
-      "summary_zh": "据美国劳工部及路透社报道，截至12月26日当周美国初请失业金人数增加6000人至18.8万人（预期19万、前值18.2万），续请人数降至163.7万人创2023年2月以来新低。不过美国多州（约18个州）失业保险系统遭网络攻击导致受理受阻，经济学家预计系统恢复后积压申请将推高初请数据。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778",
-      "tickers": [
-        "^TNX",
-        "DX-Y.NYB",
-        "SPY"
-      ],
-      "entities": [
-        "US Labor Department",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
