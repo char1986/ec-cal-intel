@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T12:20:06Z",
-  "updated_at_bjt": "2027-01-01 20:20",
-  "total_items": 40,
+  "updated_at_utc": "2027-01-01T12:35:06Z",
+  "updated_at_bjt": "2027-01-01 20:35",
+  "total_items": 39,
   "buckets": {
+    "wire_muse_1": "ok:0/0",
     "wire_gemini_2": "ok:23/23",
-    "wire_muse_2": "ok:16/16",
-    "wire_muse_1": "ok:1/1"
+    "wire_muse_2": "ok:16/16"
   },
   "items": [
     {
@@ -1057,27 +1057,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T11:37:39Z",
-      "published_at_bjt": "2026-12-31 19:37",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Xcel Energy与未具名超大规模云厂商签20年AI数据中心供电协议，增量投资约80亿美元",
-      "title_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-      "summary_zh": "Xcel Energy在监管文件中披露，已与一家未具名超大规模云厂商签署20年电力服务协议，为其AI数据中心配套约4,400兆瓦新增发电容量，其中3,000兆瓦为公司自有资源、1,400兆瓦通过购电协议锁定，增量资本投资约80亿美元。公司计划2027年就该协议及配套发电资源寻求监管批准，协议凸显AI数据中心用电需求正驱动美国公用事业大额扩容，但实际落地仍取决于审批进度。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
-      "tickers": [
-        "XEL"
-      ],
-      "entities": [
-        "Xcel Energy"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
