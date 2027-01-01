@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T05:05:35Z",
-  "updated_at_bjt": "2027-01-01 13:05",
+  "updated_at_utc": "2027-01-01T05:56:46Z",
+  "updated_at_bjt": "2027-01-01 13:56",
   "window_hours": 48,
-  "total_items": 112,
+  "total_items": 111,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:58(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:1",
     "dcd_rss": "ok:7",
-    "nextgov_all": "ok:5",
+    "eia_energy": "ok:1",
+    "cnbc_tech": "ok:12",
     "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:11",
+    "nextgov_all": "ok:5",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:96,official_rss:16"
+    "mix": "agent:95,official_rss:16"
   },
   "items": [
     {
@@ -3372,40 +3372,6 @@
       ],
       "entities": [
         "OpenAI"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "76eae243a7fc",
-      "published_at_utc": "2026-12-30T05:25:00Z",
-      "published_at_bjt": "2026-12-30 13:25",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "UKMTO证实不明投射物击中沙特阿美吉赞炼厂油轮，红海40万桶/日枢纽面临威胁",
-      "title_en": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
-      "translated": true,
-      "summary_zh": "据路透社报道，英国海上贸易行动办公室（UKMTO）周三证实，一枚不明投射物击中停靠在沙特阿美红海吉赞（Jazan）炼厂（日加工能力40万桶）的一艘油轮，目前船员安全、暂未发现环境影响；沙特民防部门稍早发布警告后数分钟解除险情。此次袭船标志着航运风险已从霍尔木兹海峡扩散至红海曼德海峡这一替代外运通道，进一步推高地区航运保险费率与绕航成本。",
-      "summary_en": "",
-      "url": "https://www.gdnonline.com/Details/1417220/Saudi-Arabia-lifts-Jazan-alert-UKMTO-says-tanker-hit-at-refinery",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "2222.SR",
-        "STNG",
-        "FRO",
-        "XLE"
-      ],
-      "entities": [
-        "UKMTO",
-        "Saudi Aramco",
-        "Jazan Refinery",
-        "Red Sea",
-        "Reuters"
       ],
       "also_reported_by": []
     }
