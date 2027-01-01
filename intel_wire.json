@@ -1,24 +1,56 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T09:35:33Z",
-  "updated_at_bjt": "2027-01-01 17:35",
+  "updated_at_utc": "2027-01-01T10:05:29Z",
+  "updated_at_bjt": "2027-01-01 18:05",
   "window_hours": 48,
-  "total_items": 107,
+  "total_items": 106,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:52(drop:0)",
+    "agent_wires": "ok:agent:51(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:6",
-    "eia_energy": "ok:1",
-    "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:10",
     "nextgov_all": "ok:5",
+    "cnbc_markets": "ok:1",
+    "eia_energy": "ok:1",
+    "cnbc_tech": "ok:10",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:92,official_rss:15"
+    "mix": "agent:91,official_rss:15"
   },
   "items": [
+    {
+      "id": "911ac5d832df",
+      "published_at_utc": "2027-01-01T09:53:00Z",
+      "published_at_bjt": "2027-01-01 17:53",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "比亚迪2026年全球销量460万辆基本持平，海外出口暴增76.5%达180万辆",
+      "title_en": "BYD sells 4.6 million vehicles in 2026 as growth stays flat",
+      "translated": true,
+      "summary_zh": "据路透社上海报道，比亚迪周五披露2026年全球汽车总销量为460万辆，与2025年基本持平，增速在海外竞争加剧与贸易摩擦升温下显著放缓。亮点在于乘用车及皮卡海外出口量逆势同比大增76.5%至180万辆，凸显其在美国封禁中国汽车至2042年的背景下加速全球化替代。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+      "tickers": [
+        "BYDDY",
+        "1211.HK",
+        "TSLA",
+        "NIO",
+        "LI",
+        "XPEV"
+      ],
+      "entities": [
+        "BYD",
+        "Tesla",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "3a563adfe4d4",
       "published_at_utc": "2027-01-01T08:32:00Z",
@@ -3197,64 +3229,6 @@
         "Spanish inflation",
         "euro",
         "Japanese yen"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "eaf082fcb640",
-      "published_at_utc": "2026-12-30T09:54:00Z",
-      "published_at_bjt": "2026-12-30 17:54",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "新年短暂休战前夕，俄军向乌克兰发射约55枚导弹和近350架无人机袭击能源设施",
-      "title_en": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
-      "translated": true,
-      "summary_zh": "据路透社基辅报道，乌克兰总统泽连斯基周三称，俄军连夜至周三清晨向乌克兰能源、供暖及供水基础设施发动大规模袭击，共发射约55枚导弹和近350架无人机。此次空袭发生在俄乌原定开启新年短暂休战仅数小时前，泽连斯基警告导弹威胁或持续全天，令欧洲冬季能源安全与外交停火预期再次承压。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/commodities-news/russia-launches-around-55-missiles-and-350-drones-at-ukraine-zelenskiy-says-5107156",
-      "tickers": [
-        "NG=F",
-        "BZ=F",
-        "XLE"
-      ],
-      "entities": [
-        "Russia",
-        "Ukraine",
-        "Volodymyr Zelenskiy",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "09b5b705b5cf",
-      "published_at_utc": "2026-12-30T09:37:00Z",
-      "published_at_bjt": "2026-12-30 17:37",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "WSJ",
-      "tier": 80,
-      "title_zh": "SK海力士拟向ASML采购65.3亿欧元DUV光刻设备，约合69.4亿美元",
-      "title_en": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
-      "translated": true,
-      "summary_zh": "SK海力士周三披露，计划在未来两年向ASML采购价值65.3亿欧元（约合69.4亿美元）的深紫外（DUV）光刻设备以支撑存储芯片生产，最后一批预计2028年底前交付，金额包含设备、安装与改造费用并将随机器交付分期支付。该订单相当于SK海力士2025年末总资产的5.3%，显示其在AI存储需求前景受质疑之际仍大举锁定中长期产能，SK海力士股价周三收跌2.85%至112.4万韩元。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762",
-      "tickers": [
-        "ASML",
-        "SKHY"
-      ],
-      "entities": [
-        "SK Hynix",
-        "ASML Holding",
-        "DUV lithography"
       ],
       "also_reported_by": []
     }
