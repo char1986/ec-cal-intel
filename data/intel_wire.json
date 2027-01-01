@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T10:05:29Z",
-  "updated_at_bjt": "2027-01-01 18:05",
+  "updated_at_utc": "2027-01-01T10:35:35Z",
+  "updated_at_bjt": "2027-01-01 18:35",
   "window_hours": 48,
-  "total_items": 106,
+  "total_items": 103,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:51(drop:0)",
+    "agent_wires": "ok:agent:43(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:6",
-    "nextgov_all": "ok:5",
-    "cnbc_markets": "ok:1",
     "eia_energy": "ok:1",
-    "cnbc_tech": "ok:10",
+    "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:9",
+    "nextgov_all": "ok:5",
+    "dcd_rss": "ok:6",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:12,new:0,fail:0",
-    "mix": "agent:91,official_rss:15"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:89,official_rss:14"
   },
   "items": [
     {
@@ -3146,89 +3146,6 @@
         "CME FedWatch",
         "Wall Street",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ad0e1f7fe1a8",
-      "published_at_utc": "2026-12-30T10:31:09Z",
-      "published_at_bjt": "2026-12-30 18:31",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 3,
-      "source": "CNBC",
-      "tier": 60,
-      "title_zh": "Claude Desktop 隐私强烈反对测试 Anthropic 的安全性",
-      "title_en": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "tickers": [
-        "ANT"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "8cebf6ee74f4",
-      "published_at_utc": "2026-12-30T10:17:00Z",
-      "published_at_bjt": "2026-12-30 18:17",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "FTSE 100指数涨0.23%料创8月以来最佳月度表现，银行股涨0.8%领涨",
-      "title_en": "FTSE 100 set for best month since August on bank gains",
-      "translated": true,
-      "summary_zh": "伦敦FTSE 100指数截至格林尼治时间10:17上涨0.23%，料连续第八个交易日上涨并创8月以来最佳月度表现，银行股涨0.8%领涨，国内导向的FTSE 250指数则跌0.23%。市场预计美联储2027年至少加息两次、每次25个基点，英国央行到2027年底也料至少加息两次、基准利率升至约4.5%，Reckitt则因支付最高4.25亿美元和解逾1.5万宗美国婴儿配方奶粉索赔而涨约2%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/finance/ftse-100-set-best-month-since-august-bank-gains-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "FTSE 100",
-        "FTSE 250",
-        "Federal Reserve",
-        "Bank of England",
-        "Reckitt",
-        "Nationwide Building Society"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "bd2134518363",
-      "published_at_utc": "2026-12-30T10:07:00Z",
-      "published_at_bjt": "2026-12-30 18:07",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "美债收益率与美元持稳等待美联储纪要：10年期收益率约5.08%，纳指期货涨0.2%",
-      "title_en": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
-      "translated": true,
-      "summary_zh": "美国10年期国债收益率徘徊在5.08%附近、美元基本持平并料创2024年以来最佳年度表现，纳斯达克100期货涨0.2%、标普500期货持平，欧洲STOXX 600涨0.3%，布伦特原油则跌1.6%至每桶87.92美元。交易员预计美联储下月加息25个基点的概率近90%、4月可能再加息且年中前或第三次加息，今晚公布的12月会议纪要将决定高估值科技股与AI交易面临的压力方向。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "STOXX 600",
-        "Nasdaq 100",
-        "S&P 500",
-        "Brent crude",
-        "Spanish inflation",
-        "euro",
-        "Japanese yen"
       ],
       "also_reported_by": []
     }
