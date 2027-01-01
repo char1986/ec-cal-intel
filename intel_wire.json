@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T20:05:36Z",
-  "updated_at_bjt": "2027-01-02 04:05",
+  "updated_at_utc": "2027-01-01T21:06:41Z",
+  "updated_at_bjt": "2027-01-02 05:06",
   "window_hours": 48,
-  "total_items": 82,
+  "total_items": 80,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:36(drop:0)",
+    "agent_wires": "ok:agent:32(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:0",
-    "nextgov_all": "ok:2",
     "cnbc_tech": "ok:7",
     "cnbc_markets": "ok:1",
+    "nextgov_all": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:6,new:0,fail:0",
-    "mix": "agent:74,official_rss:8"
+    "mix": "agent:72,official_rss:8"
   },
   "items": [
     {
@@ -2545,60 +2545,6 @@
         "Palo Alto Networks",
         "Federal Reserve",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "2132cc3bece6",
-      "published_at_utc": "2026-12-30T20:44:00Z",
-      "published_at_bjt": "2026-12-31 04:44",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "WSJ",
-      "tier": 80,
-      "title_zh": "油价结算跌约3%：WTI跌3.3%至76.36美元，布伦特跌2.6%至87.03美元",
-      "title_en": "Oil Futures Fall Further On Large Build in U.S. Inventories",
-      "translated": true,
-      "summary_zh": "国际油价周三结算走低，WTI原油期货跌3.3%至每桶76.36美元，布伦特原油期货跌2.6%至87.03美元，因EIA公布美国商业原油库存意外大增并升至五年均值上方，盖过了中东航运与能源设施持续遭袭的供应担忧。尽管单日大跌，布伦特与WTI今年以来仍分别上涨约43%和33%，料创2021年以来最大年度涨幅，2027年全球供应过剩预期正与地缘风险溢价激烈拉锯。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42",
-      "tickers": [],
-      "entities": [
-        "Brent crude",
-        "WTI crude",
-        "Energy Information Administration",
-        "Houthis",
-        "Saudi Arabia"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "132b4b13f0d8",
-      "published_at_utc": "2026-12-30T20:16:00Z",
-      "published_at_bjt": "2026-12-31 04:16",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美联储12月会议纪要：几乎所有官员认为2027年进一步加息可能合适，少数人曾考虑加息50个基点",
-      "title_en": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-      "translated": true,
-      "summary_zh": "美联储周三公布12月8日至9日会议纪要显示，绝大多数官员认为2027年有必要进一步加息，纪要称“几乎所有与会者判断，在基准前景下进一步上调联邦基金利率目标区间可能合适”，另有少数官员表示若通胀未能令人信服地向2%迈进，准备以超过25个基点的幅度加息；该次会议已一致投票加息25个基点至4.00%至4.25%，官员对未来数月再加息两次还是三次看法接近平分。多数官员评估通胀向2%目标回落的进展已经停滞，11月核心PCE通胀同比仍达3.4%，纪要强化了市场对1月26日至27日会议再加息、3月或4月继续加息的预期，标普500指数在纪要公布后跌近1%。",
-      "summary_en": "",
-      "url": "https://979weve.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/",
-      "tickers": [],
-      "entities": [
-        "Federal Reserve",
-        "FOMC",
-        "Kevin Warsh",
-        "S&P 500",
-        "core PCE inflation"
       ],
       "also_reported_by": []
     }
