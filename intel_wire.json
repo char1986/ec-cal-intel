@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T23:52:22Z",
-  "updated_at_bjt": "2027-01-01 07:52",
+  "updated_at_utc": "2027-01-01T00:05:42Z",
+  "updated_at_bjt": "2027-01-01 08:05",
   "window_hours": 48,
-  "total_items": 118,
+  "total_items": 117,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:70(drop:0)",
+    "agent_wires": "ok:agent:69(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:7",
     "nextgov_all": "ok:5",
-    "cnbc_markets": "ok:1",
     "eia_energy": "ok:1",
-    "ecb_press": "ok:0",
+    "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:11",
-    "sec_edgar": "ok:sec_31_tickers:2",
+    "ecb_press": "ok:0",
+    "dcd_rss": "ok:7",
+    "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:11,new:0,fail:0",
-    "mix": "agent:101,official_rss:17"
+    "mix": "agent:101,official_rss:16"
   },
   "items": [
     {
@@ -69,6 +69,35 @@
       "url": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
       "tickers": [],
       "entities": [],
+      "also_reported_by": []
+    },
+    {
+      "id": "ae50620c7bf4",
+      "published_at_utc": "2026-12-31T21:48:38Z",
+      "published_at_bjt": "2027-01-01 05:48",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国将加拿大乘用车及核心汽车零部件关税由25%上调至35%，USMCA合规产品仅对非美国成分征税",
+      "title_en": "US raises tariff on Canadian passenger vehicles to 35% from 25%",
+      "translated": true,
+      "summary_zh": "Reuters报道，美国总统特朗普周四签署公告，将加拿大乘用车关税由25%上调至35%，加拿大核心汽车零部件同样适用35%的从价关税，白宫称此举是回应加拿大损害美国汽车产业国家安全的行动，税率低于特朗普8月威胁的50%。符合USMCA优惠待遇的加拿大乘用车及零部件仅按非美国成分价值征税，加征关税将在美国商务部于《联邦公报》公布细节后一周内生效，丰田与本田从加拿大工厂向美国出口的热门SUV以及大量进口发动机等零部件将首当其冲，北美汽车供应链成本与竞争力料进一步承压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "White House",
+        "USMCA",
+        "US Commerce Department",
+        "Toyota Motor",
+        "Honda Motor",
+        "Canada"
+      ],
       "also_reported_by": []
     },
     {
@@ -3546,69 +3575,6 @@
         "NEXTDC",
         "Ackland Investments"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "6e43a8aab21b",
-      "published_at_utc": "2026-12-30T00:00:00Z",
-      "published_at_bjt": "2026-12-30 08:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "胡塞武装宣称袭击沙特阿美延布东泵站及南部能源设施，警告撤离红海7大港口",
-      "title_en": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
-      "translated": true,
-      "summary_zh": "据路透社报道，也门胡塞武装周二晚间宣称袭击了沙特南部奈季兰、吉赞地区能源设施，以及沙特阿美位于红海核心原油出口枢纽延布以东的泵站（沙特尚未立即证实）。胡塞武装同步发出通告，要求立即撤离吉达、阿卜杜拉国王港、延布商业港、法赫德国王工业港、拉比格、吉赞及NEOM港等全部7座沙特红海港口并警告航司取消航次，令原本充当霍尔木兹替代通道的红海石油外运线也面临断航风险。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "2222.SR",
-        "XLE",
-        "STNG"
-      ],
-      "entities": [
-        "Houthis",
-        "Saudi Aramco",
-        "Yanbu",
-        "Red Sea",
-        "Bab el-Mandeb",
-        "Reuters",
-        "Saudi Arabia",
-        "Aramco",
-        "Najran",
-        "Jazan",
-        "Strait of Hormuz",
-        "Bab el-Mandeb Strait"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "04860cc2677f",
-      "published_at_utc": "2026-12-29T16:00:00Z",
-      "published_at_bjt": "2026-12-30 00:00",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "SEC EDGAR",
-      "tier": 100,
-      "title_zh": "[SEC 8-K] GOOG（谷歌）提交重大事项公告（Item 1.05）",
-      "title_en": "GOOG (Alphabet) files SEC Form 8-K (Items 1.05)",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Official SEC EDGAR 8-K filing dated 2026-12-29 for Alphabet (GOOG).",
-      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
-      "tickers": [
-        "GOOG"
-      ],
-      "entities": [],
       "also_reported_by": []
     }
   ]
