@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T16:35:06Z",
-  "updated_at_bjt": "2027-01-02 00:35",
-  "total_items": 35,
+  "updated_at_utc": "2027-01-01T17:05:06Z",
+  "updated_at_bjt": "2027-01-02 01:05",
+  "total_items": 34,
   "buckets": {
+    "wire_gemini_2": "ok:20/20",
     "wire_muse_2": "ok:14/14",
-    "wire_muse_1": "ok:0/0",
-    "wire_gemini_2": "ok:21/21"
+    "wire_muse_1": "ok:0/0"
   },
   "items": [
     {
@@ -63,6 +63,39 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T14:31:00Z",
+      "published_at_bjt": "2027-01-01 22:31",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美国全面加码对华芯片出口与设备维保管制法案今日自动生效，中方或以稀土禁令反制",
+      "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "summary_zh": "据路透社报道，美国国会12月21日全票通过的对华先进芯片与设备出口管制法案将在特朗普不行使否决权的情况下于周五（1月1日）无需签字自动生效，强制企业追踪芯片防走私并收紧盟友对华半导体设备及存量维保支持，预计冲击AMD、博通、ASML及英伟达等巨头营收。尽管美中12月23日已将贸易休战延长六个月，但中方已警告该法案严重损害双边关系并正考虑祭出包括全面禁运在内的稀土出口管制反制。",
+      "summary_en": "",
+      "url": "https://wkzo.com/2027/01/01/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Nvidia",
+        "AMD",
+        "Broadcom",
+        "ASML",
+        "US Congress",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2027-01-01T11:53:00Z",
@@ -912,63 +945,6 @@
         "Apple",
         "Freeport-McMoRan",
         "Southern Copper",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T16:15:00Z",
-      "published_at_bjt": "2027-01-01 00:15",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "研究人员警告：黑客正加紧武器化近期曝光的苹果iOS系统漏洞",
-      "title_en": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-      "summary_zh": "据路透社报道，网络安全研究人员指出黑客组织正迅速开发针对苹果近期曝光iOS漏洞的攻击利用工具，令全球庞大iPhone装机群体的终端安全与补丁推送承压。该事件叠加年末银行与交易所遭遇的AI驱动网络攻击浪潮，进一步强化了市场对网络安全板块的防御性配置需求。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/31/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities-researchers-say/",
-      "tickers": [
-        "AAPL",
-        "CRWD",
-        "PANW",
-        "FTNT"
-      ],
-      "entities": [
-        "Apple",
-        "iOS",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T15:18:00Z",
-      "published_at_bjt": "2026-12-31 23:18",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "2026收官成绩单：费半SOX全年涨34%、苹果涨逾25%领跑七巨头，英伟达特斯拉谷歌录得年跌",
-      "title_en": "Wall St set for weakest year since 2022 as AI jitters, rate hikes sap appetite",
-      "summary_zh": "据路透社报道，2026年收官日美股开盘走低（道指49843.87点跌0.24%、标普500报7314.37点跌0.23%、纳指24691.88点跌0.15%），受AI融资忧虑与美联储年内两次各25个基点加息压制。结构上看，费城半导体指数SOX全年仍涨约34%远跑赢标普500的约7%；“七巨头”中苹果涨逾25%居首，英伟达、特斯拉和Alphabet录得年度下跌，网络安全龙头Fortinet全年暴涨170%高居标普500涨幅榜第二。",
-      "summary_en": "",
-      "url": "https://wtvbam.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-sap-appetite/",
-      "tickers": [
-        "^SOX",
-        "AAPL",
-        "NVDA",
-        "TSLA",
-        "GOOGL",
-        "FTNT"
-      ],
-      "entities": [
-        "Apple",
-        "Nvidia",
-        "Tesla",
-        "Alphabet",
-        "Fortinet",
         "Reuters"
       ],
       "origin": "agent",
