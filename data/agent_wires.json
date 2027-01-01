@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T05:05:06Z",
-  "updated_at_bjt": "2027-01-01 13:05",
-  "total_items": 58,
+  "updated_at_utc": "2027-01-01T06:05:05Z",
+  "updated_at_bjt": "2027-01-01 14:05",
+  "total_items": 55,
   "buckets": {
+    "wire_muse_2": "ok:27/27",
     "wire_muse_1": "ok:2/2",
-    "wire_gemini_2": "ok:26/26",
-    "wire_muse_2": "ok:30/30"
+    "wire_gemini_2": "ok:26/26"
   },
   "items": [
     {
@@ -1476,79 +1476,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T05:32:00Z",
-      "published_at_bjt": "2026-12-31 13:32",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Bloomberg",
-      "title_zh": "油价涨幅扩大、铜价跳涨：布伦特涨3.5%至87.28美元，LME铜一度涨8.5%至每吨13029.50美元",
-      "title_en": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap",
-      "summary_zh": "据《纽约时报》引述美国与以色列官员报道，特朗普正认真考虑恢复对伊朗的大规模军事打击、但尚未作出最终决定，布伦特原油涨3.5%至每桶87.28美元，WTI原油涨3.6%至79.08美元，现货黄金涨1.2%至每盎司3567.22美元。美国宣布自1月1日起对精炼铜进口征收15%关税后，LME铜价一度跳涨8.5%至每吨13029.50美元、纽约铜价一度涨18%，标普500指数期货则跌0.2%，上证综指涨0.3%。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/oil-gains-on-iran-report%2c-copper-surges-on-tariff%3a-markets-wrap/92616744",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Iran",
-        "Brent crude",
-        "WTI crude",
-        "London Metal Exchange",
-        "copper",
-        "gold",
-        "S&P 500",
-        "Shanghai Composite"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T05:17:00Z",
-      "published_at_bjt": "2026-12-31 13:17",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "港股收官全年跌11.4%、恒生科技跌36%，沪深300料全年跌14%成全球异类",
-      "title_en": "China, Hong Kong stocks log losses for 2026, becoming global outliers",
-      "summary_zh": "恒生指数周四在缩短交易中涨0.2%、全年累计跌11.4%，恒生科技指数全年暴跌36%、为2018年以来最大年度跌幅；沪深300指数周四在政府加大支持下上涨、但料全年跌14%，上证综指料全年跌10%，与纳斯达克涨6%、台湾与韩国及日本基准指数分别涨34%、23%和21%形成鲜明对比。周四中国股市在两家国有投资公司承诺加大增持后上涨，信息安全股指数跳涨6%，因中国大型银行在AI驱动网络攻击浪潮下加大网络安全支出，大数据、云计算与机器人股领涨而银行股下跌。",
-      "summary_en": "",
-      "url": "https://www.brecorder.com/news/amp/40456146",
-      "tickers": [],
-      "entities": [
-        "Hang Seng Index",
-        "Hang Seng Tech Index",
-        "CSI300",
-        "Shanghai Composite",
-        "Nasdaq"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T05:07:00Z",
-      "published_at_bjt": "2026-12-31 13:07",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "印度Yes Bank股价跌逾8%，75亿美元SMBC控股交易引发股权稀释担忧",
-      "title_en": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
-      "summary_zh": "印度Yes Bank周四宣布将向日本三井住友银行（SMBC）发行240.6亿股、募资57亿美元，股本扩张约77%，SMBC在配股后持股约43.4%，这笔总价值最高75亿美元、将控制权移交SMBC的交易令其股价一度跌8.2%至20.21卢比、料创10月15日以来最差单日表现。该交易周三首次公布时Yes Bank股价曾收涨3.8%，Nomura称交易结构上利好其特许经营与资本实力、但将稀释每股收益，Nifty银行指数周四跌0.3%、全年涨4.8%，Yes Bank今年以来则跌3.2%。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/india/indias-yes-bank-shares-drop-after-75-billion-smbc-deal-sparks-dilution-concerns-2026-12-31/",
-      "tickers": [],
-      "entities": [
-        "Yes Bank",
-        "Sumitomo Mitsui Banking Corp",
-        "SMBC",
-        "Nomura",
-        "Nifty Bank index"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
