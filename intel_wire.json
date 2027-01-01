@@ -1,24 +1,60 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T12:05:41Z",
-  "updated_at_bjt": "2027-01-01 20:05",
+  "updated_at_utc": "2027-01-01T12:20:35Z",
+  "updated_at_bjt": "2027-01-01 20:20",
   "window_hours": 48,
-  "total_items": 96,
+  "total_items": 99,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:40(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:5",
-    "cnbc_markets": "ok:1",
-    "cnbc_tech": "ok:10",
-    "nextgov_all": "ok:5",
     "eia_energy": "ok:1",
+    "nextgov_all": "ok:5",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:0",
+    "cnbc_tech": "ok:10",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:10,new:1,fail:0",
-    "mix": "agent:82,official_rss:14"
+    "translation": "cached:11,new:0,fail:0",
+    "mix": "agent:85,official_rss:14"
   },
   "items": [
+    {
+      "id": "abeaf7d0fd32",
+      "published_at_utc": "2027-01-01T11:10:00Z",
+      "published_at_bjt": "2027-01-01 19:10",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "纽约州AI安全法正式生效：要求72小时内上报重大事故，OpenAI、谷歌、微软、Meta、Anthropic、SpaceX六巨头已注册",
+      "title_en": "New York's AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "translated": true,
+      "summary_zh": "据路透社报道，美国纽约州《负责任AI安全与教育法》（RAISE Act）周五正式生效，要求年营收超5亿美元的前沿AI开发商在72小时内上报重大安全事故、发布安全框架并每季度提交灾难性风险（50人以上伤亡或超10亿美元损失）评估，首次违规最高罚100万美元、再犯最高300万美元。州长霍楚尔办公室确认，Anthropic、Alphabet旗下谷歌、Meta、微软、OpenAI及SpaceX已完成注册。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2027/01/01/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/",
+      "tickers": [
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA",
+        "GOOG"
+      ],
+      "entities": [
+        "Anthropic",
+        "Google",
+        "Meta",
+        "Microsoft",
+        "OpenAI",
+        "SpaceX",
+        "Kathy Hochul",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "5fc7b2c05498",
       "published_at_utc": "2027-01-01T11:00:01Z",
@@ -44,6 +80,69 @@
       "entities": [
         "OpenAI",
         "Anthropic"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "74028dceef37",
+      "published_at_utc": "2027-01-01T11:00:00Z",
+      "published_at_bjt": "2027-01-01 19:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 3,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "欧盟重申反对任何单方面改变台海现状的行为",
+      "title_en": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
+      "translated": true,
+      "summary_zh": "据路透社布鲁塞尔报道，欧盟外交事务发言人周五表示欧盟反对任何单方面改变台湾海峡现状的行为。在台湾地区领导人赖清德回应特朗普涉台言论、美中围绕半导体出口管制持续博弈之际，该表态进一步凸显台海稳定对全球晶圆代工供应链的战略权重。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "ASML",
+        "EWT"
+      ],
+      "entities": [
+        "European Union",
+        "Taiwan",
+        "TSMC",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "1f02484eac59",
+      "published_at_utc": "2027-01-01T10:36:00Z",
+      "published_at_bjt": "2027-01-01 18:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "小米汽车2026年交付43万辆未达55万辆目标，比亚迪增速创六年新低",
+      "title_en": "BYD posts weakest sales growth in six years as competition intensifies",
+      "translated": true,
+      "summary_zh": "据路透社报道，小米汽车2026年共交付43万辆新车，低于其设定的55万辆年度目标，计划于2027年拓展中国以外市场。与此同时，比亚迪正谈判收购Ineos法国工厂并计划2027年在匈牙利投产以绕开欧盟关税壁垒，但仍面临部分欧盟车型销售禁令等法律阻力。",
+      "summary_en": "",
+      "url": "https://ca.investing.com/news/stock-market-news/byd-posts-weakest-sales-growth-in-six-years-as-competition-intensifies-5033971",
+      "tickers": [
+        "1810.HK",
+        "1211.HK",
+        "0175.HK",
+        "BYDDY",
+        "TSLA"
+      ],
+      "entities": [
+        "Xiaomi",
+        "BYD",
+        "Geely",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -1065,7 +1164,7 @@
       "also_reported_by": []
     },
     {
-      "id": "17702bbd0b25",
+      "id": "82416c1c3719",
       "published_at_utc": "2026-12-31T11:14:00Z",
       "published_at_bjt": "2026-12-31 19:14",
       "track": "macro_cb",
