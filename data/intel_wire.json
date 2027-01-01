@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T21:06:41Z",
-  "updated_at_bjt": "2027-01-02 05:06",
+  "updated_at_utc": "2027-01-01T21:38:11Z",
+  "updated_at_bjt": "2027-01-02 05:38",
   "window_hours": 48,
-  "total_items": 80,
+  "total_items": 79,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:32(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:0",
-    "cnbc_tech": "ok:7",
     "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:7",
     "nextgov_all": "ok:2",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:6,new:0,fail:0",
-    "mix": "agent:72,official_rss:8"
+    "mix": "agent:71,official_rss:8"
   },
   "items": [
     {
@@ -2511,39 +2511,6 @@
         "xAI",
         "Tesla",
         "Anthropic",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "5467ed3874fe",
-      "published_at_utc": "2026-12-30T21:15:00Z",
-      "published_at_bjt": "2026-12-31 05:15",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美股周三收盘重挫：道指跌493点失守5万关口，AI网安担忧升温推升CRWD涨3.4%",
-      "title_en": "Stocks drop as AI uncertainty mounts",
-      "translated": true,
-      "summary_zh": "据路透社报道，美联储放鹰纪要叠加AI模型安全与行业前景担忧打压风险偏好，美股周三全线收跌：道指跌493.43点（-0.98%）报49962.51点，标普500跌61.96点（-0.84%）报7331.44点，纳指跌206.51点（-0.83%）报24729.82点。资金大举涌入网络安全板块，CrowdStrike收涨3.4%、Palo Alto Networks涨3%。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
-      "tickers": [
-        "^DJI",
-        "^GSPC",
-        "^IXIC",
-        "CRWD",
-        "PANW"
-      ],
-      "entities": [
-        "Wall Street",
-        "CrowdStrike",
-        "Palo Alto Networks",
-        "Federal Reserve",
         "Reuters"
       ],
       "also_reported_by": []
