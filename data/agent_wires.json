@@ -1,14 +1,64 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T06:35:06Z",
-  "updated_at_bjt": "2027-01-01 14:35",
-  "total_items": 54,
+  "updated_at_utc": "2027-01-01T07:50:08Z",
+  "updated_at_bjt": "2027-01-01 15:50",
+  "total_items": 55,
   "buckets": {
+    "wire_gemini_2": "ok:26/26",
     "wire_muse_1": "ok:2/2",
-    "wire_gemini_2": "ok:25/25",
     "wire_muse_2": "ok:27/27"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T07:22:00Z",
+      "published_at_bjt": "2027-01-01 15:22",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Investing.com",
+      "title_zh": "理想汽车12月交付41553辆，同比下降6%",
+      "title_en": "Li Auto December deliveries fall 6%",
+      "summary_zh": "据理想汽车周五公布数据，公司2026年12月共交付新车41553辆，较上年同期下降6%。在国内电动车市场竞争白热化叠加美国立法封禁中国汽车至2042年的背景下，中国造车新势力年末交付增速普遍承压。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/latest-news",
+      "tickers": [
+        "LI",
+        "TSLA",
+        "NIO",
+        "XPEV"
+      ],
+      "entities": [
+        "Li Auto",
+        "Investing.com"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T07:20:00Z",
+      "published_at_bjt": "2027-01-01 15:20",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Investing.com",
+      "title_zh": "蔚来12月交付35581辆电动车，同比下滑26%",
+      "title_en": "NIO says Dec EV deliveries fall 26%",
+      "summary_zh": "据蔚来周五公布数据，公司2026年12月共交付电动车35581辆，较上年同期的48135辆大幅下滑26%。在年末国内新能源补贴退坡预期与海外贸易壁垒双重挤压下，投资人将高度关注比亚迪及特斯拉即将披露的2026年四季度交付数据。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/latest-news",
+      "tickers": [
+        "NIO",
+        "TSLA",
+        "LI",
+        "XPEV"
+      ],
+      "entities": [
+        "NIO",
+        "Investing.com"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-01T05:24:00Z",
       "published_at_bjt": "2027-01-01 13:24",
@@ -1348,35 +1398,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T07:33:00Z",
-      "published_at_bjt": "2026-12-31 15:33",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "美被曝权衡对伊朗发动新一轮打击，国际油价暴力拉升逾4%（布油逼近88美元）",
-      "title_en": "Oil prices up over 4% after report that US is weighing new Iran strikes",
-      "summary_zh": "据路透社报道，在《纽约时报》称特朗普正严肃权衡重启对伊朗大规模军事打击、五角大楼已备妥方案（尚未最终拍板）的消息刺激下，国际油价周四涨幅扩大至逾4%。截至07:33 GMT，布伦特原油期货大涨3.64美元（+4.3%）至87.96美元/桶，WTI原油期货飙升4.6%至79.86美元/桶。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "USO",
-        "XLE",
-        "CVX",
-        "XOM"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Pentagon",
-        "Iran",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2026-12-31T07:05:00Z",
