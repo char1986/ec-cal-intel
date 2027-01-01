@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T03:20:05Z",
-  "updated_at_bjt": "2027-01-01 11:20",
-  "total_items": 65,
+  "updated_at_utc": "2027-01-01T03:35:08Z",
+  "updated_at_bjt": "2027-01-01 11:35",
+  "total_items": 64,
   "buckets": {
+    "wire_muse_1": "ok:3/3",
     "wire_gemini_2": "ok:31/31",
-    "wire_muse_2": "ok:30/30",
-    "wire_muse_1": "ok:4/4"
+    "wire_muse_2": "ok:30/30"
   },
   "items": [
     {
@@ -1707,26 +1707,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T02:42:47Z",
-      "published_at_bjt": "2026-12-31 10:42",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "White House",
-      "title_zh": "特朗普签署公告：2027年起对精炼铜进口征收15%关税，2028年升至30%",
-      "title_en": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
-      "summary_zh": "白宫宣布，特朗普依据《1962年贸易扩张法》第232条签署公告，自2027年1月1日起对包括铜合金在内的精炼铜进口征收15%从价关税，2028年1月1日起税率升至30%。商务部还将在未来数周提出将更多铜衍生品纳入关税范围，此举将直接抬高美国电网与AI基础设施建设的铜材进口成本，并利好本土铜冶炼产能扩张。",
-      "summary_en": "",
-      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "U.S. Department of Commerce"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
     }
   ]
 }
