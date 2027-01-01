@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T13:35:33Z",
-  "updated_at_bjt": "2027-01-01 21:35",
+  "updated_at_utc": "2027-01-01T14:49:01Z",
+  "updated_at_bjt": "2027-01-01 22:49",
   "window_hours": 48,
-  "total_items": 97,
+  "total_items": 90,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:39(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:5",
-    "nextgov_all": "ok:5",
-    "eia_energy": "ok:1",
-    "cnbc_tech": "ok:9",
+    "eia_energy": "ok:0",
+    "nextgov_all": "ok:4",
     "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:9",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:10,new:0,fail:0",
-    "mix": "agent:84,official_rss:13"
+    "translation": "cached:9,new:0,fail:0",
+    "mix": "agent:78,official_rss:12"
   },
   "items": [
     {
@@ -51,7 +51,7 @@
       "also_reported_by": []
     },
     {
-      "id": "abeaf7d0fd32",
+      "id": "4567697e5b18",
       "published_at_utc": "2027-01-01T11:10:00Z",
       "published_at_bjt": "2027-01-01 19:10",
       "track": "policy_regulation",
@@ -2783,206 +2783,6 @@
         "WTI crude",
         "Strategic Petroleum Reserve"
       ],
-      "also_reported_by": []
-    },
-    {
-      "id": "79a7c3a46a77",
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 3,
-      "source": "WSJ",
-      "tier": 80,
-      "title_zh": "美国12月芝加哥PMI降至53.9大幅低于预期，生产分项跌入收缩",
-      "title_en": "Chicago Business Activity Rose at Slower Pace in December",
-      "translated": true,
-      "summary_zh": "MNI芝加哥商业景气指数12月降至53.9，低于WSJ调查预期56.4和11月前值57.4，虽仍高于50荣枯线，但生产分项大跌13.1点、自8月以来首次跌入收缩区间，就业与供应商交货亦走弱。价格支付分项骤降11点至3月以来最低、新订单仅微升0.8点，显示年末美国中西部工业动能明显降温，为今晚美联储会议纪要前增添增长放缓信号。",
-      "summary_en": "",
-      "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92",
-      "tickers": [],
-      "entities": [
-        "MNI Indicators",
-        "ISM-Chicago",
-        "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "8f2f6c879654",
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "MNI",
-      "tier": 40,
-      "title_zh": "美国12月芝加哥商业景气指数降至53.9，低于预期56.0，生产分项跌入收缩",
-      "title_en": "Chicago Business Barometer Slips to 53.9 as Production Contracts and Backlogs Grow",
-      "translated": true,
-      "summary_zh": "MNI周三公布，12月芝加哥商业景气指数从11月的57.4降至53.9，低于市场预期的56.0，但连续第四个月高于50荣枯线；生产分项指数大跌13.1点、自8月以来首次跌入收缩，新订单仅回升0.8点。未完成订单积压分项再涨10点至2021年8月以来最高，受访企业称货物运输困难与产能受限是积压主因，显示年末美国中西部扩张动能明显放缓。",
-      "summary_en": "",
-      "url": "https://24x7news.us/articles/chicago-business-barometer-december-production-backlogs-2026",
-      "tickers": [],
-      "entities": [
-        "MNI",
-        "Chicago Business Barometer",
-        "ISM-Chicago"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "23605c2557f2",
-      "published_at_utc": "2026-12-30T14:45:00Z",
-      "published_at_bjt": "2026-12-30 22:45",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "MNI / TradingView",
-      "tier": 40,
-      "title_zh": "美国12月芝加哥PMI降至53.9逊于预期56.2，创8月以来最低扩张读数",
-      "title_en": "Chicago PMI Expands for Fourth Consecutive Month",
-      "translated": true,
-      "summary_zh": "周三公布的数据显示，美国12月芝加哥采购经理人指数（PMI）环比回落3.5点至53.9，低于市场预期的56.0—56.2及前值57.4，为8月以来最低水平。尽管该指标仍位于50荣枯线上方并连续第四个月保持扩张，但制造业活动增速超预期放缓，为稍后公布的美联储12月会议纪要及2027年初利率路径增添观察维度。",
-      "summary_en": "",
-      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
-      "tickers": [
-        "^GSPC",
-        "^DJI",
-        "DX-Y.NYB",
-        "^TNX"
-      ],
-      "entities": [
-        "Chicago PMI",
-        "MNI",
-        "Federal Reserve"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "f2387092269e",
-      "published_at_utc": "2026-12-30T14:42:00Z",
-      "published_at_bjt": "2026-12-30 22:42",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "美股开盘涨跌互现：标普500涨0.05%、纳斯达克涨0.15%，AI股企稳等待美联储纪要",
-      "title_en": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
-      "translated": true,
-      "summary_zh": "美股周三开盘，标普500指数涨3.9点、涨幅0.05%至7397.32点，纳斯达克综合指数涨36.7点、涨幅0.15%至24973.02点，道琼斯工业平均指数则跌7.3点、跌幅0.01%至50448.66点，AI交易在连跌两日后企稳。投资者仍对AI支出的可持续性与地缘紧张保持谨慎，市场预计美联储1月加息25个基点的概率为85%，今晚公布的12月会议纪要成为焦点。",
-      "summary_en": "",
-      "url": "https://www.thestandard.com.hk/finance/article/352709/SP-500-Nasdaq-open-higher-as-AI-stocks-recover-before-Fed-minutes",
-      "tickers": [
-        "^DJI",
-        "^GSPC",
-        "^IXIC",
-        "NVDA",
-        "GOOGL",
-        "AVGO"
-      ],
-      "entities": [
-        "S&P 500",
-        "Nasdaq Composite",
-        "Dow Jones Industrial Average",
-        "Federal Reserve",
-        "CME FedWatch",
-        "Wall Street",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "f0d984505a6b",
-      "published_at_utc": "2026-12-30T14:30:00Z",
-      "published_at_bjt": "2026-12-30 22:30",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters / Business Wire",
-      "tier": 80,
-      "title_zh": "NRG Energy签署15年期1GW AI超算供电大单，拟斥资32亿美元建德州燃气电站",
-      "title_en": "NRG Energy to Build $3.2 Billion Texas Plant Under 15-Year AI Hyperscaler Deal",
-      "translated": true,
-      "summary_zh": "据路透社报道，美国电力巨头NRG Energy周三宣布与一家未具名投资级全球云与AI超大规模厂商签署15年期购电协议（PPA），为德州新增约1GW数据中心负荷供电，并支撑新建耗资32亿美元、总装机1.2GW的配套燃气电站（预计年调整后EBITDA约5亿美元）。公司同时披露正就另外2.4GW潜在项目推进谈判，并重申2026—2027年30亿美元回购计划（含即将启动的10亿美元加速回购）。",
-      "summary_en": "",
-      "url": "https://energynow.com/2026/12/nrg-energy-to-build-3-2-billion-texas-plant-under-15-year-ai-hyperscaler-deal/",
-      "tickers": [
-        "NRG",
-        "VST",
-        "CEG",
-        "GEV"
-      ],
-      "entities": [
-        "NRG Energy",
-        "ERCOT",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "cc32b4188755",
-      "published_at_utc": "2026-12-30T14:15:00Z",
-      "published_at_bjt": "2026-12-30 22:15",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "AI网攻波及全球银行业：中国大行重启人工付款核验，多国监管紧急升级防御",
-      "title_en": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-      "translated": true,
-      "summary_zh": "据路透社报道，继黑客借助被攻陷的ERP与办公软件利用银企直连通道发起未经人工审批的欺诈转账（波及逾50家第三方支付机构结算账户）后，中国主要银行正重启人工付款复核并审查第三方支付伙伴，中国央行亦证实支付清算协会已要求全行业排查风险。同期路透社伦敦汇总称，受年末AI辅助网攻浪潮冲击，全球多国银行及监管机构（含印度央行、欧洲银行等）正同步收紧网络安全防御与支付权限。",
-      "summary_en": "",
-      "url": "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
-      "tickers": [
-        "1398.HK",
-        "0939.HK",
-        "3988.HK",
-        "CRWD",
-        "PANW",
-        "FTNT"
-      ],
-      "entities": [
-        "PBOC",
-        "Ministry of Public Security",
-        "Payment & Clearing Association of China",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "ef9539f2652b",
-      "published_at_utc": "2026-12-30T14:00:00Z",
-      "published_at_bjt": "2026-12-30 22:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "official_rss",
-      "agent_id": "",
-      "importance": 4,
-      "source": "EIA",
-      "tier": 100,
-      "title_zh": "绕过霍尔木兹海峡的管道为中东原油提供重要出口",
-      "title_en": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
-      "translated": true,
-      "summary_zh": "",
-      "summary_en": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pipelines move crude oil to the ports o...",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
-      "tickers": [],
-      "entities": [],
       "also_reported_by": []
     }
   ]
