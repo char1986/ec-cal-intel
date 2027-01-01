@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-31T23:50:05Z",
-  "updated_at_bjt": "2027-01-01 07:50",
-  "total_items": 70,
+  "updated_at_utc": "2027-01-01T00:05:07Z",
+  "updated_at_bjt": "2027-01-01 08:05",
+  "total_items": 69,
   "buckets": {
+    "wire_muse_2": "ok:33/33",
     "wire_gemini_2": "ok:32/32",
-    "wire_muse_1": "ok:4/4",
-    "wire_muse_2": "ok:34/34"
+    "wire_muse_1": "ok:4/4"
   },
   "items": [
     {
@@ -35,6 +35,69 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T21:51:06Z",
+      "published_at_bjt": "2027-01-01 05:51",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "美股年末最后交易日连续第四日下跌：标普500跌0.90%至7265.61点，纳斯达克综合指数跌0.96%",
+      "title_en": "US stocks stumble to end 2026, down for fourth straight day",
+      "summary_zh": "Reuters报道，美股在2026年最后一个交易日连续第四个交易日下跌，道琼斯工业平均指数跌441.73点、跌幅0.88%，至49520.78点，标普500指数跌65.83点、跌幅0.90%，至7265.61点，纳斯达克综合指数跌236.65点、跌幅0.96%，至24493.17点，三大指数全年涨幅分别为3.03%、6.14%和5.38%，为2022年以来最小年度涨幅，标普500更连续四个月下跌、为1957年扩容以来首次。NVDA跌1.3%、全年跌27.7%，市值降至3.28万亿美元，MU跌2.6%、AMD跌1.4%，而铜矿股逆势大涨，FCX涨12.5%、SCCO涨4.5%，基准10年期美债收益率则升至10月14日以来最高。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+      "tickers": [
+        "NVDA",
+        "AAPL",
+        "MU",
+        "AMD",
+        "FCX",
+        "SCCO"
+      ],
+      "entities": [
+        "S&P 500",
+        "Dow Jones Industrial Average",
+        "Nasdaq Composite",
+        "Nvidia",
+        "Apple",
+        "Micron Technology",
+        "Advanced Micro Devices",
+        "Philadelphia SE Semiconductor index",
+        "Freeport-McMoRan",
+        "Southern Copper",
+        "Federal Reserve",
+        "Donald Trump",
+        "Iran"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2026-12-31T21:48:38Z",
+      "published_at_bjt": "2027-01-01 05:48",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国将加拿大乘用车及核心汽车零部件关税由25%上调至35%，USMCA合规产品仅对非美国成分征税",
+      "title_en": "US raises tariff on Canadian passenger vehicles to 35% from 25%",
+      "summary_zh": "Reuters报道，美国总统特朗普周四签署公告，将加拿大乘用车关税由25%上调至35%，加拿大核心汽车零部件同样适用35%的从价关税，白宫称此举是回应加拿大损害美国汽车产业国家安全的行动，税率低于特朗普8月威胁的50%。符合USMCA优惠待遇的加拿大乘用车及零部件仅按非美国成分价值征税，加征关税将在美国商务部于《联邦公报》公布细节后一周内生效，丰田与本田从加拿大工厂向美国出口的热门SUV以及大量进口发动机等零部件将首当其冲，北美汽车供应链成本与竞争力料进一步承压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "White House",
+        "USMCA",
+        "US Commerce Department",
+        "Toyota Motor",
+        "Honda Motor",
+        "Canada"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-31T21:15:00Z",
@@ -117,44 +180,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T19:53:36Z",
-      "published_at_bjt": "2027-01-01 03:53",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美股年末最后交易日三大指数跌逾1%：标普500跌1.24%至7240.17点，纳斯达克综合指数跌1.42%",
-      "title_en": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh",
-      "summary_zh": "Reuters报道，美股在2026年最后一个交易日走低，道琼斯工业平均指数跌568.99点、跌幅1.14%，至49393.62点，标普500指数跌91.27点、跌幅1.24%，至7240.17点，纳斯达克综合指数跌350.47点、跌幅1.42%，至24379.35点，三大指数料录得2022年以来最小年度涨幅，标普500更料连续四个月下跌、为1957年扩容以来首次。NVDA跌1.7%、全年跌约28%，市值降至3.2万亿美元，标普500信息技术指数跌1.6%，而铜矿股逆势大涨，FCX涨12.4%、SCCO涨5.2%，基准10年期美债收益率则升至5.208%、为10月14日以来最高。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
-      "tickers": [
-        "NVDA",
-        "AAPL",
-        "MU",
-        "AMD",
-        "FCX",
-        "SCCO"
-      ],
-      "entities": [
-        "S&P 500",
-        "Dow Jones Industrial Average",
-        "Nasdaq Composite",
-        "Nvidia",
-        "Apple",
-        "Micron Technology",
-        "Advanced Micro Devices",
-        "Philadelphia SE Semiconductor index",
-        "Freeport-McMoRan",
-        "Southern Copper",
-        "Federal Reserve",
-        "Donald Trump",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2026-12-31T19:50:00Z",
@@ -1787,61 +1812,6 @@
         "United Airlines",
         "Alaska Airlines",
         "Donald Trump"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T23:53:00Z",
-      "published_at_bjt": "2026-12-31 07:53",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Bloomberg",
-      "title_zh": "亚股料在年末最后交易日走低：恒生指数期货跌0.7%、澳股期货跌0.6%，美联储纪要偏鹰",
-      "title_en": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
-      "summary_zh": "亚洲股市料在年末最后交易日的清淡交易中走低，截至东京时间07:51恒生指数期货跌0.7%、澳大利亚S&P/ASX 200期货跌0.6%，日本与韩国市场因除夕休市；美股标普500指数周三跌0.8%、连续第三个交易日下跌，纳斯达克100指数跌0.7%，美国10年期国债收益率升1个基点至5.07%。美联储12月8日至9日会议纪要显示所有官员支持加息、几乎所有官员认为基准前景下有必要进一步加息，且几乎所有与会者认为通胀风险偏高并向上倾斜，叠加美国本周末生效的对华先进AI芯片限制可能招致中国报复，NVDA与META周三下跌、美国芯片股指数跌1.5%，布伦特原油跌逾2.5%至每桶约87美元，现货黄金早盘基本持平于每盎司3529.12美元。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-set-to-drop-after-hawkish-fed-minutes%3a-markets-wrap/92616744",
-      "tickers": [
-        "NVDA",
-        "META"
-      ],
-      "entities": [
-        "Hang Seng Index futures",
-        "S&P/ASX 200 futures",
-        "S&P 500",
-        "Nasdaq 100",
-        "Federal Reserve",
-        "FOMC",
-        "Nvidia",
-        "Meta Platforms",
-        "Brent crude",
-        "gold"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-30T22:17:00Z",
-      "published_at_bjt": "2026-12-31 06:17",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "特朗普高级国安幕僚在海湖庄园开会讨论对伊朗下一步行动，包括潜在军事行动",
-      "title_en": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
-      "summary_zh": "据两名知情人士透露，美国总统特朗普的高级国家安全幕僚周三在佛罗里达州海湖庄园开会，讨论对伊朗的下一步行动，其中一名知情人士称议程包括潜在军事行动，另一名知情人士称古巴也可能在议程上，白宫未立即回应置评请求。特朗普此前多次警告可能在数周收紧对德黑兰经济压力后重启对伊朗的军事行动，并暗示伊朗可能向古巴供应了周一美军空袭所针对的无人机，中东能源供应与航运风险因此再度升温。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "Iran",
-        "Cuba",
-        "National Security Council",
-        "Mar-a-Lago",
-        "White House"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
