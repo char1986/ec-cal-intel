@@ -1,24 +1,58 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T14:50:34Z",
-  "updated_at_bjt": "2027-01-01 22:50",
+  "updated_at_utc": "2027-01-01T15:05:34Z",
+  "updated_at_bjt": "2027-01-01 23:05",
   "window_hours": 48,
-  "total_items": 90,
+  "total_items": 91,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:37(drop:0)",
+    "agent_wires": "ok:agent:36(drop:0)",
     "fed_press": "ok:0",
-    "nextgov_all": "ok:4",
     "dcd_rss": "ok:5",
     "eia_energy": "ok:0",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:9",
+    "nextgov_all": "ok:4",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:9,new:0,fail:0",
-    "mix": "agent:78,official_rss:12"
+    "mix": "agent:79,official_rss:12"
   },
   "items": [
+    {
+      "id": "77cd5572931c",
+      "published_at_utc": "2027-01-01T14:38:00Z",
+      "published_at_bjt": "2027-01-01 22:38",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国对华芯片管制立法料周五未经特朗普签署成为法律，要求企业追踪芯片防走私并收紧盟友对华设备出口",
+      "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "translated": true,
+      "summary_zh": "Reuters报道，全面收紧中国获取美国敏感计算机芯片技术的立法若特朗普遵守不否决承诺，将于周五未经其签署成为法律；国会12月一致通过该法案，法案将加强对先进芯片和芯片制造设备的出口管制，要求企业追踪芯片以防走私，并收紧美国盟友向中国出口芯片制造设备的限制。北京已警告将采取反制措施并称立法将“严重损害双边关系”，其影响料波及整个半导体行业，可能损害AMD、Broadcom和ASML等公司的销售，并因设备技术支持受扰而拖慢中国AI进展。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "US Congress",
+        "Nvidia",
+        "Advanced Micro Devices",
+        "Broadcom",
+        "ASML",
+        "China"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "f831d73a987c",
       "published_at_utc": "2027-01-01T11:53:00Z",
