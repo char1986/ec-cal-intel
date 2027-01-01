@@ -1,14 +1,100 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T12:05:06Z",
-  "updated_at_bjt": "2027-01-01 20:05",
+  "updated_at_utc": "2027-01-01T12:20:06Z",
+  "updated_at_bjt": "2027-01-01 20:20",
   "total_items": 40,
   "buckets": {
+    "wire_gemini_2": "ok:23/23",
     "wire_muse_2": "ok:16/16",
-    "wire_muse_1": "ok:1/1",
-    "wire_gemini_2": "ok:23/23"
+    "wire_muse_1": "ok:1/1"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T11:10:00Z",
+      "published_at_bjt": "2027-01-01 19:10",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "纽约州AI安全法正式生效：要求72小时内上报重大事故，OpenAI、谷歌、微软、Meta、Anthropic、SpaceX六巨头已注册",
+      "title_en": "New York's AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "summary_zh": "据路透社报道，美国纽约州《负责任AI安全与教育法》（RAISE Act）周五正式生效，要求年营收超5亿美元的前沿AI开发商在72小时内上报重大安全事故、发布安全框架并每季度提交灾难性风险（50人以上伤亡或超10亿美元损失）评估，首次违规最高罚100万美元、再犯最高300万美元。州长霍楚尔办公室确认，Anthropic、Alphabet旗下谷歌、Meta、微软、OpenAI及SpaceX已完成注册。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2027/01/01/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/",
+      "tickers": [
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ],
+      "entities": [
+        "Anthropic",
+        "Google",
+        "Meta",
+        "Microsoft",
+        "OpenAI",
+        "SpaceX",
+        "Kathy Hochul",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T11:00:00Z",
+      "published_at_bjt": "2027-01-01 19:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "欧盟重申反对任何单方面改变台海现状的行为",
+      "title_en": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
+      "summary_zh": "据路透社布鲁塞尔报道，欧盟外交事务发言人周五表示欧盟反对任何单方面改变台湾海峡现状的行为。在台湾地区领导人赖清德回应特朗普涉台言论、美中围绕半导体出口管制持续博弈之际，该表态进一步凸显台海稳定对全球晶圆代工供应链的战略权重。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "ASML",
+        "EWT"
+      ],
+      "entities": [
+        "European Union",
+        "Taiwan",
+        "TSMC",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T10:36:00Z",
+      "published_at_bjt": "2027-01-01 18:36",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "小米汽车2026年交付43万辆未达55万辆目标，比亚迪增速创六年新低",
+      "title_en": "BYD posts weakest sales growth in six years as competition intensifies",
+      "summary_zh": "据路透社报道，小米汽车2026年共交付43万辆新车，低于其设定的55万辆年度目标，计划于2027年拓展中国以外市场。与此同时，比亚迪正谈判收购Ineos法国工厂并计划2027年在匈牙利投产以绕开欧盟关税壁垒，但仍面临部分欧盟车型销售禁令等法律阻力。",
+      "summary_en": "",
+      "url": "https://ca.investing.com/news/stock-market-news/byd-posts-weakest-sales-growth-in-six-years-as-competition-intensifies-5033971",
+      "tickers": [
+        "1810.HK",
+        "1211.HK",
+        "0175.HK",
+        "BYDDY",
+        "TSLA"
+      ],
+      "entities": [
+        "Xiaomi",
+        "BYD",
+        "Geely",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-01T09:53:00Z",
       "published_at_bjt": "2027-01-01 17:53",
@@ -992,89 +1078,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2026-12-31T11:25:00Z",
-      "published_at_bjt": "2026-12-31 19:25",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "铜油双双狂飙迎接2027：布油全年涨45%逼近90美元，欧洲STOXX 600全年收涨近12%",
-      "title_en": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
-      "summary_zh": "据路透社跨年市场综述，美国被曝权衡重启对伊朗打击叠加特朗普宣布精炼铜关税，推动周四油价大涨逾5%逼近90美元/桶，布伦特原油全年累计涨幅扩大至45%。欧洲STOXX 600指数周四微跌0.1%，但受益于能源与银行股走强全年仍涨近12%；比特币虽在亚洲盘反弹逾4%破50973美元，全年仍料重挫42%，创2022年以来最大年跌幅。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/oil-and-copper-jump-trump-imposes-new-tariffs-and-speculation-grows-over-iran",
-      "tickers": [
-        "BZ=F",
-        "HG=F",
-        "^STOXX",
-        "BTC-USD"
-      ],
-      "entities": [
-        "STOXX 600",
-        "Brent Crude",
-        "Bitcoin",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T11:14:00Z",
-      "published_at_bjt": "2026-12-31 19:14",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "路透调查：供给回升推动2027年油市转向日均250万桶过剩，布油均价预期降至82.33美元",
-      "title_en": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
-      "summary_zh": "据路透社12月对29位经济学家与分析师的调查，随着中东出口恢复及美国增产推动2027年原油市场转向日均约250万桶过剩，市场预计2027年布伦特原油均价为82.33美元/桶（低于11月预期的84.05美元），WTI均价为76.90美元/桶（前值78.54美元）。汇丰预计海湾地区原油总出口将由当前约1550万桶/日升至2027年春季的1800万桶/日，而阿联酋退出OPEC+亦令产油国联盟减产调控难度加大。",
-      "summary_en": "",
-      "url": "https://wmbdradio.com/2026/12/31/oil-prices-seen-easing-in-2027-as-supply-set-to-grow-reuters-poll/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "OPEC+",
-        "HSBC",
-        "IEA",
-        "UniCredit",
-        "UAE",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T10:55:00Z",
-      "published_at_bjt": "2026-12-31 18:55",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "伊朗称霍尔木兹海峡有7艘油轮触碰水雷起火",
-      "title_en": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
-      "summary_zh": "据路透社周四报道，伊朗方面宣称已有7艘油轮在霍尔木兹海峡触碰水雷后起火。此前伊朗刚宣称过去两晚有13艘船只在海峡附近触雷且外长警告美方新打击将威胁全中东，波斯湾核心油气运输航道安全风险骤然升至高点。",
-      "summary_en": "",
-      "url": "https://kelo.com/2026/12/31/factbox-what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "FRO",
-        "STNG",
-        "XLE"
-      ],
-      "entities": [
-        "Iran",
-        "Strait of Hormuz",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
