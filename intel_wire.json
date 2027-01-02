@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T09:05:36Z",
-  "updated_at_bjt": "2027-01-02 17:05",
+  "updated_at_utc": "2027-01-02T09:33:08Z",
+  "updated_at_bjt": "2027-01-02 17:33",
   "window_hours": 48,
-  "total_items": 69,
+  "total_items": 68,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:45(drop:0)",
-    "fed_press": "ok:0",
-    "nextgov_all": "ok:1",
     "dcd_rss": "ok:3",
-    "cnbc_markets": "ok:0",
+    "fed_press": "ok:0",
     "cnbc_tech": "ok:5",
+    "cnbc_markets": "ok:0",
+    "nextgov_all": "ok:1",
     "eia_energy": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:5,new:0,fail:0",
-    "mix": "agent:62,official_rss:7"
+    "mix": "agent:61,official_rss:7"
   },
   "items": [
     {
@@ -2170,38 +2170,6 @@
         "Abbas Araqchi",
         "Donald Trump",
         "Strait of Hormuz"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b16de424fd13",
-      "published_at_utc": "2026-12-31T09:30:00Z",
-      "published_at_bjt": "2026-12-31 17:30",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "AFP / Arab News",
-      "tier": 40,
-      "title_zh": "伊朗称过去两晚有13艘船只在霍尔木兹海峡附近触雷",
-      "title_en": "Iran says 13 ships hit mines near Hormuz over past two nights",
-      "translated": true,
-      "summary_zh": "据法新社及《阿拉伯新闻报》周四报道，伊朗方面宣称过去两晚共有13艘船只在霍尔木兹海峡附近触碰水雷。该水道承担全球约五分之一的原油及天然气海运量，水雷威胁升级正进一步推升波斯湾航运保费与原油地缘溢价。",
-      "summary_en": "",
-      "url": "https://www.arabnews.com/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "FRO",
-        "STNG",
-        "XLE"
-      ],
-      "entities": [
-        "Strait of Hormuz",
-        "Iran",
-        "AFP",
-        "Arab News"
       ],
       "also_reported_by": []
     }
