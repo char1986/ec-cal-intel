@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T06:05:06Z",
-  "updated_at_bjt": "2027-01-02 14:05",
-  "total_items": 41,
+  "updated_at_utc": "2027-01-02T06:35:06Z",
+  "updated_at_bjt": "2027-01-02 14:35",
+  "total_items": 42,
   "buckets": {
+    "wire_muse_1": "ok:7/7",
     "wire_muse_2": "ok:14/14",
-    "wire_gemini_2": "ok:21/21",
-    "wire_muse_1": "ok:6/6"
+    "wire_gemini_2": "ok:21/21"
   },
   "items": [
     {
@@ -56,6 +56,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T04:25:17Z",
+      "published_at_bjt": "2027-01-02 12:25",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美以再袭伊朗，WTI原油周末交易跳涨近8%",
+      "title_en": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "summary_zh": "美以周五空袭伊朗并针对其最高领袖后，经纪商IG平台上WTI原油期货周末交易跳涨近8%，此前周四布伦特原油已涨7.1%至每桶90.33美元、WTI涨5.9%至80.87美元。市场紧盯伊朗报复是否打击海湾能源基础设施或扰乱霍尔木兹海峡航运，若供应流受实质冲击，周一开盘油价与航运风险溢价将进一步上行。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Israel",
+        "Strait of Hormuz",
+        "IG"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2027-01-02T04:25:00Z",
