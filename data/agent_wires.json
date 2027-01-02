@@ -1,14 +1,62 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T05:50:06Z",
-  "updated_at_bjt": "2027-01-02 13:50",
-  "total_items": 39,
+  "updated_at_utc": "2027-01-02T06:05:06Z",
+  "updated_at_bjt": "2027-01-02 14:05",
+  "total_items": 41,
   "buckets": {
+    "wire_muse_2": "ok:14/14",
     "wire_gemini_2": "ok:21/21",
-    "wire_muse_1": "ok:6/6",
-    "wire_muse_2": "ok:12/12"
+    "wire_muse_1": "ok:6/6"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T05:15:00Z",
+      "published_at_bjt": "2027-01-02 13:15",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "伊朗革命卫队宣布自德黑兰时间17:00起禁止油轮靠泊海湾及阿曼湾油码头，违令码头将被视为“合法目标”",
+      "title_en": "Iran's Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals",
+      "summary_zh": "Reuters引述伊朗国家电视台报道，伊朗革命卫队宣布自周六德黑兰时间17:00（北京时间21:30）起，禁止油轮在海湾及阿曼湾的油码头靠泊，并警告任何违令的码头都将被视为“合法目标”。该禁令直接威胁海湾产油国经波斯湾与阿曼湾的原油装载与出口，若码头停靠受阻或遭打击，全球油气供应与航运风险将进一步急剧上升。",
+      "summary_en": "",
+      "url": "https://www.devdiscourse.com/article/international/4027653-irans-revolutionary-guards-ban-oil-tankers-from-docking-at-gulf-and-gulf-of-oman-terminals",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Islamic Revolutionary Guard Corps",
+        "Persian Gulf",
+        "Gulf of Oman",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T04:44:00Z",
+      "published_at_bjt": "2027-01-02 12:44",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美以恢复打击伊朗后WTI周末盘跳涨近8%，市场紧盯伊朗是否攻击地区能源设施",
+      "title_en": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "summary_zh": "Reuters报道，美以对伊朗的新一轮空袭令油价再承上行压力，WTI原油期货在经纪商IG的周末交易平台跳涨近8%，此前周四最后一个交易日Brent已涨7.1%至每桶90.33美元、WTI涨5.9%至80.87美元。市场正密切关注伊朗是否攻击地区能源基础设施，霍尔木兹海峡在冲突前承载全球约20%的石油流量，任何进一步扰动都可能加剧供应紧张并推高航运风险溢价与运费。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "United States",
+        "Israel",
+        "Strait of Hormuz",
+        "IG",
+        "Sparta Commodities",
+        "Kpler"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2027-01-02T04:25:00Z",
       "published_at_bjt": "2027-01-02 12:25",
