@@ -1,14 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T04:35:05Z",
-  "updated_at_bjt": "2027-01-02 12:35",
-  "total_items": 38,
+  "updated_at_utc": "2027-01-02T05:50:06Z",
+  "updated_at_bjt": "2027-01-02 13:50",
+  "total_items": 39,
   "buckets": {
-    "wire_muse_2": "ok:12/12",
-    "wire_gemini_2": "ok:20/20",
-    "wire_muse_1": "ok:6/6"
+    "wire_gemini_2": "ok:21/21",
+    "wire_muse_1": "ok:6/6",
+    "wire_muse_2": "ok:12/12"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T04:25:00Z",
+      "published_at_bjt": "2027-01-02 12:25",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美以重启空袭伊朗引爆油价周末盘飙升：IG平台WTI暴涨近8%，布伦特2026年已涨48%",
+      "title_en": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "summary_zh": "据路透社新加坡报道，在美以对伊朗重启空袭并针对其高层后，经纪商IG平台周末交易显示美油WTI期货暴涨近8%，市场高度警惕伊朗反击导致地区能源设施与霍尔木兹海峡（战前承载全球20%海运原油）中断。此前周四年末收官日布伦特原油已大涨7.1%至90.33美元/桶（全年累涨约48%），WTI涨5.9%至80.87美元/桶（全年累涨41%），双双创2021年以来最大年涨幅。",
+      "summary_en": "",
+      "url": "https://wmbdradio.com/2027/01/01/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "XOM",
+        "CVX",
+        "OXY",
+        "GLD"
+      ],
+      "entities": [
+        "IG Group",
+        "Sparta Commodities",
+        "Kpler",
+        "Strait of Hormuz",
+        "Iran",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-02T03:21:00Z",
       "published_at_bjt": "2027-01-02 11:21",
@@ -133,6 +165,37 @@
       ],
       "origin": "agent",
       "agent_id": "muse_1"
+    },
+    {
+      "published_at_utc": "2027-01-02T03:00:00Z",
+      "published_at_bjt": "2027-01-02 11:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "以色列总理埃森科特称对伊军事行动将分阶段持续推进，已为长期作战做好准备",
+      "title_en": "Israel says Iran assault will take time",
+      "summary_zh": "据路透社报道，以色列总理加迪·埃森科特周六发表声明称，美以联合打击伊朗核与军事能力将是“可能旷日持久的行动”，并指责德黑兰加速推进核与化学等大规模杀伤性武器能力、外交轨道已耗尽。以军官员表示行动将分阶段削弱伊朗军力、经济引擎与国防工业，同时警告黎巴嫩真主党切勿挑衅并已做好“多线作战”准备。",
+      "summary_en": "",
+      "url": "https://theprint.in/world/israel-says-iran-assault-will-take-time/3142376/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "LMT",
+        "RTX",
+        "NOC",
+        "GLD"
+      ],
+      "entities": [
+        "Gadi Eisenkot",
+        "Yair Lapid",
+        "Israel",
+        "Iran",
+        "Hezbollah",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2027-01-02T02:52:28Z",
@@ -998,36 +1061,6 @@
       "entities": [
         "NIO",
         "Investing.com"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T05:24:00Z",
-      "published_at_bjt": "2027-01-01 13:24",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "中国商务部誓言反制美国“禁售中国汽车至2042年”新法",
-      "title_en": "China vows countermeasures over US law banning Chinese cars",
-      "summary_zh": "据路透社上海报道，中国商务部发言人周五表示“坚决反对”美国总统特朗普签署的《网联汽车安全法》（禁止中国汽车进入美国市场至少至2042年，且美商务部可无限期延长），并称将适时坚决采取反制措施维护国家利益。上月中国已就此法案召见通用汽车等支持立法的美国车企，美中汽车与贸易摩擦在2027年开年进一步升级。",
-      "summary_en": "",
-      "url": "https://www.globalbankingandfinance.com/china-vows-countermeasures-over-us-law-banning-chinese-cars/",
-      "tickers": [
-        "GM",
-        "F",
-        "TSLA",
-        "BYDDY",
-        "NIO",
-        "XPEV",
-        "LI"
-      ],
-      "entities": [
-        "China Commerce Ministry",
-        "Donald Trump",
-        "General Motors",
-        "Reuters"
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
