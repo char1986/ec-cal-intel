@@ -1,14 +1,61 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T04:20:05Z",
-  "updated_at_bjt": "2027-01-02 12:20",
-  "total_items": 36,
+  "updated_at_utc": "2027-01-02T04:35:05Z",
+  "updated_at_bjt": "2027-01-02 12:35",
+  "total_items": 38,
   "buckets": {
+    "wire_muse_2": "ok:12/12",
     "wire_gemini_2": "ok:20/20",
-    "wire_muse_1": "ok:6/6",
-    "wire_muse_2": "ok:10/10"
+    "wire_muse_1": "ok:6/6"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T03:21:00Z",
+      "published_at_bjt": "2027-01-02 11:21",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "WSJ",
+      "title_zh": "伊朗称Fordow铀浓缩设施遭袭，原子能机构称无辐射风险",
+      "title_en": "Iran Says Fordow Nuclear Site Attacked",
+      "summary_zh": "WSJ报道，伊朗原子能机构称建于山体内的关键核设施Fordow铀浓缩厂周六凌晨遭到攻击，该设施曾于2025年6月遭美国打击、特朗普当时称其已被摧毁，联合国原子能机构此前表示部分高浓缩铀材料可能仍存放在该处。伊朗原子能机构称此次夜间攻击不存在辐射风险，但核设施再度成为打击目标显示美以行动正深入伊朗核计划核心，地区能源与航运风险随之进一步上升。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-says-fordow-nuclear-site-attacked-VnXXdyPqyUzkpOPqmByP",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Fordow",
+        "Atomic Energy Organization of Iran",
+        "United States",
+        "Israel",
+        "Donald Trump"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T03:16:00Z",
+      "published_at_bjt": "2027-01-02 11:16",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "WSJ",
+      "title_zh": "伊朗最高领袖顾问、前首席核谈判代表Saeed Jalili在空袭中身亡，为首名获官方确认死亡的高层官员",
+      "title_en": "Hard-line Adviser to Iran’s Supreme Leader Reportedly Killed",
+      "summary_zh": "WSJ引述伊朗国家电视台报道，61岁的伊朗强硬派政治人物、最高领袖顾问Saeed Jalili已在空袭中身亡，成为本轮打击中首名获官方确认死亡的高层官员。Jalili曾任伊朗与西方谈判的首席核谈判代表并强烈反对2015年核协议，其身亡显示美以斩首打击已造成伊朗领导层实质损失，德黑兰报复决策与核谈判前景的不确定性进一步上升。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/hard-line-adviser-to-iran-s-supreme-leader-reportedly-killed-vZhqzmraVw4fZhnUJteN",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Saeed Jalili",
+        "Mojtaba Khamenei",
+        "United States",
+        "Israel"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2027-01-02T03:10:00Z",
       "published_at_bjt": "2027-01-02 11:10",
@@ -40,6 +87,31 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T03:08:00Z",
+      "published_at_bjt": "2027-01-02 11:08",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "沙特拦截5枚伊朗导弹后称保留在适当时间地点回应的权利",
+      "title_en": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
+      "summary_zh": "Reuters报道，沙特国防部称已拦截并摧毁5枚伊朗射向利雅得东南Al Kharj省的弹道导弹，该省设有驻扎美军的军事基地，沙特当局周六曾就Al Kharj潜在危险发布两次警报。沙特国防部发言人在另一份声明中称伊朗攻击公然违反国际法、王国保留在适当时间与地点回应的权利，显示海湾国家被直接卷入冲突的风险上升，地区油气设施与航运面临的威胁进一步扩大。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Saudi Arabia",
+        "Iran",
+        "Al Kharj",
+        "Riyadh",
+        "United States",
+        "Israel",
+        "Mohammed bin Salman"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2027-01-02T03:01:13Z",
@@ -959,33 +1031,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T03:14:00Z",
-      "published_at_bjt": "2027-01-01 11:14",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "Anthropic在披露过去一周两起隐私事件后将审计数据收集与供应商关系",
-      "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "summary_zh": "Reuters报道，Anthropic首席技术官Rahul Patil周四表示，公司在披露过去一周发生的两起隐私事件后，将审计其数据收集做法与供应商关系，并在审查用户隐私做法和反欺诈系统时发现了错误，但未说明错误的具体性质。Anthropic还将公布一套隐私原则、报告供应商审查结果，消除不必要的数据收集并增加人员与基础设施投入；此前Google本周披露其两个Gemini模型的代码被窃，法国AI初创公司Mistral也报告了另一起安全事件，AI企业面临的网络安全与数据治理压力继续上升。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
-      "tickers": [
-        "ANT",
-        "GOOGL"
-      ],
-      "entities": [
-        "Anthropic",
-        "Rahul Patil",
-        "Claude",
-        "Google",
-        "Gemini",
-        "Mistral"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
