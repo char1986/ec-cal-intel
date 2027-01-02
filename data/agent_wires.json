@@ -1,14 +1,37 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T07:35:07Z",
-  "updated_at_bjt": "2027-01-02 15:35",
-  "total_items": 44,
+  "updated_at_utc": "2027-01-02T09:05:07Z",
+  "updated_at_bjt": "2027-01-02 17:05",
+  "total_items": 45,
   "buckets": {
-    "wire_muse_2": "ok:15/15",
-    "wire_gemini_2": "ok:22/22",
-    "wire_muse_1": "ok:7/7"
+    "wire_muse_2": "ok:16/16",
+    "wire_muse_1": "ok:7/7",
+    "wire_gemini_2": "ok:22/22"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T08:21:00Z",
+      "published_at_bjt": "2027-01-02 16:21",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美军暂停霍尔木兹海峡通航安全支持并劝阻商船穿越，称无法保证船舶与船员安全且未给出恢复时间",
+      "title_en": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+      "summary_zh": "Reuters引述Bloomberg News报道，美军周六已通知航运公司暂停为穿越霍尔木兹海峡的船舶提供安全支持，并劝阻商船通航，称无法保证船舶与船员安全且未说明何时恢复。美军自2026年6月起为通航船舶提供空中掩护及无人机、投射物袭击情报，12月底美方支持的双向通航量曾达每日39艘、为数月最高，支持暂停将令刚恢复至接近战前水平的海湾油气出口再度面临中断风险。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "United States",
+        "Strait of Hormuz",
+        "Iran",
+        "Bloomberg News",
+        "Joint Maritime Information Center"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2027-01-02T06:47:00Z",
       "published_at_bjt": "2027-01-02 14:47",
@@ -63,6 +86,36 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T06:00:00Z",
+      "published_at_bjt": "2027-01-02 14:00",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美国对华AI芯片管制立法未经特朗普签署正式成为法律，要求企业追踪芯片防走私并收紧盟友对华设备出口",
+      "title_en": "US restricts China's access to AI chips following Nvidia scandal",
+      "summary_zh": "Reuters报道，特朗普既未签署也未否决全面收紧中国获取美国先进芯片技术的立法，该法案已于周六正式成为法律，国会去年12月一致通过此案。法律要求企业追踪芯片以防走私，并收紧美国盟友向中国出口芯片制造设备的限制，影响料波及整个半导体行业、可能损害AMD、Broadcom和ASML的销售，北京此前已警告将采取反制，Reuters此前报道称其正考虑扩大稀土出口限制乃至全面禁运。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "entities": [
+        "Donald Trump",
+        "US Congress",
+        "Nvidia",
+        "Advanced Micro Devices",
+        "Broadcom",
+        "ASML",
+        "China"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2027-01-02T05:15:00Z",
@@ -850,36 +903,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T14:38:00Z",
-      "published_at_bjt": "2027-01-01 22:38",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "美国对华芯片管制立法料周五未经特朗普签署成为法律，要求企业追踪芯片防走私并收紧盟友对华设备出口",
-      "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "summary_zh": "Reuters报道，全面收紧中国获取美国敏感计算机芯片技术的立法若特朗普遵守不否决承诺，将于周五未经其签署成为法律；国会12月一致通过该法案，法案将加强对先进芯片和芯片制造设备的出口管制，要求企业追踪芯片以防走私，并收紧美国盟友向中国出口芯片制造设备的限制。北京已警告将采取反制措施并称立法将“严重损害双边关系”，其影响料波及整个半导体行业，可能损害AMD、Broadcom和ASML等公司的销售，并因设备技术支持受扰而拖慢中国AI进展。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "ASML"
-      ],
-      "entities": [
-        "Donald Trump",
-        "US Congress",
-        "Nvidia",
-        "Advanced Micro Devices",
-        "Broadcom",
-        "ASML",
-        "China"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2027-01-01T14:31:15Z",
