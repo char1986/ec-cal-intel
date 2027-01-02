@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T02:05:38Z",
-  "updated_at_bjt": "2027-01-02 10:05",
+  "updated_at_utc": "2027-01-02T02:30:09Z",
+  "updated_at_bjt": "2027-01-02 10:30",
   "window_hours": 48,
-  "total_items": 79,
+  "total_items": 78,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:34(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:0",
+    "nextgov_all": "ok:1",
     "cnbc_markets": "ok:1",
     "cnbc_tech": "ok:5",
-    "nextgov_all": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:4,new:0,fail:0",
-    "mix": "agent:73,official_rss:6"
+    "mix": "agent:72,official_rss:6"
   },
   "items": [
     {
@@ -2476,37 +2476,6 @@
         "US Commerce Department",
         "refined copper",
         "Section 232"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "23f0ee655a58",
-      "published_at_utc": "2026-12-31T02:28:00Z",
-      "published_at_bjt": "2026-12-31 10:28",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "胡塞武装再次袭击沙特首都利雅得，布伦特原油反弹急涨2.4%报86.33美元/桶",
-      "title_en": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-      "translated": true,
-      "summary_zh": "据路透社报道，也门胡塞武装周四对沙特首都利雅得发动新一轮袭击并触发警报，推动国际油价在周三EIA库存激增引发的大跌后迅速反弹逾2%。截至01:15 GMT，布伦特原油期货上涨2.01美元（+2.4%）至86.33美元/桶，中东能源供应风险再度盖过库存压力。",
-      "summary_en": "",
-      "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-after-fresh-houthi-strikes-riyadh",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "entities": [
-        "Houthis",
-        "Riyadh",
-        "Saudi Arabia",
-        "Reuters"
       ],
       "also_reported_by": []
     }
