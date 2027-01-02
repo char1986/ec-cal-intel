@@ -1,14 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T03:35:06Z",
-  "updated_at_bjt": "2027-01-02 11:35",
-  "total_items": 35,
+  "updated_at_utc": "2027-01-02T04:20:05Z",
+  "updated_at_bjt": "2027-01-02 12:20",
+  "total_items": 36,
   "buckets": {
+    "wire_gemini_2": "ok:20/20",
     "wire_muse_1": "ok:6/6",
-    "wire_gemini_2": "ok:19/19",
     "wire_muse_2": "ok:10/10"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T03:10:00Z",
+      "published_at_bjt": "2027-01-02 11:10",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "沙特拦截5枚自伊朗射向美军驻地的弹道导弹，警告保留在合适时机反击权利",
+      "title_en": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
+      "summary_zh": "据路透社报道，沙特国防部周六宣布成功拦截并摧毁5枚自伊朗发射、瞄准利雅得东南阿尔哈杰省（驻有美军基地）的弹道导弹，并谴责此举公然违反国际法，保留在合适时间与地点作出回应的权利。尽管沙特王储此前曾劝说特朗普推迟进一步动武，战火外溢至海湾核心产油国正大幅抬升周一开盘原油供给中断与地缘风险溢价。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XOM",
+        "CVX",
+        "GLD",
+        "LMT",
+        "RTX"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "Iran",
+        "Mohammed bin Salman",
+        "Al Kharj",
+        "United States",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-02T03:01:13Z",
       "published_at_bjt": "2027-01-02 11:01",
