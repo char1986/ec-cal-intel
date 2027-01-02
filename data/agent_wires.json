@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T03:05:05Z",
-  "updated_at_bjt": "2027-01-02 11:05",
-  "total_items": 34,
+  "updated_at_utc": "2027-01-02T03:20:06Z",
+  "updated_at_bjt": "2027-01-02 11:20",
+  "total_items": 33,
   "buckets": {
+    "wire_gemini_2": "ok:19/19",
     "wire_muse_2": "ok:10/10",
-    "wire_muse_1": "ok:4/4",
-    "wire_gemini_2": "ok:20/20"
+    "wire_muse_1": "ok:4/4"
   },
   "items": [
     {
@@ -105,6 +105,38 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T01:02:00Z",
+      "published_at_bjt": "2027-01-02 09:02",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "路透证实美以空袭瞄准伊朗高层，新任最高领袖莫杰塔巴·哈梅内伊下落成谜",
+      "title_en": "US-Israel attacks raise question over fate of Iran's new supreme leader",
+      "summary_zh": "据路透社援引知情人士报道，美以周六对伊朗发动的新一轮空袭确实瞄准了伊朗最高领导层，令继任10个月、长期深居简出的最高领袖莫杰塔巴·哈梅内伊（57岁）生死状况成谜。其父阿里·哈梅内伊在去年开战首日遇袭身亡，而美方此前封锁港口及霍尔木兹海峡航运危机已引发全球能源震荡，伊朗最高层若出现权力真空将进一步加剧地缘与油价极端波动。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2027/01/01/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "NG=F",
+        "GLD",
+        "VIX",
+        "LMT",
+        "RTX"
+      ],
+      "entities": [
+        "Mojtaba Khamenei",
+        "Ali Khamenei",
+        "Iran",
+        "United States",
+        "Israel",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2027-01-02T00:40:00Z",
@@ -878,64 +910,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T02:44:00Z",
-      "published_at_bjt": "2027-01-01 10:44",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "AI热潮引爆芯片需求：韩国12月出口同比翻倍、贸易顺差创纪录，全年创53年最佳表现",
-      "title_en": "South Korea exports post best year in more than half a century on AI boom",
-      "summary_zh": "据路透社首尔报道，受全球AI资本开支推动半导体销售额创历史新高带动，韩国2026年12月出口同比翻倍以上且超预期，推动当月贸易顺差创历史新高。这一“全球贸易金丝雀”指标在2026年录得53年来最佳年度表现，直接印证SK海力士与三星HBM/存储芯片供应链的强劲景气度。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
-      "tickers": [
-        "000660.KS",
-        "005930.KS",
-        "MU",
-        "NVDA",
-        "TSM",
-        "EWY"
-      ],
-      "entities": [
-        "SK Hynix",
-        "Samsung Electronics",
-        "South Korea",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T02:24:00Z",
-      "published_at_bjt": "2027-01-01 10:24",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "特朗普涉台表态后，赖清德新年致辞回应“台湾是台湾、中国是中国”",
-      "title_en": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
-      "summary_zh": "据路透社台北报道，台湾地区领导人赖清德在新年回应美国总统特朗普相关涉台言论时表示“台湾是台湾，中国是中国”。作为全球最大晶圆代工龙头台积电所在地，台海地缘政治言辞升温与半导体出口管制走向仍是2027年AI算力供应链的核心风险锚点。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/world-news/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-5109614",
-      "tickers": [
-        "TSM",
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "EWT"
-      ],
-      "entities": [
-        "Lai Ching-te",
-        "Donald Trump",
-        "TSMC",
-        "Taiwan",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
