@@ -1,14 +1,35 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T01:35:05Z",
-  "updated_at_bjt": "2027-01-02 09:35",
-  "total_items": 30,
+  "updated_at_utc": "2027-01-02T02:05:07Z",
+  "updated_at_bjt": "2027-01-02 10:05",
+  "total_items": 34,
   "buckets": {
-    "wire_muse_2": "ok:10/10",
-    "wire_muse_1": "ok:2/2",
-    "wire_gemini_2": "ok:18/18"
+    "wire_muse_1": "ok:4/4",
+    "wire_gemini_2": "ok:20/20",
+    "wire_muse_2": "ok:10/10"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T01:29:16Z",
+      "published_at_bjt": "2027-01-02 09:29",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "伊拉克人民动员部队四处据点遇袭致死伤，战火扩至巴格达绿区",
+      "title_en": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says",
+      "summary_zh": "伊拉克人民动员部队称其四处据点周六遭袭，包括巴格达绿区内的参谋长总部，袭击造成人员死伤、物资损毁尚未评估，且未指明袭击方。战火由伊朗扩至伊拉克亲伊朗武装据点，意味着海湾能源设施与霍尔木兹航运面临的报复风险进一步上升，油价地缘溢价料难消退。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Iraq Popular Mobilisation Forces",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2027-01-02T01:02:55Z",
       "published_at_bjt": "2027-01-02 09:02",
@@ -34,6 +55,69 @@
       "agent_id": "muse_2"
     },
     {
+      "published_at_utc": "2027-01-02T00:40:00Z",
+      "published_at_bjt": "2027-01-02 08:40",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美以重启对伊朗大规模空袭并击中萨南达季石化厂，伊朗向以色列发射导弹反击",
+      "title_en": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "summary_zh": "据路透社报道，在数月僵持后，美国与以色列于周六凌晨对德黑兰等多座伊朗城市发动新一轮导弹与空袭打击，伊朗西部萨南达季石化厂传出爆炸浓烟；该行动距民主党接管美国国会仅剩两天。以色列军方随后确认监测到伊朗发射导弹，特拉维夫和耶路撒冷响起防空警报并传出拦截爆炸声，全球能源供应链面临剧烈冲击风险。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/world/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-6746186",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "NG=F",
+        "GLD",
+        "LMT",
+        "RTX",
+        "XOM",
+        "CVX"
+      ],
+      "entities": [
+        "United States",
+        "Israel",
+        "Iran",
+        "Sanandaj Petrochemical Plant",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T00:18:00Z",
+      "published_at_bjt": "2027-01-02 08:18",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "Axios称以色列空袭伊朗马什哈德意在暗杀最高领袖莫杰塔巴·哈梅内伊",
+      "title_en": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+      "summary_zh": "据路透社转引Axios及福克斯新闻报道，美以本轮对伊朗东北重镇马什哈德的空袭行动目标直指伊朗新任最高领袖莫杰塔巴·哈梅内伊，令其生死状况及伊朗政局走向骤然充满悬念。若伊朗最高层遭到实质性斩首打击，霍尔木兹海峡航运中断及中东全面战争风险将显著推升下周开盘油价与避险资产波动。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2027/01/01/israel-tried-to-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD",
+        "SLV",
+        "VIX",
+        "LMT",
+        "NOC"
+      ],
+      "entities": [
+        "Mojtaba Khamenei",
+        "Israel",
+        "Iran",
+        "Axios",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
       "published_at_utc": "2027-01-02T00:07:22Z",
       "published_at_bjt": "2027-01-02 08:07",
       "track": "energy_geo",
@@ -57,6 +141,37 @@
       "agent_id": "muse_2"
     },
     {
+      "published_at_utc": "2027-01-01T23:31:00Z",
+      "published_at_bjt": "2027-01-02 07:31",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普证实美军动用导弹战机无人机打击伊朗，警告若袭中东能源设施将“同步抹除”伊朗经济",
+      "title_en": "Trump says US struck Iran in missile, aerial and drone attack",
+      "summary_zh": "据路透社华盛顿报道，美国总统特朗普周五证实美军已对伊朗发动导弹、战机及无人机联合打击，并严厉警告称若伊朗以任何形式袭击地区能源设施，美方将“同步抹除”伊朗能源及其他关键基础设施与经济命脉。此举直接瞄准霍尔木兹海峡油轮遇袭僵局，标志着美国中东军事介入再度重大升级。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2027/01/01/trump-says-us-struck-iran-in-missile-aerial-and-drone-attack/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "GLD",
+        "TLT",
+        "LMT",
+        "RTX"
+      ],
+      "entities": [
+        "Donald Trump",
+        "United States",
+        "Iran",
+        "Strait of Hormuz",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
       "published_at_utc": "2027-01-01T23:30:00Z",
       "published_at_bjt": "2027-01-02 07:30",
       "track": "energy_geo",
@@ -77,6 +192,28 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T22:48:36Z",
+      "published_at_bjt": "2027-01-02 06:48",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美以对伊朗发动新一轮空袭，特朗普警告伊朗勿袭地区能源",
+      "title_en": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+      "summary_zh": "美国与以色列周五对伊朗发动新一轮联合打击，结束数月僵局，特朗普随后证实美军实施导弹、空中与无人机攻击，并警告伊朗若袭击地区能源，其能源与经济基础设施将被同时摧毁。布伦特原油已在周四收于每桶90.33美元、单日涨7.1%，霍尔木兹海峡航运与海湾能源供应风险骤升，周一市场重开料承压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/us-israel-launch-fresh-strikes-iran-axios-reporter-says-2027-01-01/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Iran",
+        "Israel",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2027-01-01T22:30:00Z",
@@ -799,35 +936,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T00:02:00Z",
-      "published_at_bjt": "2027-01-01 08:02",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "全球主权财富基金资产破17万亿美元：2026年对美投资骤降，对华增至四倍、AI吸金623亿美元",
-      "title_en": "Sovereign funds cut US investments as Asia and AI attract more capital",
-      "summary_zh": "据路透社援引Global SWF年度报告报道，2026年全球主权财富基金资产规模首次突破17万亿美元（含养老金与央行在内的国有投资者总规模达65万亿美元），全年共部署3080亿美元。其中美国吸资份额由2025年的1320亿美元（48%）大幅回落至1070亿美元（35%），中国（含香港）投资额暴增至四倍达200亿美元，全球科技与AI投资飙升至623亿美元（占比五分之一），阿布扎比Mubadala以372亿美元重夺全球最大买方。",
-      "summary_en": "",
-      "url": "https://kfgo.com/2026/12/31/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital/",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "MSFT",
-        "GOOGL",
-        "MCHI"
-      ],
-      "entities": [
-        "Global SWF",
-        "Mubadala",
-        "PIF",
-        "China",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
