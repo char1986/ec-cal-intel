@@ -1,14 +1,103 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T10:50:06Z",
-  "updated_at_bjt": "2027-01-02 18:50",
-  "total_items": 49,
+  "updated_at_utc": "2027-01-02T11:50:07Z",
+  "updated_at_bjt": "2027-01-02 19:50",
+  "total_items": 50,
   "buckets": {
-    "wire_gemini_2": "ok:22/22",
-    "wire_muse_2": "ok:19/19",
-    "wire_muse_1": "ok:8/8"
+    "wire_gemini_2": "ok:23/23",
+    "wire_muse_1": "ok:8/8",
+    "wire_muse_2": "ok:19/19"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T11:00:00Z",
+      "published_at_bjt": "2027-01-02 19:00",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "中阿欧印日密集发声：中国谴责美以空袭伊朗，阿联酋确认拦截伊朗弹道导弹",
+      "title_en": "Reaction to renewed US and Israeli strikes on Iran",
+      "summary_zh": "据路透社汇编多国反应，中国外交部正式对美以再度大规模打击伊朗表达反对与谴责，阿联酋外交部则强烈谴责伊朗发射弹道导弹遭其防空拦截。欧盟委员会主席冯德莱恩、印度总理莫迪及日本首相高市早苗均对全球能源安全与贸易冲击表达严重关切，呼吁各方克制并恢复外交谈判。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2027/01/02/reaction-to-renewed-us-and-israeli-strikes-on-iran/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD",
+        "XLE",
+        "EEM"
+      ],
+      "entities": [
+        "China Foreign Ministry",
+        "UAE",
+        "Ursula von der Leyen",
+        "Narendra Modi",
+        "Sanae Takaichi",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T10:11:00Z",
+      "published_at_bjt": "2027-01-02 18:11",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "华尔街日报称美国驻沙特利雅得大使馆遭空袭起火，暂未报告人员伤亡",
+      "title_en": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
+      "summary_zh": "据路透社援引《华尔街日报》报道，美国驻沙特首都利雅得大使馆周六在疑似空袭后发生火灾，初步暂未收到人员伤亡报告。多家外媒亦称利雅得与巴格达美使馆同日均遭无人机袭击，战火直接波及海湾核心金融与外交中枢，显著推升避险资产与原油风险溢价。",
+      "summary_en": "",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/us-embassy-in-riyadh-is-hit-no-casualties-wsj-reports",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD",
+        "VIX",
+        "LMT",
+        "RTX",
+        "XOM"
+      ],
+      "entities": [
+        "US Embassy Riyadh",
+        "Saudi Arabia",
+        "Wall Street Journal",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T09:50:00Z",
+      "published_at_bjt": "2027-01-02 17:50",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "迪拜防空拦截导弹残骸坠落致1死12伤，战火直接外溢至阿联酋金融中心",
+      "title_en": "One killed, 12 injured by debris from air defence interception in Dubai, media office says",
+      "summary_zh": "据路透社报道，迪拜媒体办公室周六确认，当地防空系统拦截来袭导弹产生的坠落残骸造成1人死亡、12人受伤。这是本轮美以与伊朗冲突升级后战火首次直接波及阿联酋商业与金融核心迪拜，或将冲击中东航空航运、保险费率及区域资本避险情绪。",
+      "summary_en": "",
+      "url": "https://kfgo.com/2027/01/02/reaction-to-renewed-us-and-israeli-strikes-on-iran/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD",
+        "VIX",
+        "DAL",
+        "UAL"
+      ],
+      "entities": [
+        "Dubai Media Office",
+        "UAE",
+        "Iran",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-02T09:27:00Z",
       "published_at_bjt": "2027-01-02 17:27",
@@ -1235,37 +1324,6 @@
       "published_at_bjt": "2027-01-01 19:10",
       "track": "policy_regulation",
       "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "纽约州AI安全法正式生效：要求72小时内上报重大事故，OpenAI、谷歌、微软、Meta、Anthropic、SpaceX六巨头已注册",
-      "title_en": "New York's AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-      "summary_zh": "据路透社报道，美国纽约州《负责任AI安全与教育法》（RAISE Act）周五正式生效，要求年营收超5亿美元的前沿AI开发商在72小时内上报重大安全事故、发布安全框架并每季度提交灾难性风险（50人以上伤亡或超10亿美元损失）评估，首次违规最高罚100万美元、再犯最高300万美元。州长霍楚尔办公室确认，Anthropic、Alphabet旗下谷歌、Meta、微软、OpenAI及SpaceX已完成注册。",
-      "summary_en": "",
-      "url": "https://wmbdradio.com/2027/01/01/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/",
-      "tickers": [
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ],
-      "entities": [
-        "Anthropic",
-        "Google",
-        "Meta",
-        "Microsoft",
-        "OpenAI",
-        "SpaceX",
-        "Kathy Hochul",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T11:10:00Z",
-      "published_at_bjt": "2027-01-01 19:10",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
       "importance": 4,
       "source": "Reuters",
       "title_zh": "纽约州AI安全法RAISE Act生效：前沿开发者须在72小时内报告重大安全事件，Anthropic、Google、Meta、Microsoft、OpenAI与SpaceX已登记",
@@ -1294,33 +1352,6 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T11:00:00Z",
-      "published_at_bjt": "2027-01-01 19:00",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "欧盟重申反对任何单方面改变台海现状的行为",
-      "title_en": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
-      "summary_zh": "据路透社布鲁塞尔报道，欧盟外交事务发言人周五表示欧盟反对任何单方面改变台湾海峡现状的行为。在台湾地区领导人赖清德回应特朗普涉台言论、美中围绕半导体出口管制持续博弈之际，该表态进一步凸显台海稳定对全球晶圆代工供应链的战略权重。",
-      "summary_en": "",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says",
-      "tickers": [
-        "TSM",
-        "NVDA",
-        "ASML",
-        "EWT"
-      ],
-      "entities": [
-        "European Union",
-        "Taiwan",
-        "TSMC",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
     }
   ]
 }
