@@ -1,14 +1,60 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T23:35:11Z",
-  "updated_at_bjt": "2027-01-02 07:35",
+  "updated_at_utc": "2027-01-02T00:05:10Z",
+  "updated_at_bjt": "2027-01-02 08:05",
   "total_items": 30,
   "buckets": {
+    "wire_muse_2": "ok:10/10",
     "wire_gemini_2": "ok:18/18",
-    "wire_muse_1": "ok:2/2",
-    "wire_muse_2": "ok:10/10"
+    "wire_muse_1": "ok:2/2"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-01T23:30:00Z",
+      "published_at_bjt": "2027-01-02 07:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特朗普称美军已对伊朗发动导弹、空中与无人机打击，警告伊朗若攻击地区能源设施将被“同时摧毁”",
+      "title_en": "Trump says US struck Iran in missile, aerial and drone attack",
+      "summary_zh": "Reuters报道，特朗普周五在Truth Social发文称，美国当晚对伊朗发动了“现代军事史上罕见”的导弹、空中与无人机打击。这标志着持续10个月的冲突在数月僵局后重新升级，特朗普同时警告伊朗若以任何方式攻击地区能源，其能源、基础设施与经济将被“同时摧毁”，霍尔木兹海峡航运与全球能源供应风险骤升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Iran",
+        "United States",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-01T22:30:00Z",
+      "published_at_bjt": "2027-01-02 06:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "伊朗警告若美国再打击将引发全球经济危机，霍尔木兹海峡附近两艘油轮遭不明投射物击中、四艘油轮触雷爆炸起火",
+      "title_en": "Iran renews threats to hit global economy if US strikes again",
+      "summary_zh": "Reuters报道，伊朗最高国家安全委员会秘书Mohsen Rezaei周五警告，任何新的侵略都将遭到“新水平的力量与进攻能力”回应，并称美以将为“前所未有的全球危机”负责，德黑兰同时准备周日接待土耳其、巴基斯坦、沙特、卡塔尔与埃及外长讨论降级。英国海事贸易行动办公室称两艘油轮在阿曼沿海遭不明来源投射物击中，伊朗军方称另有四艘油轮在霍尔木兹海峡附近触雷爆炸起火，能源航运风险继续推高全球通胀压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Mohsen Rezaei",
+        "Donald Trump",
+        "Strait of Hormuz",
+        "United Kingdom Maritime Trade Operations",
+        "Oman"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2027-01-01T21:53:00Z",
       "published_at_bjt": "2027-01-02 05:53",
@@ -781,69 +827,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T21:51:06Z",
-      "published_at_bjt": "2027-01-01 05:51",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "美股年末最后交易日连续第四日下跌：标普500跌0.90%至7265.61点，纳斯达克综合指数跌0.96%",
-      "title_en": "US stocks stumble to end 2026, down for fourth straight day",
-      "summary_zh": "Reuters报道，美股在2026年最后一个交易日连续第四个交易日下跌，道琼斯工业平均指数跌441.73点、跌幅0.88%，至49520.78点，标普500指数跌65.83点、跌幅0.90%，至7265.61点，纳斯达克综合指数跌236.65点、跌幅0.96%，至24493.17点，三大指数全年涨幅分别为3.03%、6.14%和5.38%，为2022年以来最小年度涨幅，标普500更连续四个月下跌、为1957年扩容以来首次。NVDA跌1.3%、全年跌27.7%，市值降至3.28万亿美元，MU跌2.6%、AMD跌1.4%，而铜矿股逆势大涨，FCX涨12.5%、SCCO涨4.5%，基准10年期美债收益率则升至10月14日以来最高。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
-      "tickers": [
-        "NVDA",
-        "AAPL",
-        "MU",
-        "AMD",
-        "FCX",
-        "SCCO"
-      ],
-      "entities": [
-        "S&P 500",
-        "Dow Jones Industrial Average",
-        "Nasdaq Composite",
-        "Nvidia",
-        "Apple",
-        "Micron Technology",
-        "Advanced Micro Devices",
-        "Philadelphia SE Semiconductor index",
-        "Freeport-McMoRan",
-        "Southern Copper",
-        "Federal Reserve",
-        "Donald Trump",
-        "Iran"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2026-12-31T21:48:38Z",
-      "published_at_bjt": "2027-01-01 05:48",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "美国将加拿大乘用车及核心汽车零部件关税由25%上调至35%，USMCA合规产品仅对非美国成分征税",
-      "title_en": "US raises tariff on Canadian passenger vehicles to 35% from 25%",
-      "summary_zh": "Reuters报道，美国总统特朗普周四签署公告，将加拿大乘用车关税由25%上调至35%，加拿大核心汽车零部件同样适用35%的从价关税，白宫称此举是回应加拿大损害美国汽车产业国家安全的行动，税率低于特朗普8月威胁的50%。符合USMCA优惠待遇的加拿大乘用车及零部件仅按非美国成分价值征税，加征关税将在美国商务部于《联邦公报》公布细节后一周内生效，丰田与本田从加拿大工厂向美国出口的热门SUV以及大量进口发动机等零部件将首当其冲，北美汽车供应链成本与竞争力料进一步承压。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
-      "tickers": [],
-      "entities": [
-        "Donald Trump",
-        "White House",
-        "USMCA",
-        "US Commerce Department",
-        "Toyota Motor",
-        "Honda Motor",
-        "Canada"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
