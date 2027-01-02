@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T03:20:35Z",
-  "updated_at_bjt": "2027-01-02 11:20",
+  "updated_at_utc": "2027-01-02T03:35:39Z",
+  "updated_at_bjt": "2027-01-02 11:35",
   "window_hours": 48,
   "total_items": 76,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:33(drop:0)",
+    "agent_wires": "ok:agent:35(drop:0)",
     "fed_press": "ok:0",
-    "dcd_rss": "ok:4",
     "eia_energy": "ok:0",
+    "dcd_rss": "ok:4",
     "cnbc_markets": "ok:0",
-    "cnbc_tech": "ok:5",
+    "cnbc_tech": "ok:4",
     "nextgov_all": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
@@ -19,6 +19,31 @@
     "mix": "agent:70,official_rss:6"
   },
   "items": [
+    {
+      "id": "b82c08653930",
+      "published_at_utc": "2027-01-02T03:01:13Z",
+      "published_at_bjt": "2027-01-02 11:01",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "沙特拦截伊朗5枚弹道导弹，称保留在适当时间地点反击的权利",
+      "title_en": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
+      "translated": true,
+      "summary_zh": "沙特国防部称，防空系统拦截并摧毁了伊朗向利雅得东南Al Kharj省发射的5枚弹道导弹，该地驻有美军部队，沙方两次发布危险警报后宣布威胁解除。沙特称此次袭击公然违反国际法并保留在适当时间地点反击的权利，战火外溢至海湾产油国，令周一市场重开前油价与霍尔木兹航运的风险溢价进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Saudi Arabia",
+        "Iran",
+        "Al Kharj"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "9a252720a055",
       "published_at_utc": "2027-01-02T02:52:28Z",
@@ -47,6 +72,33 @@
         "Pickaxe Mountain",
         "Natanz",
         "Israel"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "35d492ff016f",
+      "published_at_utc": "2027-01-02T02:33:06Z",
+      "published_at_bjt": "2027-01-02 10:33",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "以色列总理称对伊军事行动将持续一段时间，目标为重创伊朗核与军事能力",
+      "title_en": "Israel says Iran assault will take time",
+      "translated": true,
+      "summary_zh": "以色列总理Gadi Eisenkot周六称，美以联合对伊行动可能是一场持久努力，将分阶段显著削弱伊朗政权的核与军事能力、经济引擎及国防工业，并称德黑兰加速谋求核武器与包括化学武器在内的大规模杀伤能力是行动原因。行动长期化的表态意味着霍尔木兹海峡与海湾能源供应面临的扰动难以短期消退，油价地缘溢价料在周一开市时继续承压风险资产。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/aerospace-defense/israel-says-iran-assault-will-take-time-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Israel",
+        "Iran",
+        "Gadi Eisenkot",
+        "Donald Trump",
+        "Strait of Hormuz"
       ],
       "also_reported_by": []
     },
@@ -105,7 +157,7 @@
       "also_reported_by": []
     },
     {
-      "id": "a8aa80d4f4ba",
+      "id": "8843a41225e4",
       "published_at_utc": "2027-01-02T01:02:00Z",
       "published_at_bjt": "2027-01-02 09:02",
       "track": "energy_geo",
@@ -2370,65 +2422,6 @@
         "China Chengtong Holdings Group",
         "Reuters",
         "People's Bank of China relending facility"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "d00965619033",
-      "published_at_utc": "2026-12-31T03:30:00Z",
-      "published_at_bjt": "2026-12-31 11:30",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普宣布1月1日起对精炼铜进口加征15%关税，2028年将翻倍至30%",
-      "title_en": "Trump imposes 15% tariff on refined copper imports from January 1",
-      "translated": true,
-      "summary_zh": "据路透社报道，美国总统特朗普周三晚间签署公告，宣布以国家安全为由自2027年1月1日起对进口精炼铜征收15%关税，并自2028年1月1日起上调至30%。该项措施源自白宫2025年2月启动的铜进口国安调查，消息公布后国际铜价应声飙升，预计将显著推高美国电网扩建、AI数据中心及新能源制造的原材料成本。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
-      "tickers": [
-        "HG=F",
-        "FCX",
-        "SCCO",
-        "COPX"
-      ],
-      "entities": [
-        "Donald Trump",
-        "White House",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "33da26d3aeea",
-      "published_at_utc": "2026-12-31T03:22:00Z",
-      "published_at_bjt": "2026-12-31 11:22",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国财政部宣布延续暂停对加拿大菜籽粕与豌豆等100%关税至2028年底",
-      "title_en": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
-      "translated": true,
-      "summary_zh": "据路透社北京报道，中国财政部周四宣布，自2027年1月1日至2028年12月31日继续暂停执行对部分加拿大农产品及海鲜进口的关税，其中包括对菜籽粕和豌豆加征的100%关税。该举措为期两年，有助于缓和中加农产品贸易摩擦并稳定国内饲料与食品原料供应成本。",
-      "summary_en": "",
-      "url": "https://wmbdradio.com/2026/12/30/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/",
-      "tickers": [
-        "WEAT",
-        "CORN",
-        "SOYB"
-      ],
-      "entities": [
-        "Ministry of Finance of China",
-        "Canada",
-        "Reuters"
       ],
       "also_reported_by": []
     }
