@@ -1,13 +1,87 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T09:35:05Z",
-  "updated_at_bjt": "2027-01-02 17:35",
-  "total_items": 24,
+  "updated_at_utc": "2027-01-02T10:35:05Z",
+  "updated_at_bjt": "2027-01-02 18:35",
+  "total_items": 27,
   "buckets": {
-    "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:16/16"
+    "wire_muse_2": "ok:19/19",
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T09:27:00Z",
+      "published_at_bjt": "2027-01-02 17:27",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国驻利雅得大使馆遭疑似空中攻击后起火，暂无伤亡报告",
+      "title_en": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
+      "summary_zh": "Reuters引述WSJ报道，美国驻沙特利雅得大使馆周六在一次疑似空中攻击后起火，初步报告未显示有人伤亡。此前沙特国防部称已拦截5枚伊朗射向利雅得东南Al Kharj省的弹道导弹并保留回应权利，使馆遇袭显示伊朗报复已直接波及美国在海湾的外交设施，地区油气设施与航运面临的风险进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/us-embassy-riyadh-is-hit-no-casualties-wsj-reports-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "United States",
+        "Saudi Arabia",
+        "Riyadh",
+        "Iran",
+        "Wall Street Journal"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T08:57:00Z",
+      "published_at_bjt": "2027-01-02 16:57",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "WSJ",
+      "title_zh": "QatarEnergy暂停Ras Laffan与Mesaieed港口全部作业并下令所有船舶立即离港，阿曼Sohar港亦令船舶驶往国际水域",
+      "title_en": "QatarEnergy Suspends All Operations at Its Ports",
+      "summary_zh": "WSJ报道，卡塔尔国有能源公司QatarEnergy周六宣布暂停其Ras Laffan与Mesaieed工业城港口的全部作业，并指示所有船舶立即离开港口，理由是地区港口面临直接威胁，恢复时间未定；Ras Laffan是卡塔尔LNG出口枢纽、全球最大的LNG出口设施所在地。Reuters另引述两名消息人士报道，阿曼Sohar港已要求船舶驶往国际水域，显示伊朗革命卫队禁止油轮靠泊海湾及阿曼湾油码头、违令码头将被视为“合法目标”的威胁已在生效前迫使海湾主要能源港口实际停摆，全球LNG与原油装载面临直接中断。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatarenergy-suspends-all-operations-at-its-ports-wKygVVftG5uljJZdfvWG",
+      "tickers": [],
+      "entities": [
+        "QatarEnergy",
+        "Ras Laffan",
+        "Mesaieed",
+        "Qatar",
+        "Oman",
+        "Sohar",
+        "Iran",
+        "Islamic Revolutionary Guard Corps",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T08:33:00Z",
+      "published_at_bjt": "2027-01-02 16:33",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "WSJ",
+      "title_zh": "以军官方确认200余架战机夜间打击伊朗境内数百目标并试图击杀最高领袖哈梅内伊，仍在评估打击结果",
+      "title_en": "Israel Says It Struck Hundreds of Targets, Is Assessing Status of Supreme Leader",
+      "summary_zh": "WSJ报道，以色列军方发言人Effie Defrin周六确认，200余架以色列战机与飞机夜间打击了伊朗境内数百个目标，包括在马什哈德试图击杀伊朗最高领袖穆杰塔巴·哈梅内伊，以方仍在评估打击结果。其他目标包括防空系统、指挥中心、与伊朗革命卫队有关的设施，以及负责向以色列和其他中东国家发射导弹的伊朗高级指挥官，显示本轮行动以削弱伊朗报复能力与领导层为核心，德黑兰指挥体系与后续报复规模的不确定性进一步上升。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-says-it-struck-hundreds-of-targets-is-assessing-status-of-supreme-leader-EUlwv1wL06k4AyGaWwfN",
+      "tickers": [],
+      "entities": [
+        "Israel",
+        "Iran",
+        "Mojtaba Khamenei",
+        "Effie Defrin",
+        "Mashhad",
+        "Islamic Revolutionary Guard Corps"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2027-01-02T08:21:00Z",
       "published_at_bjt": "2027-01-02 16:21",
