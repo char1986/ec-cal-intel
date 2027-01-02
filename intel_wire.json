@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T03:05:30Z",
-  "updated_at_bjt": "2027-01-02 11:05",
+  "updated_at_utc": "2027-01-02T03:20:35Z",
+  "updated_at_bjt": "2027-01-02 11:20",
   "window_hours": 48,
-  "total_items": 77,
+  "total_items": 76,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:34(drop:0)",
+    "agent_wires": "ok:agent:33(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:0",
-    "nextgov_all": "ok:1",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:5",
+    "nextgov_all": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:4,new:0,fail:0",
-    "mix": "agent:71,official_rss:6"
+    "mix": "agent:70,official_rss:6"
   },
   "items": [
     {
@@ -105,28 +105,38 @@
       "also_reported_by": []
     },
     {
-      "id": "8843a41225e4",
-      "published_at_utc": "2027-01-02T01:02:55Z",
+      "id": "a8aa80d4f4ba",
+      "published_at_utc": "2027-01-02T01:02:00Z",
       "published_at_bjt": "2027-01-02 09:02",
       "track": "energy_geo",
       "track_label": "能源地缘",
       "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 4,
+      "agent_id": "gemini_2",
+      "importance": 5,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "美以新一轮打击针对伊朗高层领导，最高领袖穆杰塔巴·哈梅内伊下落成疑",
-      "title_en": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "title_zh": "路透证实美以空袭瞄准伊朗高层，新任最高领袖莫杰塔巴·哈梅内伊下落成谜",
+      "title_en": "US-Israel attacks raise question over fate of Iran's new supreme leader",
       "translated": true,
-      "summary_zh": "Reuters引述熟悉计划的人士报道，周六恢复的美以对伊朗打击以伊朗高层领导为目标，令自10个月前接任后从未公开露面的最高领袖穆杰塔巴·哈梅内伊的命运与下落再成疑问。部分打击集中在其出生地马什哈德，若伊朗领导层受损，德黑兰的指挥与报复决策、霍尔木兹海峡航运及能源供应风险的不确定性将进一步上升。",
+      "summary_zh": "据路透社援引知情人士报道，美以周六对伊朗发动的新一轮空袭确实瞄准了伊朗最高领导层，令继任10个月、长期深居简出的最高领袖莫杰塔巴·哈梅内伊（57岁）生死状况成谜。其父阿里·哈梅内伊在去年开战首日遇袭身亡，而美方此前封锁港口及霍尔木兹海峡航运危机已引发全球能源震荡，伊朗最高层若出现权力真空将进一步加剧地缘与油价极端波动。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/middle-east/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader-2027-01-02/",
-      "tickers": [],
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "NG=F",
+        "GLD",
+        "VIX",
+        "LMT",
+        "RTX"
+      ],
       "entities": [
-        "Iran",
         "Mojtaba Khamenei",
+        "Ali Khamenei",
+        "Iran",
         "United States",
         "Israel",
+        "Reuters",
         "Mashhad",
         "Strait of Hormuz"
       ],
@@ -872,7 +882,7 @@
       "also_reported_by": []
     },
     {
-      "id": "0d7c1a2695ae",
+      "id": "2617314e9b0d",
       "published_at_utc": "2027-01-01T02:44:00Z",
       "published_at_bjt": "2027-01-01 10:44",
       "track": "ai_compute",
@@ -2419,45 +2429,6 @@
         "Ministry of Finance of China",
         "Canada",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "83f7c91358b5",
-      "published_at_utc": "2026-12-31T03:18:00Z",
-      "published_at_bjt": "2026-12-31 11:18",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "亚太股市跨年收跌0.4%、美元维持强势，美联储鹰派纪要与AI担忧压制2027年预期",
-      "title_en": "Stocks dip, dollar stands tall as AI worries loom over 2027",
-      "translated": true,
-      "summary_zh": "据路透社报道，美联储12月会议纪要释放继续加息信号后，周四亚太股市MSCI指数下跌0.4%，美元指数维持强势。回顾2026年，受美以对伊战争自2月底爆发推高能源与通胀影响，全球主要央行重启加息周期，布伦特原油全年涨幅仍达约43%，创2021年以来最大年度涨幅。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
-      "tickers": [
-        "DX-Y.NYB",
-        "BZ=F",
-        "GLD",
-        "AAXJ",
-        "NVDA"
-      ],
-      "entities": [
-        "MSCI Asia-Pacific",
-        "Federal Reserve",
-        "Reuters",
-        "MSCI Asia-Pacific Index",
-        "Taiwan benchmark index",
-        "CSI300",
-        "Hang Seng Index",
-        "US dollar index",
-        "Japanese yen",
-        "Brent crude",
-        "Nvidia"
       ],
       "also_reported_by": []
     }
