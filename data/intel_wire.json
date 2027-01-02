@@ -1,26 +1,81 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T04:20:34Z",
-  "updated_at_bjt": "2027-01-02 12:20",
+  "updated_at_utc": "2027-01-02T04:35:29Z",
+  "updated_at_bjt": "2027-01-02 12:35",
   "window_hours": 48,
-  "total_items": 75,
+  "total_items": 76,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:36(drop:0)",
+    "agent_wires": "ok:agent:38(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:0",
-    "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:4",
     "nextgov_all": "ok:1",
+    "cnbc_markets": "ok:0",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:4,new:0,fail:0",
-    "mix": "agent:69,official_rss:6"
+    "mix": "agent:70,official_rss:6"
   },
   "items": [
     {
-      "id": "f5fc0a2e398a",
+      "id": "0e1ea4adf624",
+      "published_at_utc": "2027-01-02T03:21:00Z",
+      "published_at_bjt": "2027-01-02 11:21",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 5,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "伊朗称Fordow铀浓缩设施遭袭，原子能机构称无辐射风险",
+      "title_en": "Iran Says Fordow Nuclear Site Attacked",
+      "translated": true,
+      "summary_zh": "WSJ报道，伊朗原子能机构称建于山体内的关键核设施Fordow铀浓缩厂周六凌晨遭到攻击，该设施曾于2025年6月遭美国打击、特朗普当时称其已被摧毁，联合国原子能机构此前表示部分高浓缩铀材料可能仍存放在该处。伊朗原子能机构称此次夜间攻击不存在辐射风险，但核设施再度成为打击目标显示美以行动正深入伊朗核计划核心，地区能源与航运风险随之进一步上升。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-says-fordow-nuclear-site-attacked-VnXXdyPqyUzkpOPqmByP",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Fordow",
+        "Atomic Energy Organization of Iran",
+        "United States",
+        "Israel",
+        "Donald Trump"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "3a058c26c026",
+      "published_at_utc": "2027-01-02T03:16:00Z",
+      "published_at_bjt": "2027-01-02 11:16",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "WSJ",
+      "tier": 80,
+      "title_zh": "伊朗最高领袖顾问、前首席核谈判代表Saeed Jalili在空袭中身亡，为首名获官方确认死亡的高层官员",
+      "title_en": "Hard-line Adviser to Iran’s Supreme Leader Reportedly Killed",
+      "translated": true,
+      "summary_zh": "WSJ引述伊朗国家电视台报道，61岁的伊朗强硬派政治人物、最高领袖顾问Saeed Jalili已在空袭中身亡，成为本轮打击中首名获官方确认死亡的高层官员。Jalili曾任伊朗与西方谈判的首席核谈判代表并强烈反对2015年核协议，其身亡显示美以斩首打击已造成伊朗领导层实质损失，德黑兰报复决策与核谈判前景的不确定性进一步上升。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/hard-line-adviser-to-iran-s-supreme-leader-reportedly-killed-vZhqzmraVw4fZhnUJteN",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Saeed Jalili",
+        "Mojtaba Khamenei",
+        "United States",
+        "Israel"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "b82c08653930",
       "published_at_utc": "2027-01-02T03:10:00Z",
       "published_at_bjt": "2027-01-02 11:10",
       "track": "energy_geo",
@@ -51,7 +106,9 @@
         "Mohammed bin Salman",
         "Al Kharj",
         "United States",
-        "Reuters"
+        "Reuters",
+        "Riyadh",
+        "Israel"
       ],
       "also_reported_by": []
     },
@@ -2362,46 +2419,6 @@
         "SS WealthStreet",
         "Donald Trump",
         "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "74eaf3fab189",
-      "published_at_utc": "2026-12-31T04:35:12Z",
-      "published_at_bjt": "2026-12-31 12:35",
-      "track": "energy_geo",
-      "track_label": "能源地缘",
-      "origin": "agent",
-      "agent_id": "muse_1",
-      "importance": 5,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "特朗普据报正认真权衡对伊朗发动新一轮大规模打击，油价涨近4%",
-      "title_en": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
-      "translated": true,
-      "summary_zh": "《纽约时报》援引美国与以色列官员称，特朗普正认真权衡恢复对伊朗的大规模军事打击，五角大楼已备有多套方案，但尚未作出最终决定，行动规模与时机亦未明确。消息叠加胡塞武装袭击沙特后，布伦特原油期货在04:20 GMT涨3.11美元、涨幅3.7%至87.43美元/桶，WTI涨2.92美元、涨幅3.8%至79.28美元/桶，霍尔木兹海峡航运中断风险再度推高油价地缘溢价。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO",
-        "CVX",
-        "XOM"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Iran",
-        "Houthis",
-        "Saudi Arabia",
-        "Strait of Hormuz",
-        "Riyadh",
-        "Reuters",
-        "Brent crude",
-        "WTI crude",
-        "Saudi Aramco",
-        "Pentagon"
       ],
       "also_reported_by": []
     }
