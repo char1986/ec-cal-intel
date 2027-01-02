@@ -1,14 +1,39 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T07:20:06Z",
-  "updated_at_bjt": "2027-01-02 15:20",
-  "total_items": 43,
+  "updated_at_utc": "2027-01-02T07:35:07Z",
+  "updated_at_bjt": "2027-01-02 15:35",
+  "total_items": 44,
   "buckets": {
+    "wire_muse_2": "ok:15/15",
     "wire_gemini_2": "ok:22/22",
-    "wire_muse_1": "ok:7/7",
-    "wire_muse_2": "ok:14/14"
+    "wire_muse_1": "ok:7/7"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T06:47:00Z",
+      "published_at_bjt": "2027-01-02 14:47",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国情报首长称伊朗自11月起加速研制化学武器弹头，目标数月内具备导弹投送能力",
+      "title_en": "US Intelligence chiefs say Iran accelerating chemical-weapons development",
+      "summary_zh": "Reuters报道，美国国家情报总监Jay Clayton与CIA局长John Ratcliffe周六发表声明称，伊朗在本轮美以空袭前已加速研制装载化学武器的弹头，自2026年11月起推进，目标是在数月内生产出可投送化学制剂的导弹。即将出任众议院情报委员会主席的民主党议员Jim Himes此前表示，他未看到足以证明伊朗构成迫在眉睫威胁、从而有理由恢复作战行动的信息，双方对打击依据的分歧可能影响美国国会对持续军事行动的支持与冲突持续时间预期。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "United States",
+        "Israel",
+        "Jay Clayton",
+        "John Ratcliffe",
+        "CIA",
+        "Jim Himes"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2027-01-02T06:37:00Z",
       "published_at_bjt": "2027-01-02 14:37",
