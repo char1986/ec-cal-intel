@@ -1,24 +1,51 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T05:50:32Z",
-  "updated_at_bjt": "2027-01-02 13:50",
+  "updated_at_utc": "2027-01-02T06:05:35Z",
+  "updated_at_bjt": "2027-01-02 14:05",
   "window_hours": 48,
-  "total_items": 74,
+  "total_items": 75,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:39(drop:0)",
+    "agent_wires": "ok:agent:41(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
-    "nextgov_all": "ok:1",
     "dcd_rss": "ok:4",
+    "nextgov_all": "ok:1",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:5",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
-    "translation": "cached:4,new:1,fail:0",
-    "mix": "agent:67,official_rss:7"
+    "translation": "cached:5,new:0,fail:0",
+    "mix": "agent:68,official_rss:7"
   },
   "items": [
+    {
+      "id": "cca945324c70",
+      "published_at_utc": "2027-01-02T05:15:00Z",
+      "published_at_bjt": "2027-01-02 13:15",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊朗革命卫队宣布自德黑兰时间17:00起禁止油轮靠泊海湾及阿曼湾油码头，违令码头将被视为“合法目标”",
+      "title_en": "Iran's Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals",
+      "translated": true,
+      "summary_zh": "Reuters引述伊朗国家电视台报道，伊朗革命卫队宣布自周六德黑兰时间17:00（北京时间21:30）起，禁止油轮在海湾及阿曼湾的油码头靠泊，并警告任何违令的码头都将被视为“合法目标”。该禁令直接威胁海湾产油国经波斯湾与阿曼湾的原油装载与出口，若码头停靠受阻或遭打击，全球油气供应与航运风险将进一步急剧上升。",
+      "summary_en": "",
+      "url": "https://www.devdiscourse.com/article/international/4027653-irans-revolutionary-guards-ban-oil-tankers-from-docking-at-gulf-and-gulf-of-oman-terminals",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Islamic Revolutionary Guard Corps",
+        "Persian Gulf",
+        "Gulf of Oman",
+        "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "dc6f60ddf445",
       "published_at_utc": "2027-01-02T05:01:01Z",
@@ -56,7 +83,7 @@
       "translated": true,
       "summary_zh": "据路透社新加坡报道，在美以对伊朗重启空袭并针对其高层后，经纪商IG平台周末交易显示美油WTI期货暴涨近8%，市场高度警惕伊朗反击导致地区能源设施与霍尔木兹海峡（战前承载全球20%海运原油）中断。此前周四年末收官日布伦特原油已大涨7.1%至90.33美元/桶（全年累涨约48%），WTI涨5.9%至80.87美元/桶（全年累涨41%），双双创2021年以来最大年涨幅。",
       "summary_en": "",
-      "url": "https://wmbdradio.com/2027/01/01/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
+      "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
       "tickers": [
         "BZ=F",
         "CL=F",
@@ -72,7 +99,10 @@
         "Kpler",
         "Strait of Hormuz",
         "Iran",
-        "Reuters"
+        "Reuters",
+        "United States",
+        "Israel",
+        "IG"
       ],
       "also_reported_by": []
     },
