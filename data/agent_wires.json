@@ -1,14 +1,61 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T00:05:10Z",
-  "updated_at_bjt": "2027-01-02 08:05",
+  "updated_at_utc": "2027-01-02T01:35:05Z",
+  "updated_at_bjt": "2027-01-02 09:35",
   "total_items": 30,
   "buckets": {
     "wire_muse_2": "ok:10/10",
-    "wire_gemini_2": "ok:18/18",
-    "wire_muse_1": "ok:2/2"
+    "wire_muse_1": "ok:2/2",
+    "wire_gemini_2": "ok:18/18"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T01:02:55Z",
+      "published_at_bjt": "2027-01-02 09:02",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美以新一轮打击针对伊朗高层领导，最高领袖穆杰塔巴·哈梅内伊下落成疑",
+      "title_en": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "summary_zh": "Reuters引述熟悉计划的人士报道，周六恢复的美以对伊朗打击以伊朗高层领导为目标，令自10个月前接任后从未公开露面的最高领袖穆杰塔巴·哈梅内伊的命运与下落再成疑问。部分打击集中在其出生地马什哈德，若伊朗领导层受损，德黑兰的指挥与报复决策、霍尔木兹海峡航运及能源供应风险的不确定性将进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Mojtaba Khamenei",
+        "United States",
+        "Israel",
+        "Mashhad",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T00:07:22Z",
+      "published_at_bjt": "2027-01-02 08:07",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "美国与以色列对德黑兰发动新一轮大规模空袭，联合行动确认",
+      "title_en": "Iran war live: US and Israel launch new wave of major air attacks on Tehran",
+      "summary_zh": "Reuters直播报道，美国与以色列已对伊朗首都德黑兰发动新一轮大规模空袭，确认此次恢复打击为美以联合行动，而非仅美国单方面行动。这标志着持续10个月的冲突在数月僵局后全面升级，霍尔木兹海峡航运、地区能源设施与全球油价面临的报复风险显著上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/live/iran-war-live-us-israel-launch-new-wave-major-air-attacks-tehran-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "United States",
+        "Israel",
+        "Iran",
+        "Tehran",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2027-01-01T23:30:00Z",
       "published_at_bjt": "2027-01-02 07:30",
@@ -749,52 +796,6 @@
         "White House",
         "Strait of Hormuz",
         "Brent crude"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T01:06:00Z",
-      "published_at_bjt": "2027-01-01 09:06",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "韩国12月出口同比增103.3%至1413亿美元创纪录，半导体出口增258.5%至744.5亿美元",
-      "title_en": "South Korea exports post best year in more than half a century on AI boom",
-      "summary_zh": "Reuters报道，韩国12月出口同比增长103.3%至1413亿美元、创单月纪录，远超Reuters调查预期的87.9%增幅，为1974年1月以来最大同比增幅，2026年全年出口增长68.2%至1.19万亿美元、为1973年以来最大年度增幅，韩国料成为仅次于中国、美国和德国的全球第四大出口国。半导体出口同比飙升258.5%至744.5亿美元创纪录、计算机出口因AI服务器需求激增421.9%，12月贸易顺差扩大至615.8亿美元创纪录，全年顺差达4048亿美元，AI基础设施投资与客户补库存需求继续直接支撑HBM等芯片产业链。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
-      "tickers": [],
-      "entities": [
-        "South Korea",
-        "South Korea trade ministry",
-        "semiconductors",
-        "AI infrastructure",
-        "HBM"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T00:17:00Z",
-      "published_at_bjt": "2027-01-01 08:17",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "主权基金削减对美投资转向亚洲与AI：2026年对美投资降至1070亿美元，科技与AI投资达623亿美元",
-      "title_en": "Sovereign funds cut US investments as Asia and AI attract more capital",
-      "summary_zh": "Reuters引述Global SWF年度报告报道，全球国有投资基金2026年在美国投资1070亿美元、占其总部署资本的35%，较2025年创纪录的1320亿美元和48%占比大幅下降，而对包括香港在内的中国投资增至原来的四倍、达200亿美元，发达亚太市场吸引的资本同比增加42%。全球科技投资（包括AI）激增至623亿美元、占国有投资者部署资本的五分之一，主权财富基金资产首次突破17万亿美元，国有投资者2026年通过993笔交易共部署3080亿美元、为有纪录以来第二高年度总额，阿布扎比Mubadala以372亿美元投资重夺最大主权基金支出者位置。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
-      "tickers": [],
-      "entities": [
-        "Global SWF",
-        "Mubadala",
-        "Saudi Arabia Public Investment Fund",
-        "sovereign wealth funds",
-        "Donald Trump"
       ],
       "origin": "agent",
       "agent_id": "muse_2"
