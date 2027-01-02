@@ -1,14 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T15:05:06Z",
-  "updated_at_bjt": "2027-01-02 23:05",
-  "total_items": 60,
+  "updated_at_utc": "2027-01-02T15:35:05Z",
+  "updated_at_bjt": "2027-01-02 23:35",
+  "total_items": 59,
   "buckets": {
-    "wire_muse_2": "ok:29/29",
-    "wire_muse_1": "ok:8/8",
-    "wire_gemini_2": "ok:23/23"
+    "wire_muse_1": "ok:7/7",
+    "wire_gemini_2": "ok:23/23",
+    "wire_muse_2": "ok:29/29"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T15:05:00Z",
+      "published_at_bjt": "2027-01-02 23:05",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "NPR / Reuters",
+      "title_zh": "特朗普海湖庄园发布会称对伊新空袭规模“远超”去年2月，民主党周日接管两院誓言立法叫停战争",
+      "title_en": "Trump holds news conference on renewed attacks on Iran",
+      "summary_zh": "据NPR及路透社报道，美国总统特朗普周六在佛州海湖庄园协同防长、参联会主席及CIA与国家情报总监举行发布会，宣称周五晚间重启的对伊打击规模“远超”2026年2月首轮空袭。随着民主党将于周日中午正式接管美国参众两院，舒默与杰弗里斯已誓言下周立即动用宪法工具并推动具有约束力的立法迫使特朗普停止伊朗战争，华盛顿战争授权博弈白热化。",
+      "summary_en": "",
+      "url": "https://www.whro.org/2027-01-02/trump-holds-news-conference-on-renewed-attacks-on-iran",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD",
+        "VIX",
+        "LMT",
+        "RTX",
+        "TLT"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Chuck Schumer",
+        "Hakeem Jeffries",
+        "Pete Hegseth",
+        "Iran",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
+    },
     {
       "published_at_utc": "2027-01-02T14:36:00Z",
       "published_at_bjt": "2027-01-02 22:36",
@@ -35,6 +67,35 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T14:22:00Z",
+      "published_at_bjt": "2027-01-02 22:22",
+      "track": "ai_compute",
+      "track_label": "AI与算力",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "特斯拉Q4交付51.1万辆超预期6.7%且储能部署创20.7 GWh新高，2026全年184万辆重返正增长",
+      "title_en": "Tesla beats quarterly delivery estimates",
+      "summary_zh": "据路透社报道，特斯拉周六公布2026年第四季度交付511,037辆，大幅高于Visible Alpha预期的479,160辆（超预期约6.7%），欧洲反弹与中国出口强劲抵消了中国本土需求疲软。公司2026全年交付184万辆（产量1,830,990辆），实现三年来首次年度增长，且四季度储能部署同比大增46%至创纪录的20.7 GWh（全年56.7 GWh），市场焦点转向1月21日财报盈利能力。",
+      "summary_en": "",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-beats-quarterly-delivery-estimates-5109759",
+      "tickers": [
+        "TSLA",
+        "BYDDY",
+        "LI",
+        "NIO",
+        "XPEV",
+        "ENPH"
+      ],
+      "entities": [
+        "Tesla",
+        "Elon Musk",
+        "Visible Alpha",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2027-01-02T14:20:00Z",
@@ -1507,91 +1568,6 @@
         "Cuba",
         "China",
         "Russia",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T14:58:00Z",
-      "published_at_bjt": "2027-01-01 22:58",
-      "track": "ai_compute",
-      "track_label": "AI与算力",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "Anthropic接连发生两起隐私事故，CTO宣布全面审计数据采集与第三方供应商合作",
-      "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "summary_zh": "据路透社报道，Anthropic首席技术官Rahul Patil宣布将全面审计数据采集实践与供应商关系，此前该公司一周内披露两起隐私事件，涉及第三方反欺诈商Sift可能在2025年9月至2026年7月间收集Claude移动应用用户的定位数据。Anthropic已要求Sift删除相关数据，并承诺砍掉非必要数据采集、加大合规人员与基础设施投入。",
-      "summary_en": "",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/",
-      "tickers": [
-        "ANT",
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "entities": [
-        "Anthropic",
-        "Rahul Patil",
-        "Sift",
-        "Claude",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T14:31:15Z",
-      "published_at_bjt": "2027-01-01 22:31",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "美国对华芯片限制法案将无特朗普签名生效，或重燃贸易紧张",
-      "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "summary_zh": "美国国会12月一致通过的对华先进芯片及芯片制造设备出口限制法案，若特朗普不否决，将于周五未经其签名成为法律，北京已警告将采取反制措施并称其将严重损害双边关系。该法要求企业追踪芯片以防走私，并收紧美国盟友对华出口芯片制造设备的限制，AMD、AVGO与ASML的销售可能受冲击，NVDA亦在受影响之列。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO"
-      ],
-      "entities": [
-        "ASML",
-        "Donald Trump"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_1"
-    },
-    {
-      "published_at_utc": "2027-01-01T14:31:00Z",
-      "published_at_bjt": "2027-01-01 22:31",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 5,
-      "source": "Reuters",
-      "title_zh": "美国全面加码对华芯片出口与设备维保管制法案今日自动生效，中方或以稀土禁令反制",
-      "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "summary_zh": "据路透社报道，美国国会12月21日全票通过的对华先进芯片与设备出口管制法案将在特朗普不行使否决权的情况下于周五（1月1日）无需签字自动生效，强制企业追踪芯片防走私并收紧盟友对华半导体设备及存量维保支持，预计冲击AMD、博通、ASML及英伟达等巨头营收。尽管美中12月23日已将贸易休战延长六个月，但中方已警告该法案严重损害双边关系并正考虑祭出包括全面禁运在内的稀土出口管制反制。",
-      "summary_en": "",
-      "url": "https://wkzo.com/2027/01/01/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions/",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Nvidia",
-        "AMD",
-        "Broadcom",
-        "ASML",
-        "US Congress",
         "Reuters"
       ],
       "origin": "agent",
