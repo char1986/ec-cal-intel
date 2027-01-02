@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T10:35:33Z",
-  "updated_at_bjt": "2027-01-02 18:35",
+  "updated_at_utc": "2027-01-02T10:50:37Z",
+  "updated_at_bjt": "2027-01-02 18:50",
   "window_hours": 48,
-  "total_items": 69,
+  "total_items": 72,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:27(drop:0)",
+    "agent_wires": "ok:agent:49(drop:0)",
     "fed_press": "ok:0",
+    "nextgov_all": "ok:1",
+    "eia_energy": "ok:0",
     "dcd_rss": "ok:3",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:5",
-    "eia_energy": "ok:0",
-    "nextgov_all": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:5,new:0,fail:0",
-    "mix": "agent:62,official_rss:7"
+    "mix": "agent:65,official_rss:7"
   },
   "items": [
     {
@@ -43,6 +43,38 @@
         "Riyadh",
         "Iran",
         "Wall Street Journal"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "014036a79260",
+      "published_at_utc": "2027-01-02T09:10:00Z",
+      "published_at_bjt": "2027-01-02 17:10",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "IAEA确认伊朗官方已正式通报福尔多核设施遭空袭与导弹打击，场外辐射暂未上升",
+      "title_en": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+      "translated": true,
+      "summary_zh": "据路透社报道，国际原子能机构（IAEA）周六表示已收到伊朗核监管机构正式通报，确认福尔多核设施遭到新一轮空中与导弹袭击。目前暂未报告场外辐射水平上升，但该确认显著抬升中东核安全及能源基础设施外溢风险。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-says-iran-confirms-attacks-fordow-nuclear-facility",
+      "tickers": [
+        "URA",
+        "CCJ",
+        "BZ=F",
+        "CL=F",
+        "GLD"
+      ],
+      "entities": [
+        "IAEA",
+        "Fordow nuclear facility",
+        "Iran",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -122,13 +154,64 @@
       "summary_zh": "Reuters引述Bloomberg News报道，美军周六已通知航运公司暂停为穿越霍尔木兹海峡的船舶提供安全支持，并劝阻商船通航，称无法保证船舶与船员安全且未说明何时恢复。美军自2026年6月起为通航船舶提供空中掩护及无人机、投射物袭击情报，12月底美方支持的双向通航量曾达每日39艘、为数月最高，支持暂停将令刚恢复至接近战前水平的海湾油气出口再度面临中断风险。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
-      "tickers": [],
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "FRO",
+        "STNG",
+        "DHT",
+        "GLD",
+        "NG=F",
+        "XOM",
+        "CVX",
+        "OXY",
+        "VIX"
+      ],
       "entities": [
         "United States",
         "Strait of Hormuz",
         "Iran",
         "Bloomberg News",
-        "Joint Maritime Information Center"
+        "Joint Maritime Information Center",
+        "US Military",
+        "Bloomberg",
+        "Islamic Revolutionary Guard Corps",
+        "Persian Gulf",
+        "Gulf of Oman"
+      ],
+      "also_reported_by": [
+        "Bloomberg"
+      ]
+    },
+    {
+      "id": "18438aa3372d",
+      "published_at_utc": "2027-01-02T07:16:00Z",
+      "published_at_bjt": "2027-01-02 15:16",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊朗福尔多核设施遭袭后，IAEA紧急要求伊朗提供核安全信息但尚未获回复",
+      "title_en": "UN watchdog IAEA seeks nuclear safety information from Iran",
+      "translated": true,
+      "summary_zh": "据路透社报道，联合国核监督机构国际原子能机构（IAEA）周六表示正紧急向伊朗当局索取核设施安全与安保信息，目前尚未收到答复。IAEA称已注意到伊朗原子能组织报告福尔多核设施遇袭，后者称尚无辐射污染风险。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-seeks-nuclear-safety-information-iran",
+      "tickers": [
+        "URA",
+        "CCJ",
+        "BZ=F",
+        "GLD"
+      ],
+      "entities": [
+        "IAEA",
+        "Fordow nuclear facility",
+        "Atomic Energy Organization of Iran",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -164,6 +247,41 @@
         "John Ratcliffe",
         "CIA",
         "Jim Himes",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "275afb7726fe",
+      "published_at_utc": "2027-01-02T05:32:00Z",
+      "published_at_bjt": "2027-01-02 13:32",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美国1月1日期限届满，对华AI芯片出口管制法案未获特朗普签字正式生效并立法封禁Blackwell",
+      "title_en": "US restricts China's access to AI chips following Nvidia scandal",
+      "translated": true,
+      "summary_zh": "据路透社报道，随着1月1日期限届满且特朗普未行使否决权，美国国会12月全票通过的《出口管制现代化法案》正式在未经总统签字的情况下生效成法。该法将禁止向中国出口英伟达Blackwell级AI芯片写入成文法，令未来白宫无法单靠许可证豁免推翻，并强制追踪芯片防走私，预计直接压制英伟达、AMD、博通与ASML预期并引发中方反制。",
+      "summary_en": "",
+      "url": "https://www.newsbreak.com/reuters-555486/5102538370251-us-restricts-china-s-access-to-ai-chips-following-nvidia-scandal",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML",
+        "TSM",
+        "AMAT",
+        "LRCX"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Nvidia",
+        "Blackwell",
+        "US Congress",
         "Reuters"
       ],
       "also_reported_by": []
@@ -217,7 +335,7 @@
       "also_reported_by": []
     },
     {
-      "id": "289f7025734f",
+      "id": "0d44ede659b3",
       "published_at_utc": "2027-01-02T04:25:00Z",
       "published_at_bjt": "2027-01-02 12:25",
       "track": "energy_geo",
