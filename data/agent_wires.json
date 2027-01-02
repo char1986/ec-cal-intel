@@ -1,14 +1,107 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T11:50:07Z",
-  "updated_at_bjt": "2027-01-02 19:50",
-  "total_items": 50,
+  "updated_at_utc": "2027-01-02T12:05:06Z",
+  "updated_at_bjt": "2027-01-02 20:05",
+  "total_items": 54,
   "buckets": {
+    "wire_muse_2": "ok:23/23",
     "wire_gemini_2": "ok:23/23",
-    "wire_muse_1": "ok:8/8",
-    "wire_muse_2": "ok:19/19"
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T11:35:00Z",
+      "published_at_bjt": "2027-01-02 19:35",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "IAEA称伊朗通报Isfahan核设施清晨遭空中与导弹攻击，为继Fordow后第二个获确认受袭的核设施",
+      "title_en": "IAEA says Iran's Isfahan nuclear complex was hit in attacks",
+      "summary_zh": "Reuters报道，国际原子能机构（IAEA）周六表示，伊朗已通报其Isfahan核设施在清晨遭到空中与导弹攻击。此前伊朗核监管机构已正式通知IAEA，Fordow核设施同样遭到空中与导弹攻击，显示本轮美以打击已同时波及伊朗两处关键核设施，核安全与地区能源航运风险进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/iaea-says-irans-isfahan-nuclear-complex-was-hit-attacks-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "International Atomic Energy Agency",
+        "Iran",
+        "Isfahan",
+        "Fordow"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T11:35:00Z",
+      "published_at_bjt": "2027-01-02 19:35",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "WSJ",
+      "title_zh": "卡塔尔称美国驻多哈大使馆遭无人机袭击造成物质损失、无人员伤亡报告",
+      "title_en": "Qatar Says U.S. Embassy Targeted by Drone",
+      "summary_zh": "WSJ报道，卡塔尔表示美国驻其首都多哈大使馆遭到一架无人机袭击，造成物质损失但暂无人员伤亡报告，民防队伍已展开处置。袭击发生在QatarEnergy暂停Ras Laffan与Mesaieed港口全部作业同日，显示伊朗报复已直接波及卡塔尔境内的美国外交设施，海湾LNG出口与航运面临的威胁进一步扩大。",
+      "summary_en": "",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-u-s-embassy-targeted-by-drone-ry27nnVaFC1XKOOgj0io",
+      "tickers": [],
+      "entities": [
+        "Qatar",
+        "Doha",
+        "United States",
+        "QatarEnergy",
+        "Ras Laffan",
+        "Mesaieed"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T11:31:00Z",
+      "published_at_bjt": "2027-01-02 19:31",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "AP News",
+      "title_zh": "伊朗卫生部称美以空袭已造成至少97人死亡、389人受伤，以军称正打击Natanz主要铀浓缩设施",
+      "title_en": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday, health ministry says",
+      "summary_zh": "AP News报道，伊朗卫生部周六表示，美以在伊朗各地的空袭已造成至少97人死亡、389人受伤，其中至少215人仍在住院，伤者包括91名女性与25名18岁以下人员。以色列军方另表示正在打击伊朗位于Natanz的主要铀浓缩设施，显示本轮行动同时造成重大人员伤亡并深入伊朗核计划核心，冲突持续与报复升级的风险进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reflector.com/news/national/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday-health-ministry-says/article_31ec4143-cb1c-5cad-8d39-b6b498cacce7.html",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "United States",
+        "Israel",
+        "Natanz",
+        "Hossein Kermanpour"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T11:20:00Z",
+      "published_at_bjt": "2027-01-02 19:20",
+      "track": "policy_regulation",
+      "track_label": "华盛顿监管",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "美国民主党称下周初将推进具约束力的战争权力立法以结束对伊战争，众议院将握有260席对175席多数",
+      "title_en": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
+      "summary_zh": "Reuters报道，即将于周日接管美国国会两院的民主党表示，将利用新多数通过战争权力立法试图结束持续10个月的对伊战争，候任众议长Hakeem Jeffries称众议院民主党人将在下周初推进具约束力的立法。民主党在众议院将握有260席对175席的多数，但法案在参议院面临更艰难的路径、且即使送达特朗普案头也几乎必然遭否决，国会还可能通过扣留部分五角大楼资金限制对伊朗与古巴的进一步攻击，战争持续时间与能源供应风险的政治不确定性随之上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/legal/government/trumps-new-iran-strikes-test-democrats-power-rein-his-military-ambitions-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Hakeem Jeffries",
+        "Chuck Schumer",
+        "US Congress",
+        "Iran",
+        "Cuba"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
+    },
     {
       "published_at_utc": "2027-01-02T11:00:00Z",
       "published_at_bjt": "2027-01-02 19:00",
@@ -38,6 +131,32 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T10:48:00Z",
+      "published_at_bjt": "2027-01-02 18:48",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 3,
+      "source": "Reuters",
+      "title_zh": "法航因地区安全局势暂停往返迪拜、特拉维夫与贝鲁特全部航班两天，利雅得航线停飞延至2月底",
+      "title_en": "Air France halts Middle East flights following new Iran strikes",
+      "summary_zh": "Reuters报道，法国航空周六表示，鉴于地区安全局势，往返迪拜、特拉维夫与贝鲁特的全部航班暂停两天。法航往返沙特首都利雅得的航线此前已暂停，并将继续停飞至2月底，显示美以恢复打击伊朗及伊朗全地区报复正进一步扰乱中东航空运输与海湾枢纽连通性。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/air-france-halts-middle-east-flights-following-new-iran-strikes-2027-01-02/",
+      "tickers": [
+        "AIRF.PA"
+      ],
+      "entities": [
+        "Air France",
+        "Dubai",
+        "Tel Aviv",
+        "Beirut",
+        "Riyadh",
+        "Iran"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_2"
     },
     {
       "published_at_utc": "2027-01-02T10:11:00Z",
@@ -1318,40 +1437,6 @@
       ],
       "origin": "agent",
       "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T11:10:00Z",
-      "published_at_bjt": "2027-01-01 19:10",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "importance": 4,
-      "source": "Reuters",
-      "title_zh": "纽约州AI安全法RAISE Act生效：前沿开发者须在72小时内报告重大安全事件，Anthropic、Google、Meta、Microsoft、OpenAI与SpaceX已登记",
-      "title_en": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-      "summary_zh": "Reuters报道，纽约州《负责任AI安全与教育法》（RAISE Act）周五生效，在纽约运营的前沿AI开发者须在72小时内向州机构报告重大安全事件，并在发布全新或大幅变更模型时公布透明度报告；年总收入（含关联方）超过5亿美元的大型前沿开发者还须制定并公布AI安全框架、每季度提交灾难性风险评估并向DIGIT登记，Anthropic、Alphabet旗下Google、Meta、Microsoft、OpenAI和SpaceX均已登记。法律将“灾难性风险”定义为单起事件可能导致50人以上死亡或重伤、或造成10亿美元以上损失，州总检察长可对未按要求报告或作虚假陈述的大型前沿开发者提起民事诉讼，首次违规罚款最高100万美元、后续违规最高300万美元，DIGIT自2028年起将发布年度汇总报告。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
-      "tickers": [
-        "ANT",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "SPCX"
-      ],
-      "entities": [
-        "Anthropic",
-        "Alphabet",
-        "Google",
-        "Meta",
-        "Microsoft",
-        "OpenAI",
-        "SpaceX",
-        "Kathy Hochul",
-        "RAISE Act",
-        "DIGIT"
-      ],
-      "origin": "agent",
-      "agent_id": "muse_2"
     }
   ]
 }
