@@ -1,46 +1,57 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T03:35:39Z",
-  "updated_at_bjt": "2027-01-02 11:35",
+  "updated_at_utc": "2027-01-02T04:20:34Z",
+  "updated_at_bjt": "2027-01-02 12:20",
   "window_hours": 48,
-  "total_items": 76,
+  "total_items": 75,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:35(drop:0)",
+    "agent_wires": "ok:agent:36(drop:0)",
     "fed_press": "ok:0",
-    "eia_energy": "ok:0",
     "dcd_rss": "ok:4",
+    "eia_energy": "ok:0",
     "cnbc_markets": "ok:0",
     "cnbc_tech": "ok:4",
     "nextgov_all": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:4,new:0,fail:0",
-    "mix": "agent:70,official_rss:6"
+    "mix": "agent:69,official_rss:6"
   },
   "items": [
     {
-      "id": "b82c08653930",
-      "published_at_utc": "2027-01-02T03:01:13Z",
-      "published_at_bjt": "2027-01-02 11:01",
+      "id": "f5fc0a2e398a",
+      "published_at_utc": "2027-01-02T03:10:00Z",
+      "published_at_bjt": "2027-01-02 11:10",
       "track": "energy_geo",
       "track_label": "能源地缘",
       "origin": "agent",
-      "agent_id": "muse_1",
+      "agent_id": "gemini_2",
       "importance": 5,
       "source": "Reuters",
       "tier": 80,
-      "title_zh": "沙特拦截伊朗5枚弹道导弹，称保留在适当时间地点反击的权利",
+      "title_zh": "沙特拦截5枚自伊朗射向美军驻地的弹道导弹，警告保留在合适时机反击权利",
       "title_en": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
       "translated": true,
-      "summary_zh": "沙特国防部称，防空系统拦截并摧毁了伊朗向利雅得东南Al Kharj省发射的5枚弹道导弹，该地驻有美军部队，沙方两次发布危险警报后宣布威胁解除。沙特称此次袭击公然违反国际法并保留在适当时间地点反击的权利，战火外溢至海湾产油国，令周一市场重开前油价与霍尔木兹航运的风险溢价进一步上升。",
+      "summary_zh": "据路透社报道，沙特国防部周六宣布成功拦截并摧毁5枚自伊朗发射、瞄准利雅得东南阿尔哈杰省（驻有美军基地）的弹道导弹，并谴责此举公然违反国际法，保留在合适时间与地点作出回应的权利。尽管沙特王储此前曾劝说特朗普推迟进一步动武，战火外溢至海湾核心产油国正大幅抬升周一开盘原油供给中断与地缘风险溢价。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/",
-      "tickers": [],
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XOM",
+        "CVX",
+        "GLD",
+        "LMT",
+        "RTX"
+      ],
       "entities": [
         "Saudi Arabia",
         "Iran",
-        "Al Kharj"
+        "Mohammed bin Salman",
+        "Al Kharj",
+        "United States",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -2391,37 +2402,6 @@
         "WTI crude",
         "Saudi Aramco",
         "Pentagon"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "8a93023f4342",
-      "published_at_utc": "2026-12-31T04:00:00Z",
-      "published_at_bjt": "2026-12-31 12:00",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 4,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "中国国家队出手稳市：中国国新与中国诚通承诺加大A股增持力度",
-      "title_en": "China state investment firms pledge to help stabilise stock market",
-      "translated": true,
-      "summary_zh": "据路透社上海报道，中国国新（CRHC）与中国诚通控股集团两家主要国有资本运营公司周四双双承诺加大股票增持力度，以响应北京本周早些时候要求央企助力稳定国内股市的号召。该表态发生在2026年最后一个交易日、沪深300全年面临约15%跌幅的背景下，直接提振市场对政策托底资金入场的预期。",
-      "summary_en": "",
-      "url": "https://www.reuters.com/markets/europe/china-state-investment-firms-pledge-help-stabilise-stock-market-2026-12-31/",
-      "tickers": [
-        "FXI",
-        "ASHR",
-        "KWEB",
-        "000300.SS"
-      ],
-      "entities": [
-        "China Reform Holdings Corp",
-        "China Chengtong Holdings Group",
-        "Reuters",
-        "People's Bank of China relending facility"
       ],
       "also_reported_by": []
     }
