@@ -1,24 +1,78 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-01T23:35:41Z",
-  "updated_at_bjt": "2027-01-02 07:35",
+  "updated_at_utc": "2027-01-02T00:05:41Z",
+  "updated_at_bjt": "2027-01-02 08:05",
   "window_hours": 48,
-  "total_items": 78,
+  "total_items": 79,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
     "agent_wires": "ok:agent:30(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
-    "cnbc_tech": "ok:6",
-    "cnbc_markets": "ok:1",
-    "nextgov_all": "ok:1",
     "eia_energy": "ok:0",
+    "cnbc_tech": "ok:6",
+    "nextgov_all": "ok:1",
+    "cnbc_markets": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:4,new:0,fail:0",
-    "mix": "agent:72,official_rss:6"
+    "mix": "agent:73,official_rss:6"
   },
   "items": [
+    {
+      "id": "97f25c75b4c6",
+      "published_at_utc": "2027-01-01T23:30:00Z",
+      "published_at_bjt": "2027-01-02 07:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "特朗普称美军已对伊朗发动导弹、空中与无人机打击，警告伊朗若攻击地区能源设施将被“同时摧毁”",
+      "title_en": "Trump says US struck Iran in missile, aerial and drone attack",
+      "translated": true,
+      "summary_zh": "Reuters报道，特朗普周五在Truth Social发文称，美国当晚对伊朗发动了“现代军事史上罕见”的导弹、空中与无人机打击。这标志着持续10个月的冲突在数月僵局后重新升级，特朗普同时警告伊朗若以任何方式攻击地区能源，其能源、基础设施与经济将被“同时摧毁”，霍尔木兹海峡航运与全球能源供应风险骤升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Iran",
+        "United States",
+        "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "cbbd79bebe4f",
+      "published_at_utc": "2027-01-01T22:30:00Z",
+      "published_at_bjt": "2027-01-02 06:30",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_2",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊朗警告若美国再打击将引发全球经济危机，霍尔木兹海峡附近两艘油轮遭不明投射物击中、四艘油轮触雷爆炸起火",
+      "title_en": "Iran renews threats to hit global economy if US strikes again",
+      "translated": true,
+      "summary_zh": "Reuters报道，伊朗最高国家安全委员会秘书Mohsen Rezaei周五警告，任何新的侵略都将遭到“新水平的力量与进攻能力”回应，并称美以将为“前所未有的全球危机”负责，德黑兰同时准备周日接待土耳其、巴基斯坦、沙特、卡塔尔与埃及外长讨论降级。英国海事贸易行动办公室称两艘油轮在阿曼沿海遭不明来源投射物击中，伊朗军方称另有四艘油轮在霍尔木兹海峡附近触雷爆炸起火，能源航运风险继续推高全球通胀压力。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+      "tickers": [],
+      "entities": [
+        "Iran",
+        "Mohsen Rezaei",
+        "Donald Trump",
+        "Strait of Hormuz",
+        "United Kingdom Maritime Trade Operations",
+        "Oman"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "ba0aa456b4e4",
       "published_at_utc": "2027-01-01T21:53:00Z",
@@ -208,7 +262,7 @@
       "also_reported_by": []
     },
     {
-      "id": "f6660f4425c8",
+      "id": "99601efbbbf2",
       "published_at_utc": "2027-01-01T14:58:00Z",
       "published_at_bjt": "2027-01-01 22:58",
       "track": "ai_compute",
@@ -2448,41 +2502,6 @@
         "United Airlines",
         "Alaska Airlines",
         "Donald Trump"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "0723f14a5c92",
-      "published_at_utc": "2026-12-30T23:53:00Z",
-      "published_at_bjt": "2026-12-31 07:53",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "origin": "agent",
-      "agent_id": "muse_2",
-      "importance": 3,
-      "source": "Bloomberg",
-      "tier": 80,
-      "title_zh": "亚股料在年末最后交易日走低：恒生指数期货跌0.7%、澳股期货跌0.6%，美联储纪要偏鹰",
-      "title_en": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
-      "translated": true,
-      "summary_zh": "亚洲股市料在年末最后交易日的清淡交易中走低，截至东京时间07:51恒生指数期货跌0.7%、澳大利亚S&P/ASX 200期货跌0.6%，日本与韩国市场因除夕休市；美股标普500指数周三跌0.8%、连续第三个交易日下跌，纳斯达克100指数跌0.7%，美国10年期国债收益率升1个基点至5.07%。美联储12月8日至9日会议纪要显示所有官员支持加息、几乎所有官员认为基准前景下有必要进一步加息，且几乎所有与会者认为通胀风险偏高并向上倾斜，叠加美国本周末生效的对华先进AI芯片限制可能招致中国报复，NVDA与META周三下跌、美国芯片股指数跌1.5%，布伦特原油跌逾2.5%至每桶约87美元，现货黄金早盘基本持平于每盎司3529.12美元。",
-      "summary_en": "",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-set-to-drop-after-hawkish-fed-minutes%3a-markets-wrap/92616744",
-      "tickers": [
-        "NVDA",
-        "META"
-      ],
-      "entities": [
-        "Hang Seng Index futures",
-        "S&P/ASX 200 futures",
-        "S&P 500",
-        "Nasdaq 100",
-        "Federal Reserve",
-        "FOMC",
-        "Nvidia",
-        "Meta Platforms",
-        "Brent crude",
-        "gold"
       ],
       "also_reported_by": []
     }
