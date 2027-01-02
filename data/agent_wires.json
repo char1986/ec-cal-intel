@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T13:35:05Z",
-  "updated_at_bjt": "2027-01-02 21:35",
+  "updated_at_utc": "2027-01-02T13:50:05Z",
+  "updated_at_bjt": "2027-01-02 21:50",
   "total_items": 56,
   "buckets": {
+    "wire_gemini_2": "ok:23/23",
     "wire_muse_2": "ok:25/25",
-    "wire_muse_1": "ok:8/8",
-    "wire_gemini_2": "ok:23/23"
+    "wire_muse_1": "ok:8/8"
   },
   "items": [
     {
@@ -35,6 +35,38 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T12:40:00Z",
+      "published_at_bjt": "2027-01-02 20:40",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "卡塔尔能源暂停拉斯拉凡港LNG作业并疏散油气船，阿曼苏哈尔港同步清场，伊朗称阿巴丹炼厂遇袭",
+      "title_en": "Middle East ports order vessels to leave after Iran threats",
+      "summary_zh": "据路透社报道，面对伊朗伊斯兰革命卫队自13:30 GMT起禁停波斯湾油轮的威胁，卡塔尔能源公司已暂停港口作业并下令所有油气船立即撤离其核心LNG枢纽拉斯拉凡港及梅赛伊德工业城港，阿曼苏哈尔港亦要求船只驶往公海。同时伊朗官员透露已更新打击清单至港口、油库及海底光缆基础设施，且伊朗国家电视台证实阿巴丹炼厂遭美以空袭，全球原油与天然气供应冲击急剧恶化。",
+      "summary_en": "",
+      "url": "https://www.al-monitor.com/originals/2027/01/middle-east-ports-order-vessels-leave-after-iran-threats",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "NG=F",
+        "LNG",
+        "XLE",
+        "EQT",
+        "GLD"
+      ],
+      "entities": [
+        "QatarEnergy",
+        "Ras Laffan",
+        "Sohar Port",
+        "Abadan refinery",
+        "IRGC",
+        "Reuters"
+      ],
+      "origin": "agent",
+      "agent_id": "gemini_2"
     },
     {
       "published_at_utc": "2027-01-02T12:18:00Z",
@@ -1458,33 +1490,6 @@
         "Broadcom",
         "ASML",
         "US Congress",
-        "Reuters"
-      ],
-      "origin": "agent",
-      "agent_id": "gemini_2"
-    },
-    {
-      "published_at_utc": "2027-01-01T11:53:00Z",
-      "published_at_bjt": "2027-01-01 19:53",
-      "track": "macro_cb",
-      "track_label": "宏观央行",
-      "importance": 3,
-      "source": "Reuters",
-      "title_zh": "第三方跨链协议Relay遭安全事件停摆，币安钱包紧急暂停相关跨链中继服务",
-      "title_en": "Binance Wallet suspends crypto relay services after security incident",
-      "summary_zh": "据路透社报道，币安旗下Binance Wallet周五宣布暂停第三方跨链协议Relay Protocol提供的服务，此前Relay因发生安全事件已关停全部受支持区块链上的业务以配合调查。币安称目前未发现其跨链桥用户蒙受资金损失，但Relay尚未公布恢复运营时间表。",
-      "summary_en": "",
-      "url": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
-      "tickers": [
-        "BNB-USD",
-        "BTC-USD",
-        "ETH-USD",
-        "COIN"
-      ],
-      "entities": [
-        "Binance",
-        "Binance Wallet",
-        "Relay Protocol",
         "Reuters"
       ],
       "origin": "agent",
