@@ -1,24 +1,49 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T01:35:34Z",
-  "updated_at_bjt": "2027-01-02 09:35",
+  "updated_at_utc": "2027-01-02T02:05:38Z",
+  "updated_at_bjt": "2027-01-02 10:05",
   "window_hours": 48,
-  "total_items": 76,
+  "total_items": 79,
   "source_health": {
     "watchlist": "ok:docs_ssot:31",
-    "agent_wires": "ok:agent:30(drop:0)",
+    "agent_wires": "ok:agent:34(drop:0)",
     "fed_press": "ok:0",
     "dcd_rss": "ok:4",
     "eia_energy": "ok:0",
-    "nextgov_all": "ok:1",
-    "cnbc_tech": "ok:5",
     "cnbc_markets": "ok:1",
+    "cnbc_tech": "ok:5",
+    "nextgov_all": "ok:1",
     "ecb_press": "ok:0",
     "sec_edgar": "ok:sec_31_tickers:1",
     "translation": "cached:4,new:0,fail:0",
-    "mix": "agent:70,official_rss:6"
+    "mix": "agent:73,official_rss:6"
   },
   "items": [
+    {
+      "id": "eb9e5a40fbf9",
+      "published_at_utc": "2027-01-02T01:29:16Z",
+      "published_at_bjt": "2027-01-02 09:29",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 4,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "伊拉克人民动员部队四处据点遇袭致死伤，战火扩至巴格达绿区",
+      "title_en": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says",
+      "translated": true,
+      "summary_zh": "伊拉克人民动员部队称其四处据点周六遭袭，包括巴格达绿区内的参谋长总部，袭击造成人员死伤、物资损毁尚未评估，且未指明袭击方。战火由伊朗扩至伊拉克亲伊朗武装据点，意味着海湾能源设施与霍尔木兹航运面临的报复风险进一步上升，油价地缘溢价料难消退。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Iraq Popular Mobilisation Forces",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
     {
       "id": "8843a41225e4",
       "published_at_utc": "2027-01-02T01:02:55Z",
@@ -44,6 +69,77 @@
         "Israel",
         "Mashhad",
         "Strait of Hormuz"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f7c361bb38b3",
+      "published_at_utc": "2027-01-02T00:40:00Z",
+      "published_at_bjt": "2027-01-02 08:40",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美以重启对伊朗大规模空袭并击中萨南达季石化厂，伊朗向以色列发射导弹反击",
+      "title_en": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "translated": true,
+      "summary_zh": "据路透社报道，在数月僵持后，美国与以色列于周六凌晨对德黑兰等多座伊朗城市发动新一轮导弹与空袭打击，伊朗西部萨南达季石化厂传出爆炸浓烟；该行动距民主党接管美国国会仅剩两天。以色列军方随后确认监测到伊朗发射导弹，特拉维夫和耶路撒冷响起防空警报并传出拦截爆炸声，全球能源供应链面临剧烈冲击风险。",
+      "summary_en": "",
+      "url": "https://www.channelnewsasia.com/world/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-6746186",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "NG=F",
+        "GLD",
+        "LMT",
+        "RTX",
+        "XOM",
+        "CVX"
+      ],
+      "entities": [
+        "United States",
+        "Israel",
+        "Iran",
+        "Sanandaj Petrochemical Plant",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f84708d50e07",
+      "published_at_utc": "2027-01-02T00:18:00Z",
+      "published_at_bjt": "2027-01-02 08:18",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "gemini_2",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "Axios称以色列空袭伊朗马什哈德意在暗杀最高领袖莫杰塔巴·哈梅内伊",
+      "title_en": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+      "translated": true,
+      "summary_zh": "据路透社转引Axios及福克斯新闻报道，美以本轮对伊朗东北重镇马什哈德的空袭行动目标直指伊朗新任最高领袖莫杰塔巴·哈梅内伊，令其生死状况及伊朗政局走向骤然充满悬念。若伊朗最高层遭到实质性斩首打击，霍尔木兹海峡航运中断及中东全面战争风险将显著推升下周开盘油价与避险资产波动。",
+      "summary_en": "",
+      "url": "https://wtvbam.com/2027/01/01/israel-tried-to-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports/",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "GLD",
+        "SLV",
+        "VIX",
+        "LMT",
+        "NOC"
+      ],
+      "entities": [
+        "Mojtaba Khamenei",
+        "Israel",
+        "Iran",
+        "Axios",
+        "Reuters"
       ],
       "also_reported_by": []
     },
@@ -91,11 +187,46 @@
       "summary_zh": "Reuters报道，特朗普周五在Truth Social发文称，美国当晚对伊朗发动了“现代军事史上罕见”的导弹、空中与无人机打击。这标志着持续10个月的冲突在数月僵局后重新升级，特朗普同时警告伊朗若以任何方式攻击地区能源，其能源、基础设施与经济将被“同时摧毁”，霍尔木兹海峡航运与全球能源供应风险骤升。",
       "summary_en": "",
       "url": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/",
-      "tickers": [],
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE",
+        "GLD",
+        "TLT",
+        "LMT",
+        "RTX"
+      ],
       "entities": [
         "Donald Trump",
         "Iran",
         "United States",
+        "Strait of Hormuz",
+        "Reuters"
+      ],
+      "also_reported_by": []
+    },
+    {
+      "id": "f57ee1d3dd02",
+      "published_at_utc": "2027-01-01T22:48:36Z",
+      "published_at_bjt": "2027-01-02 06:48",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "origin": "agent",
+      "agent_id": "muse_1",
+      "importance": 5,
+      "source": "Reuters",
+      "tier": 80,
+      "title_zh": "美以对伊朗发动新一轮空袭，特朗普警告伊朗勿袭地区能源",
+      "title_en": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+      "translated": true,
+      "summary_zh": "美国与以色列周五对伊朗发动新一轮联合打击，结束数月僵局，特朗普随后证实美军实施导弹、空中与无人机攻击，并警告伊朗若袭击地区能源，其能源与经济基础设施将被同时摧毁。布伦特原油已在周四收于每桶90.33美元、单日涨7.1%，霍尔木兹海峡航运与海湾能源供应风险骤升，周一市场重开料承压。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/us-israel-launch-fresh-strikes-iran-axios-reporter-says-2027-01-01/",
+      "tickers": [],
+      "entities": [
+        "Donald Trump",
+        "Iran",
+        "Israel",
         "Strait of Hormuz"
       ],
       "also_reported_by": []
@@ -812,7 +943,7 @@
       "also_reported_by": []
     },
     {
-      "id": "2f6b05a3c026",
+      "id": "854dd00bc526",
       "published_at_utc": "2027-01-01T00:02:00Z",
       "published_at_bjt": "2027-01-01 08:02",
       "track": "macro_cb",
@@ -2375,36 +2506,6 @@
         "Houthis",
         "Riyadh",
         "Saudi Arabia",
-        "Reuters"
-      ],
-      "also_reported_by": []
-    },
-    {
-      "id": "b2d9e0050f11",
-      "published_at_utc": "2026-12-31T01:40:00Z",
-      "published_at_bjt": "2026-12-31 09:40",
-      "track": "policy_regulation",
-      "track_label": "华盛顿监管",
-      "origin": "agent",
-      "agent_id": "gemini_2",
-      "importance": 3,
-      "source": "Reuters",
-      "tier": 80,
-      "title_zh": "澳洲零售巨头Woolworths披露年末网攻造成约6.47亿美元销售损失",
-      "title_en": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
-      "translated": true,
-      "summary_zh": "据路透社报道，澳大利亚最大连锁超市Woolworths周四披露，12月8日至30日期间发生的重大网络攻击泄露了该国约半数人口的个人记录，并导致其销售额损失约10亿澳元（6.472亿美元）。这是年末全球AI驱动网攻浪潮中首个披露明确巨额营收损失的大型实体企业案例。",
-      "summary_en": "",
-      "url": "https://wkzo.com/2026/12/30/australias-woolworths-says-recent-cyberattacks-hit-sales-by-647-million/",
-      "tickers": [
-        "WOW.AX",
-        "CRWD",
-        "PANW",
-        "FTNT"
-      ],
-      "entities": [
-        "Woolworths",
-        "Australia",
         "Reuters"
       ],
       "also_reported_by": []
