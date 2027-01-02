@@ -1,14 +1,35 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2027-01-02T03:20:06Z",
-  "updated_at_bjt": "2027-01-02 11:20",
-  "total_items": 33,
+  "updated_at_utc": "2027-01-02T03:35:06Z",
+  "updated_at_bjt": "2027-01-02 11:35",
+  "total_items": 35,
   "buckets": {
+    "wire_muse_1": "ok:6/6",
     "wire_gemini_2": "ok:19/19",
-    "wire_muse_2": "ok:10/10",
-    "wire_muse_1": "ok:4/4"
+    "wire_muse_2": "ok:10/10"
   },
   "items": [
+    {
+      "published_at_utc": "2027-01-02T03:01:13Z",
+      "published_at_bjt": "2027-01-02 11:01",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 5,
+      "source": "Reuters",
+      "title_zh": "沙特拦截伊朗5枚弹道导弹，称保留在适当时间地点反击的权利",
+      "title_en": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
+      "summary_zh": "沙特国防部称，防空系统拦截并摧毁了伊朗向利雅得东南Al Kharj省发射的5枚弹道导弹，该地驻有美军部队，沙方两次发布危险警报后宣布威胁解除。沙特称此次袭击公然违反国际法并保留在适当时间地点反击的权利，战火外溢至海湾产油国，令周一市场重开前油价与霍尔木兹航运的风险溢价进一步上升。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Saudi Arabia",
+        "Iran",
+        "Al Kharj"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
+    },
     {
       "published_at_utc": "2027-01-02T02:52:28Z",
       "published_at_bjt": "2027-01-02 10:52",
@@ -35,6 +56,29 @@
       ],
       "origin": "agent",
       "agent_id": "muse_2"
+    },
+    {
+      "published_at_utc": "2027-01-02T02:33:06Z",
+      "published_at_bjt": "2027-01-02 10:33",
+      "track": "energy_geo",
+      "track_label": "能源地缘",
+      "importance": 4,
+      "source": "Reuters",
+      "title_zh": "以色列总理称对伊军事行动将持续一段时间，目标为重创伊朗核与军事能力",
+      "title_en": "Israel says Iran assault will take time",
+      "summary_zh": "以色列总理Gadi Eisenkot周六称，美以联合对伊行动可能是一场持久努力，将分阶段显著削弱伊朗政权的核与军事能力、经济引擎及国防工业，并称德黑兰加速谋求核武器与包括化学武器在内的大规模杀伤能力是行动原因。行动长期化的表态意味着霍尔木兹海峡与海湾能源供应面临的扰动难以短期消退，油价地缘溢价料在周一开市时继续承压风险资产。",
+      "summary_en": "",
+      "url": "https://www.reuters.com/business/aerospace-defense/israel-says-iran-assault-will-take-time-2027-01-02/",
+      "tickers": [],
+      "entities": [
+        "Israel",
+        "Iran",
+        "Gadi Eisenkot",
+        "Donald Trump",
+        "Strait of Hormuz"
+      ],
+      "origin": "agent",
+      "agent_id": "muse_1"
     },
     {
       "published_at_utc": "2027-01-02T01:52:00Z",
